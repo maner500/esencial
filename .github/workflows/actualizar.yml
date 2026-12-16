@@ -1,0 +1,30 @@
+name: Actualizar noticias
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5,15 * * *"
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency: esencial
+jobs:
+  noticias:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 agentes.py
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      - run: |
+          git config user.name "esencial-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add noticias.json
+          git diff --cached --quiet || git commit -m "Noticias"
+          git push
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: .
+      - uses: actions/deploy-pages@v4
