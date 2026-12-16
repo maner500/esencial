@@ -14,7 +14,7 @@ body{background:var(--bg);color:var(--ink);font:16px/1.65 'Schibsted Grotesk',sy
 .w{max-width:680px;margin:auto;padding:0 18px}
 .marca{display:flex;align-items:center;gap:9px;padding:20px 0 14px;font-weight:800;font-size:20px}
 .marca img{width:30px;height:30px;border-radius:8px}
-nav{position:sticky;top:0;background:var(--bg);padding:8px 0 12px;z-index:2}
+nav:not(.barra){position:sticky;top:0;background:var(--bg);padding:8px 0 12px;z-index:2}
 nav .w{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 select{width:100%;font:700 17px 'Schibsted Grotesk',system-ui,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:13px}
 select:focus-visible,a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
@@ -22,6 +22,14 @@ select:focus-visible,a:focus-visible{outline:3px solid var(--ac);outline-offset:
 article{background:var(--card);border-radius:18px;padding:22px 20px;margin-bottom:14px;border:1px solid var(--line)}
 article.hot{border-top:4px solid var(--hot)}
 .tag{display:inline-block;color:var(--hot);border:1.5px solid;border-radius:99px;font-size:13px;font-weight:700;padding:0 10px;margin-bottom:10px}
+.hora{display:block;color:var(--mut);font-size:13px;margin-bottom:8px}
+.barra{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:3}
+.barra div{max-width:680px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr)}
+.barra button{background:none;border:0;color:var(--mut);font:500 12px 'Schibsted Grotesk',system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 0 8px}
+.barra svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.barra button[aria-current]{color:var(--ac);font-weight:700;cursor:pointer}
+.barra button:disabled{opacity:.55}
+main{padding-bottom:80px}
 h2{font-size:22px;line-height:1.25;letter-spacing:-.01em;margin-bottom:10px}
 .porque{border-left:3px solid var(--ac);padding-left:14px;margin:16px 0}
 h3{font-size:15px;color:var(--ac)}
@@ -37,6 +45,11 @@ footer{color:var(--mut);font-size:13px;padding:16px 0 30px}
 </div></nav>
 <main class="w"><p id="fecha"></p><div id="lista"></div>
 <footer>Resúmenes escritos por una IA. Pueden contener errores: comprueba las fuentes antes de tomar decisiones.</footer></main>
+<nav class="barra" aria-label="Principal"><div>
+<button id="inicio" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d='M3 11l9-8 9 8M5 10v10h14V10'/></svg>Inicio</button>
+<button disabled><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx='11' cy='11' r='7'/><path d='M20 20l-4-4'/></svg>Buscar</button>
+<button disabled><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx='12' cy='8' r='4'/><path d='M4 21c1-5 15-5 16 0'/></svg>Perfil</button>
+</div></nav>
 <script>
 const P={es:'España',us:'Estados Unidos',cn:'China',de:'Alemania',fr:'Francia',it:'Italia',gb:'Reino Unido'};
 const sel=document.getElementById('pais'),lista=document.getElementById('lista'),fecha=document.getElementById('fecha');
@@ -53,6 +66,7 @@ function pintar(){
  for(const x of n){
   const a=el('article',0,x.relevante?'hot':'',lista);
   if(x.relevante)el('span','Relevante','tag',a);
+  if(x.fecha)el('span','Publicada el '+f(x.fecha),'hora',a);
   el('h2',x.titulo,'',a);el('p',x.explicacion,'',a);
   const q=el('div',0,'porque',a);el('h3','Por qué importa','',q);el('p',x.porque,'',q);
   const s=el('div',0,'fuentes',a);
@@ -62,5 +76,6 @@ function pintar(){
 function cargar(){fetch('noticias.json?'+Date.now()).then(r=>r.json()).then(d=>{datos=d;pintar()}).catch(()=>{lista.textContent='';el('p','No se han podido cargar las noticias. Revisa tu conexión y recarga.','vacio',lista)})}
 sel.onchange=()=>{try{localStorage.setItem('pais',sel.value)}catch(e){}pintar();scrollTo(0,0)};
 document.addEventListener('visibilitychange',()=>{document.hidden||cargar()});
+document.getElementById('inicio').onclick=()=>{scrollTo({top:0,behavior:'smooth'});cargar()};
 cargar();
 </script></body></html>
