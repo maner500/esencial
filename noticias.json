@@ -366,6 +366,58 @@
   ],
   "fr": [
    {
+    "titulo": "Thibaut Guilluy mantiene su cargo en France Travail pese a críticas internas",
+    "explicacion": "El Parlamento ha aprobado una prórroga de tres años para Thibaut Guilluy como director general de France Travail, la agencia pública de empleo. La decisión se tomó a pesar de que su estilo de gestión y la forma en que ha liderado la transformación de la entidad han generado fuertes críticas dentro de la organización. Los opositores señalan problemas en su método de dirección, aunque no se especifican los detalles de esas críticas. La votación parlamentaria confirma la continuidad de Guilluy en el cargo durante el periodo señalado.",
+    "porque": "Mantener a Guilluy implica que la política de empleo del Estado seguirá bajo su dirección, lo que afecta la gestión de los servicios públicos de trabajo.",
+    "relevante": false,
+    "fecha": "2026-12-16T19:06:49.853803+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/16/thibaut-guilluy-reconduit-a-la-tete-de-france-travail-malgre-les-contestations-internes_6822257_823448.html"
+     }
+    ]
+   },
+   {
+    "titulo": "La fábrica Benta Lyon enfrenta liquidación por falta de liquidez",
+    "explicacion": "La planta industrial de Benta Lyon, considerada un símbolo del fracaso de la reconversión industrial del sector farmacéutico, está bajo riesgo de desaparecer. La empresa, que se encuentra en proceso de concurso de acreedores, será evaluada el jueves 17 de diciembre por el tribunal de actividades económicas de Lyon. El administrador judicial ha solicitado que la fábrica, que emplea a 130 trabajadores, sea puesta en liquidación debido a la ausencia de fondos suficientes para operar.",
+    "porque": "El cierre de la planta implicará la pérdida de cientos de empleos y evidencia los retos de la industria farmacéutica en Francia.",
+    "relevante": false,
+    "fecha": "2026-12-16T19:06:49.853803+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/16/l-usine-benta-lyon-symbole-de-l-echec-de-la-reconquete-industrielle-du-medicament-est-menacee-de-disparition_6822255_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Senadores de derecha y centro abandonan el hemiciclo en protesta contra el presupuesto 2027",
+    "explicacion": "Un número significativo de senadores de la derecha y del centro abandonó la sala del Parlamento como muestra de protesta contra lo que describen como una \"mascarada presupuestaria\" del gobierno. Con esta acción poco frecuente, los legisladores buscan expresar su oposición a las decisiones del Primer Ministro en el proyecto de ley de finanzas, en particular al nivel de esfuerzo fiscal exigido a los gobiernos locales. La medida refleja un descontento con los criterios de distribución del gasto público propuestos para 2027.",
+    "porque": "La protesta subraya la tensión política en torno al presupuesto y podría influir en futuras negociaciones sobre la financiación de los entes locales.",
+    "relevante": false,
+    "fecha": "2026-12-16T19:06:49.853803+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/budget/budget-2027-de-nombreux-senateurs-de-la-droite-et-du-centre-quittent-l-hemicycle-pour-denoncer-la-mascarade-budgetaire-du-gouvernement_8332425.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "Los cupos de carne de Sudamérica siguen vacíos en la UE",
+    "explicacion": "La Comisión Europea ha comunicado que los cupos de importación de carne de vacuno y pollo procedentes de América del Sur están muy lejos de alcanzarse. A pesar de las expectativas de un aumento de las exportaciones tras el acuerdo con el Mercosur, los volúmenes solicitados por los importadores europeos siguen siendo escasos. La falta de demanda se traduce en que los límites establecidos para estas carnes no se están utilizando, lo que indica que el mercado europeo no está absorbiendo la oferta sudamericana como se había anticipado. Esta situación mantiene la balanza comercial en niveles similares a los anteriores al acuerdo y no genera los ingresos esperados para los productores sudamericanos.",
+    "porque": "Muestra que el acuerdo Mercosur-UE no está generando el impulso comercial previsto y afecta a los exportadores de carne de la región.",
+    "relevante": false,
+    "fecha": "2026-12-16T19:06:49.853803+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/pour-le-bresil-ca-ne-vaut-pas-le-coup-pourquoi-la-catastrophe-redoutee-de-l-accord-avec-le-mercosur-n-a-finalement-pas-eu-lieu_8310273.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
     "titulo": "STMicroelectronics firma un acuerdo multimillonario con Amazon para sus data centers",
     "explicacion": "STMicroelectronics, el fabricante franco‑italiano de semiconductores, ha cerrado un contrato de varios miles de millones de dólares con la división de nube de Amazon. La empresa suministrará componentes que aumentarán la eficiencia energética de los centros de datos, una pieza clave para el desarrollo de la inteligencia artificial. Además, el acuerdo incluye la posibilidad de que Amazon adquiera una participación accionarial en STMicroelectronics.",
     "porque": "Mejora la eficiencia de los centros de datos de Amazon y refuerza la presencia de STMicroelectronics en el sector de la nube.",
@@ -458,6 +510,19 @@
    }
   ],
   "it": [
+   {
+    "titulo": "Inaugurado el demostrador de reactor de cuarta generación enfriado con plomo en Brasimone",
+    "explicacion": "En Brasimone, Italia, se ha puesto en marcha el demostrador de un reactor nuclear de cuarta generación que utiliza plomo como refrigerante. El proyecto es una colaboración entre la empresa Newcleo y el organismo de investigación Enea. Este tipo de reactor pertenece a la llamada \"cuarta generación\", que busca mejorar la seguridad y la eficiencia frente a los diseños tradicionales. El objetivo a medio plazo es que, para el año 2030, los primeros reactores comerciales de esta tecnología estén operativos. La puesta en funcionamiento del demostrador permite validar los sistemas de enfriamiento y los componentes críticos antes de su escalado a plantas de generación de energía.",
+    "porque": "Es un paso clave para la adopción de tecnologías nucleares más seguras y eficientes, y marca el inicio de una posible expansión comercial a partir de 2030.",
+    "relevante": false,
+    "fecha": "2026-12-16T19:06:49.853803+00:00",
+    "fuentes": [
+     {
+      "medio": "Il Sole 24 Ore",
+      "url": "https://www.ilsole24ore.com/art/nucleare-brasimone-avviato-dimostratore-reattore-raffreddato-piombo-AJf7dFoC"
+     }
+    ]
+   },
    {
     "titulo": "El precio del gas cae a 67,74 euros, su nivel más bajo desde agosto pasado",
     "explicacion": "En los mercados europeos, el precio del gas natural ha descendido a 67,74 euros por megavatio hora, alcanzando su nivel más bajo desde el agosto anterior. La caída se refleja en el índice TTF de Ámsterdam, que registró una disminución del 5,7 % en el mismo periodo. Este descenso indica una presión a la baja en los precios mayoristas del gas, aunque no se especifican las causas detrás de la variación. La información proviene de los datos de precios publicados recientemente y muestra la tendencia actual del mercado energético en la región.",
@@ -669,6 +734,19 @@
   ],
   "gb": [
    {
+    "titulo": "BBC amplía la cuota de licencia a todos los hogares",
+    "explicacion": "El director general de la BBC, Matt Brittin, anunció un nuevo plan que extiende el pago de la cuota de licencia a todas las viviendas, sin excepción. Según Brittin, la medida aporta \"claridad\" al modelo de financiación de la cadena y permite que el servicio público llegue a un público más amplio. La propuesta, presentada por el responsable de la BBC, busca simplificar el sistema actual y asegurar recursos estables para la producción de contenidos. La iniciativa también pretende evitar confusiones sobre quién debe pagar y garantizar la sostenibilidad financiera de la organización a largo plazo.",
+    "porque": "Importa porque afecta la forma en que se financia la BBC, una de las principales fuentes de información y entretenimiento del Reino Unido, y puede influir en la disponibilidad de contenidos para la población.",
+    "relevante": false,
+    "fecha": "2026-12-16T19:06:49.853803+00:00",
+    "fuentes": [
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
     "titulo": "La inflación del Reino Unido sube en septiembre por los precios de la gasolina y el diésel",
     "explicacion": "En septiembre, la inflación en el Reino Unido volvió a incrementarse. El principal motor de este repunte fueron los precios más altos de la gasolina y del diésel, que empujaron al alza el índice general de precios al consumo. No se proporcionan datos exactos de la tasa de inflación ni de la magnitud del aumento de los combustibles, pero el mensaje subraya que los costos de la energía siguen siendo un factor clave en la evolución de la inflación británica.",
     "porque": "Muestra cómo los precios de la energía pueden revertir la tendencia a la baja de la inflación y afectar el poder adquisitivo de los hogares.",
@@ -804,7 +882,7 @@
    }
   ]
  },
- "actualizado": "2026-12-16T17:38:25.593039+00:00",
+ "actualizado": "2026-12-16T19:06:49.853803+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -876,7 +954,16 @@
    "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/le-japon-supprime-pour-deux-ans-la-tva-alimentaire_8310306.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/que-reste-t-il-des-enfants-de-don-quichotte-20-ans-plus-tard_8331810.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.lemonde.fr/economie/article/2026/12/16/ce-que-cache-l-amendement-ferrari-sur-les-emissions-de-co-des-voitures_6822247_3234.html",
-   "https://www.franceinfo.fr/environnement/biodiversite/animaux/bien-etre-animal/foodwatch-appelle-a-retirer-le-saumon-de-norvege-des-rayons-apres-la-diffusion-d-images-chocs_8332218.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/environnement/biodiversite/animaux/bien-etre-animal/foodwatch-appelle-a-retirer-le-saumon-de-norvege-des-rayons-apres-la-diffusion-d-images-chocs_8332218.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/societe/article/2026/12/16/quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-pour-corruption-au-togo_6822268_3224.html",
+   "https://www.lemonde.fr/economie/article/2026/12/16/sncf-la-ligne-intercites-paris-toulouse-perturbee-jusqu-a-fin-decembre-apres-le-deraillement-d-une-rame-d-essai_6822264_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/16/au-royaume-uni-tous-les-foyers-paieront-une-taxe-pour-financer-la-bbc_6822262_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/16/avenir-des-bureaux-de-poste-pas-d-accord-trouve-entre-les-maires-et-la-poste_6822261_3234.html",
+   "https://www.lemonde.fr/politique/article/2026/12/16/thibaut-guilluy-reconduit-a-la-tete-de-france-travail-malgre-les-contestations-internes_6822257_823448.html",
+   "https://www.lemonde.fr/economie/article/2026/12/16/l-usine-benta-lyon-symbole-de-l-echec-de-la-reconquete-industrielle-du-medicament-est-menacee-de-disparition_6822255_3234.html",
+   "https://www.franceinfo.fr/societe/justice/proces-de-vincent-bollore-pour-corruption-quatre-ans-de-prison-avec-sursis-et-cinq-ans-d-interdiction-de-gerer-des-societes-avec-execution-provisoire-requis-contre-le-milliardaire_8332368.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/budget/budget-2027-de-nombreux-senateurs-de-la-droite-et-du-centre-quittent-l-hemicycle-pour-denoncer-la-mascarade-budgetaire-du-gouvernement_8332425.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/la-question-des-informes/pour-le-bresil-ca-ne-vaut-pas-le-coup-pourquoi-la-catastrophe-redoutee-de-l-accord-avec-le-mercosur-n-a-finalement-pas-eu-lieu_8310273.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -899,7 +986,10 @@
    "https://www.ilsole24ore.com/art/trento-nuovo-accordo-quadriennale-il-digital-innovation-hub-AJP34DnC",
    "https://www.ilsole24ore.com/art/a-milano-cambia-l-occupazione-piu-contratti-brevi-e-meno-dirigenti-AJPg3JnC",
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-prezzo-del-gas-scende-a-6774-euro-ai-minimi-da-agosto-scorso_7b95897a-a3c6-45aa-9326-ebd85fe99442.html",
-   "https://www.ansa.it/sito/notizie/economia/2026/12/16/leo-dellorco-scelte-realta-di-prestigio-come-indicato-da-armani-nel-testamento_4f83b2af-f525-49b1-a078-b98ecd26cc33.html"
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/leo-dellorco-scelte-realta-di-prestigio-come-indicato-da-armani-nel-testamento_4f83b2af-f525-49b1-a078-b98ecd26cc33.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/pininfarina-lapucci-nominato-chief-marketing-communication-officer_2120126a-5b72-4e31-8a6a-8a8354fb6efd.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/oipe-in-calo-a-22-milioni-le-famiglie-in-poverta-energetica-nel-2025_ae9c37c5-6ad3-4b7f-b805-7962535d754c.html",
+   "https://www.ilsole24ore.com/art/nucleare-brasimone-avviato-dimostratore-reattore-raffreddato-piombo-AJf7dFoC"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -919,7 +1009,10 @@
    "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
    "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
    "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
-   "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls"
+   "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
+   "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
   ]
  }
 }
