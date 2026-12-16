@@ -2,6 +2,58 @@
  "paises": {
   "es": [
    {
+    "titulo": "Ralentización del crecimiento del sector privado en la zona euro en diciembre",
+    "explicacion": "En diciembre, la actividad del sector privado de la zona euro mostró una nueva desaceleración. El índice PMI compuesto cayó a 51,3 puntos, frente a los 51,9 de noviembre, marcando la peor cifra en seis meses. Esta caída sugiere que el Producto Interno Bruto (PIB) creció solo un 0,2% entre octubre y diciembre, la mitad del ritmo registrado en el tercer trimestre. El descenso del PMI indica que, aunque la economía sigue expandiéndose, lo hace a un ritmo más lento que en los meses anteriores, lo que podría afectar las expectativas de crecimiento futuro.",
+    "porque": "Es importante porque el PMI es un indicador adelantado de la salud económica; una caída sugiere menor dinamismo y posibles retos para la política monetaria y el empleo.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/economia/2026/12/16/pmi-eurozona-toca-minimos-6-meses-sugiere-crecimiento-0-2-cuarto-trimestre.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Moncloa anuncia que los decretos del lunes se debatirán en el Pleno del 29 de noviembre",
+    "explicacion": "El Gobierno de España informó que los decretos que se aprobarán el próximo lunes serán presentados al Pleno resultante del 29 de noviembre. Este pleno se constituirá el miércoles siguiente, lo que indica que la discusión y votación de esas normas se realizará en esa sesión. La información proviene de la propia Moncloa, que comunicó la agenda legislativa sin detallar el contenido de los decretos.",
+    "porque": "La relevancia radica en que el calendario parlamentario determina cuándo se debatirán y aprobarán medidas que pueden afectar a la economía y a la sociedad.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/economia/2026/12/16/sanchez-estudia-renovar-ayudas-guerra-iran-ultimo-consejo-ministros-lunes.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Los transportistas posponen la huelga navideña y anuncian paro indefinido a partir del 15 de enero",
+    "explicacion": "Los sindicatos de transportistas (CC OO) cancelaron la huelga que habían programado para la época navideña. La medida se tomó como respuesta al retraso de la Seguridad Social en tramitar las solicitudes de jubilación anticipada del colectivo. En su lugar, los sindicatos han llamado a un paro indefinido que comenzará el 15 de enero, indicando su intención de mantener la presión hasta que se resuelvan sus demandas.",
+    "porque": "Este anuncio es significativo porque una paralización del sector del transporte puede afectar la cadena de suministro y la actividad económica a nivel nacional.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html"
+     }
+    ]
+   },
+   {
+    "titulo": "El cibercrimen se consolida como la mayor amenaza para la banca",
+    "explicacion": "Los reguladores han advertido que el sector bancario debe reforzar sus defensas tecnológicas ante el creciente riesgo de ciberataques. Según la fuente, la actividad delictiva en línea se ha convertido en la principal preocupación para las entidades financieras, superando a otras amenazas tradicionales. Se insta a los bancos a implementar medidas preventivas y a actualizar sus sistemas de seguridad para evitar un posible colapso tecnológico. La presión regulatoria busca minimizar el impacto de posibles brechas de datos y garantizar la estabilidad del sistema financiero ante ataques cada vez más sofisticados.",
+    "porque": "Un fallo de seguridad puede generar pérdidas millonarias y erosionar la confianza de los clientes, poniendo en riesgo la estabilidad del sistema bancario.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/2026-12-16/la-ciberseguridad-se-convierte-en-la-principal-amenaza-de-la-banca-estamos-viviendo-unos-meses-freneticos.html"
+     }
+    ]
+   },
+   {
     "titulo": "Desbalance financiero eleva la deuda de la Seguridad Social",
     "explicacion": "Según la editorial de Expansión, el sistema de la Seguridad Social está experimentando un fuerte desequilibrio entre sus ingresos y sus gastos. Esta diferencia negativa ha provocado un aumento significativo de la deuda acumulada por el organismo. El texto no indica cifras exactas ni fechas, pero subraya que la brecha entre lo que se cobra y lo que se paga está en la raíz del problema financiero. La situación sugiere que, sin ajustes en la recaudación o en la gestión del gasto, la deuda seguirá creciendo, lo que podría afectar la sostenibilidad del sistema a medio plazo.",
     "porque": "Importa porque la Seguridad Social es clave para la protección social; su endeudamiento compromete la capacidad de financiar pensiones y prestaciones.",
@@ -213,6 +265,49 @@
   ],
   "de": [
    {
+    "titulo": "La UE e India firman el mayor acuerdo de libre comercio del mundo",
+    "explicacion": "La Unión Europea e India han firmado un acuerdo que crea la zona de libre comercio más grande a nivel global. Las empresas alemanas esperan conseguir más contratos gracias a este pacto, aunque el mercado indio sigue siendo muy competitivo. El acuerdo, que se firmó después de años de negociaciones y una primera ronda de acuerdos en enero, establece nuevas reglas para el intercambio comercial entre ambas partes y busca profundizar sus relaciones económicas.",
+    "porque": "Este tratado puede abrir nuevas oportunidades de negocio para empresas europeas y reforzar los lazos comerciales entre dos grandes economías.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html"
+     },
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Aumento del 4,7 % en las pensiones del sector público",
+    "explicacion": "Este año las pensiones de los empleados del sector público han subido un 4,7 % respecto al año anterior. El incremento se refleja en el promedio de las pensiones percibidas, y al mismo tiempo ha aumentado el número de funcionarios que se han jubilado. Los datos indican una mejora en los ingresos de los pensionistas del Estado.",
+    "porque": "El aumento mejora el poder adquisitivo de los pensionistas y refleja la política salarial del sector público.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Reiche busca reforzar el suministro de gas para el invierno",
+    "explicacion": "Ante niveles bajos de llenado en los depósitos de gas, la ministra de Economía, Reiche, ha anunciado medidas para asegurar el suministro de gas de cara al invierno. Aunque la política de la CDU asegura que no hay motivo de alarma, se están tomando acciones adicionales para garantizar la disponibilidad del recurso durante la temporada fría.",
+    "porque": "Garantizar el suministro de gas es crucial para evitar posibles cortes de energía en los meses de mayor demanda.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html"
+     }
+    ]
+   },
+   {
     "titulo": "El DAX cae por debajo de los 25.000 puntos",
     "explicacion": "En la sesión matutina, el índice alemán DAX descendió y quedó por debajo de la barrera de los 25.000 puntos. La caída se atribuye al fuerte retroceso de los mercados en Estados Unidos, que también pesó sobre la cotización de las acciones alemanas. Este movimiento refleja la sensibilidad del DAX a los desarrollos en Wall Street y a la incertidumbre global que afecta a los principales índices europeos.",
     "porque": "Indica la vulnerabilidad del mercado alemán a los vaivenes internacionales y puede influir en la confianza de inversores y empresas.",
@@ -271,6 +366,58 @@
   ],
   "fr": [
    {
+    "titulo": "STMicroelectronics firma un acuerdo multimillonario con Amazon para sus data centers",
+    "explicacion": "STMicroelectronics, el fabricante franco‑italiano de semiconductores, ha cerrado un contrato de varios miles de millones de dólares con la división de nube de Amazon. La empresa suministrará componentes que aumentarán la eficiencia energética de los centros de datos, una pieza clave para el desarrollo de la inteligencia artificial. Además, el acuerdo incluye la posibilidad de que Amazon adquiera una participación accionarial en STMicroelectronics.",
+    "porque": "Mejora la eficiencia de los centros de datos de Amazon y refuerza la presencia de STMicroelectronics en el sector de la nube.",
+    "relevante": true,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "El INSEE prevé escasa recuperación de la economía francesa en 2027",
+    "explicacion": "Según las proyecciones del INSEE, la actividad económica de Francia mostrará un crecimiento muy limitado en 2027. Se espera que el producto interior bruto avance solo un 0,2 % en el cuarto trimestre y un 0,1 % en los dos primeros trimestres del año. Estas cifras reflejan la incertidumbre política y la caída del poder adquisitivo que afectan al país.",
+    "porque": "Indica que la economía francesa seguirá estancada, lo que puede influir en decisiones de inversión y política fiscal.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/16/pas-d-embellie-en-vue-pour-l-economie-francaise-en-2027-sur-laquelle-devraient-peser-les-incertitudes-liees-a-la-presidentielle-la-baisse-du-pouvoir-d-achat-la-remontee-du-chomage-et-le-cout-de-la-dette_6822231_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Los pisos nuevos en Francia encuentran cada vez menos compradores",
+    "explicacion": "A pesar de la escasez de viviendas en Francia, cientos de apartamentos de nueva construcción están teniendo dificultades para venderse. En los últimos tres meses, el número de transacciones ha caído más del 20 %. Los promotores inmobiliarios advierten de una posible crisis histórica en el sector, aunque continúan intentando atraer a los compradores con distintas estrategias.",
+    "porque": "Una caída significativa en la venta de viviendas nuevas puede agravar la falta de oferta habitacional y afectar al mercado inmobiliario.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-les-logements-neufs-trouvent-de-moins-en-moins-d-acheteurs_8332044.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "La producción agrícola cae casi un 6% en 2026 por la sequía y los precios suben",
+    "explicacion": "En 2026, la producción vegetal experimentó una disminución cercana al 6%, según una estimación del INSEE. Las altas temperaturas y la escasez de lluvias fueron los principales factores que afectaron los cultivos, reduciendo los rendimientos. A pesar de esta caída, el impacto en el mercado se vio atenuado porque los precios de los productos agrícolas aumentaron de forma notable, compensando en parte la pérdida de volumen. El informe destaca que la combinación de condiciones climáticas adversas y la reacción de los precios ha sido clave para entender la evolución del sector agrícola durante el año.",
+    "porque": "Muestra cómo el clima extremo afecta la oferta y cómo los precios pueden amortiguar la caída de la producción, información esencial para agricultores, consumidores y responsables de política económica.",
+    "relevante": true,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/la-production-agricole-a-chute-de-pres-de-6-en-2026-a-cause-de-la-secheresse-les-prix-en-nette-hausse-selon-une-estimation-de-l-insee_8331831.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
     "titulo": "EDF y Framatome invierten mil millones de euros en una nueva forja nuclear en Le Creusot",
     "explicacion": "EDF, a través de su filial Framatome, destinará mil millones de euros a la construcción de una nueva forja en Le Creusot, en la región de Borgoña-Franco Condado. El proyecto está previsto para generar cerca de 200 puestos de trabajo directos. Además, se estima que la actividad tendrá efectos multiplicadores, creando entre 570 y 720 empleos indirectos en la zona. La iniciativa forma parte de la estrategia de la compañía para reforzar la capacidad de producción de componentes nucleares en Francia. La inversión también busca modernizar la infraestructura industrial del país y mantener su posición en el sector energético nuclear.",
     "porque": "Es relevante porque implica una gran inversión pública‑privada, genera empleo y refuerza la industria nuclear francesa.",
@@ -311,6 +458,84 @@
    }
   ],
   "it": [
+   {
+    "titulo": "La Borsa de Milán cierra a la baja mientras cae Stellantis y Cucinelli",
+    "explicacion": "En la jornada de hoy la bolsa de Milán terminó con una ligera caída, siguiendo la tendencia de los mercados europeos. Las acciones de Stellantis y la firma de moda Cucinelli fueron de las que más descendieron. En contraste, Stm mostró un desempeño brillante y Unipol tuvo resultados positivos. El diferencial entre el rendimiento de los bonos italianos (BTP) y los alemanes (Bund) se situó en 103 puntos, indicando una mayor percepción de riesgo en la deuda italiana respecto a la alemana.",
+    "porque": "Refleja la sensibilidad de los mercados italianos a la evolución de sus principales empresas y al spread de deuda.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html"
+     }
+    ]
+   },
+   {
+    "titulo": "El spread BTP-Bund sube a 103 puntos y el rendimiento del BTP a 10 años alcanza el 4,13%",
+    "explicacion": "El diferencial entre los bonos italianos y alemanes cerró en 103 puntos, señalando un aumento del riesgo percibido sobre la deuda italiana. Al mismo tiempo, el rendimiento del bono italiano a diez años subió hasta el 4,13%, lo que indica una mayor presión sobre los costos de financiación del Estado. Estos indicadores son observados de cerca por inversores y autoridades financieras.",
+    "porque": "Un mayor spread y rendimiento encarecen la financiación pública y pueden influir en la política económica.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/lo-spread-tra-btp-e-bund-chiude-in-rialzo-a-013-punti_9b794334-407f-4b59-a678-0d4345062d95.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Reforma fiscal: cambia la naturaleza del impuesto a los bancos y aumenta el ingreso estatal",
+    "explicacion": "El gobierno aprobó una modificación en la forma de gravar a los bancos, lo que eleva los ingresos fiscales por encima de los 5.000 millones de euros. La medida, conocida como Equita, fue diseñada para reforzar la recaudación sin vulnerar la constitucionalidad, ya que los posibles cuestionamientos fueron descartados. Con este cambio, el Estado espera contar con recursos adicionales para sus finanzas.",
+    "porque": "Incrementa la capacidad de recaudar del Estado y fortalece la sostenibilidad fiscal.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/manovra-cambia-natura-il-prelievo-sulle-banche-il-gettito-per-lo-stato-sale_39478abe-4fd0-49f3-a4aa-eedc606415b6.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Arvedi invierte 2,800 millones en Italia y mantiene líneas de acabado en Génova y Novi Ligure",
+    "explicacion": "El grupo industrial Arvedi ha anunciado una inversión de 2,800 millones de euros destinada a reforzar sus operaciones en Italia. La partida incluye la conservación de las líneas de acabado de los complejos de Génova y Novi Ligure, garantizando su suministro a través del mercado de la Unión Europea. Con esta medida, la empresa busca asegurar la continuidad productiva y preservar los puestos de trabajo vinculados a esas instalaciones. La decisión se enmarca en una estrategia de consolidación de la cadena de valor interno, evitando la externalización de procesos críticos. Además, la inversión total apunta a modernizar la infraestructura y mejorar la competitividad del sector metalúrgico italiano.",
+    "porque": "Mantener la producción local protege empleos y refuerza la capacidad industrial de la región.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/urso-piano-arvedi-da-28-miliardi-di-investimenti-e-oltre-5-mila-occupati_d3b70fcc-6448-4085-afde-548038b7ff37.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Mapei duplica su capacidad productiva con una nueva planta en Baviera",
+    "explicacion": "Mapei, líder mundial en materiales de construcción, continúa su expansión internacional con la construcción de una nueva fábrica en Bruckbach, situada en la Alta Baviera, Alemania. El proyecto forma parte de la estrategia de la compañía para aumentar su presencia en el mercado europeo y responder a la creciente demanda de sus productos. La nueva instalación ampliará significativamente la capacidad productiva de la empresa, permitiendo una mayor oferta de soluciones para la construcción. Se espera que la planta genere empleo y contribuya al desarrollo económico de la zona, reforzando la posición de Mapei como referente del sector.",
+    "porque": "El aumento de capacidad fortalece la oferta de materiales de construcción en Europa y crea empleo local.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "Il Sole 24 Ore",
+      "url": "https://www.ilsole24ore.com/art/mapei-raddoppio-germania-AJ6EoynC"
+     }
+    ]
+   },
+   {
+    "titulo": "Leonardo y la Región de Liguria firman un acuerdo para impulsar IA y ciberseguridad",
+    "explicacion": "El grupo Leonardo y la Región de Liguria han suscrito una intesa destinada a desarrollar proyectos en inteligencia artificial, gestión de datos y ciberseguridad. El objetivo del convenio es integrar las competencias industriales y científicas de ambas partes para crear soluciones tecnológicas avanzadas. La colaboración busca fomentar la innovación, mejorar la protección de infraestructuras críticas y potenciar la competitividad de la región en sectores estratégicos. Se prevé la puesta en marcha de iniciativas conjuntas que involucren a universidades, centros de investigación y empresas locales, con el fin de generar valor añadido y atraer inversiones.",
+    "porque": "Impulsar IA y ciberseguridad refuerza la innovación regional y protege infraestructuras clave.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "Il Sole 24 Ore",
+      "url": "https://www.ilsole24ore.com/art/intesa-leonardo-e-regione-liguria-sviluppo-ai-e-cibersicurezza-AJpBiqnC"
+     }
+    ]
+   },
    {
     "titulo": "El desarrollo sostenible se desacelera en el norte de Italia mientras el sur apenas se recupera",
     "explicacion": "Según el informe de ASviS, tras la implementación del PNRR, el crecimiento económico del norte italiano muestra signos de ralentización, mientras que el sur solo ha logrado una recuperación parcial. La diferencia entre ambas regiones sugiere una divergencia en la efectividad de los fondos europeos y en la capacidad de los gobiernos locales para impulsar proyectos sostenibles. El estudio destaca la necesidad de ajustar las políticas para evitar una mayor brecha territorial.",
@@ -431,6 +656,84 @@
   ],
   "gb": [
    {
+    "titulo": "La inflación del Reino Unido sube en septiembre por los precios de la gasolina y el diésel",
+    "explicacion": "En septiembre, la inflación en el Reino Unido volvió a incrementarse. El principal motor de este repunte fueron los precios más altos de la gasolina y del diésel, que empujaron al alza el índice general de precios al consumo. No se proporcionan datos exactos de la tasa de inflación ni de la magnitud del aumento de los combustibles, pero el mensaje subraya que los costos de la energía siguen siendo un factor clave en la evolución de la inflación británica.",
+    "porque": "Muestra cómo los precios de la energía pueden revertir la tendencia a la baja de la inflación y afectar el poder adquisitivo de los hogares.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "El Gobierno propone una cuota de £150 para financiar la BBC y recortar la licencia a £180",
+    "explicacion": "El primer ministro ha anunciado que, bajo un nuevo modelo de financiación, se solicitará a todos los hogares del Reino Unido una contribución de £150. Esta medida acompañará a la reducción de la tarifa de licencia tradicional, que pasará de £180 a una cifra menor. La propuesta implica que la financiación de la BBC se diversifique, pasando de una licencia única a un aporte generalizado a los hogares, aunque no se especifican los detalles de la reducción exacta de la licencia.",
+    "porque": "Implica un cambio estructural en la forma en que se financia la BBC, afectando a todos los contribuyentes.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "El expresidente de NatWest advierte que el plan de crecimiento de Burnham necesita la ampliación de Heathrow",
+    "explicacion": "Sir Howard Davies, antiguo presidente de NatWest, ha señalado que la agenda de crecimiento del alcalde de Manchester, Andy Burnham, podría verse comprometida si no se avanza con la construcción de una tercera pista en el aeropuerto de Heathrow y si se retrasan los cambios en el gasto del bienestar. Davies, que ha asesorado al gobierno sobre la expansión del aeropuerto, insta al primer ministro a apoyar el proyecto de la tercera pista y a reducir el gasto en bienestar para garantizar el éxito de los planes de desarrollo regional.",
+    "porque": "Destaca la dependencia de grandes infraestructuras y la política de bienestar para impulsar el crecimiento económico regional.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee"
+     }
+    ]
+   },
+   {
+    "titulo": "Plan de 10 años para integrar IA en servicios públicos del Reino Unido",
+    "explicacion": "El alcalde Andy Burnham propone que la inteligencia artificial se convierta en una capa fundamental en todos los ámbitos del sector público y la economía británica durante la próxima década. El documento indica que el NHS debería emplear IA en la detección de cáncer, que las escuelas podrían usarla para tutorías personalizadas y que los ayuntamientos la aplicarían en decisiones de planificación y en la evaluación de apoyos escolares. Además, Burnham iniciará una negociación en el G20 para lograr un acuerdo internacional sobre IA, aunque reconoce que conseguir la participación de EE. UU. y China será complicado.",
+    "porque": "Define la dirección tecnológica del sector público y busca un marco global que influirá en la competitividad y la regulación del país.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology"
+     }
+    ]
+   },
+   {
+    "titulo": "Bonos del Tesoro indexados al IPC en el Reino Unido",
+    "explicacion": "Los bonos indexados al índice de precios al consumidor (Retail Prices Index) son títulos de deuda emitidos por el Gobierno británico, conocidos como gilts. Estos instrumentos pagan intereses dos veces al año y el importe de los pagos se ajusta según la evolución del índice de precios, garantizando que el rendimiento mantenga su poder adquisitivo frente a la inflación.",
+    "porque": "Ofrecen a los inversores una protección contra la inflación, lo que los hace atractivos para fondos de pensiones y ahorradores que buscan preservar el valor real de sus inversiones.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026"
+     }
+    ]
+   },
+   {
+    "titulo": "Publicación del transcript de la entrevista al Gobernador del Banco de Inglaterra",
+    "explicacion": "El Banco de Inglaterra ha anunciado que pondrá a disposición del público la transcripción completa de la entrevista realizada al Gobernador. La declaración oficial indica que el documento será publicado, aunque no se especifican detalles adicionales sobre su contenido o fecha de difusión.",
+    "porque": "Permite la transparencia y el acceso a la información sobre la política monetaria y las decisiones del banco central, lo que es relevante para mercados y ciudadanos.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:13:05.662832+00:00",
+    "fuentes": [
+     {
+      "medio": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview"
+     }
+    ]
+   },
+   {
     "titulo": "La inflación del Reino Unido se mantiene en 3,6% en noviembre",
     "explicacion": "El Índice de Precios al Consumidor (CPI) del Reino Unido quedó estable en 3,6% en noviembre, igual que en octubre. La Oficina de Estadísticas Nacionales (ONS) señaló que la caída de los precios de la gasolina y el diésel compensó el aumento de los costos de alimentos y ropa. Los analistas de la City habían pronosticado una subida a 3,7%, por lo que la cifra quedó por debajo de esas expectativas. Este dato se publica justo antes de la reunión de los responsables del Banco de Inglaterra, que decidirán si es necesario subir los tipos de interés para controlar la inflación.",
     "porque": "Muestra que la presión inflacionaria se mantiene moderada y que los precios de la energía siguen influyendo en la economía.",
@@ -488,5 +791,116 @@
    }
   ]
  },
- "actualizado": "2026-12-16T11:35:40.921061+00:00"
+ "actualizado": "2026-12-16T17:13:05.662832+00:00",
+ "vistas": {
+  "es": [
+   "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
+   "https://www.expansion.com/economia/2026/12/16/trump-xi-pactan-cooperar-chips-explorar-salvaguardas-ia.html",
+   "https://www.expansion.com/economia/2026/12/16/bruselas-lleva-espana-justicia-europea-temporalidad-sector-publico.html",
+   "https://www.expansion.com/opinion/2026/12/16/inversion-ferroviaria-seguridad-ave.html",
+   "https://www.expansion.com/economia/2026/12/16/pmi-eurozona-toca-minimos-6-meses-sugiere-crecimiento-0-2-cuarto-trimestre.html",
+   "https://www.expansion.com/sociedad/2026/12/16/playtomic-hexagon-lanzan-playtomic-team-liderado-sito-pons-paquito-navarro.html",
+   "https://www.expansion.com/economia/2026/12/16/trump-aposte-caballo-equivocado-huang-queria-lehman-brothers.html",
+   "https://www.expansion.com/economia/2026/12/16/sanchez-estudia-renovar-ayudas-guerra-iran-ultimo-consejo-ministros-lunes.html",
+   "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
+   "https://elpais.com/economia/2026-12-16/la-ciberseguridad-se-convierte-en-la-principal-amenaza-de-la-banca-estamos-viviendo-unos-meses-freneticos.html",
+   "https://cincodias.elpais.com/opinion/2026-12-16/el-nuevo-gobierno-extremo-del-no-de-sajonia-anhalt-de-bruces-contra-la-economia.html",
+   "https://cincodias.elpais.com/opinion/2026-12-16/geely-en-la-pole-para-el-equipo-chino-de-formula-1.html",
+   "https://cincodias.elpais.com/opinion/2026-12-16/las-claves-el-problema-de-la-deuda-francesa-no-se-resolvera-facilmente-con-o-sin-sorpresas.html",
+   "https://cincodias.elpais.com/opinion/2026-12-16/la-ue-diversifica-sus-suministros-con-una-ofensiva-dispersa-pero-sensata.html",
+   "https://elpais.com/economia/2026-12-16/impecable-pero-conservador-los-disenadores-espanoles-evaluan-los-nuevos-billetes-del-euro.html"
+  ],
+  "us": [
+   "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
+   "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money"
+  ],
+  "cn": [
+   "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
+   "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit",
+   "https://www.scmp.com/economy/china-economy/article/3378163/trumps-oil-fuels-swap-china-would-be-win-win-analysts-say",
+   "https://www.scmp.com/economy/global-economy/article/3378076/brazils-proposed-digital-services-tax-making-chinas-e-commerce-giants-nervous",
+   "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss",
+   "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
+   "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
+   "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
+   "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+   "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
+   "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html"
+  ],
+  "de": [
+   "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
+   "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
+   "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html",
+   "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html",
+   "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
+   "https://www.tagesschau.de/wirtschaft/finanzen/gender-pay-gap-gesunken-100.html",
+   "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html",
+   "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
+   "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html",
+   "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html"
+  ],
+  "fr": [
+   "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
+   "https://www.lemonde.fr/idees/article/2026/12/16/sur-le-sentiment-de-perte-du-futur-les-annees-1970-ont-une-lecon-a-nous-transmettre_6822232_3232.html",
+   "https://www.lemonde.fr/economie/article/2026/12/16/pas-d-embellie-en-vue-pour-l-economie-francaise-en-2027-sur-laquelle-devraient-peser-les-incertitudes-liees-a-la-presidentielle-la-baisse-du-pouvoir-d-achat-la-remontee-du-chomage-et-le-cout-de-la-dette_6822231_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/16/taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-en-appel_6822217_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/16/chez-marionnaud-les-salaries-redoutent-une-casse-sociale_6822214_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/16/en-inde-les-deboires-de-la-compagnie-low-cost-spicejet-revelent-la-vulnerabilite-du-secteur-aerien_6822195_3234.html",
+   "https://www.lemonde.fr/argent/article/2026/12/16/location-touristique-pourquoi-multiplier-les-plateformes-peut-augmenter-votre-imposition_6822192_1657007.html",
+   "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/affaire-cumcum-l-administration-fiscale-confortee-face-a-la-societe-generale_6822187_4355770.html",
+   "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-conclut-un-accord-sur-les-quotas-de-peche-en-2027-avec-une-baisse-pour-la-sole_6822176_3244.html",
+   "https://www.franceinfo.fr/decouverte/noel/la-ratp-met-l-ambiance-dans-le-metro-pour-les-fetes_8332269.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/environnement/c-est-vraiment-l-ideal-dans-le-massif-de-l-esterel-le-goudron-est-remplace-progressivement-par-une-roche-volcanique-locale_8332107.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/immobilier/immobilier-les-logements-neufs-trouvent-de-moins-en-moins-d-acheteurs_8332044.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/pouvoir-achat/fin-de-l-avantage-fiscal-pour-les-frais-de-scolarite-allocation-de-rentree-scolaire-le-gouvernement-cible-aussi-les-familles-pour-faire-des-economies_8331990.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/transports/les-taxis-volants-electriques-bientot-dans-le-ciel-francais_8331969.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/societe/manifestations/reportage-des-qu-il-y-a-une-manif-tout-est-boucle-donc-on-ne-bosse-pas-a-paris-les-commercants-redoutent-la-journee-du-19-decembre_8331849.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/la-production-agricole-a-chute-de-pres-de-6-en-2026-a-cause-de-la-secheresse-les-prix-en-nette-hausse-selon-une-estimation-de-l-insee_8331831.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/herault-coup-dur-pour-les-ostreiculteurs-de-l-etang-de-thau-qui-ne-pourront-pas-vendre-leurs-huitres-pour-noel_8331834.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/le-japon-supprime-pour-deux-ans-la-tva-alimentaire_8310306.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/que-reste-t-il-des-enfants-de-don-quichotte-20-ans-plus-tard_8331810.html#xtor=RSS-3-%5Beconomie%5D"
+  ],
+  "it": [
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_5f55b14e-7bd4-4eae-8027-7c4c96dddbd1.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/lo-spread-tra-btp-e-bund-chiude-in-rialzo-a-013-punti_9b794334-407f-4b59-a678-0d4345062d95.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-leuropa-chiude-in-calo-tra-banche-centrali-e-timori-per-lia_a02d79ef-2828-4028-9d00-12fcfce7851c.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/manovra-cambia-natura-il-prelievo-sulle-banche-il-gettito-per-lo-stato-sale_39478abe-4fd0-49f3-a4aa-eedc606415b6.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-dello-087_f10df5f4-5602-42d0-8db5-6a1289476090.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/zecca-dello-stato-sold-out-la-moneta-per-il-mondiale-di-antonelli_ed788ff7-263c-4ace-a4f9-65c03cd8b0a8.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/urso-piano-arvedi-da-28-miliardi-di-investimenti-e-oltre-5-mila-occupati_d3b70fcc-6448-4085-afde-548038b7ff37.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/comieco-in-ue-utilizzato-oltre-l85-del-macero-raccolto-di-carta-cresce-lexport_32fbd5f2-dc69-49da-8aea-a8b1f2366a9b.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/neya-mundys-e-carborea-piantano-115.000-ulivi-in-salento-contro-effetti-xylella_dcad694e-362e-4a2d-823a-22d522eed166.html",
+   "https://www.ilsole24ore.com/art/mapei-raddoppio-germania-AJ6EoynC",
+   "https://www.ilsole24ore.com/art/intesa-leonardo-e-regione-liguria-sviluppo-ai-e-cibersicurezza-AJpBiqnC",
+   "https://www.ilsole24ore.com/art/salari-e-rappresentanza-cosa-prevede-l-accordo-quadro-imprese-e-sindacati-AJsU4GnC",
+   "https://www.ilsole24ore.com/art/intelligenza-artificiale-carenza-competenze-frena-piu-costi-AJ5HtnnC",
+   "https://www.ilsole24ore.com/art/piu-manager-sostenere-innovazione-e-crescita-pmi-AJeXPnnC",
+   "https://www.ilsole24ore.com/art/affiancare-giovani-e-senior-trasferire-know-how-AJZSMnnC",
+   "https://www.ilsole24ore.com/art/accademia-marina-mercantile-via-progetti-internazionali-AJPNR1mC",
+   "https://www.ilsole24ore.com/art/trento-nuovo-accordo-quadriennale-il-digital-innovation-hub-AJP34DnC",
+   "https://www.ilsole24ore.com/art/a-milano-cambia-l-occupazione-piu-contratti-brevi-e-meno-dirigenti-AJPg3JnC"
+  ],
+  "gb": [
+   "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+   "https://www.theguardian.com/business/grogonomics/2026/dec/17/australia-economy-2026-2027-rba-inflation-oil-ai-boom-unemployment",
+   "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee",
+   "https://www.theguardian.com/technology/2026/dec/16/ai-hacking-australia-cyber-attacks-explained",
+   "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living",
+   "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
+   "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+   "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+   "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview"
+  ]
+ }
 }
