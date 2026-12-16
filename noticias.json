@@ -459,6 +459,19 @@
   ],
   "it": [
    {
+    "titulo": "El precio del gas cae a 67,74 euros, su nivel más bajo desde agosto pasado",
+    "explicacion": "En los mercados europeos, el precio del gas natural ha descendido a 67,74 euros por megavatio hora, alcanzando su nivel más bajo desde el agosto anterior. La caída se refleja en el índice TTF de Ámsterdam, que registró una disminución del 5,7 % en el mismo periodo. Este descenso indica una presión a la baja en los precios mayoristas del gas, aunque no se especifican las causas detrás de la variación. La información proviene de los datos de precios publicados recientemente y muestra la tendencia actual del mercado energético en la región.",
+    "porque": "Importa porque el precio del gas afecta tanto a los consumidores como a la industria, influyendo en la inflación y en la competitividad de la economía europea.",
+    "relevante": false,
+    "fecha": "2026-12-16T17:38:25.593039+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-prezzo-del-gas-scende-a-6774-euro-ai-minimi-da-agosto-scorso_7b95897a-a3c6-45aa-9326-ebd85fe99442.html"
+     }
+    ]
+   },
+   {
     "titulo": "La Borsa de Milán cierra a la baja mientras cae Stellantis y Cucinelli",
     "explicacion": "En la jornada de hoy la bolsa de Milán terminó con una ligera caída, siguiendo la tendencia de los mercados europeos. Las acciones de Stellantis y la firma de moda Cucinelli fueron de las que más descendieron. En contraste, Stm mostró un desempeño brillante y Unipol tuvo resultados positivos. El diferencial entre el rendimiento de los bonos italianos (BTP) y los alemanes (Bund) se situó en 103 puntos, indicando una mayor percepción de riesgo en la deuda italiana respecto a la alemana.",
     "porque": "Refleja la sensibilidad de los mercados italianos a la evolución de sus principales empresas y al spread de deuda.",
@@ -791,7 +804,7 @@
    }
   ]
  },
- "actualizado": "2026-12-16T17:13:05.662832+00:00",
+ "actualizado": "2026-12-16T17:38:25.593039+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -808,7 +821,8 @@
    "https://cincodias.elpais.com/opinion/2026-12-16/geely-en-la-pole-para-el-equipo-chino-de-formula-1.html",
    "https://cincodias.elpais.com/opinion/2026-12-16/las-claves-el-problema-de-la-deuda-francesa-no-se-resolvera-facilmente-con-o-sin-sorpresas.html",
    "https://cincodias.elpais.com/opinion/2026-12-16/la-ue-diversifica-sus-suministros-con-una-ofensiva-dispersa-pero-sensata.html",
-   "https://elpais.com/economia/2026-12-16/impecable-pero-conservador-los-disenadores-espanoles-evaluan-los-nuevos-billetes-del-euro.html"
+   "https://elpais.com/economia/2026-12-16/impecable-pero-conservador-los-disenadores-espanoles-evaluan-los-nuevos-billetes-del-euro.html",
+   "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html"
   ],
   "us": [
    "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
@@ -860,7 +874,9 @@
    "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/la-production-agricole-a-chute-de-pres-de-6-en-2026-a-cause-de-la-secheresse-les-prix-en-nette-hausse-selon-une-estimation-de-l-insee_8331831.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/herault-coup-dur-pour-les-ostreiculteurs-de-l-etang-de-thau-qui-ne-pourront-pas-vendre-leurs-huitres-pour-noel_8331834.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/le-japon-supprime-pour-deux-ans-la-tva-alimentaire_8310306.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/que-reste-t-il-des-enfants-de-don-quichotte-20-ans-plus-tard_8331810.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/que-reste-t-il-des-enfants-de-don-quichotte-20-ans-plus-tard_8331810.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2026/12/16/ce-que-cache-l-amendement-ferrari-sur-les-emissions-de-co-des-voitures_6822247_3234.html",
+   "https://www.franceinfo.fr/environnement/biodiversite/animaux/bien-etre-animal/foodwatch-appelle-a-retirer-le-saumon-de-norvege-des-rayons-apres-la-diffusion-d-images-chocs_8332218.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -881,7 +897,9 @@
    "https://www.ilsole24ore.com/art/affiancare-giovani-e-senior-trasferire-know-how-AJZSMnnC",
    "https://www.ilsole24ore.com/art/accademia-marina-mercantile-via-progetti-internazionali-AJPNR1mC",
    "https://www.ilsole24ore.com/art/trento-nuovo-accordo-quadriennale-il-digital-innovation-hub-AJP34DnC",
-   "https://www.ilsole24ore.com/art/a-milano-cambia-l-occupazione-piu-contratti-brevi-e-meno-dirigenti-AJPg3JnC"
+   "https://www.ilsole24ore.com/art/a-milano-cambia-l-occupazione-piu-contratti-brevi-e-meno-dirigenti-AJPg3JnC",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-prezzo-del-gas-scende-a-6774-euro-ai-minimi-da-agosto-scorso_7b95897a-a3c6-45aa-9326-ebd85fe99442.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/leo-dellorco-scelte-realta-di-prestigio-come-indicato-da-armani-nel-testamento_4f83b2af-f525-49b1-a078-b98ecd26cc33.html"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -900,7 +918,8 @@
    "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
    "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
    "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
-   "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview"
+   "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+   "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls"
   ]
  }
 }
