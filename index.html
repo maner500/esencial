@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Esencial</title>
+<meta name="theme-color" content="#2547d0">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icono.png"><link rel="icon" href="icono.png">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#101828;--mut:#5d6678;--line:#e3e6ec;--ac:#2547d0;--hot:#c2410c;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1320;--card:#171d2d;--ink:#eef1f7;--mut:#9aa4b8;--line:#2a3247;--ac:#8ea2ff;--hot:#ff9a62}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 'Schibsted Grotesk',system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.w{max-width:680px;margin:auto;padding:0 18px}
+.marca{display:flex;align-items:center;gap:9px;padding:20px 0 14px;font-weight:800;font-size:20px}
+.marca img{width:30px;height:30px;border-radius:8px}
+nav{position:sticky;top:0;background:var(--bg);padding:8px 0 12px;z-index:2}
+nav .w{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+select{width:100%;font:700 17px 'Schibsted Grotesk',system-ui,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:13px}
+select:focus-visible,a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+#fecha{color:var(--mut);font-size:14px;margin:6px 2px 14px}
+article{background:var(--card);border-radius:18px;padding:22px 20px;margin-bottom:14px;border:1px solid var(--line)}
+article.hot{border-top:4px solid var(--hot)}
+.tag{display:inline-block;color:var(--hot);border:1.5px solid;border-radius:99px;font-size:13px;font-weight:700;padding:0 10px;margin-bottom:10px}
+h2{font-size:22px;line-height:1.25;letter-spacing:-.01em;margin-bottom:10px}
+.porque{border-left:3px solid var(--ac);padding-left:14px;margin:16px 0}
+h3{font-size:15px;color:var(--ac)}
+.fuentes{display:flex;flex-wrap:wrap;gap:8px}
+.fuentes a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:5px 13px}
+.vacio{text-align:center;color:var(--mut);padding:60px 20px}
+footer{color:var(--mut);font-size:13px;padding:16px 0 30px}
+</style></head><body>
+<header class="w"><div class="marca"><img src="icono.png" alt="">Esencial</div></header>
+<nav><div class="w">
+<select id="pais" aria-label="País"></select>
+<select aria-label="Tema"><option>Economía</option><option disabled>Deportes (pronto)</option><option disabled>Política (pronto)</option></select>
+</div></nav>
+<main class="w"><p id="fecha"></p><div id="lista"></div>
+<footer>Resúmenes escritos por una IA. Pueden contener errores: comprueba las fuentes antes de tomar decisiones.</footer></main>
+<script>
+const P={es:'España',us:'Estados Unidos',cn:'China',de:'Alemania',fr:'Francia',it:'Italia',gb:'Reino Unido'};
+const sel=document.getElementById('pais'),lista=document.getElementById('lista'),fecha=document.getElementById('fecha');
+for(const[k,v]of Object.entries(P))sel.add(new Option(v,k));
+try{const g=localStorage.getItem('pais');if(P[g])sel.value=g}catch(e){}
+let datos=null;
+function el(t,txt,c,padre){const e=document.createElement(t);if(txt)e.textContent=txt;if(c)e.className=c;padre&&padre.append(e);return e}
+const f=d=>new Date(d).toLocaleString('es-ES',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
+function pintar(){
+ lista.textContent='';if(!datos)return;
+ fecha.textContent=datos.actualizado?'Actualizado el '+f(datos.actualizado):'';
+ const n=(datos.paises||{})[sel.value]||[];
+ if(!n.length)el('p',datos.actualizado?'No hay noticias esenciales ahora mismo. Vuelve más tarde.':'Todavía no hay noticias. Ejecuta la primera actualización en GitHub.','vacio',lista);
+ for(const x of n){
+  const a=el('article',0,x.relevante?'hot':'',lista);
+  if(x.relevante)el('span','Relevante','tag',a);
+  el('h2',x.titulo,'',a);el('p',x.explicacion,'',a);
+  const q=el('div',0,'porque',a);el('h3','Por qué importa','',q);el('p',x.porque,'',q);
+  const s=el('div',0,'fuentes',a);
+  for(const u of x.fuentes)if(/^https?:/.test(u.url)){const l=el('a',u.medio,'',s);l.href=u.url;l.target='_blank';l.rel='noopener'}
+ }
+}
+function cargar(){fetch('noticias.json?'+Date.now()).then(r=>r.json()).then(d=>{datos=d;pintar()}).catch(()=>{lista.textContent='';el('p','No se han podido cargar las noticias. Revisa tu conexión y recarga.','vacio',lista)})}
+sel.onchange=()=>{try{localStorage.setItem('pais',sel.value)}catch(e){}pintar();scrollTo(0,0)};
+document.addEventListener('visibilitychange',()=>{document.hidden||cargar()});
+cargar();
+</script></body></html>
