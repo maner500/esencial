@@ -76,8 +76,9 @@ Para cada noticia escribe en español sencillo: titulo, explicacion (5 a 10 lín
 Usa SOLO los hechos del texto recibido; no inventes cifras, fechas ni causas. Si hay poca información, escribe menos.
 No copies frases de la fuente. Responde JSON: {"noticias":[{"n":0,"titulo":"","explicacion":"","porque":""}]}"""
 
-def agentes(pais, medios, previas):
+def agentes(pais, medios, previas, vistas):
     usadas = {f["url"] for n in previas for f in n["fuentes"]}
+    usadas.update(vistas)  # lo ya revisado no se vuelve a enviar a la IA
     items = [i for i in recolector(medios) if i["url"] not in usadas]
     if not items: return []
     lista = [{"id": k, "titulo": i["titulo"], "resumen": i["texto"][:120]} for k, i in enumerate(items)]
@@ -97,6 +98,7 @@ def agentes(pais, medios, previas):
             nuevas.append({"titulo": r["titulo"], "explicacion": r["explicacion"], "porque": r.get("porque", ""),
                 "relevante": rel, "fecha": ahora.isoformat(),
                 "fuentes": [{"medio": i["medio"], "url": i["url"]} for i in g]})
+    vistas.extend(i["url"] for i in items)  # solo si todo ha ido bien
     return nuevas
 
 def main():
@@ -107,7 +109,9 @@ def main():
         print(pais)
         previas = [n for n in datos["paises"].get(cod, []) if ahora - datetime.fromisoformat(n["fecha"]) < timedelta(hours=48)]
         try:
-            previas = agentes(pais, medios, previas) + previas
+            vistas = datos.setdefault("vistas", {}).setdefault(cod, [])
+            previas = agentes(pais, medios, previas, vistas) + previas
+            del vistas[:-500]
             bien += 1
         except Exception as e:
             print("  No se pudo actualizar:", e)
