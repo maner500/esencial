@@ -255,6 +255,44 @@
   ],
   "us": [
    {
+    "titulo": "Howard Lutnick bajo interrogatorio del Senado por exportaciones de chips de Nvidia",
+    "explicacion": "El secretario de Comercio, Howard Lutnick, ha sido llamado a comparecer ante el Senado tras críticas de congresistas y del propio gobierno, que lo acusan de ser demasiado laxo en la supervisión de exportaciones tecnológicas. En una reciente visita a la Casa Blanca, Lutnick estuvo acompañado por la fiscal general Todd Blanche, donde se anunciaron nuevos cargos en un caso de contrabando de chips de inteligencia artificial. Los críticos señalan que, antes del escándalo de Nvidia, Lutnick habría retrasado medidas contra el tráfico ilícito de chips. La empresa Nvidia, liderada por Jensen Huang, está en el centro de una disputa geopolítica entre EE. UU. y China por el dominio de la IA.",
+    "porque": "El caso pone en evidencia posibles fallas en la regulación de tecnología crítica y su impacto en la competencia global en IA.",
+    "relevante": true,
+    "fecha": "2026-12-17T17:07:52.338735+00:00",
+    "fuentes": [
+     {
+      "medio": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
+     },
+     {
+      "medio": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html"
+     },
+     {
+      "medio": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html"
+     }
+    ]
+   },
+   {
+    "titulo": "La Reserva Federal cierra acciones de cumplimiento contra bancos",
+    "explicacion": "La Junta de la Reserva Federal emitió una acción de cumplimiento contra un ex empleado del Heritage State Bank y, simultáneamente, anunció la terminación de una acción de cumplimiento previamente iniciada contra Peoples‑Marion Bancorp, Inc. y The Peoples Bank. Ambas decisiones fueron comunicadas en comunicados oficiales de la Reserva Federal, indicando el cierre de los procesos regulatorios correspondientes. No se proporcionaron detalles adicionales sobre las razones o consecuencias de estas acciones.",
+    "porque": "Estas decisiones reflejan la supervisión continua del sector bancario y la finalización de investigaciones regulatorias.",
+    "relevante": false,
+    "fecha": "2026-12-17T17:07:52.338735+00:00",
+    "fuentes": [
+     {
+      "medio": "Reserva Federal",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
+     },
+     {
+      "medio": "Reserva Federal",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
+     }
+    ]
+   },
+   {
     "titulo": "Los subsidios federales a la agricultura alcanzan niveles casi récord, pero los agricultores siguen con dificultades",
     "explicacion": "Este año los pagos del gobierno federal a la agricultura llegaron a niveles casi históricos, representando más de un tercio de los ingresos totales de los agricultores. A pesar de ese apoyo financiero, los productores afirman que el dinero recibido no compensa las pérdidas que experimentaron a causa de la política exterior del presidente Trump. Los agricultores describen la situación como una lucha constante para equilibrar sus finanzas, pese a la importante ayuda estatal. La percepción es que los subsidios, aunque elevados, no son suficientes para cubrir los efectos negativos de decisiones internacionales en sus negocios agrícolas.",
     "porque": "Muestra la brecha entre la ayuda pública y la realidad económica de los agricultores, lo que puede influir en debates sobre la efectividad de los subsidios y la política exterior.",
@@ -1503,7 +1541,7 @@
    }
   ]
  },
- "actualizado": "2026-12-17T16:40:44.726068+00:00",
+ "actualizado": "2026-12-17T17:07:52.338735+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -1546,16 +1584,6 @@
    "https://elpais.com/economia/2026-12-17/china-abre-una-investigacion-preliminar-sobre-subsidios-a-tres-empresas-de-la-union-europea.html",
    "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html",
    "https://elpais.com/economia/vivienda/2026-12-17/la-construccion-de-vivienda-protegida-se-duplica-en-lo-que-va-de-ano-con-cataluna-a-la-cabeza.html"
-  ],
-  "us": [
-   "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
-   "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-   "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
-   "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-   "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-   "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-   "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
-   "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -1689,7 +1717,9 @@
    "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/en-coree-du-sud-le-quotidien-des-habitants-devient-une-attraction-touristique_8311956.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-magazine/france-2/cash-investigation/video-pimkie-les-secrets-d-une-vente-ou-comment-la-famille-mulliez-s-est-separee-de-la-marque_8324034.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/budget/mauvaise-surprise-pour-les-salaries-en-situation-de-licenciement-ou-de-rupture-conventionnelle-le-gouvernement-veut-instaurer-une-taxe-sur-les-indemnites-et-la-rendre-retroactive_8333109.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/replay-radio/l-il-de-constance/orgueil-et-prejuges-sur-netflix-jane-austen-reine-de-la-generation-z_8311986.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/replay-radio/l-il-de-constance/orgueil-et-prejuges-sur-netflix-jane-austen-reine-de-la-generation-z_8311986.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/international/article/2026/12/17/nvidia-au-congres-le-ministre-du-commerce-americain-howard-lutnick-se-defend-de-laxisme_6822592_3210.html",
+   "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -1753,7 +1783,8 @@
    "https://www.ilsole24ore.com/art/made-italy-54percento-superyacht-portafoglio-ordini-mondiale-AJAjRtoC",
    "https://www.ilsole24ore.com/art/aeffe-il-tribunale-rimini-sono-illegittimi-21-licenziamenti-AJ3JoooC",
    "https://www.ilsole24ore.com/art/esselunga-l-integrativo-natale-settimana-5-giorni-premio-maggiorazioni-festivi-e-part-time-lungo-AJk3xqoC",
-   "https://www.ilsole24ore.com/art/difesa-l-italia-cresce-piu-francia-e-germania-e-guida-acquisizioni-AJgdXioC"
+   "https://www.ilsole24ore.com/art/difesa-l-italia-cresce-piu-francia-e-germania-e-guida-acquisizioni-AJgdXioC",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-europa-positiva-in-chiusura-parigi-077-londra-095_130ebe35-6e06-46e5-81b9-e8737b9c39e4.html"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -1798,6 +1829,21 @@
    "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
    "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
    "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028"
+  ],
+  "us": [
+   "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+   "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+   "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html",
+   "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
+   "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
+   "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+   "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+   "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+   "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
   ]
- }
+ },
+ "version": 2
 }
