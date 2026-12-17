@@ -13,6 +13,10 @@ FUENTES = {
  "de": ("Alemania", [("Tagesschau","https://www.tagesschau.de/wirtschaft/index~rss2.xml"),("Deutsche Welle","https://rss.dw.com/rdf/rss-en-bus")]),
  "fr": ("Francia", [("Le Monde","https://www.lemonde.fr/economie/rss_full.xml"),("France Info","https://www.francetvinfo.fr/economie.rss")]),
  "it": ("Italia", [("ANSA","https://www.ansa.it/sito/notizie/economia/economia_rss.xml"),("Il Sole 24 Ore","https://www.ilsole24ore.com/rss/economia.xml")]),
+ "ar": ("Argentina", [("Clarín","https://www.clarin.com/rss/economia/"),("Ámbito","https://www.ambito.com/rss/pages/economia.xml"),("Infobae","https://www.infobae.com/arc/outboundfeeds/rss/category/economia/")]),
+ "jp": ("Japón", [("NHK","https://www3.nhk.or.jp/rss/news/cat5.xml"),("Nikkei Asia","https://asia.nikkei.com/rss/feed/nar"),("The Japan Times","https://www.japantimes.co.jp/feed/")]),
+ "sa": ("Arabia Saudita", [("Arab News","https://www.arabnews.com/rss.xml"),("Al Jazeera","https://www.aljazeera.com/xml/rss/all.xml"),("BBC",BBC+"world/middle_east/rss.xml")]),
+ "mx": ("México", [("La Jornada","https://www.jornada.com.mx/rss/economia.xml?v=1"),("Expansión","https://expansion.mx/rss"),("El Financiero","https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml")]),
  "gb": ("Reino Unido", [("BBC",BBC+"business/rss.xml"),("The Guardian","https://www.theguardian.com/business/economics/rss"),("Bank of England","https://www.bankofengland.co.uk/rss/news")]),
 }
 ahora = datetime.now(timezone.utc)

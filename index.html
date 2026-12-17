@@ -21,6 +21,7 @@ select:focus-visible,a:focus-visible{outline:3px solid var(--ac);outline-offset:
 #fecha{color:var(--mut);font-size:14px;margin:6px 2px 14px}
 article{background:var(--card);border-radius:18px;padding:22px 20px;margin-bottom:14px;border:1px solid var(--line)}
 article.hot{border-top:4px solid var(--hot)}
+.tag.pais{color:var(--ac);margin-right:6px}
 .tag{display:inline-block;color:var(--hot);border:1.5px solid;border-radius:99px;font-size:13px;font-weight:700;padding:0 10px;margin-bottom:10px}
 .hora{display:block;color:var(--mut);font-size:13px;margin-bottom:8px}
 .barra{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:3}
@@ -41,7 +42,7 @@ footer{color:var(--mut);font-size:13px;padding:16px 0 30px}
 <header class="w"><div class="marca"><img src="icono.png" alt="">Esencial</div></header>
 <nav><div class="w">
 <select id="pais" aria-label="País"></select>
-<select aria-label="Tema"><option>Economía</option><option disabled>Deportes (pronto)</option><option disabled>Política (pronto)</option></select>
+<select aria-label="Tema"><option>Economía</option><option disabled>Deportes (pronto)</option><option disabled>Política (pronto)</option><option disabled>Inteligencia Artificial (pronto)</option></select>
 </div></nav>
 <main class="w"><p id="fecha"></p><div id="lista"></div>
 <footer>Resúmenes escritos por una IA. Pueden contener errores: comprueba las fuentes antes de tomar decisiones.</footer></main>
@@ -51,9 +52,10 @@ footer{color:var(--mut);font-size:13px;padding:16px 0 30px}
 <button disabled><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx='12' cy='8' r='4'/><path d='M4 21c1-5 15-5 16 0'/></svg>Perfil</button>
 </div></nav>
 <script>
-const P={es:'España',us:'Estados Unidos',cn:'China',de:'Alemania',fr:'Francia',it:'Italia',gb:'Reino Unido'};
+const P={todos:'Últimas noticias (todos)',es:'España',us:'Estados Unidos',cn:'China',de:'Alemania',fr:'Francia',it:'Italia',gb:'Reino Unido',ar:'Argentina',jp:'Japón',sa:'Arabia Saudita',mx:'México'};
 const sel=document.getElementById('pais'),lista=document.getElementById('lista'),fecha=document.getElementById('fecha');
 for(const[k,v]of Object.entries(P))sel.add(new Option(v,k));
+sel.value='todos';
 try{const g=localStorage.getItem('pais');if(P[g])sel.value=g}catch(e){}
 let datos=null;
 function el(t,txt,c,padre){const e=document.createElement(t);if(txt)e.textContent=txt;if(c)e.className=c;padre&&padre.append(e);return e}
@@ -61,10 +63,12 @@ const f=d=>new Date(d).toLocaleString('es-ES',{day:'numeric',month:'long',hour:'
 function pintar(){
  lista.textContent='';if(!datos)return;
  fecha.textContent=datos.actualizado?'Actualizado el '+f(datos.actualizado):'';
- const n=(datos.paises||{})[sel.value]||[];
+ const T=sel.value==='todos',ps=datos.paises||{};
+ const n=T?Object.entries(ps).flatMap(([k,l])=>l.map(x=>({...x,_p:P[k]}))).sort((a,b)=>b.fecha.localeCompare(a.fecha)):ps[sel.value]||[];
  if(!n.length)el('p',datos.actualizado?'No hay noticias esenciales ahora mismo. Vuelve más tarde.':'Todavía no hay noticias. Ejecuta la primera actualización en GitHub.','vacio',lista);
  for(const x of n){
   const a=el('article',0,x.relevante?'hot':'',lista);
+  if(T)el('span',x._p,'tag pais',a);
   if(x.relevante)el('span','Relevante','tag',a);
   if(x.fecha)el('span','Publicada el '+f(x.fecha),'hora',a);
   el('h2',x.titulo,'',a);el('p',x.explicacion,'',a);
