@@ -2,6 +2,32 @@
  "paises": {
   "es": [
    {
+    "titulo": "UE confirma a Hernández de Cos como futuro presidente del BCE",
+    "explicacion": "El Consejo Europeo ha formalizado el nombramiento de el español Hernández de Cos como sucesor de Christine Lagarde en la presidencia del Banco Central Europeo, con inicio previsto en febrero. La decisión se produce tras la ratificación por parte de la Unión Europea, consolidando el proceso de transición en la máxima autoridad monetaria de la zona euro. Hernández de Cos asumirá la dirección del BCE en un contexto de desafíos económicos y financieros en Europa.",
+    "porque": "Define la política monetaria de la zona euro y afecta a la estabilidad financiera del bloque.",
+    "relevante": true,
+    "fecha": "2026-12-17T00:18:44.566536+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Telefónica vende su filial mexicana a Melissa por 420 millones de euros",
+    "explicacion": "Telefónica ha concluido la venta de su operación en México a la empresa Melissa, con un precio total de 420 millones de euros. De esa suma, la operadora española recibirá 93 millones en efectivo y el resto será cubierto mediante un crédito otorgado al comprador. La transacción marca la salida de Telefónica del mercado mexicano y la reorientación de sus activos internacionales.",
+    "porque": "Impacta la estructura de ingresos de Telefónica y la presencia de operadores extranjeros en México.",
+    "relevante": false,
+    "fecha": "2026-12-17T00:18:44.566536+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html"
+     }
+    ]
+   },
+   {
     "titulo": "Ralentización del crecimiento del sector privado en la zona euro en diciembre",
     "explicacion": "En diciembre, la actividad del sector privado de la zona euro mostró una nueva desaceleración. El índice PMI compuesto cayó a 51,3 puntos, frente a los 51,9 de noviembre, marcando la peor cifra en seis meses. Esta caída sugiere que el Producto Interno Bruto (PIB) creció solo un 0,2% entre octubre y diciembre, la mitad del ritmo registrado en el tercer trimestre. El descenso del PMI indica que, aunque la economía sigue expandiéndose, lo hace a un ritmo más lento que en los meses anteriores, lo que podría afectar las expectativas de crecimiento futuro.",
     "porque": "Es importante porque el PMI es un indicador adelantado de la salud económica; una caída sugiere menor dinamismo y posibles retos para la política monetaria y el empleo.",
@@ -265,6 +291,19 @@
   ],
   "de": [
    {
+    "titulo": "Los líderes de la UE nombran a Pablo Hernández de Cos como próximo presidente del BCE",
+    "explicacion": "En la cumbre de la Unión Europea, los jefes de Estado y de Gobierno acordaron que Pablo Hernández de Cos, de 55 años, será el siguiente presidente del Banco Central Europeo. La decisión confirma el apoyo unánime de los líderes europeos al candidato español, quien sustituirá a la actual mandataria, la francesa Christine Lagarde. El nombramiento se produce tras la aprobación definitiva del proceso de sucesión, sin que se hayan anunciado cambios en la política monetaria. Hernández de Cos, con experiencia en la supervisión bancaria, asumirá el cargo en el próximo periodo de mandato del BCE, marcando una transición de liderazgo en la institución.",
+    "porque": "Este nombramiento define la dirección futura de la política monetaria de la zona euro y refleja la confianza de la UE en la experiencia española en finanzas.",
+    "relevante": false,
+    "fecha": "2026-12-17T00:18:44.566536+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
+     }
+    ]
+   },
+   {
     "titulo": "La UE e India firman el mayor acuerdo de libre comercio del mundo",
     "explicacion": "La Unión Europea e India han firmado un acuerdo que crea la zona de libre comercio más grande a nivel global. Las empresas alemanas esperan conseguir más contratos gracias a este pacto, aunque el mercado indio sigue siendo muy competitivo. El acuerdo, que se firmó después de años de negociaciones y una primera ronda de acuerdos en enero, establece nuevas reglas para el intercambio comercial entre ambas partes y busca profundizar sus relaciones económicas.",
     "porque": "Este tratado puede abrir nuevas oportunidades de negocio para empresas europeas y reforzar los lazos comerciales entre dos grandes economías.",
@@ -365,6 +404,71 @@
    }
   ],
   "fr": [
+   {
+    "titulo": "Pablo Hernández de Cos será presidente del BCE en 2027",
+    "explicacion": "El actual director de la Banque des règlements internationaux, Pablo Hernández de Cos, de 55 años, ha sido nombrado formalmente presidente del Banco Central Europeo. Asumirá el cargo el 8 de febrero de 2027, justo después de la salida de Christine Lagarde. Este nombramiento se produce en el contexto de la próxima renovación de la dirección del BCE, una institución clave para la política monetaria de la zona euro.",
+    "porque": "Definirá la política monetaria de la eurozona en los próximos años, influyendo en la inflación y el crecimiento.",
+    "relevante": true,
+    "fecha": "2026-12-17T00:18:44.566536+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Últimas discusiones parlamentarias sobre los presupuestos de Estado y Seguridad Social 2027",
+    "explicacion": "El proyecto de ley de presupuestos del Estado y el de la Seguridad Social para 2027 están próximos a su aprobación definitiva, prevista para el viernes. Se están llevando a cabo las últimas negociaciones en el Parlamento, donde los grupos de izquierda planean presentar nuevas mociones de censura. Estas discusiones finales podrían modificar algunos aspectos de los presupuestos antes de su adopción final.",
+    "porque": "Los presupuestos determinan el gasto público y la financiación de la Seguridad Social, afectando a la economía y a los servicios sociales.",
+    "relevante": false,
+    "fecha": "2026-12-17T00:18:44.566536+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-active-deux-derniers-49-3-sur-le-budget-de-l-etat-et-le-budget-de-la-secu-pour-2027-leur-adoption-definitive-attendue-vendredi_8332641.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "Insee prevé un crecimiento muy bajo para Francia a principios de 2027",
+    "explicacion": "Según la última nota de conjoncture del Insee, la economía francesa mostrará una \"morosidad persistente\" al inicio de 2027. La agencia anticipa un crecimiento del 0,1 % durante los dos primeros trimestres del año, indicando una expansión prácticamente nula. Este pronóstico refleja la continuidad de la debilidad económica observada en los últimos meses.",
+    "porque": "Un crecimiento tan bajo implica retos para el empleo y la demanda interna, y condiciona la política económica del gobierno.",
+    "relevante": false,
+    "fecha": "2026-12-17T00:18:44.566536+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/croissance/l-insee-prevoit-une-morosite-persistante-pour-l-economie-francaise-debut-2027_8332569.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "Las marcas de lujo francesas pierden terreno en China",
+    "explicacion": "Un reportaje realizado en Shanghai muestra que las principales casas de lujo de Francia están viendo disminuir su popularidad entre los consumidores chinos. Los productos tradicionales como bolsos, ropa y cosméticos ya no son los preferidos; cada vez más compradores optan por marcas locales. Este cambio de preferencia se refleja en una caída de las ventas de las firmas francesas en el mercado chino, aunque no se citan cifras específicas. La tendencia sugiere una reorientación del gusto del consumidor chino hacia productos nacionales.",
+    "porque": "Es relevante porque afecta a la exportación de lujo francesa y a la estrategia de marcas europeas en uno de sus mercados más grandes.",
+    "relevante": false,
+    "fecha": "2026-12-17T00:18:44.566536+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/monde/chine/en-chine-les-marques-de-luxe-francaises-en-perte-de-vitesse_8332599.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "L'Oréal y EssilorLuxottica adquieren participación en Armani",
+    "explicacion": "La fundación Giorgio Armani ha comunicado que, según el testamento del diseñador, el grupo francés de cosméticos L'Oréal y la empresa italiana de gafas EssilorLuxottica recibirán conjuntamente el 12 % del capital de la firma de moda italiana. Los herederos de Giorgio Armani obtendrán, por su parte, un 3 % de la compañía. La operación se realiza para cumplir con la voluntad del fundador y no se menciona un cambio de control inmediato.",
+    "porque": "Este movimiento altera la estructura accionarial de Armani, lo que puede influir en su dirección estratégica y en la relación con los sectores de belleza y óptica.",
+    "relevante": false,
+    "fecha": "2026-12-17T00:18:44.566536+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/16/l-oreal-et-essilorluxottica-entrent-au-capital-d-armani_6822271_3234.html"
+     }
+    ]
+   },
    {
     "titulo": "Thibaut Guilluy mantiene su cargo en France Travail pese a críticas internas",
     "explicacion": "El Parlamento ha aprobado una prórroga de tres años para Thibaut Guilluy como director general de France Travail, la agencia pública de empleo. La decisión se tomó a pesar de que su estilo de gestión y la forma en que ha liderado la transformación de la entidad han generado fuertes críticas dentro de la organización. Los opositores señalan problemas en su método de dirección, aunque no se especifican los detalles de esas críticas. La votación parlamentaria confirma la continuidad de Guilluy en el cargo durante el periodo señalado.",
@@ -734,6 +838,32 @@
   ],
   "gb": [
    {
+    "titulo": "Posible aumento de tipos de interés al 4,25%",
+    "explicacion": "Los analistas anticipan que el próximo jueves se podría subir el tipo de interés del 4% al 4,25%. Aunque la mayoría espera este ajuste, la decisión aún no está confirmada y dependerá del voto final de la autoridad monetaria.",
+    "porque": "Un incremento de los tipos afecta al coste del crédito y a la inflación, influyendo en la economía de hogares y empresas.",
+    "relevante": false,
+    "fecha": "2026-12-17T00:18:44.566536+00:00",
+    "fuentes": [
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Plan decenal del primer ministro para devolver el poder a los ciudadanos",
+    "explicacion": "El primer ministro presentará un programa a diez años que, según sus palabras, representará el mayor cambio en la gestión del país en la historia reciente. El objetivo es devolver más control y decisiones a la población.",
+    "porque": "Un plan de esta magnitud puede transformar la forma en que se toman decisiones públicas y la relación entre el Estado y la ciudadanía.",
+    "relevante": false,
+    "fecha": "2026-12-17T00:18:44.566536+00:00",
+    "fuentes": [
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
     "titulo": "BBC amplía la cuota de licencia a todos los hogares",
     "explicacion": "El director general de la BBC, Matt Brittin, anunció un nuevo plan que extiende el pago de la cuota de licencia a todas las viviendas, sin excepción. Según Brittin, la medida aporta \"claridad\" al modelo de financiación de la cadena y permite que el servicio público llegue a un público más amplio. La propuesta, presentada por el responsable de la BBC, busca simplificar el sistema actual y asegurar recursos estables para la producción de contenidos. La iniciativa también pretende evitar confusiones sobre quién debe pagar y garantizar la sostenibilidad financiera de la organización a largo plazo.",
     "porque": "Importa porque afecta la forma en que se financia la BBC, una de las principales fuentes de información y entretenimiento del Reino Unido, y puede influir en la disponibilidad de contenidos para la población.",
@@ -882,7 +1012,7 @@
    }
   ]
  },
- "actualizado": "2026-12-16T19:06:49.853803+00:00",
+ "actualizado": "2026-12-17T00:18:44.566536+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -900,11 +1030,17 @@
    "https://cincodias.elpais.com/opinion/2026-12-16/las-claves-el-problema-de-la-deuda-francesa-no-se-resolvera-facilmente-con-o-sin-sorpresas.html",
    "https://cincodias.elpais.com/opinion/2026-12-16/la-ue-diversifica-sus-suministros-con-una-ofensiva-dispersa-pero-sensata.html",
    "https://elpais.com/economia/2026-12-16/impecable-pero-conservador-los-disenadores-espanoles-evaluan-los-nuevos-billetes-del-euro.html",
-   "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html"
+   "https://www.expansion.com/economia/2026/12/16/manana-arranca-negociacion-pp-vox-gobierno-traspaso-poderes.html",
+   "https://www.expansion.com/economia/2026/12/17/mes-negro-compraventa-vivienda-acerca-cambio-ciclo.html",
+   "https://www.expansion.com/economia/2026/12/16/g20-logra-desbloquear-relevo-frente-onu.html",
+   "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html",
+   "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html",
+   "https://elpais.com/economia/2026-12-16/aena-sufrio-un-ataque-informatico-el-lunes-14-sin-impacto-en-la-operacion-de-los-aeropuertos.html"
   ],
   "us": [
    "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
-   "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money"
+   "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+   "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -930,7 +1066,8 @@
    "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html",
    "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
    "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html",
-   "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html"
+   "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html",
+   "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
   ],
   "fr": [
    "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
@@ -963,7 +1100,16 @@
    "https://www.lemonde.fr/economie/article/2026/12/16/l-usine-benta-lyon-symbole-de-l-echec-de-la-reconquete-industrielle-du-medicament-est-menacee-de-disparition_6822255_3234.html",
    "https://www.franceinfo.fr/societe/justice/proces-de-vincent-bollore-pour-corruption-quatre-ans-de-prison-avec-sursis-et-cinq-ans-d-interdiction-de-gerer-des-societes-avec-execution-provisoire-requis-contre-le-milliardaire_8332368.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/budget/budget-2027-de-nombreux-senateurs-de-la-droite-et-du-centre-quittent-l-hemicycle-pour-denoncer-la-mascarade-budgetaire-du-gouvernement_8332425.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/replay-radio/la-question-des-informes/pour-le-bresil-ca-ne-vaut-pas-le-coup-pourquoi-la-catastrophe-redoutee-de-l-accord-avec-le-mercosur-n-a-finalement-pas-eu-lieu_8310273.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/replay-radio/la-question-des-informes/pour-le-bresil-ca-ne-vaut-pas-le-coup-pourquoi-la-catastrophe-redoutee-de-l-accord-avec-le-mercosur-n-a-finalement-pas-eu-lieu_8310273.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/16/au-bresil-la-semaine-de-travail-de-cinq-jours-entre-en-vigueur_6822280_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/16/l-oreal-et-essilorluxottica-entrent-au-capital-d-armani_6822271_3234.html",
+   "https://www.franceinfo.fr/economie/tourisme/le-diable-se-cache-dans-les-details-au-c-ur-des-palaces-des-hotels-qui-visent-l-excellence_8332644.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-active-deux-derniers-49-3-sur-le-budget-de-l-etat-et-le-budget-de-la-secu-pour-2027-leur-adoption-definitive-attendue-vendredi_8332641.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/monde/chine/en-chine-les-marques-de-luxe-francaises-en-perte-de-vitesse_8332599.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/croissance/l-insee-prevoit-une-morosite-persistante-pour-l-economie-francaise-debut-2027_8332569.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/transports/on-passe-du-stress-a-l-emotion-un-bebe-nait-a-bord-d-un-avion-reliant-pointe-a-pitre-a-paris_8332551.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/budget-malgre-les-promesses-plus-d-impots-en-2027-les-informes-du-mercredi-16-decembre-2026_8310297.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -989,7 +1135,9 @@
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/leo-dellorco-scelte-realta-di-prestigio-come-indicato-da-armani-nel-testamento_4f83b2af-f525-49b1-a078-b98ecd26cc33.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/pininfarina-lapucci-nominato-chief-marketing-communication-officer_2120126a-5b72-4e31-8a6a-8a8354fb6efd.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/oipe-in-calo-a-22-milioni-le-famiglie-in-poverta-energetica-nel-2025_ae9c37c5-6ad3-4b7f-b805-7962535d754c.html",
-   "https://www.ilsole24ore.com/art/nucleare-brasimone-avviato-dimostratore-reattore-raffreddato-piombo-AJf7dFoC"
+   "https://www.ilsole24ore.com/art/nucleare-brasimone-avviato-dimostratore-reattore-raffreddato-piombo-AJf7dFoC",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-tokyo-apertura-in-rialzo-081_e651bcca-8201-4539-a68b-c559b36f95e6.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-petrolio-chiude-in-deciso-rialzo-a-new-york-a-7859-dollari_7a1bb1cb-c089-4b58-bf5f-c7bf80cf50b4.html"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -1012,7 +1160,12 @@
    "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
    "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
-   "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
   ]
  }
 }
