@@ -1728,6 +1728,19 @@
   ],
   "ar": [
    {
+    "titulo": "Riesgo país argentino baja 7% y acciones locales suben hasta 8% en Wall Street",
+    "explicacion": "El indicador de riesgo país de Argentina descendió un 7%, situándose cerca de los 800 puntos, mientras los bonos del país aumentaron un 2,1% y el índice de JP Morgan alcanzó su nivel más bajo en seis semanas. En los mercados internacionales, el Nasdaq registró una ganancia del 4,1%, impulsado principalmente por el fuerte repunte del 11,8% de las acciones de Nvidia. En la bolsa local, el índice MSCI Merval subió un 3,7%, reflejando el optimismo de los inversores. El tipo de cambio se mantuvo estable en 1,645 dólares por peso en el Banco Nación, y las reservas internacionales alcanzaron su nivel más alto de la era Milei, tras la intervención del FMI.",
+    "porque": "Estos movimientos indican una mejora en la percepción de riesgo de Argentina y un impulso a la confianza de los inversores tanto locales como extranjeros.",
+    "relevante": false,
+    "fecha": "2026-12-17T22:14:08.138739+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/17/el-riesgo-pais-cayo-7-y-quedo-cerca-de-los-800-puntos-mientras-las-acciones-argentinas-se-dispararon-hasta-8-en-wall-street/"
+     }
+    ]
+   },
+   {
     "titulo": "La inflación mayorista se estabiliza en 0% en noviembre",
     "explicacion": "El Instituto Nacional de Estadística y Censos (INDEC) informó que el índice de precios mayorista cerró noviembre sin variación, registrando un 0% de inflación. Este resultado representa una caída de 1,6 puntos porcentuales respecto al mes anterior y quedó por debajo del índice de precios al consumidor (IPC) de ese mismo período. La principal explicación del descenso proviene de la fuerte reducción de los precios del petróleo y del gas, así como de la caída de los productos agropecuarios. En contraste, la inflación minorista del mismo mes se situó en 1,5%.",
     "porque": "Indica una desaceleración de la presión inflacionaria en la economía mayorista, lo que puede aliviar la transmisión de precios al consumidor.",
@@ -1991,7 +2004,7 @@
    }
   ]
  },
- "actualizado": "2026-12-17T21:50:32.949362+00:00",
+ "actualizado": "2026-12-17T22:14:08.138739+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -2065,7 +2078,8 @@
    "https://www.scmp.com/economy/china-economy/article/3378473/china-japan-flights-hit-political-spat-see-mildest-monthly-decline-year",
    "https://www.scmp.com/economy/global-economy/article/3378471/chinese-investment-east-timor-declines-after-offshore-field-runs-out-gas-analysts",
    "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
-   "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html"
+   "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+   "https://www.scmp.com/economy/china-economy/article/3378484/will-safety-concerns-and-subsidy-cutbacks-clip-wings-chinas-drone-makers"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -2357,7 +2371,8 @@
    "https://www.infobae.com/economia/2026/12/17/nvidia-se-disparo-11-en-wall-street-ante-una-posible-compra-de-chips-por-parte-de-anthropic/",
    "https://www.infobae.com/economia/2026/12/17/el-consumo-tuvo-un-leve-repunte-en-noviembre-segun-una-medicion-privada-que-rubros-todavia-no-repuntan/",
    "https://www.infobae.com/economia/2026/12/17/el-gobierno-volvio-a-tener-superavit-fiscal-en-noviembre/",
-   "https://www.infobae.com/economia/2026/12/17/caputo-aclaro-que-el-swap-con-eeuu-es-solo-para-el-tipo-de-cambio-y-que-negocian-otro-mecanismo-para-la-recompra-de-deuda/"
+   "https://www.infobae.com/economia/2026/12/17/caputo-aclaro-que-el-swap-con-eeuu-es-solo-para-el-tipo-de-cambio-y-que-negocian-otro-mecanismo-para-la-recompra-de-deuda/",
+   "https://www.infobae.com/economia/2026/12/17/el-riesgo-pais-cayo-7-y-quedo-cerca-de-los-800-puntos-mientras-las-acciones-argentinas-se-dispararon-hasta-8-en-wall-street/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -2385,7 +2400,8 @@
    "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-   "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+   "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -2417,7 +2433,9 @@
    "https://www.elfinanciero.com.mx/mundo/2026/12/17/nicolas-maduro-vuelve-a-la-corte-en-eu-insiste-en-que-tiene-inmunidad-por-ser-presidente-de-venezuela/",
    "https://www.elfinanciero.com.mx/empresas/2026/12/17/que-pasara-con-tu-numero-y-servicio-luego-de-que-movistar-fue-comprada-por-oxio/",
    "https://www.elfinanciero.com.mx/nacional/2026/12/17/llego-al-fallo-piden-expulsar-a-miguel-angel-yunes-de-gym-en-polanco-por-voto-a-la-reforma-judicial/",
-   "https://www.elfinanciero.com.mx/economia/2026/12/17/el-ultimo-vuelo-del-halcon-jonathan-heath-se-despide-de-banxico-con-tasa-de-625/"
+   "https://www.elfinanciero.com.mx/economia/2026/12/17/el-ultimo-vuelo-del-halcon-jonathan-heath-se-despide-de-banxico-con-tasa-de-625/",
+   "https://expansion.mx/finanzas-personales/2026/12/17/documentos-oficiales-estafadores-datos-tarjetas-bancarias",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/17/ordenan-quitarle-tobillera-electronica-a-cristina-fernandez-planea-diagrama-electoral-para-2027/"
   ]
  },
  "version": 2
