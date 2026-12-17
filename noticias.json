@@ -255,6 +255,19 @@
   ],
   "us": [
    {
+    "titulo": "La Reserva Federal solicita comentarios para actualizar más de 20 umbrales monetarios en sus regulaciones bancarias",
+    "explicacion": "La Junta de la Reserva Federal ha abierto un periodo de comentarios públicos sobre una propuesta que busca revisar más de veinte límites fijos expresados en dólares dentro de sus normas bancarias. La iniciativa pretende alinear esos umbrales con la evolución reciente de la economía, asegurando que las reglas sigan siendo relevantes y efectivas. La actualización abarcaría diferentes áreas regulatorias, aunque el anuncio no detalla cada uno de los cambios específicos. El proceso de consulta permitirá a instituciones financieras, expertos y otras partes interesadas aportar opiniones antes de que se finalice la revisión. La propuesta forma parte de un esfuerzo continuo de la Fed para mantener la estabilidad del sistema financiero ante cambios macroeconómicos.",
+    "porque": "Mantener los límites regulatorios actualizados es clave para evitar distorsiones en la supervisión bancaria y proteger la estabilidad del sistema financiero.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "Reserva Federal",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+     }
+    ]
+   },
+   {
     "titulo": "Howard Lutnick bajo interrogatorio del Senado por exportaciones de chips de Nvidia",
     "explicacion": "El secretario de Comercio, Howard Lutnick, ha sido llamado a comparecer ante el Senado tras críticas de congresistas y del propio gobierno, que lo acusan de ser demasiado laxo en la supervisión de exportaciones tecnológicas. En una reciente visita a la Casa Blanca, Lutnick estuvo acompañado por la fiscal general Todd Blanche, donde se anunciaron nuevos cargos en un caso de contrabando de chips de inteligencia artificial. Los críticos señalan que, antes del escándalo de Nvidia, Lutnick habría retrasado medidas contra el tráfico ilícito de chips. La empresa Nvidia, liderada por Jensen Huang, está en el centro de una disputa geopolítica entre EE. UU. y China por el dominio de la IA.",
     "porque": "El caso pone en evidencia posibles fallas en la regulación de tecnología crítica y su impacto en la competencia global en IA.",
@@ -706,6 +719,45 @@
   ],
   "fr": [
    {
+    "titulo": "Pérdidas financieras en los medios del grupo LVMH",
+    "explicacion": "Los medios pertenecientes al conglomerado LVMH, excepto el diario económico Les Echos, han registrado pérdidas económicas significativas. No se especifican cifras exactas, pero la mención de pérdidas sugiere un deterioro en la rentabilidad de esas publicaciones. La información proviene de un artículo de Le Parisien que también anticipa la presentación de un plan estratégico a principios de 2027.",
+    "porque": "Indica problemas de rentabilidad en un sector mediático importante y anticipa cambios estratégicos que podrían afectar al mercado publicitario.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/17/le-parisien-un-plan-strategique-attendu-debut-2027-apres-35-millions-d-euros-de-pertes-en-2026_6822599_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Derrumbe de una prueba en la línea París‑Toulouse y graves daños en la vía",
+    "explicacion": "El 10 de diciembre una unidad de prueba descarriló en la línea Intercités que une París y Toulouse, provocando daños muy importantes en unos 200 kilómetros de vía. El Ministerio de Transportes ha ordenado tres investigaciones para determinar las causas del accidente. El presidente de la SNCF, Jean Castex, declaró que aún no dispone de conclusiones definitivas.",
+    "porque": "El incidente afecta la operatividad de una importante ruta ferroviaria y la respuesta de la autoridad reguladora será clave para la seguridad y la confianza del público.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/17/paris-toulouse-des-degats-tres-importants-sur-200-kilometres-de-voies-sur-la-ligne-intercites-selon-la-sncf_6822617_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Sentencia del proceso contra Vincent Bolloró en París prevista para 2027",
+    "explicacion": "El tribunal correctional de París ha fijado el 25 de marzo de 2027 a las 10 h como la fecha en la que se dará a conocer el veredicto del proceso penal por presunta corrupción en Togo que involucra a Vincent Bolloró. La información fue confirmada por Franceinfo el jueves.",
+    "porque": "La decisión judicial tendrá repercusiones legales y reputacionales para una figura empresarial de alto perfil y podría influir en futuras relaciones comerciales internacionales.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/vincent-bollore/proces-bollore-le-delibere-sera-rendu-le-25-mars-2027-a-10h-annonce-le-tribunal-correctionnel-de-paris_8334084.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
     "titulo": "La BCE eleva su tipo de interés al 2,75% y advierte riesgos para la economía",
     "explicacion": "La Banco Central Europeo ha incrementado por tercera vez este año su tasa de interés, situándola en el 2,75%. Este ajuste afecta a toda la actividad económica de la zona euro, generando preocupación entre analistas sobre un posible enfriamiento del crecimiento. La medida se percibe como un intento de controlar la inflación, aunque algunos la comparan con una lucha contra obstáculos difíciles de superar. El impacto se siente en los préstamos, el consumo y la inversión, aunque aún no se conocen cifras exactas de su efecto inmediato.",
     "porque": "Importa porque el nivel de los tipos de interés influye directamente en el coste del crédito para empresas y hogares, afectando el ritmo de crecimiento económico.",
@@ -1006,6 +1058,114 @@
   ],
   "it": [
    {
+    "titulo": "Nuevas medidas fiscales y sociales en la Manovra italiana",
+    "explicacion": "El gobierno italiano ha anunciado varias novedades en su proyecto de ley de finanzas, conocido como Manovra. Entre las propuestas se incluye la creación de un subsidio destinado a las víctimas de errores judiciales. Además, se ha descartado la posibilidad de aplicar una reducción fiscal para tratamientos dentales realizados fuera de la Unión Europea. Estas medidas forman parte de un paquete más amplio que también aborda temas como el impuesto de salida, incentivos para jóvenes, devoluciones de impuestos y disposiciones para el personal militar. La información disponible se limita a estos puntos sin detallar montos ni plazos específicos.",
+    "porque": "Impacta directamente a los ciudadanos afectados por errores judiciales y a quienes buscan tratamientos dentales en el exterior, modificando la carga fiscal y los apoyos sociales.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/manovra-exit-tax-giovani-payback-e-militari-le-novita_ab92c1d2-991f-41f4-9da3-8827c09b320e.html"
+     }
+    ]
+   },
+   {
+    "titulo": "El BCE eleva nuevamente los tipos de interés y mantiene la incertidumbre sobre su futuro",
+    "explicacion": "El Banco Central Europeo ha decidido subir otra vez los tipos de interés, continuando con la política de endurecimiento monetario. En la misma sesión, la presidenta del BCE, Christine Lagarde, advirtió que la inflación podría mantenerse más alta y por un período más prolongado de lo esperado. Asimismo, se señaló que la inteligencia artificial está impulsando el crecimiento económico, aunque sin comprometerse a una guía clara sobre la evolución futura de la política monetaria. La decisión refleja la preocupación por la persistencia de la presión inflacionaria en la zona euro.",
+    "porque": "Una mayor tasa de interés encarece el crédito, afecta el consumo y la inversión, y la falta de claridad sobre la política futura genera incertidumbre en los mercados.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-ancora-i-tassi-e-non-si-impegna-sul-futuro_524ab908-9b2e-42d2-abe3-474f757968fb.html"
+     }
+    ]
+   },
+   {
+    "titulo": "El precio del gas natural alcanza los 70 euros en el mercado TTF de Ámsterdam",
+    "explicacion": "En la bolsa de gas natural TTF de Ámsterdam, el precio del gas ha subido hasta los 70 euros por megavatio hora. Los contratos de futuros para el mes de enero han registrado un aumento del 4,48 % respecto al día anterior, indicando una tendencia alcista en el mercado energético. Este movimiento se produce en un contexto de alta demanda y posibles tensiones en el suministro, aunque la información proporcionada no especifica las causas exactas del repunte.",
+    "porque": "El alza del gas eleva los costos de energía para empresas y hogares, lo que puede repercutir en la inflación y la competitividad económica.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/il-gas-sale-ancora-e-si-porta-a-70-euro-sulla-piazza-ttf-di-amsterdam_fe255b00-1a54-4a85-9b73-787c09d84372.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Arvedi planea invertir hasta 5.800 millones en la ex Ilva",
+    "explicacion": "El plan de Arvedi para Acciaierie d’Italia, la antigua Ilva, contempla dos fases de inversión. La primera fase, de 2.800 millones de euros, incluye la instalación de un nuevo horno eléctrico integrado con una línea ESP, que permitirá producir acero con menor emisión de CO₂. La segunda fase completaría la inversión total, alcanzando los 5.800 millones previstos. Estas inversiones buscan modernizar la planta, mejorar su competitividad y alinearla con los estándares medioambientales europeos.",
+    "porque": "Modernizar la ex Ilva es clave para mantener la capacidad productiva del acero en Italia y reducir su impacto ambiental.",
+    "relevante": true,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "Il Sole 24 Ore",
+      "url": "https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-AJKOsVpC"
+     }
+    ]
+   },
+   {
+    "titulo": "P.Chigi apunta a cerrar el acuerdo con Arvedi para la ex Ilva antes de julio",
+    "explicacion": "El presidente del Consejo de Administración, P. Chigi, ha indicado que la propuesta de venta de la ex Ilva a Arvedi está aceptada en términos generales. Se espera que antes del 29 de enero se presenten mejoras a la oferta, con el objetivo de concluir el proceso de cierre antes del mes de julio. La intención es avanzar rápidamente para asegurar la continuidad operativa y la reestructuración de la empresa.",
+    "porque": "Un cierre rápido facilitará la estabilidad laboral y la reactivación de la producción en la planta.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/p.chigi-obiettivo-closing-con-arvedi-per-lex-ilva-entro-luglio_3f92f06b-e29b-477b-b613-cca3562686e2.html"
+     },
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/p.chigi-obiettivo-closing-con-arvedi-per-lex-ilva-entro-luglio_37b0e8fc-d214-4c91-948a-e8671d0e95eb.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Los sindicatos de metalmecánicos anuncian una mesa de trabajo en el Ministerio de Trabajo el 22 de diciembre",
+    "explicacion": "Los sindicatos de la industria metalmecánica han comunicado que se ha programado una reunión en el Ministerio de Trabajo para el 22 de diciembre. El objetivo de este encuentro es discutir la situación de la ex Ilva y posibles medidas para su futuro, en un contexto de negociaciones entre el Estado, los trabajadores y los posibles compradores. La convocatoria refleja la preocupación de los sindicatos por la seguridad laboral y la gestión del proceso de transición.",
+    "porque": "La mesa de trabajo puede influir en decisiones que afecten a miles de empleados y al futuro del sector siderúrgico italiano.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/ex-ilva-ipotesi-tavolo-al-ministero-del-lavoro-il-22-dicembre_582ff337-4b6f-43ec-97a7-26021d9a64c5.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Stellantis descarta aumento de capital ante especulaciones del mercado",
+    "explicacion": "La empresa automotriz Stellantis ha respondido a los rumores que circulan en los mercados financieros, aclarando que no tiene previsto realizar una ampliación de capital. En su comunicado, la compañía también ha señalado que las conversaciones sobre los pagos a sus proveedores forman parte de la gestión habitual de la empresa y no indican problemas de liquidez. Esta información busca tranquilizar a inversores y socios comerciales, subrayando que la operativa financiera sigue siendo normal y que no se esperan cambios estructurales en la financiación de la compañía.",
+    "porque": "Importa porque elimina la incertidumbre de los accionistas y mantiene la confianza en la estabilidad financiera de Stellantis.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/stellantis-speculazioni-di-mercato-nessun-aumento-di-capitale_32c69ec9-9414-4d17-84d6-f760f44ecfd7.html"
+     }
+    ]
+   },
+   {
+    "titulo": "La Bolsa de Milán lidera en Europa con +2,04% y destaca Technoprobe, Stm, Prysmian y Eni",
+    "explicacion": "El índice de la Bolsa de Milán cerró la jornada con una subida del 2,04%, situándose como la mejor bolsa de Europa en la sesión. Entre los valores que más brillaron se encuentran Technoprobe y Stm, que registraron importantes ganancias. También destacaron los resultados positivos de Prysmian y Eni. Por otro lado, Stellantis mostró una recuperación en su cotización, mientras que la acción de Cucinelli experimentó una caída. Estos movimientos reflejan la variada dinámica del mercado italiano, con sectores tecnológicos y energéticos impulsando el rendimiento general.",
+    "porque": "Este desempeño resalta la fortaleza del mercado italiano y la influencia de sectores clave en la evolución de los índices europeos.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-regina-deuropa-204-brillano-technoprobe-ed-stm_cdc6804e-02b6-4a40-87ee-5d993698f29f.html"
+     }
+    ]
+   },
+   {
     "titulo": "Nel 2026 record di interventi per il Golden Power con 47 provvedimenti",
     "explicacion": "Nel 2026 l'Osservatorio ha registrato un numero record di interventi di Golden Power, per un totale di 47 provvedimenti. La maggior parte di queste misure è stata accompagnata da prescrizioni operative. Un terzo degli interventi riguarda specificamente il settore della difesa, indicando un'attenzione particolare alle aziende strategiche di questo ambito.",
     "porque": "Rappresenta un aumento significativo dell'uso del potere di intervento statale, soprattutto in settori chiave come la difesa.",
@@ -1294,6 +1454,32 @@
   ],
   "gb": [
    {
+    "titulo": "Burnham quiere eliminar la Cámara de los Lores en su plan de diez años",
+    "explicacion": "El primer ministro ha manifestado confianza en que puede responder a las inquietudes del Palacio de Buckingham sobre su propuesta de sustituir la Cámara de los Lores por un Senado elegido indirectamente. La iniciativa forma parte del programa de diez años del líder de la oposición, Andy Burnham, que busca reformar la estructura parlamentaria del Reino Unido. Según la información disponible, el objetivo es modernizar la cámara alta y garantizar que el proceso de selección sea aceptable para la monarquía y la sociedad.",
+    "porque": "Implica un cambio constitucional importante que podría alterar el equilibrio de poder en el Parlamento británico.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Financiación limitada para el plan de diez años de Burnham",
+    "explicacion": "En el contexto del programa de diez años de Andy Burnham, se ha señalado que, aunque el primer ministro ha calculado el coste de algunas medidas, como el aumento de la construcción de viviendas sociales, el margen para incrementar el gasto público es muy estrecho. La información indica que la disponibilidad de recursos financieros es un factor crítico para la viabilidad de las propuestas del plan, especialmente en áreas que requieren inversión significativa.",
+    "porque": "Sin recursos suficientes, las reformas propuestas podrían no llevarse a cabo, afectando la efectividad del plan.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain"
+     }
+    ]
+   },
+   {
     "titulo": "El tipo de interés del Banco de Inglaterra impacta en hipotecas y ahorros",
     "explicacion": "El tipo de interés fijado por el Banco de Inglaterra es el referente que determina las condiciones de los préstamos hipotecarios, los créditos al consumo y los rendimientos de los depósitos de ahorro. Cuando el banco central ajusta este tipo, los bancos y otras entidades financieras trasladan el cambio a sus productos, lo que afecta directamente a millones de hogares y empresas. Un aumento encarece los pagos mensuales de las hipotecas y reduce la rentabilidad de los ahorros, mientras que una bajada tiene el efecto contrario. Por ello, la evolución del tipo de interés es observada de cerca por los consumidores y los mercados financieros.",
     "porque": "Porque influye en el coste de la vivienda y en la rentabilidad del ahorro, dos pilares de la economía doméstica.",
@@ -1539,9 +1725,273 @@
      }
     ]
    }
+  ],
+  "ar": [
+   {
+    "titulo": "La inflación mayorista se estabiliza en 0% en noviembre",
+    "explicacion": "El Instituto Nacional de Estadística y Censos (INDEC) informó que el índice de precios mayorista cerró noviembre sin variación, registrando un 0% de inflación. Este resultado representa una caída de 1,6 puntos porcentuales respecto al mes anterior y quedó por debajo del índice de precios al consumidor (IPC) de ese mismo período. La principal explicación del descenso proviene de la fuerte reducción de los precios del petróleo y del gas, así como de la caída de los productos agropecuarios. En contraste, la inflación minorista del mismo mes se situó en 1,5%.",
+    "porque": "Indica una desaceleración de la presión inflacionaria en la economía mayorista, lo que puede aliviar la transmisión de precios al consumidor.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/inflacion-mayorista-indice-mira-milei-dio-0-noviembre_0_U539UMyaUI.html"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/17/la-inflacion-mayorista-en-noviembre-fue-0-y-acumulo-277-en-los-ultimos-doce-meses/"
+     }
+    ]
+   },
+   {
+    "titulo": "Riesgo país baja más de 100 puntos y bonos suben tras buenas noticias al gobierno",
+    "explicacion": "En dos días, el indicador de riesgo país de JP Morgan descendió más de 100 puntos, ubicándose en 832 y luego en 816 puntos básicos, su nivel más bajo en seis semanas. Este movimiento se dio tras el respaldo del Fondo Monetario Internacional, la garantía del Tesoro de Estados Unidos, la suspensión de las PASO y datos favorables de inflación. Las acciones locales repuntaron y el dólar se mantuvo estable, mientras que los bonos argentinos en dólares ganaron un promedio del 2,1% por tercer día consecutivo. La brecha cambiaria también se redujo.",
+    "porque": "Una menor percepción de riesgo favorece la inversión extranjera y reduce el costo del financiamiento externo para el país.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/bonos-alza-riesgo-pais-baja-escalon-retrocede-860-puntos_0_o1bduNCbEK.html"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/17/los-bonos-argentinos-suben-por-tercer-dia-seguido-y-el-riesgo-pais-cae-a-su-nivel-mas-bajo-en-un-mes/"
+     }
+    ]
+   },
+   {
+    "titulo": "Caputo aclara uso exclusivo del swap con EE.UU. para intervenir el tipo de cambio",
+    "explicacion": "El ministro de Economía, Luis Caputo, precisó que los 20 mil millones de dólares que el Tesoro estadounidense pondrá a disposición del país se destinarán exclusivamente a operaciones de intervención cambiaria, es decir, a estabilizar el dólar. Subrayó que el swap no será utilizado para recomprar deuda pública. Además, indicó que el gobierno está negociando por separado otro mecanismo para la recompra de bonos, aunque no ofreció detalles sobre montos, plazos o condiciones. Estas declaraciones se produjeron después de la ratificación del apoyo financiero por parte de Scott Bessent, secretario del Tesoro de EE.UU., y tras la participación de Caputo en el G20 junto al presidente Milei.",
+    "porque": "Clarifica el objetivo del financiamiento externo y separa la política cambiaria de la gestión de la deuda, reduciendo incertidumbres en los mercados.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/caputo-dijo-swap-eeuu-solo-usara-intervenir-dolar-negocia-separado-recompra-bonos_0_WLmcJEI7uQ.html"
+     },
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/luis-caputo-aclaro-que-el-swap-eeuu-es-solo-intervenir-el-dolar-n6357039"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/17/caputo-aclaro-que-el-swap-con-eeuu-es-solo-para-el-tipo-de-cambio-y-que-negocian-otro-mecanismo-para-la-recompra-de-deuda/"
+     }
+    ]
+   },
+   {
+    "titulo": "Superávit fiscal primario en noviembre acercó al Gobierno a la meta del FMI",
+    "explicacion": "En noviembre, el sector público nacional registró un superávit primario de dos billones de pesos, lo que sumó un margen acumulado del 1,5 % del Producto Bruto Interno en los primeros once meses del año. Este resultado se alinea con los objetivos pactados con el Fondo Monetario Internacional y supera la meta anual en unos 824 000 millones de pesos. El superávit se logró antes del cierre del año, cuando tradicionalmente se observan déficits estacionales, por lo que se espera que el balance final de diciembre sea negativo y reduzca el exceso acumulado.",
+    "porque": "El dato muestra que la política fiscal está cumpliendo los compromisos con el FMI, lo que refuerza la credibilidad macroeconómica del país.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/gobierno-superavit-noviembre-quedo-cerca-cumplir-meta-fiscal-fmi_0_QVMuya2lNF.html"
+     },
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/luis-caputo-informo-que-noviembre-hubo-un-superavit-fiscal-primario-2-billones-n6357012"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/17/el-gobierno-volvio-a-tener-superavit-fiscal-en-noviembre/"
+     }
+    ]
+   },
+   {
+    "titulo": "Reservas internacionales del BCRA alcanzan máximos desde 2019 tras ingreso de fondos del FMI",
+    "explicacion": "Las reservas del Banco Central de la República Argentina crecieron a 51.574 millones de dólares, el nivel más alto registrado desde septiembre de 2019. El principal impulso provino de una transferencia de 845 millones de dólares del Fondo Monetario Internacional, complementada por la compra de 36 millones de dólares en el mercado de cambios y variaciones en las cotizaciones. Esta compra se realizó por tercer día consecutivo, consolidando la tendencia alcista de las tenencias brutas del banco central durante la gestión actual.",
+    "porque": "Un nivel elevado de reservas brinda mayor capacidad de intervención cambiaria y reduce la vulnerabilidad ante shocks externos.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/dolar-ingresaron-us845-millones-del-fmi-y-las-reservas-tocaron-maximos-2019-n6357136"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/17/el-banco-central-compro-dolares-por-tercer-dia-consecutivo-y-las-reservas-alcanzaron-el-nivel-mas-alto-en-la-era-milei/"
+     }
+    ]
+   },
+   {
+    "titulo": "El dólar se mantuvo estable mientras el FMI desembolsó recursos y las reservas crecieron",
+    "explicacion": "En la jornada, el tipo de cambio mayorista cerró en 1.619 pesos por dólar, con poca actividad y demanda limitada. En el mercado al público, el precio fue de 1.645 pesos por dólar en el Banco Nación. Simultáneamente, las reservas internacionales del Banco Central alcanzaron su nivel más alto en la era del actual gobierno, impulsadas por el desembolso del Fondo Monetario Internacional. La estabilidad del dólar se dio en un contexto de bajo volumen de operaciones.",
+    "porque": "La estabilidad cambiaria y el aumento de reservas indican que el ingreso de fondos del FMI está reforzando la posición financiera del país.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/17/el-dolar-se-mantuvo-calmo-en-todos-los-mercados-a-la-espera-del-desembolso-del-fmi/"
+     }
+    ]
+   }
+  ],
+  "jp": [
+   {
+    "titulo": "Japón ampliará la redistribución de los ingresos fiscales de Tokio",
+    "explicacion": "El gobierno japonés propone ampliar el mecanismo de reparto de los ingresos tributarios generados en la capital hacia otras prefecturas. La medida busca equilibrar la diferencia de recursos entre Tokio y el resto del país, donde la mayor parte de la recaudación se concentra en la metrópolis. Con este ajuste, se pretende que las regiones menos favorecidas reciban una mayor parte del presupuesto nacional, reduciendo la brecha fiscal existente.",
+    "porque": "Reduce la desigualdad financiera entre regiones y fortalece la cohesión económica nacional.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/tokyo-tax-revenue/"
+     }
+    ]
+   },
+   {
+    "titulo": "Más de la mitad de los japoneses consideran ineficaz la reducción del impuesto al consumo",
+    "explicacion": "Una reciente ley aprobó la reducción del impuesto al consumo sobre alimentos, pasando del 8 % al 1 % durante dos años a partir de abril próximo. A pesar de la medida, más del 50 % de la población la percibe como poco eficaz para estimular el consumo. La expectativa era que la rebaja impulsara el gasto, pero la opinión pública muestra escepticismo respecto a su impacto real.",
+    "porque": "Indica que la política fiscal puede no estar cumpliendo sus objetivos de reactivar la demanda interna.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/consumption-tax-survey/"
+     }
+    ]
+   }
+  ],
+  "sa": [
+   {
+    "titulo": "Incendio en petrolero vinculado a Arabia Saudita deja siete desaparecidos frente a la costa de Yibuti",
+    "explicacion": "Un incendio se desató en un buque tanque con vínculos saudíes mientras navegaba cerca de la costa de Yibuti. Las autoridades yemeníes no han determinado la causa del siniestro, aunque el gobierno de la India ha señalado que el barco habría sido atacado. Entre los desaparecidos se encuentran dos marineros indios. El incidente ha generado preocupación en la región, donde el tráfico marítimo es vital para el comercio internacional. Las autoridades locales continúan las labores de búsqueda y rescate mientras investigan el origen del fuego.",
+    "porque": "El suceso afecta la seguridad del transporte marítimo y la estabilidad del comercio en una zona estratégica del Océano Índico.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "mx": [
+   {
+    "titulo": "Crecimiento de México proyectado en 1.9% para 2026 por Citi, Cepal y BBVA",
+    "explicacion": "Según la última Encuesta de Expectativas de Citi México, la proyección de crecimiento del país para 2026 subió más de medio punto porcentual, situándose en 1.9%. La Cepal también elevó su estimación a 1.9% para 2026 y a 2.3% para 2027, citando mayor inversión pública, aumento del consumo y dinamismo del comercio. Directivos de BBVA, Eduardo Osuna y José Luis Elechiguerra, calificaron los próximos tres años como \"muy buenos\" para el crecimiento, atribuyéndolo a la materialización de proyectos de infraestructura del Plan México, mejor percepción de seguridad y menor incertidumbre del T‑MEC.",
+    "porque": "Estas proyecciones convergentes indican un consenso entre instituciones financieras y organismos internacionales sobre una recuperación sostenida de la economía mexicana.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss"
+     },
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/17/economia/017n2eco?partner=rss"
+     },
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/17/economia/017n1eco?partner=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Incremento del salario mínimo en México alcanza 10.5% y la presidenta descarta sobreproducción manufacturera",
+    "explicacion": "El gobierno de la Cuarta Transformación logró elevar el salario mínimo en 10.5%, quedando en 10,588 pesos mensuales, lo que representa un aumento real del 169% respecto a 2017 y permite a los trabajadores comprar 2.5 canastas básicas. En otro tema, la presidenta Claudia Sheinbaum rechazó las acusaciones de Estados Unidos sobre una supuesta sobreproducción manufacturera en México, señalando que ese asunto debe quedar fuera de las negociaciones comerciales bilaterales.",
+    "porque": "El aumento salarial mejora el poder de compra de los trabajadores, mientras que la postura de Sheinbaum busca evitar tensiones comerciales con EE. UU.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/17/economia/016a1eco?partner=rss"
+     },
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/17/economia/019n1eco?partner=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "CNA abre investigación por posibles prácticas anticompetitivas en hospitales y seguros médicos",
+    "explicacion": "La Comisión Nacional Antimonopolio (CNA) inició una investigación para determinar si existen barreras a la competencia en los mercados de hospitales privados, seguros de gastos médicos mayores y servicios relacionados. La Asociación Mexicana de Instituciones de Seguros (AMIS) negó la existencia de restricciones competitivas en esos sectores.",
+    "porque": "Una posible falta de competencia podría elevar los costos de salud para los usuarios y afectar la calidad del servicio.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/17/economia/016n1eco?partner=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "CFE destinará 72,470 millones de pesos a subestaciones y transmisión",
+    "explicacion": "La presidenta Claudia Sheinbaum anunció que la Comisión Federal de Electricidad invertirá 72,470 millones de pesos durante el sexenio actual para construir y ampliar subestaciones y mejorar las redes de transmisión. El objetivo es llevar energía eléctrica a más comunidades aisladas y reforzar el suministro en todo el país. La medida forma parte de la agenda de \"justicia energética\" que busca reducir la desigualdad en el acceso a la electricidad. Sheinbaum también reiteró, en la cumbre del G‑20, que ningún país debe impedir la entrega de petróleo a Cuba, señalando el sufrimiento de su población y criticando el uso de recursos energéticos como herramienta de coerción.",
+    "porque": "Mejora el acceso a la energía en zonas vulnerables y refuerza la infraestructura eléctrica nacional, lo que impacta directamente en la calidad de vida y la competitividad del país.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/17/economia/015n2eco?partner=rss"
+     },
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/17/opinion/018o1eco?partner=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "México concluye favorablemente la evaluación del GAFI",
+    "explicacion": "El Ministerio de Hacienda informó que México ha finalizado con resultados positivos la evaluación realizada por el Grupo de Acción Financiera Internacional (GAFI). La autoridad se comprometió a atender las recomendaciones del organismo para fortalecer los mecanismos de prevención y combate al lavado de dinero. Este proceso forma parte de los esfuerzos del país por alinearse con estándares internacionales en materia financiera y de seguridad.",
+    "porque": "Cumplir con las normas del GAFI ayuda a proteger el sistema financiero mexicano y a mantener la confianza de inversionistas y socios internacionales.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/economia/2026/12/17/mexico-concluye-favorablemente-la-evaluacion-del-gafi-dice-hacienda"
+     }
+    ]
+   },
+   {
+    "titulo": "PACCAR y Dana crean joint venture en Nuevo León para producir ejes y transmisiones de camiones",
+    "explicacion": "Las compañías PACCAR y Dana anunciaron la formación de una empresa conjunta con sede en el estado de Nuevo León. La nueva entidad se dedicará a la fabricación y suministro de ejes motrices y sistemas de transmisión para los camiones comerciales de las marcas Kenworth y Peterbilt, que se ensamblan en Norteamérica. Esta alianza busca reforzar la cadena de suministro y ampliar la capacidad productiva en México.",
+    "porque": "La joint venture impulsa la industria manufacturera mexicana, genera empleos y fortalece la posición del país como proveedor clave en el sector de vehículos comerciales.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/empresas/2026/12/17/paccar-kenworth-y-dana-empresa-conjunta-sede-nuevo-leon"
+     }
+    ]
+   },
+   {
+    "titulo": "Banxico mantiene la tasa de interés en 6.25% y el peso se cotiza a 20.46 pesos por dólar",
+    "explicacion": "La Junta de Gobierno del Banco de México decidió, en línea con lo que esperaban los analistas, pausar el ajuste de la tasa de referencia y conservarla en 6.25%. Esta decisión se tomó durante la reunión de fin de año, sin introducir cambios inesperados en la política monetaria. En el mismo día, el tipo de cambio mostró que el dólar se negociaba a 20.46 pesos por billete verde en las ventanillas bancarias, según datos de Banamex. La estabilidad de la tasa y la cotización del peso reflejan una continuidad en la estrategia del banco central para controlar la inflación mientras se observa la evolución del mercado cambiario.",
+    "porque": "Mantener la tasa evita sorpresas que podrían desestabilizar la inflación y los mercados financieros. La cotización del peso es relevante para consumidores y empresas que dependen del tipo de cambio para sus transacciones.",
+    "relevante": false,
+    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/economia/2026/12/17/banxico-mantiene-tasa-interes-6-25-ultimo-anuncio-2026"
+     },
+     {
+      "medio": "El Financiero",
+      "url": "https://www.elfinanciero.com.mx/mercados/2026/12/17/peso-dolar-precio-hoy-17-de-diciembre-de-2026/"
+     }
+    ]
+   }
   ]
  },
- "actualizado": "2026-12-17T17:07:52.338735+00:00",
+ "actualizado": "2026-12-17T21:50:32.949362+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -1583,7 +2033,11 @@
    "https://www.expansion.com/economia/2026/12/17/costes-laborales-salarios-marcan-cifras-record-26-anos-tercer-trimestre.html",
    "https://elpais.com/economia/2026-12-17/china-abre-una-investigacion-preliminar-sobre-subsidios-a-tres-empresas-de-la-union-europea.html",
    "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html",
-   "https://elpais.com/economia/vivienda/2026-12-17/la-construccion-de-vivienda-protegida-se-duplica-en-lo-que-va-de-ano-con-cataluna-a-la-cabeza.html"
+   "https://elpais.com/economia/vivienda/2026-12-17/la-construccion-de-vivienda-protegida-se-duplica-en-lo-que-va-de-ano-con-cataluna-a-la-cabeza.html",
+   "https://www.expansion.com/economia/2026/12/17/magistrado-elias-gadea-solicita-personarse-acusacion-caso-leire-diez.html",
+   "https://www.expansion.com/economia/2026/12/17/concluye-primera-reunion-traspaso-poderes-gobierno-entregue-documento-pp-vox.html",
+   "https://elpais.com/espana/2026-12-17/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-urda-hoy-es-mas-seguro-que-hace-tres-meses.html",
+   "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -1610,7 +2064,8 @@
    "https://www.scmp.com/economy/global-economy/article/3378476/where-were-other-eu-leaders-when-dutch-pm-asked-trump-take-match-act-table",
    "https://www.scmp.com/economy/china-economy/article/3378473/china-japan-flights-hit-political-spat-see-mildest-monthly-decline-year",
    "https://www.scmp.com/economy/global-economy/article/3378471/chinese-investment-east-timor-declines-after-offshore-field-runs-out-gas-analysts",
-   "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html"
+   "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+   "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -1638,7 +2093,8 @@
    "https://www.tagesschau.de/inland/innenpolitik/glasfaserausbau-internet-mobilfunk-reform-100.html",
    "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-bus-2091-rdf",
    "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
-   "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-bus-2091-rdf"
+   "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-bus-2091-rdf",
+   "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html"
   ],
   "fr": [
    "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
@@ -1719,7 +2175,18 @@
    "https://www.franceinfo.fr/economie/budget/mauvaise-surprise-pour-les-salaries-en-situation-de-licenciement-ou-de-rupture-conventionnelle-le-gouvernement-veut-instaurer-une-taxe-sur-les-indemnites-et-la-rendre-retroactive_8333109.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-radio/l-il-de-constance/orgueil-et-prejuges-sur-netflix-jane-austen-reine-de-la-generation-z_8311986.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.lemonde.fr/international/article/2026/12/17/nvidia-au-congres-le-ministre-du-commerce-americain-howard-lutnick-se-defend-de-laxisme_6822592_3210.html",
-   "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2026/12/17/sncf-la-greve-sur-la-ligne-l-en-banlieue-ouest-de-paris-reconduite-jusqu-a-lundi_6822623_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/17/paris-toulouse-des-degats-tres-importants-sur-200-kilometres-de-voies-sur-la-ligne-intercites-selon-la-sncf_6822617_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/17/le-parisien-un-plan-strategique-attendu-debut-2027-apres-35-millions-d-euros-de-pertes-en-2026_6822599_3234.html",
+   "https://www.franceinfo.fr/economie/pouvoir-d-achat-conditions-de-travail-inegalites-la-france-se-portait-elle-mieux-dans-les-annees-1960_8334189.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/marque-oubliee-de-lessive-casques-filaires-la-nostalgie-est-un-business-lucratif_8334165.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/france/ile-de-france/paris-ne-peut-plus-etre-un-parking-a-ciel-ouvert-le-stationnement-dans-la-capitale-pourrait-couter-jusqu-a-225-euros-les-quatre-heures_8334126.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/budget/budget-2027-le-gouvernement-veut-taxer-les-indemnites-de-licenciement-au-dela-de-48-060-euros_8334123.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/decouverte/noel/si-ces-jouets-existaient-nous-le-saurions-attention-aux-publicites-dopees-a-l-ia_8334114.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/inflation/avec-la-hausse-des-taux-de-la-bce-votre-credit-immobilier-pourrait-vous-couter-50-euros-de-plus-par-mois_8334006.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/vincent-bollore/proces-bollore-le-delibere-sera-rendu-le-25-mars-2027-a-10h-annonce-le-tribunal-correctionnel-de-paris_8334084.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/immobilier/un-quart-des-menages-en-ile-de-france-vivent-dans-un-logement-plus-grand-que-necessaire_8333925.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -1784,7 +2251,19 @@
    "https://www.ilsole24ore.com/art/aeffe-il-tribunale-rimini-sono-illegittimi-21-licenziamenti-AJ3JoooC",
    "https://www.ilsole24ore.com/art/esselunga-l-integrativo-natale-settimana-5-giorni-premio-maggiorazioni-festivi-e-part-time-lungo-AJk3xqoC",
    "https://www.ilsole24ore.com/art/difesa-l-italia-cresce-piu-francia-e-germania-e-guida-acquisizioni-AJgdXioC",
-   "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-europa-positiva-in-chiusura-parigi-077-londra-095_130ebe35-6e06-46e5-81b9-e8737b9c39e4.html"
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-europa-positiva-in-chiusura-parigi-077-londra-095_130ebe35-6e06-46e5-81b9-e8737b9c39e4.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/manovra-exit-tax-giovani-payback-e-militari-le-novita_ab92c1d2-991f-41f4-9da3-8827c09b320e.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/rally-wall-street-dj-205-nasdaq-393_0ce9ba4a-a302-4a62-afac-d248fe7662d3.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/rixi-fs-non-e-unazienda-privata-opera-terzo-valico-ora-slitta-al-2030_1d958001-f32e-44b0-92ba-5fc53ec39225.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/p.chigi-obiettivo-closing-con-arvedi-per-lex-ilva-entro-luglio_3f92f06b-e29b-477b-b613-cca3562686e2.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/p.chigi-obiettivo-closing-con-arvedi-per-lex-ilva-entro-luglio_37b0e8fc-d214-4c91-948a-e8671d0e95eb.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-ancora-i-tassi-e-non-si-impegna-sul-futuro_524ab908-9b2e-42d2-abe3-474f757968fb.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/ex-ilva-ipotesi-tavolo-al-ministero-del-lavoro-il-22-dicembre_582ff337-4b6f-43ec-97a7-26021d9a64c5.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/il-gas-sale-ancora-e-si-porta-a-70-euro-sulla-piazza-ttf-di-amsterdam_fe255b00-1a54-4a85-9b73-787c09d84372.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/stellantis-speculazioni-di-mercato-nessun-aumento-di-capitale_32c69ec9-9414-4d17-84d6-f760f44ecfd7.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-regina-deuropa-204-brillano-technoprobe-ed-stm_cdc6804e-02b6-4a40-87ee-5d993698f29f.html",
+   "https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-AJKOsVpC",
+   "https://www.ilsole24ore.com/art/sky-wifi-quota-milione-famiglie-e-tv8-arriva-anche-sciarelli-AJCmvQpC"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -1828,7 +2307,10 @@
    "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
    "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
    "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
-   "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028"
+   "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+   "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain"
   ],
   "us": [
    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -1842,7 +2324,100 @@
    "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
    "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
    "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-   "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+   "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+  ],
+  "ar": [
+   "https://www.clarin.com/energia-y-mineria/petroleo-baja-nafta-esperar-anticipo-presidente-ypf_0_y8sbKtcNW9.html",
+   "https://www.clarin.com/energia-y-mineria/gremio-minero-paralizo-planta-litio-firma-china-intervino-gobierno-catamarca_0_49ck3RbhNo.html",
+   "https://www.clarin.com/economia/dueno-guapaleta-abuela-goye-lanzo-cacerolazo-impuestos-abusivos_0_GUBjRqKX0L.html",
+   "https://www.clarin.com/economia/inflacion-mayorista-indice-mira-milei-dio-0-noviembre_0_U539UMyaUI.html",
+   "https://www.clarin.com/economia/bonos-alza-riesgo-pais-baja-escalon-retrocede-860-puntos_0_o1bduNCbEK.html",
+   "https://www.clarin.com/economia/caputo-dijo-swap-eeuu-solo-usara-intervenir-dolar-negocia-separado-recompra-bonos_0_WLmcJEI7uQ.html",
+   "https://www.clarin.com/economia/gobierno-superavit-noviembre-quedo-cerca-cumplir-meta-fiscal-fmi_0_QVMuya2lNF.html",
+   "https://www.clarin.com/economia/aires-cambio-banco-central-renovo-historico-cartel-entrada-nueva-carta-organica_0_MS7LZRUwtu.html",
+   "https://www.clarin.com/economia/trabajadores-fragmentados-argentinos-empleo-sumar-ingresos_0_PI1Nw7nBlT.html",
+   "https://www.clarin.com/economia/fallo-judicial-mar-plata-ordeno-actualizarle-50-haberes-jubilado_0_6gv99Gh6QH.html",
+   "https://www.ambito.com/economia/dolar-ingresaron-us845-millones-del-fmi-y-las-reservas-tocaron-maximos-2019-n6357136",
+   "https://www.ambito.com/economia/la-canasta-crianza-subio-19-noviembre-encima-la-inflacion-n6357111",
+   "https://www.ambito.com/economia/cuenta-remunerada-o-plazo-fijo-que-conviene-hacer-los-pesos-y-cual-paga-mas-n6356610",
+   "https://www.ambito.com/economia/la-uninor-agradecio-la-aprobacion-la-ley-biocombustibles-n6357077",
+   "https://www.ambito.com/economia/el-costo-la-construccion-subio-21-noviembre-un-salto-los-gastos-generales-n6357088",
+   "https://www.ambito.com/economia/los-precios-mayoristas-cayeron-noviembre-primera-vez-un-ano-y-medio-n6357084",
+   "https://www.ambito.com/economia/luis-caputo-aclaro-que-el-swap-eeuu-es-solo-intervenir-el-dolar-n6357039",
+   "https://www.ambito.com/economia/salarios-bancarios-cuanto-cobraran-enero-2027-el-nuevo-aumento-n6357047",
+   "https://www.ambito.com/economia/luis-caputo-informo-que-noviembre-hubo-un-superavit-fiscal-primario-2-billones-n6357012",
+   "https://www.ambito.com/economia/la-inflacion-se-desacelero-todo-el-pais-que-provincias-quedaron-encima-del-ipc-nacional-n6356998",
+   "https://www.infobae.com/economia/2026/12/17/tres-de-cada-10-trabajadores-tiene-mas-de-un-empleo-mas-de-la-mitad-lo-hace-porque-no-llegan-a-fin-de-mes/",
+   "https://www.infobae.com/economia/2026/12/17/wall-street-sube-con-fuerza-y-le-da-impulso-positivo-a-las-acciones-argentinas/",
+   "https://www.infobae.com/economia/2026/12/17/el-banco-central-compro-dolares-por-tercer-dia-consecutivo-y-las-reservas-alcanzaron-el-nivel-mas-alto-en-la-era-milei/",
+   "https://www.infobae.com/economia/2026/12/17/los-bonos-argentinos-suben-por-tercer-dia-seguido-y-el-riesgo-pais-cae-a-su-nivel-mas-bajo-en-un-mes/",
+   "https://www.infobae.com/economia/2026/12/17/el-dolar-se-mantuvo-calmo-en-todos-los-mercados-a-la-espera-del-desembolso-del-fmi/",
+   "https://www.infobae.com/economia/2026/12/17/la-inflacion-mayorista-en-noviembre-fue-0-y-acumulo-277-en-los-ultimos-doce-meses/",
+   "https://www.infobae.com/economia/2026/12/17/nvidia-se-disparo-11-en-wall-street-ante-una-posible-compra-de-chips-por-parte-de-anthropic/",
+   "https://www.infobae.com/economia/2026/12/17/el-consumo-tuvo-un-leve-repunte-en-noviembre-segun-una-medicion-privada-que-rubros-todavia-no-repuntan/",
+   "https://www.infobae.com/economia/2026/12/17/el-gobierno-volvio-a-tener-superavit-fiscal-en-noviembre/",
+   "https://www.infobae.com/economia/2026/12/17/caputo-aclaro-que-el-swap-con-eeuu-es-solo-para-el-tipo-de-cambio-y-que-negocian-otro-mecanismo-para-la-recompra-de-deuda/"
+  ],
+  "jp": [
+   "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
+   "https://www.japantimes.co.jp/news/2026/12/17/japan/honda-aviation-crash/",
+   "https://www.japantimes.co.jp/news/2026/12/17/world/society/italy-social-ban-u13/",
+   "https://www.japantimes.co.jp/news/2026/12/17/world/saudi-nuclear-deal-trump/",
+   "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/tokyo-tax-revenue/",
+   "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/south-korea-coal-phase-out/",
+   "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/xi-charms-trump/",
+   "https://www.japantimes.co.jp/news/2026/12/17/japan/tokyo-high-rise-three-dead/",
+   "https://www.japantimes.co.jp/news/2026/12/17/japan/2024-haneda-crash-report/",
+   "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/consumption-tax-survey/"
+  ],
+  "sa": [
+   "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+   "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
+   "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss",
+   "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
+  ],
+  "mx": [
+   "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/17/economia/016a1eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/17/economia/016n1eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/17/opinion/006o1eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/17/economia/015n2eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/17/economia/017n2eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/17/economia/019n3eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/17/opinion/018o1eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/17/economia/017n1eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/17/economia/019n1eco?partner=rss",
+   "https://expansion.mx/tecnologia/2026/12/17/aguinaldo-repartidores-conductores-uber-didi-rappi-2026",
+   "https://expansion.mx/finanzas-personales/2026/12/17/dos-pensiones-issste-decimo-transitorio",
+   "https://expansion.mx/finanzas-personales/2026/12/17/credencial-inapam-no-vence-en-2027",
+   "https://expansion.mx/empresas/2026/12/17/first-majestic-compra-endeavour-mayor-productor-plata-mexico",
+   "https://expansion.mx/finanzas-personales/2026/12/17/pollo-o-pavo-opciones-no-gastar-tanto-en-la-cena-de-navidad",
+   "https://expansion.mx/economia/2026/12/17/mexico-concluye-favorablemente-la-evaluacion-del-gafi-dice-hacienda",
+   "https://expansion.mx/empresas/2026/12/17/paccar-kenworth-y-dana-empresa-conjunta-sede-nuevo-leon",
+   "https://expansion.mx/economia/2026/12/17/industriales-trump-aranceles-sobrecapacidad-mexico",
+   "https://expansion.mx/tendencias/2026/12/17/chivas-vs-cruz-azul-15-millones-de-espectadores-prime-video",
+   "https://expansion.mx/economia/2026/12/17/banxico-mantiene-tasa-interes-6-25-ultimo-anuncio-2026",
+   "https://www.elfinanciero.com.mx/nacional/2026/12/17/cenart-responde-a-trump-cuantas-futuras-presidentas-como-sheinbaum-habra-en-la-escuela-de-danza/",
+   "https://www.elfinanciero.com.mx/deportes/2026/12/17/atlante-responde-a-la-clausura-del-car-en-el-ajusco-llega-a-acuerdo-con-sedema-para-reabrir-pronto/",
+   "https://www.elfinanciero.com.mx/nacional/2026/12/17/quien-es-el-tarjetas-el-hombre-que-planeo-el-atentado-contra-harfuch-y-que-vale-10-mdd-para-el-fbi/",
+   "https://www.elfinanciero.com.mx/mercados/2026/12/17/peso-dolar-precio-hoy-17-de-diciembre-de-2026/",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/17/frio-de-hasta-4-grados-congelara-a-cdmx-que-alcaldias-estan-en-alerta-amarilla-este-18-de-diciembre/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/17/dulce-maria-madre-de-ana-de-la-reguera-anununcia-la-muerte-de-su-pareja-el-empresario-carlos-marono-acosta/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/17/nicolas-maduro-vuelve-a-la-corte-en-eu-insiste-en-que-tiene-inmunidad-por-ser-presidente-de-venezuela/",
+   "https://www.elfinanciero.com.mx/empresas/2026/12/17/que-pasara-con-tu-numero-y-servicio-luego-de-que-movistar-fue-comprada-por-oxio/",
+   "https://www.elfinanciero.com.mx/nacional/2026/12/17/llego-al-fallo-piden-expulsar-a-miguel-angel-yunes-de-gym-en-polanco-por-voto-a-la-reforma-judicial/",
+   "https://www.elfinanciero.com.mx/economia/2026/12/17/el-ultimo-vuelo-del-halcon-jonathan-heath-se-despide-de-banxico-con-tasa-de-625/"
   ]
  },
  "version": 2
