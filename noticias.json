@@ -2,6 +2,58 @@
  "paises": {
   "es": [
    {
+    "titulo": "El Instituto Vasco de Finanzas desembolsa 500 millones en 33 operaciones y avanza un tercio del objetivo de la estrategia Euskadi Eraldatuz 2030",
+    "explicacion": "El Instituto Vasco de Finanzas ha entregado 500 millones de euros en 33 operaciones financieras. Con esta inyección de recursos, la estrategia regional \"Euskadi Eraldatuz 2030\" ha alcanzado ya un tercio del objetivo que se había fijado para el año 2030. La información indica que la financiación está destinada a impulsar proyectos y medidas previstas en la estrategia, aunque no se detallan los sectores beneficiados ni los criterios de selección de las operaciones.",
+    "porque": "Este avance muestra que la política financiera vasca está cumpliendo parcialmente sus metas a medio plazo, lo que puede reforzar la confianza de inversores y ciudadanos en la gestión regional.",
+    "relevante": false,
+    "fecha": "2026-12-17T08:35:13.672505+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/empresas/2026/12/17/gobierno-vasco-moviliza-1-000-millones-capital-privado-primer-ano-plan-inversion-empresarial.html"
+     }
+    ]
+   },
+   {
+    "titulo": "El Gobierno evalúa prorrogar un mes el escudo contra la crisis energética y las ayudas fiscales a transportistas",
+    "explicacion": "Los equipos de transición del PSOE y del PP se reunirán para debatir la posible extensión de un mes del escudo de protección frente a la crisis energética. En la misma agenda se discute si mantener o modificar las ayudas fiscales destinadas a los transportistas, aunque aún no hay una decisión definitiva al respecto. La reunión busca equilibrar la necesidad de apoyo económico con la sostenibilidad fiscal.",
+    "porque": "La decisión afectará directamente a los costes energéticos de empresas y consumidores, y a la competitividad del sector del transporte, sectores clave para la economía nacional.",
+    "relevante": false,
+    "fecha": "2026-12-17T08:35:13.672505+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/2026-12-17/el-gobierno-sopesa-prorrogar-solo-un-mes-el-escudo-contra-la-crisis-energetica.html"
+     }
+    ]
+   },
+   {
+    "titulo": "El BCE revisa sus previsiones a 2027 y mantiene la subida de tipos en la penúltima reunión de Lagarde",
+    "explicacion": "En la penúltima reunión bajo la presidencia de Christine Lagarde, el Banco Central Europeo actualizó sus proyecciones para 2027. Las nuevas previsiones sitúan la economía en una posición intermedia entre un enfriamiento económico y una inflación que se mantiene por encima del 3,5%. A pesar de la revisión, el BCE confirmó la subida de los tipos de interés, manteniendo su política monetaria restrictiva.",
+    "porque": "Estas previsiones y la política de tipos influyen en las decisiones de inversión y gasto de empresas y hogares, y marcan la dirección de la política monetaria europea en los próximos años.",
+    "relevante": false,
+    "fecha": "2026-12-17T08:35:13.672505+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/2026-12-17/el-bce-llega-a-la-penultima-reunion-de-lagarde-con-los-deberes-hechos-y-una-subida-de-tipos.html"
+     }
+    ]
+   },
+   {
+    "titulo": "España crece pero su competitividad queda muy por debajo del potencial",
+    "explicacion": "El crecimiento económico de España avanza, sin embargo, la competitividad del país sigue siendo insuficiente. Los analistas señalan que la baja productividad de las empresas y la ineficiencia de la administración pública son los principales obstáculos. Estas limitaciones hacen que la capacidad de competir en el mercado internacional sea mucho menor de lo que el país podría alcanzar. Se identifican seis áreas prioritarias que el nuevo Gobierno debe abordar para mejorar la eficiencia y fomentar una mayor productividad. Sin cambios estructurales, el crecimiento podría mantenerse, pero la brecha competitiva persistirá.",
+    "porque": "Porque la competitividad influye directamente en la capacidad de atraer inversión, generar empleo de calidad y asegurar un crecimiento sostenible a largo plazo.",
+    "relevante": false,
+    "fecha": "2026-12-17T08:35:13.672505+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://cincodias.elpais.com/opinion/2026-12-17/espana-crece-pero-su-competitividad-no-seis-tareas-para-el-nuevo-gobierno.html"
+     }
+    ]
+   },
+   {
     "titulo": "UE confirma a Hernández de Cos como futuro presidente del BCE",
     "explicacion": "El Consejo Europeo ha formalizado el nombramiento de el español Hernández de Cos como sucesor de Christine Lagarde en la presidencia del Banco Central Europeo, con inicio previsto en febrero. La decisión se produce tras la ratificación por parte de la Unión Europea, consolidando el proceso de transición en la máxima autoridad monetaria de la zona euro. Hernández de Cos asumirá la dirección del BCE en un contexto de desafíos económicos y financieros en Europa.",
     "porque": "Define la política monetaria de la zona euro y afecta a la estabilidad financiera del bloque.",
@@ -166,6 +218,58 @@
   ],
   "cn": [
    {
+    "titulo": "EE.UU. y China amplían su tregua comercial",
+    "explicacion": "Tras una reunión de sus líderes en Miami, China y Estados Unidos acordaron prolongar la tregua comercial que habían establecido en las consultas económicas de Kuala Lumpur. La ministra de Comercio de China, Huang Ling, explicó que la extensión busca ofrecer expectativas estables y un entorno favorable para las empresas de ambos países. La medida pretende mantener la estabilidad en el intercambio bilateral mientras se continúan las negociaciones comerciales.",
+    "porque": "Mantener la tregua ayuda a evitar tensiones en el comercio global y protege a los negocios de ambos países.",
+    "relevante": false,
+    "fecha": "2026-12-17T08:35:13.672505+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce"
+     }
+    ]
+   },
+   {
+    "titulo": "Acuerdo para terminar el puente ferroviario del Mekong antes de 2030",
+    "explicacion": "China, Laos y Tailandia firmaron un pacto para concluir la construcción de un puente ferroviario sobre el río Mekong antes de 2030. El proyecto conecta la capital de Laos, Vientián, con la provincia tailandesa de Nong Khai y forma parte de una red ferroviaria que pretende enlazar el suroeste de China con Singapur. El acuerdo, anunciado por la agencia estatal de noticias de Laos, acelera los planes para integrar la infraestructura regional.",
+    "porque": "El puente reforzará la conectividad del sudeste asiático y facilitará el comercio transfronterizo.",
+    "relevante": false,
+    "fecha": "2026-12-17T08:35:13.672505+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/global-economy/article/3378430/chinas-pan-asian-railway-vision-takes-shape-mekong-river-bridge-deal"
+     }
+    ]
+   },
+   {
+    "titulo": "Geely y Volvo negocian la venta de fábricas en Bélgica y Chengdu",
+    "explicacion": "Geely Holding, el conglomerado automotriz del empresario chino Li Shufu, está en conversaciones con Volvo Cars, su filial sueca, sobre posibles transacciones que involucrarían la fábrica de Ghent, en Bélgica, y la planta de Chengdu, en China. Volvo confirmó que se están discutiendo los términos, aunque aún no se ha llegado a un acuerdo definitivo. Estas negociaciones forman parte de la reestructuración global de Geely y su estrategia de expansión internacional.",
+    "porque": "Los posibles cambios de propiedad podrían afectar la producción y la presencia de ambas marcas en mercados clave.",
+    "relevante": false,
+    "fecha": "2026-12-17T08:35:13.672505+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/business/china-business/article/3378416/chinas-geely-holding-explores-two-volvo-factory-deals-widen-global-footprint"
+     }
+    ]
+   },
+   {
+    "titulo": "China avanza en la producción en serie de cruceros con nueva base en Shanghái",
+    "explicacion": "China ha completado la construcción de dos grandes cruceros de fabricación nacional y ahora está impulsando la producción en serie mediante la creación de una base de fabricación en Shanghái. La empresa estatal China State Shipbuilding Corporation (CSSC) está preparando la fase previa a la construcción de un complejo verde e inteligente para el ensamblaje final de buques de crucero en la ciudad. Este proyecto, valorado en varios miles de millones de yuanes, representa un paso clave para que la industria china de construcción de cruceros compita a nivel mundial, según analistas del sector. La iniciativa busca consolidar la capacidad productiva y tecnológica del país en este segmento marítimo.",
+    "porque": "Es importante porque muestra la intención de China de convertirse en un actor relevante en el mercado global de cruceros, lo que puede alterar la competencia y la cadena de suministro internacional.",
+    "relevante": false,
+    "fecha": "2026-12-17T08:35:13.672505+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378303/scaling-crown-jewel-china-pushes-cruise-ship-serial-production-shanghai-base"
+     }
+    ]
+   },
+   {
     "titulo": "Hainan se incorpora a la red ferroviaria China‑Europa",
     "explicacion": "La provincia insular de Hainan ha iniciado su primera ruta terrestre internacional al unirse a la red China‑Europe Railway Express. El tren inaugural partió hacia Rusia y se espera que el trayecto de aproximadamente 28 días transporte mercancías, como papel recubierto, a Moscú. Este tiempo es menos de la mitad del que requería el transporte marítimo, que rondaba los 60 días, según informó la agencia estatal Xinhua. La nueva conexión busca acelerar la logística de exportación de la isla.",
     "porque": "Reduce significativamente el tiempo de envío y mejora la competitividad de Hainan en el comercio internacional.",
@@ -291,6 +395,45 @@
   ],
   "de": [
    {
+    "titulo": "Saarlouis un año después del cierre de la planta de Ford",
+    "explicacion": "En Saarlouis, la producción de automóviles de Ford se detuvo hace un año, tal como se anunció previamente en Colonia. La noticia analiza las consecuencias de este cierre para el mercado laboral local y la ciudad en general. Se examinan los efectos sobre el empleo y la economía regional, sin ofrecer cifras específicas. El artículo está escrito por Jimmy Both y Lars Ohlinger y se centra en la situación actual tras la salida de la fábrica.",
+    "porque": "Muestra el impacto económico y social de la pérdida de una gran industria en una comunidad local.",
+    "relevante": false,
+    "fecha": "2026-12-17T08:35:13.672505+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Mercados anticipan tercera subida de tipos de la ECB este año",
+    "explicacion": "Los mercados financieros esperan que, debido a la elevada inflación, la Reserva Federal Europea (ECB) anuncie una tercera subida de los tipos de interés este jueves. Sin embargo, persiste la incertidumbre sobre si este aumento marcará el pico de los tipos o si habrá más ajustes en el futuro. La expectativa se basa en la presión inflacionaria y la política monetaria actual.",
+    "porque": "Indica la dirección de la política monetaria europea y su posible efecto sobre la economía y los precios.",
+    "relevante": false,
+    "fecha": "2026-12-17T08:35:13.672505+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Bundestag vota reforma del derecho de alquiler",
+    "explicacion": "El Bundestag está programado para aprobar hoy un paquete de reformas destinado a reforzar la protección de los inquilinos. Entre las medidas propuestas se incluyen normas más estrictas para los alquileres indexados, la regulación de los contratos de alquiler a corto plazo y la normativa sobre el alquiler de viviendas amuebladas. La iniciativa busca mejorar la seguridad y los derechos de los arrendatarios.",
+    "porque": "Puede cambiar las condiciones del mercado de alquiler y afectar a propietarios e inquilinos en toda Alemania.",
+    "relevante": false,
+    "fecha": "2026-12-17T08:35:13.672505+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html"
+     }
+    ]
+   },
+   {
     "titulo": "Los líderes de la UE nombran a Pablo Hernández de Cos como próximo presidente del BCE",
     "explicacion": "En la cumbre de la Unión Europea, los jefes de Estado y de Gobierno acordaron que Pablo Hernández de Cos, de 55 años, será el siguiente presidente del Banco Central Europeo. La decisión confirma el apoyo unánime de los líderes europeos al candidato español, quien sustituirá a la actual mandataria, la francesa Christine Lagarde. El nombramiento se produce tras la aprobación definitiva del proceso de sucesión, sin que se hayan anunciado cambios en la política monetaria. Hernández de Cos, con experiencia en la supervisión bancaria, asumirá el cargo en el próximo periodo de mandato del BCE, marcando una transición de liderazgo en la institución.",
     "porque": "Este nombramiento define la dirección futura de la política monetaria de la zona euro y refleja la confianza de la UE en la experiencia española en finanzas.",
@@ -404,6 +547,27 @@
    }
   ],
   "fr": [
+   {
+    "titulo": "Francia sigue dependiente en sectores clave pese a la reindustrialización",
+    "explicacion": "El informe \"La France sous dépendances\" señala que, a pesar de los planes de reindustrialización y de los esfuerzos para asegurar el suministro, Francia sigue dependiendo de otros países para medicamentos, semiconductores, inteligencia artificial y automóviles. Estas áreas son estratégicas para la economía y la seguridad nacional, y la falta de autonomía limita la capacidad del país para controlar su propia cadena de suministro. El documento, que forma parte de una serie de ocho partes, muestra la brecha entre la ambición de independencia y la realidad de la dependencia externa en sectores críticos.",
+    "porque": "Revela la vulnerabilidad de la economía francesa y la necesidad de políticas más efectivas para reducir la dependencia.",
+    "relevante": false,
+    "fecha": "2026-12-17T08:35:13.672505+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-souverainete-economique-nouvel-imperatif-de-la-france-pour-contrer-le-recul-du-multilateralisme_6822505_3234.html"
+     },
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/17/la-lourde-charge-du-parquet-national-financier-contre-vincent-bollore-juge-pour-corruption-au-togo_6822358_3224.html"
+     },
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/16/france-televisions-malgre-un-budget-boucle-in-extremis-les-personnels-sont-appeles-a-se-mettre-en-greve-jeudi-17-decembre_6822274_3236.html"
+     }
+    ]
+   },
    {
     "titulo": "Pablo Hernández de Cos será presidente del BCE en 2027",
     "explicacion": "El actual director de la Banque des règlements internationaux, Pablo Hernández de Cos, de 55 años, ha sido nombrado formalmente presidente del Banco Central Europeo. Asumirá el cargo el 8 de febrero de 2027, justo después de la salida de Christine Lagarde. Este nombramiento se produce en el contexto de la próxima renovación de la dirección del BCE, una institución clave para la política monetaria de la zona euro.",
@@ -838,6 +1002,32 @@
   ],
   "gb": [
    {
+    "titulo": "Poundland evita la administración tras un rescate de última hora",
+    "explicacion": "El minorista de descuento Poundland ha sido salvado de la administración gracias a un acuerdo de rescate alcanzado en el último momento. La medida impide que la empresa entre en un proceso de liquidación que habría puesto en riesgo más de 10.000 puestos de trabajo. El acuerdo se centró en encontrar una solución que preservara el valor de la compañía y protegiera los empleos. La intervención se produce en un contexto de incertidumbre para el sector minorista, donde la presión de los costes y la competencia son factores críticos.",
+    "porque": "Mantener los empleos y la continuidad del negocio es crucial para la economía local y para los consumidores que dependen de los precios bajos de Poundland.",
+    "relevante": false,
+    "fecha": "2026-12-17T08:35:13.672505+00:00",
+    "fuentes": [
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "El Banco de Inglaterra evalúa subir los tipos de interés mientras el gobierno propone la gestión pública de empresas de agua en dificultades",
+    "explicacion": "El Banco de Inglaterra se encuentra ante una decisión delicada sobre si elevar los tipos de interés, en medio de una subida del 2 % del precio del crudo Brent, que alcanzó los 87,84 dólares por barril tras nuevos ataques a buques comerciales en el estrecho de Ormuz. Al mismo tiempo, el gobierno británico ha anunciado planes para colocar bajo gestión pública a las compañías de agua que están fallando, con el objetivo de garantizar su funcionamiento. Estas dos cuestiones se presentan como parte de la lucha contra la inflación y la necesidad de asegurar servicios esenciales.",
+    "porque": "Una posible subida de tipos afecta al coste del crédito y la inflación, mientras que la gestión pública de las empresas de agua busca evitar interrupciones en un servicio vital.",
+    "relevante": false,
+    "fecha": "2026-12-17T08:35:13.672505+00:00",
+    "fuentes": [
+     {
+      "medio": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates"
+     }
+    ]
+   },
+   {
     "titulo": "Posible aumento de tipos de interés al 4,25%",
     "explicacion": "Los analistas anticipan que el próximo jueves se podría subir el tipo de interés del 4% al 4,25%. Aunque la mayoría espera este ajuste, la decisión aún no está confirmada y dependerá del voto final de la autoridad monetaria.",
     "porque": "Un incremento de los tipos afecta al coste del crédito y a la inflación, influyendo en la economía de hogares y empresas.",
@@ -1012,7 +1202,7 @@
    }
   ]
  },
- "actualizado": "2026-12-17T00:18:44.566536+00:00",
+ "actualizado": "2026-12-17T08:35:13.672505+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -1035,7 +1225,18 @@
    "https://www.expansion.com/economia/2026/12/16/g20-logra-desbloquear-relevo-frente-onu.html",
    "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html",
    "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html",
-   "https://elpais.com/economia/2026-12-16/aena-sufrio-un-ataque-informatico-el-lunes-14-sin-impacto-en-la-operacion-de-los-aeropuertos.html"
+   "https://elpais.com/economia/2026-12-16/aena-sufrio-un-ataque-informatico-el-lunes-14-sin-impacto-en-la-operacion-de-los-aeropuertos.html",
+   "https://www.expansion.com/empresas/2026/12/17/gobierno-vasco-moviliza-1-000-millones-capital-privado-primer-ano-plan-inversion-empresarial.html",
+   "https://www.expansion.com/economia/2026/12/17/deficit-comercial-ue-china-bate-records-367-000-millones-octubre.html",
+   "https://elpais.com/economia/2026-12-17/el-gobierno-sopesa-prorrogar-solo-un-mes-el-escudo-contra-la-crisis-energetica.html",
+   "https://elpais.com/economia/2026-12-17/el-bce-llega-a-la-penultima-reunion-de-lagarde-con-los-deberes-hechos-y-una-subida-de-tipos.html",
+   "https://elpais.com/economia/vivienda/consultorio/2026-12-17/llevo-tres-anos-sin-actualizar-el-alquiler-de-mi-inquilino-puedo-aplicar-ahora-las-subidas-acumuladas.html",
+   "https://elpais.com/economia/2026-12-17/la-justicia-tumba-la-reclamacion-de-1050-millones-de-trinitario-casanova-en-madrid-nuevo-norte.html",
+   "https://cincodias.elpais.com/opinion/2026-12-17/el-petroleo-alcanzara-su-maximo-en-2027-y-despues-se-desplomara.html",
+   "https://cincodias.elpais.com/opinion/2026-12-17/las-claves-inditex-adelanta-a-lvmh-mientras-el-lujo-se-traslada-de-lo-material-a-las-experiencias.html",
+   "https://cincodias.elpais.com/opinion/2026-12-17/espana-crece-pero-su-competitividad-no-seis-tareas-para-el-nuevo-gobierno.html",
+   "https://cincodias.elpais.com/opinion/2026-12-17/el-nuevo-gobierno-haria-bien-en-mantener-la-cuenta-de-inversiones.html",
+   "https://cincodias.elpais.com/opinion/2026-12-17/si-quieres-evitar-sustos-con-la-computacion-cuantica-aprende-este-concepto-agilidad-criptografica.html"
   ],
   "us": [
    "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
@@ -1054,7 +1255,16 @@
    "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
    "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
    "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
-   "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html"
+   "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
+   "https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce",
+   "https://www.scmp.com/economy/global-economy/article/3378430/chinas-pan-asian-railway-vision-takes-shape-mekong-river-bridge-deal",
+   "https://www.scmp.com/business/china-business/article/3378416/chinas-geely-holding-explores-two-volvo-factory-deals-widen-global-footprint",
+   "https://www.scmp.com/plus/economy/china-economy/article/3378406/us-china-economic-race-space",
+   "https://www.scmp.com/economy/china-economy/article/3378303/scaling-crown-jewel-china-pushes-cruise-ship-serial-production-shanghai-base",
+   "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+   "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+   "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+   "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -1067,7 +1277,14 @@
    "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
    "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html",
    "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html",
-   "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
+   "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
+   "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html",
+   "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+   "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
+   "https://www.tagesschau.de/investigativ/ndr-wdr/pflegeboxen-krankenkassen-100.html",
+   "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
+   "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
+   "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1702112.html"
   ],
   "fr": [
    "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
@@ -1109,7 +1326,24 @@
    "https://www.franceinfo.fr/monde/chine/en-chine-les-marques-de-luxe-francaises-en-perte-de-vitesse_8332599.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/croissance/l-insee-prevoit-une-morosite-persistante-pour-l-economie-francaise-debut-2027_8332569.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/transports/on-passe-du-stress-a-l-emotion-un-bebe-nait-a-bord-d-un-avion-reliant-pointe-a-pitre-a-paris_8332551.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/budget-malgre-les-promesses-plus-d-impots-en-2027-les-informes-du-mercredi-16-decembre-2026_8310297.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/budget-malgre-les-promesses-plus-d-impots-en-2027-les-informes-du-mercredi-16-decembre-2026_8310297.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/vie-au-travail/article/2026/12/17/le-travail-de-l-ombre-et-l-ombre-du-travail-dans-les-coulisses-de-la-mecanique-prud-homale_6822511_6768900.html",
+   "https://www.lemonde.fr/argent/article/2026/12/17/cadeaux-de-noel-les-enveloppes-de-billets-ca-se-prepare-mais-pas-des-octobre_6822508_1657007.html",
+   "https://www.lemonde.fr/economie/article/2026/12/17/la-souverainete-economique-nouvel-imperatif-de-la-france-pour-contrer-le-recul-du-multilateralisme_6822505_3234.html",
+   "https://www.lemonde.fr/sport/article/2026/12/17/les-dirigeants-de-la-lfp-auditionnes-par-le-senat-sur-les-conditions-de-l-appel-d-offres-remporte-par-bein-sports_6822503_3242.html",
+   "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html",
+   "https://www.lemonde.fr/international/article/2026/12/17/howard-lutnick-secretaire-au-commerce-de-l-administration-americaine-dans-le-cyclone-de-l-affaire-nvidia_6822495_3210.html",
+   "https://www.lemonde.fr/societe/article/2026/12/17/la-lourde-charge-du-parquet-national-financier-contre-vincent-bollore-juge-pour-corruption-au-togo_6822358_3224.html",
+   "https://www.lemonde.fr/actualite-medias/article/2026/12/16/france-televisions-malgre-un-budget-boucle-in-extremis-les-personnels-sont-appeles-a-se-mettre-en-greve-jeudi-17-decembre_6822274_3236.html",
+   "https://www.franceinfo.fr/politique/grippe-pour-les-plus-de-65-ans-on-est-a-moins-de-1-sur-2-vaccines-alerte-la-ministre-de-la-sante_8333097.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-cible-l-audiovisuel-public-en-saxe-anhalt_8333088.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-arreter-ou-soutenir-l-ukraine-qu-est-ce-qui-coute-le-plus-cher_8311965.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-quand-les-senateurs-jouent-aux-revoltes-du-bounty-sur-le-budget_8311983.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/inflation/reportage-on-distribue-et-c-est-le-bonheur-le-secours-populaire-offre-des-cadeaux-dans-les-quartiers-defavorises-de-marseille_8332620.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/le-brief-eco/quel-avenir-pour-les-bureaux-de-poste-en-france_8311938.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/la-mairie-de-paris-heberge-en-urgence-plus-de-200-sans-abri-a-la-halle-des-blancs-manteaux_8332926.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/zizanie-avec-la-turquie-autour-du-made-en-europe_8311980.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-les-gendarmes-ont-decouvert-869-kg-de-coquilles-saint-jacques-en-surplus-dans-les-coulisses-du-marche-noir-de-l-or-blanc_8311950.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -1137,7 +1371,26 @@
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/oipe-in-calo-a-22-milioni-le-famiglie-in-poverta-energetica-nel-2025_ae9c37c5-6ad3-4b7f-b805-7962535d754c.html",
    "https://www.ilsole24ore.com/art/nucleare-brasimone-avviato-dimostratore-reattore-raffreddato-piombo-AJf7dFoC",
    "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-tokyo-apertura-in-rialzo-081_e651bcca-8201-4539-a68b-c559b36f95e6.html",
-   "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-petrolio-chiude-in-deciso-rialzo-a-new-york-a-7859-dollari_7a1bb1cb-c089-4b58-bf5f-c7bf80cf50b4.html"
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-petrolio-chiude-in-deciso-rialzo-a-new-york-a-7859-dollari_7a1bb1cb-c089-4b58-bf5f-c7bf80cf50b4.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/barbo-amazon-audit-superato-su-equilibrio-vita-lavoro-riconosce-gli-sforzi_bc660674-fe51-4669-81ed-105c8441242d.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/isfort-donne-piu-prudenti-alla-guida-198-delle-vittime-contro_a38a34a5-de2a-431d-a1b6-1ddef764b11e.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-prosegue-in-rialzo-brillano-stm-e-technoprobe_ba222415-3e9e-41a9-985a-f3e4be7781f8.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-leuropa-apre-positiva-si-guarda-alle-banche-centrali_3289d9c8-9a88-4316-a77c-1d6c4eb63999.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-apre-in-rialzo-dell112_15aad7d9-d748-46f3-b90b-c948729b613b.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/lo-spread-tra-btp-e-bund-apre-in-lieve-calo-a-102-punti_d1dc13bb-df6b-4335-a83c-6d9dadb54919.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-lasia-chiude-positiva-torna-il-sereno-sullintelligenza-artificiale_9a601781-48ee-4f36-9069-650d75badb6e.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/il-prezzo-del-gas-in-rialzo-a-6822-euro-al-megawattora_89fd5f5b-c05b-46a3-af36-0cf482199dd3.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/euro-poco-mosso-scambiato-a-10675-dollari_80a07dec-118a-4a1c-894c-2cab8f22b871.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/17/prezzo-petrolio-in-rialzo-wti-sfiora-gli-80-dollari_98570892-4561-48ad-9275-d79b94c4d8d2.html",
+   "https://www.ilsole24ore.com/art/robot-frenata-2026-ma-ripresa-e-arrivo-AJE8wLoC",
+   "https://www.ilsole24ore.com/art/robot-frenata-2026-ma-ripresa-e-arrivo-AJZcCVoC",
+   "https://www.ilsole24ore.com/art/per-robot-ripresa-rinviata-2027-AJk8UwnC",
+   "https://www.ilsole24ore.com/art/bagnoli-intesa-commissariato-e-izsm-misurare-l-inquinamento-mare-AJaFnFoC",
+   "https://www.ilsole24ore.com/art/save-contro-comune-venezia-la-nuova-addizionale-d-imbarco-AJcK8EoC",
+   "https://www.ilsole24ore.com/art/il-dialogo-diventa-azione-e-un-intesa-storica-AJ6H5PoC",
+   "https://www.ilsole24ore.com/art/il-fondo-finint-si-allarga-arredi-lusso-acquisita-contract-AJTKsHoC",
+   "https://www.ilsole24ore.com/art/cantiere-ponte-lueg-maeg-consegna-primi-tronconi-AJkDzHoC",
+   "https://www.ilsole24ore.com/art/la-spesa-costa-26percento-piu-cinque-anni-fa-e-tua-vai-calcolatore-AJT67ynC"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -1165,7 +1418,13 @@
    "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-   "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+   "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
+   "https://www.theguardian.com/world/2026/dec/17/thursday-briefing-britain-struggles-to-stick-to-10-year-plans-so-why-do-we-bother",
+   "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living"
   ]
  }
 }
