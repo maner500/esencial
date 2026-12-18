@@ -2,6 +2,58 @@
  "paises": {
   "es": [
    {
+    "titulo": "Presupuestos récord en la Comunidad de Madrid",
+    "explicacion": "La Comunidad de Madrid ha aprobado los presupuestos más altos de su historia, con un aumento del 7,3% respecto a las cuentas del año anterior. El nuevo plan destina una mayor parte de los recursos a políticas sociales y a la reducción de impuestos, buscando reforzar el bienestar de la ciudadanía y aliviar la carga fiscal.",
+    "porque": "Impulsa el gasto social y la competitividad fiscal en la región.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/economia/2026/12/18/luz-verde-asamblea-madrid-presupuestos-2027-gasto-record-32-911-millones.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Previsión de crecimiento e inflación moderada",
+    "explicacion": "La institución mantiene su proyección de crecimiento económico del 2,6% para el presente año y del 2,2% para 2027. Además, revisa a la baja sus estimaciones de inflación, situándola en 3,8% este año y 3,2% el próximo, reduciendo cada una en una y cinco décimas respectivamente. También se anticipa una desaceleración gradual del empleo.",
+    "porque": "Afecta a la planificación de empresas y políticas públicas.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Deuda pública bajo control relativo",
+    "explicacion": "Según el Protocolo de Déficit Excesivo, la deuda total de las administraciones públicas alcanzó 1,750 billones de euros en octubre. El peso de esa deuda sobre el Producto Interior Bruto se redujo al 98,9%, según los datos publicados por el Banco de España este viernes.",
+    "porque": "Indica la evolución de la sostenibilidad fiscal del país.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/economia/2026/12/18/deuda-modera-octubre-98-9-pib-aleja-maximos-septiembre.html"
+     }
+    ]
+   },
+   {
+    "titulo": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+    "explicacion": "El Banco de España ha reducido en medio punto porcentual sus expectativas de inflación para el año 2027, situándola en un 3,2%. A pesar de este ajuste a la baja, la entidad mantiene sin cambios su proyección de crecimiento del Producto Interior Bruto (PIB) para el próximo año, estimando un aumento del 2,2%. La revisión de la inflación refleja una evaluación más moderada de la evolución de los precios, mientras que la previsión del PIB sigue indicando una expansión económica sostenida en el corto plazo.",
+    "porque": "Este cambio es relevante porque afecta las expectativas de precios futuros y la planificación de políticas monetarias, al tiempo que confirma la confianza en el crecimiento económico próximo.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html"
+     }
+    ]
+   },
+   {
     "titulo": "El Gobierno contempla prorrogar el escudo antiopas para compañías estratégicas",
     "explicacion": "El Ejecutivo español está valorando la extensión del mecanismo de protección conocido como escudo antiopas, que impide que inversores extranjeros adquieran participaciones mayoritarias en empresas consideradas estratégicas para el país. La medida busca mantener el control nacional sobre sectores clave, aunque aún no se ha definido qué ocurrirá con aquellas compañías que registraron pérdidas durante la pandemia. La decisión se debatirá en el próximo Consejo de Ministros, donde se decidirá si se mantiene el blindaje y bajo qué condiciones. Esta prórroga podría influir en la confianza de los inversores y en la estabilidad de los sectores protegidos.",
     "porque": "Mantener el escudo antiopas afecta la soberanía económica y la capacidad de atraer inversión extranjera.",
@@ -242,75 +294,6 @@
       "url": "https://elpais.com/economia/2026-12-16/la-ciberseguridad-se-convierte-en-la-principal-amenaza-de-la-banca-estamos-viviendo-unos-meses-freneticos.html"
      }
     ]
-   },
-   {
-    "titulo": "Desbalance financiero eleva la deuda de la Seguridad Social",
-    "explicacion": "Según la editorial de Expansión, el sistema de la Seguridad Social está experimentando un fuerte desequilibrio entre sus ingresos y sus gastos. Esta diferencia negativa ha provocado un aumento significativo de la deuda acumulada por el organismo. El texto no indica cifras exactas ni fechas, pero subraya que la brecha entre lo que se cobra y lo que se paga está en la raíz del problema financiero. La situación sugiere que, sin ajustes en la recaudación o en la gestión del gasto, la deuda seguirá creciendo, lo que podría afectar la sostenibilidad del sistema a medio plazo.",
-    "porque": "Importa porque la Seguridad Social es clave para la protección social; su endeudamiento compromete la capacidad de financiar pensiones y prestaciones.",
-    "relevante": true,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://www.expansion.com/opinion/2026/12/16/balance-poco-realista-sobre-pensiones.html"
-     }
-    ]
-   },
-   {
-    "titulo": "El turismo impulsa la economía española con alta competitividad internacional",
-    "explicacion": "En la sección de Economía se destaca que el sector turístico constituye uno de los principales motores de crecimiento de la economía de España. Las empresas del sector han demostrado una \"extraordinaria capacidad\" para competir y captar demanda en mercados extranjeros, lo que genera ingresos y empleo. El texto no aporta datos cuantitativos, pero enfatiza la relevancia del turismo como factor de dinamismo económico y su papel en la balanza comercial del país. Esta fortaleza se basa en la oferta de servicios, la reputación del destino y la adaptabilidad de las compañías del sector.",
-    "porque": "El turismo es una fuente crucial de divisas y empleo; su buen desempeño refuerza la recuperación económica y la posición internacional de España.",
-    "relevante": true,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://www.expansion.com/economia/2026/12/16/garamendi-denuncia-desfase-inversor-20-000-millones-red-ferroviaria.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Escasez de vivienda eleva precios y reduce la compraventa en España",
-    "explicacion": "Dos fuentes de Economía señalan que la falta de oferta de viviendas está presionando al alza los precios del mercado. Se prevé un incremento del 6,2 % en el próximo ejercicio y un 3,9 % en el siguiente, con valores que podrían alcanzar los 2.600 euros por metro cuadrado. Paralelamente, la actividad de compraventa mostró una caída del 22,4 % en octubre, con 52.172 operaciones registradas, lo que sitúa el acumulado de los diez primeros meses un 5,7 % por debajo del nivel de 2025, según datos del INE. Estos indicadores reflejan una combinación de alta demanda, escasez de oferta y enfriamiento de la actividad inmobiliaria.",
-    "porque": "Los precios más altos dificultan el acceso a la vivienda y la caída de transacciones afecta al sector de la construcción y a la economía en general.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://www.expansion.com/economia/2026/12/15/bbva-research-preve-deficit-vivienda-escale-934-000-unidades-2028.html"
-     },
-     {
-      "medio": "El País",
-      "url": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Incremento de pensiones en 2027 y prórroga de cuotas de autónomos",
-    "explicacion": "El Boletín Oficial del Estado ha publicado los nuevos parámetros para el año 2027, indicando tanto el nivel mínimo como el máximo de las pensiones según el tipo de prestación y la presencia de familiares a cargo. Además, el mismo documento extiende la vigencia de las cuotas que deben pagar los trabajadores autónomos, manteniéndolas sin cambios durante el próximo periodo. Estos ajustes buscan adaptar el sistema de protección social a la evolución demográfica y económica del país, garantizando una base mínima de ingresos para los pensionistas y estabilidad para los autónomos.",
-    "porque": "Define el marco de ingresos futuros para pensionistas y la carga fiscal de los autónomos, aspectos clave para la planificación financiera de hogares y empresas.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Falta de transparencia de la banca tras el ciberataque a Redsys afecta su reputación",
-    "explicacion": "Recientes análisis señalan que la respuesta de la banca ante el ciberataque sufrido por Redsys ha sido insuficiente en términos de claridad y comunicación. La ausencia de información detallada ha generado dudas entre los clientes y ha puesto en entredicho la confianza en las instituciones financieras. Este episodio subraya la necesidad de que los bancos prioricen la protección y la información de sus usuarios en un entorno cada vez más digital, donde la seguridad de los datos es fundamental para mantener la credibilidad del sector.",
-    "porque": "La percepción de seguridad y la confianza del cliente son esenciales para la estabilidad del sistema financiero y la adopción de servicios digitales.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://cincodias.elpais.com/opinion/2026-12-16/la-banca-en-la-encrucijada-digital-debe-mirar-por-los-clientes.html"
-     }
-    ]
    }
   ],
   "us": [
@@ -364,22 +347,98 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
      }
     ]
-   },
-   {
-    "titulo": "Los subsidios federales a la agricultura alcanzan niveles casi récord, pero los agricultores siguen con dificultades",
-    "explicacion": "Este año los pagos del gobierno federal a la agricultura llegaron a niveles casi históricos, representando más de un tercio de los ingresos totales de los agricultores. A pesar de ese apoyo financiero, los productores afirman que el dinero recibido no compensa las pérdidas que experimentaron a causa de la política exterior del presidente Trump. Los agricultores describen la situación como una lucha constante para equilibrar sus finanzas, pese a la importante ayuda estatal. La percepción es que los subsidios, aunque elevados, no son suficientes para cubrir los efectos negativos de decisiones internacionales en sus negocios agrícolas.",
-    "porque": "Muestra la brecha entre la ayuda pública y la realidad económica de los agricultores, lo que puede influir en debates sobre la efectividad de los subsidios y la política exterior.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "NPR",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by"
-     }
-    ]
    }
   ],
   "cn": [
+   {
+    "titulo": "China emplea robots y drones para deshielo de líneas eléctricas ante récord de demanda invernal",
+    "explicacion": "Frente a intensas nevadas y lluvias heladas que afectan varias regiones, China está usando robots y drones con navegación por el satélite BeiDou para eliminar el hielo de las líneas de alta tensión. Según documentos oficiales, al menos nueve provincias, entre ellas Yunnan, Hunan y Sichuan, han desplegado estos equipos para evitar interrupciones en el suministro eléctrico, ya que la demanda de energía en invierno ha alcanzado niveles récord y amenaza la estabilidad de la red.",
+    "porque": "Mantener la continuidad del suministro eléctrico es crucial para la economía y la seguridad de los hogares durante los períodos de frío extremo.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378564/winter-warriors-chinas-ai-guided-robots-drones-battle-ice-power-demand-hits-records"
+     },
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378641/china-steps-food-security-push-strong-el-nino-threatens-2027-harvest"
+     },
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/global-economy/article/3378616/beijing-wants-exclude-some-investment-eu-rules-targeting-foreign-subsidies-source"
+     }
+    ]
+   },
+   {
+    "titulo": "China refuerza la seguridad alimentaria ante la amenaza del fenómeno El Niño para la cosecha de 2027",
+    "explicacion": "En la conferencia nacional anual sobre trabajo rural, Beijing destacó la necesidad de mitigar desastres, garantizar el suministro estable de granos y mantener los precios de los insumos agrícolas. Estas prioridades responden a la incertidumbre que El Niño genera en la producción agrícola, con el objetivo de equilibrar cantidad, variedad y calidad de los alimentos y evitar fluctuaciones de precios.",
+    "porque": "Una cadena de suministro agrícola estable protege la alimentación de la población y la estabilidad de los precios internos.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378564/winter-warriors-chinas-ai-guided-robots-drones-battle-ice-power-demand-hits-records"
+     },
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378641/china-steps-food-security-push-strong-el-nino-threatens-2027-harvest"
+     },
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/global-economy/article/3378616/beijing-wants-exclude-some-investment-eu-rules-targeting-foreign-subsidies-source"
+     }
+    ]
+   },
+   {
+    "titulo": "China solicita a la UE excluir ciertos tipos de inversión del Reglamento de Subsidios Extranjeros",
+    "explicacion": "Durante las negociaciones comerciales, Beijing pidió a la Unión Europea que modifique su herramienta de subsidios extranjeros para excluir tres categorías de inversión: proyectos de nueva creación (greenfield), inversiones ya existentes que hayan completado los trámites requeridos y otra categoría no especificada. Analistas indican que la UE probablemente no cederá a estas demandas.",
+    "porque": "El resultado de la discusión influirá en la capacidad de empresas chinas para invertir en Europa sin enfrentar investigaciones de subsidios.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378564/winter-warriors-chinas-ai-guided-robots-drones-battle-ice-power-demand-hits-records"
+     },
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378641/china-steps-food-security-push-strong-el-nino-threatens-2027-harvest"
+     },
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/global-economy/article/3378616/beijing-wants-exclude-some-investment-eu-rules-targeting-foreign-subsidies-source"
+     }
+    ]
+   },
+   {
+    "titulo": "China establece metas para avances en tecnología nuclear y liderazgo industrial",
+    "explicacion": "Trece agencias gubernamentales, incluida la Autoridad de Energía Atómica de China, publicaron directrices que buscan lograr importantes avances en tecnologías nucleares y productos de vanguardia en los próximos años. El plan apunta a asegurar el suministro interno de componentes nucleares clave para 2030 y a que algunas áreas alcancen estándares de referencia mundial, con la meta de una industria nuclear madura para 2035.",
+    "porque": "Fortalecer la capacidad nuclear nacional reduce la dependencia de importaciones y posiciona a China como líder en energía limpia y tecnología avanzada.",
+    "relevante": true,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378612/china-sets-out-ambitions-nuclear-technology-breakthroughs-guidelines"
+     }
+    ]
+   },
+   {
+    "titulo": "Congreso de EE.UU. aprueba prohibición de autos chinos por 15 años por motivos de seguridad nacional",
+    "explicacion": "La Cámara y el Senado de Estados Unidos aprobaron un proyecto de ley que prohíbe la importación y venta de vehículos fabricados en China durante los próximos quince años, argumentando riesgos para la seguridad nacional. La medida aún requiere la firma del presidente, aunque China ha expresado su oposición y ha presentado quejas a fabricantes estadounidenses en Beijing.",
+    "porque": "La prohibición podría afectar significativamente el comercio bilateral y la presencia de la industria automotriz china en el mercado estadounidense.",
+    "relevante": true,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/plus/economy/china-economy/article/3378606/congress-gets-tough-china-us-disputes-xi-trump-summary-chip-curbs-limbo"
+     }
+    ]
+   },
    {
     "titulo": "Nuevo secretario del Partido en Shanghái visita la fundición de semiconductores Hua Hong",
     "explicacion": "El nuevo secretario del Partido Comunista de Shanghái, Zhang Guoqing, realizó una visita a la empresa de semiconductores Hua Hong menos de dos semanas después de asumir el cargo. La visita forma parte de un recorrido más amplio que incluyó también a la farmacéutica Roche y otras compañías locales. Con esta acción, Zhang muestra que la política de apoyo al sector tecnológico de la ciudad continuará pese al reciente cambio de liderazgo. La presencia del viceprimer ministro, que también dirige la cartera de industria y tecnología de la información, refuerza la importancia estratégica del sector de chips para la economía de Shanghái.",
@@ -491,132 +550,61 @@
       "url": "https://www.scmp.com/economy/china-economy/article/3378303/scaling-crown-jewel-china-pushes-cruise-ship-serial-production-shanghai-base"
      }
     ]
-   },
-   {
-    "titulo": "Hainan se incorpora a la red ferroviaria China‑Europa",
-    "explicacion": "La provincia insular de Hainan ha iniciado su primera ruta terrestre internacional al unirse a la red China‑Europe Railway Express. El tren inaugural partió hacia Rusia y se espera que el trayecto de aproximadamente 28 días transporte mercancías, como papel recubierto, a Moscú. Este tiempo es menos de la mitad del que requería el transporte marítimo, que rondaba los 60 días, según informó la agencia estatal Xinhua. La nueva conexión busca acelerar la logística de exportación de la isla.",
-    "porque": "Reduce significativamente el tiempo de envío y mejora la competitividad de Hainan en el comercio internacional.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/global-economy/article/3378310/china-europe-railway-express-network-extends-island-province-hainan"
-     },
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/china-economy/article/3378108/ningbo-joins-trillion-yuan-export-club-chinas-trade-machine-defies-western-pushback"
-     },
-     {
-      "medio": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Ningbo supera el billón de yuanes en exportaciones",
-    "explicacion": "Ningbo se convirtió en la cuarta ciudad china en superar la cifra de un billón de yuanes (alrededor de 150 000 millones de dólares) en exportaciones durante los primeros 11 meses de 2026. Según los datos de la aduana local, las exportaciones alcanzaron 1,02 billones de yuanes, lo que representa un crecimiento del 14,1 % respecto al año anterior. Con este logro, la ciudad se une a Shenzhen, Shanghai y Suzhou, reforzando el papel de la maquinaria exportadora china pese a la presión de los socios occidentales.",
-    "porque": "Demuestra la fortaleza del sector exportador chino y su contribución al crecimiento económico nacional.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/global-economy/article/3378310/china-europe-railway-express-network-extends-island-province-hainan"
-     },
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/china-economy/article/3378108/ningbo-joins-trillion-yuan-export-club-chinas-trade-machine-defies-western-pushback"
-     },
-     {
-      "medio": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html"
-     }
-    ]
-   },
-   {
-    "titulo": "China registra nuevo superávit comercial mientras el consumo interno se debilita",
-    "explicacion": "A pesar de que se espera que China registre otro récord de superávit comercial, la economía doméstica sigue mostrando signos de debilidad. Los datos indican que la demanda interna no ha logrado impulsar el crecimiento, lo que contrasta con el fuerte desempeño del comercio exterior. Este escenario sugiere que la recuperación interna es más lenta de lo anticipado, mientras que el sector externo continúa generando ingresos positivos.",
-    "porque": "Resalta la dependencia de China en el comercio exterior frente a la debilidad del consumo interno.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/global-economy/article/3378310/china-europe-railway-express-network-extends-island-province-hainan"
-     },
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/china-economy/article/3378108/ningbo-joins-trillion-yuan-export-club-chinas-trade-machine-defies-western-pushback"
-     },
-     {
-      "medio": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Xi Jinping advierte sobre los riesgos al construir un sistema industrial moderno",
-    "explicacion": "En la última edición de la revista oficial del Partido, Qiushi, el presidente Xi Jinping subrayó la necesidad de avanzar de manera sólida en la construcción de un sistema industrial moderno. El artículo recopila sus comentarios desde 2017, enfatizando que los avances tecnológicos deben traducirse en motores de crecimiento más sostenibles. Xi reiteró la importancia de un modelo industrial que apoye la economía real y reduzca vulnerabilidades.",
-    "porque": "Marca la prioridad del liderazgo chino en la transformación tecnológica e industrial del país.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/policy/article/3378233/xi-jinping-warns-pitfalls-china-builds-modern-industrial-system"
-     },
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/plus/economy/economic-indicators/article/3378167/chinas-slowing-economy-spurs-step-towards-long-awaited-reform"
-     }
-    ]
-   },
-   {
-    "titulo": "Datos de noviembre indican enfriamiento de la economía china",
-    "explicacion": "Los últimos indicadores económicos de China mostraron una desaceleración de la demanda interna y señales de enfriamiento en el sector exportador. Las ventas minoristas crecieron solo un 0,5 % en noviembre, por debajo de la expectativa del 0,9 %. La producción industrial se redujo al 4,6 % de crecimiento, con una caída en la producción de automóviles, la primera en casi cuatro años. Estas cifras reflejan una mayor fragilidad del mercado interno.",
-    "porque": "Indica que la economía china enfrenta desafíos internos que podrían afectar su crecimiento futuro.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/policy/article/3378233/xi-jinping-warns-pitfalls-china-builds-modern-industrial-system"
-     },
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/plus/economy/economic-indicators/article/3378167/chinas-slowing-economy-spurs-step-towards-long-awaited-reform"
-     }
-    ]
-   },
-   {
-    "titulo": "China reduce sus tenencias de bonos del Tesoro estadounidense a nivel más bajo en 18 años",
-    "explicacion": "En octubre, China disminuyó sus reservas de bonos del Tesoro de EE. UU. por quinto mes consecutivo, alcanzando 558,7 mil millones de dólares, según datos del Tesoro estadounidense. Esta cifra es la más baja desde julio de 2008, cuando las tenencias eran de 550 mil millones de dólares. La reducción se produce en medio de tensiones persistentes entre ambos países y preocupaciones globales sobre la situación financiera de Washington.",
-    "porque": "Refleja la creciente cautela de China frente a la deuda estadounidense y las tensiones bilaterales.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/economic-indicators/article/3378234/chinas-holdings-us-treasuries-hit-18-year-low-amid-american-debt-concerns"
-     }
-    ]
-   },
-   {
-    "titulo": "China revisa el impuesto al consumo de bienes de lujo para reforzar las finanzas locales",
-    "explicacion": "China está modificando la normativa del impuesto al consumo que grava productos como automóviles de pasajeros, motocicletas, yates y joyas de alta gama. La reforma busca aliviar las limitaciones fiscales de los gobiernos locales, trasladando una mayor parte de los ingresos de estos tributos a nivel central. Según analistas, la aplicación de tasas más altas a yates de gran tamaño sigue la lógica de la tributación de fideicomisos offshore. Actualmente, el impuesto se cobra en las etapas de producción e importación, y todo el recaudo se destina al gobierno central, sin que los gobiernos locales reciban una parte directa.",
-    "porque": "Esta medida puede incrementar los recursos del Estado central y, a la larga, mejorar la capacidad de los gobiernos locales para financiar servicios públicos.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/china-economy/article/3378099/hey-big-spenders-china-overhauls-consumption-tax-rules-boost-local-finances"
-     }
-    ]
    }
   ],
   "de": [
+   {
+    "titulo": "Fabricantes chinos se benefician de la prima estatal para coches eléctricos",
+    "explicacion": "Según un estudio, la bonificación gubernamental para la compra de vehículos eléctricos está favoreciendo a fabricantes fuera de Europa. Aproximadamente un tercio de los coches eléctricos subvencionados se producen fuera de la UE, y la mayor parte de esa proporción proviene de China. Esto indica que la política de incentivos está impulsando la demanda de modelos importados, lo que beneficia a la industria automotriz china en el mercado europeo.",
+    "porque": "Muestra cómo las ayudas públicas pueden influir en la competitividad internacional del sector automotriz.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html"
+     }
+    ]
+   },
+   {
+    "titulo": "El Bundesrat aprueba el techo al precio de la gasolina para el próximo año",
+    "explicacion": "El Bundesrat ha dado su visto bueno al límite de precios de la gasolina que entrará en vigor al inicio del nuevo año. La decisión se produjo después de que el gobierno federal concediera concesiones a los estados, evitando la necesidad de un comité de mediación. Además, se confirmó la eliminación de la regla de la medianoche, que limitaba la aplicación de la medida.",
+    "porque": "El control de precios busca contener la inflación y aliviar la carga de los consumidores ante el aumento del combustible.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html"
+     }
+    ]
+   },
+   {
+    "titulo": "La Bundesbank prevé un crecimiento económico moderado en Alemania hasta 2029",
+    "explicacion": "La Bundesbank anticipa que la economía alemana mantendrá un ritmo de crecimiento moderado en los próximos años, impulsado por inversiones públicas y un aumento de las exportaciones. A pesar de este panorama positivo, la entidad señala que persisten problemas estructurales que podrían limitar el desempeño económico a largo plazo.",
+    "porque": "Este pronóstico orienta expectativas de política fiscal y empresarial, resaltando la necesidad de abordar los retos estructurales para sostener el crecimiento.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html"
+     }
+    ]
+   },
+   {
+    "titulo": "La ECB mantiene cautela en sus proyecciones de tipos de interés",
+    "explicacion": "El Banco Central Europeo (ECB) ha señalado que sigue anticipando una inflación persistente y, por ello, mantiene una visión a corto plazo sobre la evolución económica. En función de esta expectativa, la institución indica que es probable que el próximo año se produzca un nuevo aumento de los tipos de interés. La decisión se basa en la necesidad de controlar la presión de precios que aún se percibe como resistente. No se han anunciado cifras exactas ni fechas concretas para la medida, pero la intención de ajustar la política monetaria está clara. Esta postura refleja la cautela de la ECB frente a la evolución de la inflación en la zona euro.",
+    "porque": "Importa porque un nuevo alza de tipos afectará el coste del crédito, el consumo y la inversión en toda la zona euro, influyendo en la actividad económica y los precios.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html"
+     }
+    ]
+   },
    {
     "titulo": "¿Puede el 'Hexensabbat' frenar la recuperación del DAX?",
     "explicacion": "Los analistas observan con atención si el llamado \"Hexensabbat\", considerado un día de gran volatilidad, detendrá la reciente recuperación del índice alemán DAX. El índice está intentando mantenerse por encima de los 25.000 puntos, una cifra que ha sido un punto de referencia clave. Mientras tanto, en Estados Unidos, los mercados bursátiles mostraron un notable repunte el día anterior, lo que añade contexto internacional a la situación europea. La incertidumbre se centra en si la presión de venta típica de este día afectará la tendencia alcista del DAX o si el índice logrará sostener su nivel actual.",
@@ -771,65 +759,91 @@
       "url": "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html"
      }
     ]
-   },
-   {
-    "titulo": "El DAX cae por debajo de los 25.000 puntos",
-    "explicacion": "En la sesión matutina, el índice alemán DAX descendió y quedó por debajo de la barrera de los 25.000 puntos. La caída se atribuye al fuerte retroceso de los mercados en Estados Unidos, que también pesó sobre la cotización de las acciones alemanas. Este movimiento refleja la sensibilidad del DAX a los desarrollos en Wall Street y a la incertidumbre global que afecta a los principales índices europeos.",
-    "porque": "Indica la vulnerabilidad del mercado alemán a los vaivenes internacionales y puede influir en la confianza de inversores y empresas.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Los precios del gas y del crudo bajan en Europa, pero el nuevo gasoducto de Frankfurt genera controversia",
-    "explicacion": "El precio del gas europeo cayó por primera vez en más de dos meses, situándose bajo los 70 euros por megavatio hora, mientras que el petróleo crudo también registró una disminución. En Frankfurt, la compañía energética Mainova puso en marcha una nueva central de gas que sustituye a una planta de carbón, reduciendo considerablemente las emisiones de CO₂. A pesar de los beneficios medioambientales, la medida ha generado debate y oposición en la comunidad local.",
-    "porque": "La reducción de precios puede aliviar los costos de calefacción para los consumidores, y el cambio de carbón a gas muestra una transición energética que, aunque controvertida, afecta a la política climática regional.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html"
-     },
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/gas-statt-kohle-mainova-100.html"
-     }
-    ]
-   },
-   {
-    "titulo": "\"Hidden Champions\" alemanes aparecen en la bolsa: el caso Symrise",
-    "explicacion": "Los \"Hidden Champions\", empresas alemanas que lideran mercados globales sin gran notoriedad pública, son considerados el soporte de la economía del país. Aunque la mayoría son medianas y privadas, algunas, como la compañía química Symrise, cotizan en la bolsa. Estas firmas combinan la solidez del modelo Mittelstand con la visibilidad y financiación que ofrece el mercado de valores.",
-    "porque": "Su presencia en la bolsa permite a los inversores acceder a sectores clave de la economía alemana y refleja la importancia de las empresas líderes discretas en el crecimiento nacional.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html"
-     }
-    ]
-   },
-   {
-    "titulo": "La industria automotriz alemana se queda rezagada en la carrera de los vehículos eléctricos en Europa",
-    "explicacion": "En Europa se ha registrado un número histórico de matriculaciones de vehículos eléctricos, lo que indica una rápida adopción de la movilidad eléctrica. Sin embargo, la industria automotriz de Alemania, tradicionalmente dominante en el sector, enfrenta el riesgo de quedar fuera de la cadena de valor de esta nueva tecnología. Los fabricantes alemanes aún no han asegurado una posición clara en la producción, suministro o desarrollo de componentes críticos para los coches eléctricos. Esta falta de avance pone en duda su capacidad para competir con otros fabricantes que ya están consolidando su presencia en el mercado de EVs. La situación plantea un desafío estratégico para la industria alemana, que debe decidir dónde y cómo intervenir para no perder relevancia.",
-    "porque": "Es crucial porque la transición a la movilidad eléctrica redefine la competitividad del sector automotriz; si Alemania no se adapta, perderá cuota de mercado y empleos en una industria clave para su economía.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "Deutsche Welle",
-      "url": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf"
-     }
-    ]
    }
   ],
   "fr": [
+   {
+    "titulo": "Agrial y Terrena se fusionan y crean Orizera, la mayor cooperativa agroalimentaria de Francia",
+    "explicacion": "Agrial y Terrena han unido sus actividades para dar origen a Orizera, la primera cooperativa del país en su sector. La nueva entidad agrupará marcas reconocidas como Paysan Breton, Père Dodu y Tipiak, que pertenecían a Terrena, y Soignon, Florette y Danao, que formaban parte de Agrial. Con esta fusión, la cooperativa ampliará su presencia en el mercado y consolidará una amplia gama de productos bajo un mismo grupo empresarial.",
+    "porque": "La creación de Orizera refuerza la posición de la agroindustria francesa y puede influir en la competencia y precios de los productos alimentarios.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/18/agriculture-agrial-et-terrena-fusionnent-pour-former-orizera-la-premiere-cooperative-de-france_6822857_1656968.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Stellantis suspende temporalmente el 40 % de sus fábricas en Europa y EE. UU. por la caída de la demanda",
+    "explicacion": "Stellantis ha decidido detener la actividad de casi la mitad de sus plantas, entre ellas los complejos de Sochaux y Mulhouse en Francia, que permanecerán cerrados durante tres semanas con los trabajadores en desempleo técnico. También se verán afectadas varias fábricas italianas de Fiat. La medida responde a una demanda muy débil en los mercados donde la compañía opera.",
+    "porque": "El paro parcial de la producción muestra la fragilidad del sector automotriz ante la desaceleración del consumo y puede repercutir en el empleo y la cadena de suministro.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Presupuestos 2027: 60 000 M€ de recortes para alcanzar un déficit del 5 %",
+    "explicacion": "Los proyectos de presupuesto del Estado y de la Seguridad Social para 2027, que se votarán próximamente, incluyen casi 60 000 millones de euros en ahorros. Estas reducciones buscan reducir el déficit público al 5 % del PIB en ese año. Entre las medidas anunciadas están la reducción del impuesto a los pensionistas, la congelación de las ayudas al alquiler (APL) y la asignación de recursos para estudiantes y alumnos de secundaria.",
+    "porque": "Los ajustes fiscales son clave para la sostenibilidad de las cuentas públicas y afectan directamente a la carga tributaria y a los servicios sociales de la población.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "Los precios de los carburantes vuelven a bajar bajo los 2 euros",
+    "explicacion": "Los precios de los carburantes siguen descendiendo. El precio medio del litro de gasóleo ha vuelto a situarse por debajo de los dos euros, mientras que la gasolina ronda los 1,90 euros por litro. Esta reducción de precios representa un alivio para los conductores, especialmente en la época de vacaciones y fiestas navideñas, cuando el consumo de combustible suele aumentar.",
+    "porque": "Alivio económico para los automovilistas en un periodo de alta demanda.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/pourquoi-les-carburants-coutent-moins-cher_8334567.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "Metro detecta irregularidades en las ventas del sector de la restauración desde octubre",
+    "explicacion": "El mayor mayorista de alimentos para la restauración, Metro, ha observado una variabilidad en sus ventas desde el 17 de octubre. Con una facturación anual de 5.328 mil millones de euros en Francia, la empresa señala que el sector ha experimentado \"a‑coup\" o interrupciones en el ritmo de ventas durante el otoño, indicando una posible inestabilidad en la demanda.",
+    "porque": "Refleja la incertidumbre que atraviesa la industria de la restauración, clave para la economía del consumo.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-grossiste-metro-temoin-des-turbulences-dans-la-restauration-depuis-le-17-octobre_6822806_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Amazon inicia la entrega de alimentos frescos en Île‑de‑France",
+    "explicacion": "Amazon amplía su oferta en Francia al lanzar un servicio de entrega de productos frescos, comenzando en la región de Île‑de‑France y con planes de expandirse a otras ciudades el próximo año. La iniciativa incluye la venta de frutas, verduras, carnes y otros alimentos, aunque aún no se han detallado los precios ni la calidad del servicio. La federación nacional de los fruteros advierte que competir con el gigante del comercio electrónico será difícil, aunque reconoce que los vendedores tradicionales poseen ventajas propias.",
+    "porque": "Marca la entrada de un gran jugador del e‑commerce en el mercado de alimentos frescos, lo que podría transformar la distribución y la competencia en el sector.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/fruits-legumes-viandes-amazon-se-lance-dans-la-livraison-de-produits-frais_8335203.html#xtor=RSS-3-%5Beconomie%5D"
+     },
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/internet/amazon/on-n-est-pas-en-mesure-de-rivaliser-mais-on-a-des-atouts-face-a-la-livraison-de-produits-frais-d-amazon-dit-la-federation-nationale-des-primeurs_8335125.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
    {
     "titulo": "Patrick Drahi cede el control de Optimum tras acuerdo con acreedores",
     "explicacion": "El multimillonario franco-israelí Patrick Drahi ha llegado a un acuerdo con los acreedores de Optimum, su operador de cable y servicios de internet en EE. UU., para reducir la enorme deuda de la compañía. Como condición del acuerdo, Drahi debe entregar el control total de la empresa a los acreedores. La medida busca aliviar la carga financiera del operador, que estaba muy endeudado, pero implica la pérdida de la dirección por parte de su fundador.",
@@ -1218,48 +1232,100 @@
       "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/la-production-agricole-a-chute-de-pres-de-6-en-2026-a-cause-de-la-secheresse-les-prix-en-nette-hausse-selon-une-estimation-de-l-insee_8331831.html#xtor=RSS-3-%5Beconomie%5D"
      }
     ]
-   },
-   {
-    "titulo": "EDF y Framatome invierten mil millones de euros en una nueva forja nuclear en Le Creusot",
-    "explicacion": "EDF, a través de su filial Framatome, destinará mil millones de euros a la construcción de una nueva forja en Le Creusot, en la región de Borgoña-Franco Condado. El proyecto está previsto para generar cerca de 200 puestos de trabajo directos. Además, se estima que la actividad tendrá efectos multiplicadores, creando entre 570 y 720 empleos indirectos en la zona. La iniciativa forma parte de la estrategia de la compañía para reforzar la capacidad de producción de componentes nucleares en Francia. La inversión también busca modernizar la infraestructura industrial del país y mantener su posición en el sector energético nuclear.",
-    "porque": "Es relevante porque implica una gran inversión pública‑privada, genera empleo y refuerza la industria nuclear francesa.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/16/nucleaire-edf-investit-par-le-biais-de-sa-filiale-framatome-1-milliard-d-euros-dans-une-nouvelle-forge-au-creusot_6822159_3244.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Reunión del comité de seguimiento de salarios para evaluar avances en negociaciones salariales",
-    "explicacion": "El ministro de Trabajo convocó el martes al comité de seguimiento de salarios, creado tras la conferencia social del 9 de noviembre, con el objetivo de revisar el progreso de las negociaciones sobre aumentos salariales en el sector privado. En la reunión participaron representantes del patronado, encabezados por Jean‑Pierre Farandou, y los sindicatos, que expresaron la necesidad de avances concretos. Tanto la patronal como Farandou calificaron la situación como una \"dinámica\" positiva, mientras que los sindicatos siguen a la espera de resultados tangibles. El comité sirve como espacio de diálogo para medir el estado de las discusiones salariales.",
-    "porque": "Importa porque el seguimiento de estas negociaciones afecta directamente los salarios de los trabajadores del sector privado y la estabilidad social.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/16/negociations-salariales-jean-pierre-farandou-et-le-patronat-saluent-une-dynamique-les-syndicats-attendent-qu-elle-se-concretise_6822145_3234.html"
-     }
-    ]
-   },
-   {
-    "titulo": "El presidente del Senado critica la falta de escucha en la aprobación del presupuesto 2027",
-    "explicacion": "Gérard Larcher, presidente del Senado, manifestó el miércoles en France Inter que el órgano legislativo no ha sido suficientemente escuchado durante la tramitación del presupuesto 2027. Según Larcher, la falta de atención se refleja en la ausencia de debate sobre las cuatro mociones de censura presentadas. El senador describió la situación como una \"ruptura de confianza\" entre el Senado y el Gobierno, subrayando que el proyecto de presupuesto no satisface las expectativas del Senado. Estas declaraciones ponen de relieve tensiones institucionales en el proceso de aprobación presupuestaria.",
-    "porque": "Es significativo porque revela tensiones entre el poder legislativo y el ejecutivo, lo que puede influir en la implementación del presupuesto nacional.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/economie/budget/budget-le-president-du-senat-denonce-une-rupture-de-confiance-avec-le-gouvernement-ce-budget-ne-nous-convient-pas_8331498.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
    }
   ],
   "it": [
+   {
+    "titulo": "Alkeemia inicia nueva producción de grafito",
+    "explicacion": "Alkeemia, empresa del sector químico, ha anunciado que entre febrero y marzo pondrá en marcha una nueva línea de producción de grafito. La iniciativa forma parte de su plan de expansión y busca cubrir la creciente demanda de este material en distintas industrias, como la de baterías y la automotriz. La visita del ministro Urso al establecimiento subraya el interés del gobierno en impulsar la industria nacional y en fomentar la creación de empleo. Se espera que la nueva planta genere puestos de trabajo y contribuya al desarrollo tecnológico del país. La información disponible se limita a la fase de inicio de la producción y la presencia del ministro.",
+    "porque": "Es relevante porque indica una expansión industrial que puede crear empleo y fortalecer la cadena de suministro de grafito, un recurso clave para la transición energética.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/alkeemia-punta-sulla-grafite-il-ministro-urso-visita-lo-stabilimento_39a0ac63-bdf8-4ec0-a338-bff239e1bbd9.html"
+     }
+    ]
+   },
+   {
+    "titulo": "La Bolsa de Milán sube mientras Wall Street arranca fuerte",
+    "explicacion": "En la jornada de hoy, el índice de la Bolsa de Milán registró un avance del 0,6%, manteniéndose por encima de los mercados europeos tras el inicio positivo de Wall Street. Entre los valores destacados, la acción de Fincantieri mostró ganancias, mientras que la de Stellantis siguió en terreno negativo con una caída del 3%. Además, el euro se mostró débil frente al dólar, lo que influyó en la cotización de los activos. Estos movimientos reflejan la sensibilidad de los mercados italianos a los resultados de la bolsa estadounidense y a la evolución de la divisa europea.",
+    "porque": "El desempeño de la Bolsa de Milán afecta a inversores locales y muestra cómo los factores internacionales, como Wall Street y el tipo de cambio, impactan la economía italiana.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-milano-06-tiene-con-leuropa-dopo-lavvio-di-wall-street_b23c90fe-d909-4777-bb15-80c2a2306d01.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Controversia sobre el artículo 78 del sector hidroeléctrico",
+    "explicacion": "El artículo 78, que regula las licitaciones y la inversión en el sector hidroeléctrico, está siendo cuestionado por su posible efecto negativo en el libre mercado. Según los críticos, la norma compromete la transparencia de las competencias y desalienta la inversión privada, lo que podría generar litigios y retrasos en proyectos de energía renovable. La discusión se centra en la necesidad de revisar la normativa para evitar obstáculos legales y fomentar la competencia. El debate se enmarca dentro de la estrategia nacional de transición energética, donde el hidroeléctrico juega un papel importante.",
+    "porque": "Una regulación que dificulte la inversión puede retrasar la expansión de energías limpias, afectando los objetivos de sostenibilidad y la seguridad energética del país.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/elettricita-futura-in-manovra-sullidroelettrico-grave-ferita-al-libero-mercato_886b5e0b-6118-4fb9-8a80-712801266c1f.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Acuerdo para crear un polo náutico en el ex arsenale militar de La Maddalena",
+    "explicacion": "Las autoridades de la Región de Cerdeña y el organismo estatal Demanio han firmado un convenio que permitirá transformar el antiguo arsenale militar de La Maddalena en un centro dedicado a la náutica. El proyecto surge tras un acuerdo previo en Bagnoli y busca reutilizar la infraestructura existente para actividades marítimas y turísticas. La iniciativa contempla la adaptación de los muelles y la puesta en marcha de servicios para embarcaciones de recreo y deportivas, con el objetivo de dinamizar la economía local y atraer visitantes a la zona.",
+    "porque": "Impulsará el desarrollo económico y turístico de La Maddalena, reutilizando un patrimonio industrial.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/un-polo-per-la-nautica-nellex-arsenale-militare-di-la-maddalena_f7a87e1e-d073-44d3-9c88-caf6677fe68c.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Fincantieri gana contrato de 1,200 millones de euros para construir cuatro buques para la Marina de EE. UU.",
+    "explicacion": "El grupo italiano Fincantieri ha sido seleccionado como el astillero principal (Lead Shipyard) para la construcción de cuatro buques destinados a la US Navy, bajo un contrato valorado en 1,2 mil millones de euros. Además del primer buque, el acuerdo incluye una opción para la fabricación de tres unidades adicionales, lo que podría ampliar la colaboración entre la empresa y la armada estadounidense. El proyecto refuerza la posición de Fincantieri en el mercado de defensa naval y representa una importante inversión en la capacidad industrial del país.",
+    "porque": "Refuerza la industria naval italiana y fortalece la cooperación militar con EE. UU.",
+    "relevante": true,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/a-fincantieri-contratto-da-12-miliardi-per-4-navi-della-us-navy_6a178812-2526-4ac9-b0b0-72b346dbd9ed.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Abi Liguria y la Autoridad Portuaria analizan un plan de inversión de 3,8 mil millones de euros y la capacidad de 2 millones de contenedores",
+    "explicacion": "En una reunión entre la asociación empresarial Abi Liguria y la Autoridad Portuaria, se debatió el plan de inversiones previsto para alcanzar los 3,8 mil millones de euros, destinado a mejorar la infraestructura portuaria. El análisis también consideró el potencial de manejar hasta 2 millones de contenedores, lo que implicaría ampliaciones y modernizaciones de las instalaciones. El objetivo es fortalecer la competitividad del puerto y responder a la creciente demanda del tráfico marítimo en la región.",
+    "porque": "Mejorará la capacidad y competitividad del puerto, apoyando el comercio internacional.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/abi-liguria-e-autorita-portuale-a-confronto-su-opere-e-scenari-finanziari_10e17df6-52f0-422f-9100-90afea61b1fc.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Italia busca reactivar la energía nuclear con una hoja de ruta para 2027",
+    "explicacion": "El objetivo de volver a producir energía nuclear en Italia dentro de diez años se considera alcanzable, siempre que se establezca una hoja de ruta nacional clara. Según la fuente, el año 2027 debe marcar un punto de inflexión, pasando de decisiones legislativas a la implementación concreta de la cadena de suministro. Se estima que hasta 500 empresas podrían estar preparadas para participar en la filiera nuclear, lo que implicaría la creación de una infraestructura industrial y tecnológica significativa. La iniciativa requiere coordinación entre el gobierno, el sector privado y los reguladores para definir normas, permisos y financiación. El plan también contempla la necesidad de asegurar la aceptación social y cumplir con los estándares de seguridad internacionales.",
+    "porque": "Reactivar la energía nuclear podría diversificar la matriz energética de Italia, reducir la dependencia de importaciones y contribuir a los objetivos de descarbonización.",
+    "relevante": true,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Il Sole 24 Ore",
+      "url": "https://www.ilsole24ore.com/art/nucleare-in-italia-fino-500-aziende-pronte-la-filiera-AJkx1HpC"
+     }
+    ]
+   },
    {
     "titulo": "El gas sube al iniciar negociaciones en Ámsterdam",
     "explicacion": "Los futuros del gas TTF comenzaron a cotizar a 70,3 euros por megavatio hora, lo que representa un aumento del 0,7% respecto al nivel anterior. Este movimiento se produjo al inicio de la sesión de negociación en la bolsa de Ámsterdam, donde los operadores ajustan sus posiciones según la oferta y la demanda. La subida indica una mayor presión alcista en el mercado del gas europeo, aunque el incremento es moderado. Los precios del gas son un indicador clave para la industria energética y para los consumidores que dependen de este combustible para la calefacción y la generación eléctrica.",
@@ -1592,126 +1658,48 @@
       "url": "https://www.ilsole24ore.com/art/intesa-leonardo-e-regione-liguria-sviluppo-ai-e-cibersicurezza-AJpBiqnC"
      }
     ]
-   },
-   {
-    "titulo": "El desarrollo sostenible se desacelera en el norte de Italia mientras el sur apenas se recupera",
-    "explicacion": "Según el informe de ASviS, tras la implementación del PNRR, el crecimiento económico del norte italiano muestra signos de ralentización, mientras que el sur solo ha logrado una recuperación parcial. La diferencia entre ambas regiones sugiere una divergencia en la efectividad de los fondos europeos y en la capacidad de los gobiernos locales para impulsar proyectos sostenibles. El estudio destaca la necesidad de ajustar las políticas para evitar una mayor brecha territorial.",
-    "porque": "Muestra cómo el PNRR podría no estar equilibrando el desarrollo entre norte y sur, lo que afecta la cohesión nacional.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/sviluppo-sostenibile-il-nord-rallenta-sud-recupera-solo-in-parte_c440aa78-0a0f-4d6d-a7ca-c39f69999be7.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Más de 140.000 trabajadores irregulares en la agricultura italiana, con salarios bajos",
-    "explicacion": "El sindicato Flai CGIL informa que existen 142.000 trabajadores sin regularidad laboral en el sector agrícola, generando un valor económico de 5,8 mil millones de euros. Además, la remuneración media de estas trabajadoras es de 5.400 euros brutos al año, lo que evidencia una situación de precariedad y vulnerabilidad en el empleo rural. El informe subraya la gravedad de estas condiciones y la necesidad de medidas para regularizar el empleo.",
-    "porque": "Revela la magnitud de la informalidad laboral en la agricultura y su impacto social y económico.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/sono-132.000-i-lavoratori-irregolari-in-agricoltura-58-miliardi-in-valore_15f1cae0-e616-41f3-86ce-095be0db6211.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Inditex supera a LVMH en capitalización bursátil, desplazando a Dior en el sector de lujo",
-    "explicacion": "El grupo Inditex, propietario de la cadena Zara, ha alcanzado una capitalización de mercado de 180 mil millones de euros, superando al conglomerado de lujo LVMH y tomando el liderazgo en la bolsa del sector moda, que antes estaba dominado por Dior. Este cambio refleja una mayor confianza de los inversores en el modelo de negocio de Inditex frente al de las marcas de lujo tradicionales.",
-    "porque": "Indica una reconfiguración del poder financiero en la industria de la moda, con implicaciones para futuros inversores y estrategias de mercado.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-lusso-non-attrae-piu-inditex-supera-lvmh-in-borsa_0e6c585e-eaf5-4f05-98e3-709266d5dd1e.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Edison, Maire e Sgh2x Europa avanzan en proyecto de biometanol renovable en Italia",
-    "explicacion": "Se está llevando a cabo la fase preliminar de diseño de una planta destinada a producir biometanol a partir de fuentes renovables. El proyecto se ubica en un sitio de la compañía Edison en el noreste de Italia y cuenta con la colaboración de Maire y Sgh2x Europa. El objetivo es crear una instalación que aproveche materias primas renovables para generar biometanol, un combustible alternativo con menor huella de carbono. La iniciativa forma parte de los esfuerzos de la industria energética europea por diversificar sus fuentes y reducir la dependencia de los combustibles fósiles tradicionales.",
-    "porque": "Representa un paso concreto hacia la transición energética y la producción de combustibles más sostenibles en el continente.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/edison-maire-e-sgh2x-europa-insieme-per-biometanolo-da-rinnovabili-in-italia_f8c596a5-ee3d-4b68-b9d8-00f1bdb1a059.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Mercados europeos en descenso mientras la BCE se prepara para decidir",
-    "explicacion": "Los principales índices bursátiles de Europa mostraron una caída, mientras los inversores esperan la próxima decisión de la Reserva Federal de EE. UU. En Italia, el índice de la Bolsa de Milán retrocedió un 0,5 %. El precio del gas natural descendió un 4 % hasta los 68 euros por unidad, mientras que el petróleo mantuvo su nivel. Además, el euro se debilitó frente al dólar, registrando una caída del 0,5 %. Estos movimientos reflejan la incertidumbre del mercado ante la política monetaria y los precios de la energía.",
-    "porque": "Los cambios en los precios de la energía y la expectativa sobre la política de la BCE influyen directamente en la confianza de los inversores y la economía real.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-leuropa-in-calo-attende-la-bce-milano-05_27ac0eb4-af71-42bf-9f14-9d9ed9aa61c7.html"
-     }
-    ]
-   },
-   {
-    "titulo": "INPS reclama 700 millones a Deliveroo por contribuciones omitidas de los repartidores",
-    "explicacion": "El Instituto Nacional de la Seguridad Social (INPS) ha solicitado a la plataforma de entregas Deliveroo el pago de 700 millones de euros, alegando que la empresa no ha ingresado las contribuciones sociales correspondientes a sus repartidores. Deliveroo ha rechazado la solicitud, calificándola de irracional y afirmando que no se ajusta a la normativa italiana vigente. La disputa se centra en la clasificación laboral de los repartidores y la obligación de la empresa de retener y pagar las cotizaciones a la seguridad social.",
-    "porque": "El caso podría sentar precedentes sobre la responsabilidad de las plataformas digitales en la protección social de sus trabajadores.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/inps-chiede-700-milioni-a-deliveroo-contributi-fattorini-omessi_44bd0315-ebac-4c80-8e7a-97190695a008.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Adusbef registra una pérdida de 100 millones de euros en el almuerzo de Navidad",
-    "explicacion": "La empresa Adusbef informó que en el almuerzo de Navidad se registró una pérdida de 100 millones de euros. Además, los precios de algunos alimentos mostraron aumentos significativos: los tomates subieron un 55,8%, las fresas un 48% y los pimientos un 17,6%. Estos incrementos reflejan la presión inflacionaria sobre los productos agrícolas.",
-    "porque": "Muestra el impacto de la inflación en los costos de la empresa y en los precios de alimentos básicos.",
-    "relevante": true,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/adusbef-sul-pranzo-di-natale-si-abbatte-una-stangata-da-100-milioni-di-euro_4d18744c-7912-42e7-8318-8402e95de146.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Intesa UE evita recortes en la pesca, pero exige reforma de normas para pescadores",
-    "explicacion": "En la última negociación de la Unión Europea sobre la pesca, se logró que Italia no recortara sus cuotas de captura. Sin embargo, los pescadores deberán adaptarse a una reforma de las reglas que regula la actividad. Por segundo año consecutivo, la pesca europea ha logrado eludir los recortes y, bajo ciertas condiciones, incluso se prevé la posibilidad de aumentar la captura.",
-    "porque": "Mantiene la estabilidad de la industria pesquera y señala la necesidad de actualizar la normativa.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "Il Sole 24 Ore",
-      "url": "https://www.ilsole24ore.com/art/intesa-ue-pesca-l-italia-evita-tagli-ma-i-pescatori-serve-riforma-regole-AJb9slnC"
-     }
-    ]
-   },
-   {
-    "titulo": "El sector del vidrio plano anticipa crecimiento impulsado por el mobiliario en 2026",
-    "explicacion": "Las empresas del vidrio plano esperan un aumento del 1,6% en la producción para 2026, impulsado principalmente por la demanda del sector del mobiliario. Al mismo tiempo, el sector alerta sobre los altos costos energéticos y la competencia de productos de bajo costo, que podrían afectar su rentabilidad.",
-    "porque": "Indica una tendencia de crecimiento sectorial y los retos que enfrenta frente a la energía y la competencia.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "Il Sole 24 Ore",
-      "url": "https://www.ilsole24ore.com/art/industria-vetro-piano-l-arredo-traina-crescita-2026-AJ5G7ymC"
-     }
-    ]
    }
   ],
   "gb": [
+   {
+    "titulo": "Cartel ilegal de constructoras sobreprecios en obras públicas",
+    "explicacion": "La Competition and Markets Authority (CMA) ha descubierto que un cartel ilegal dentro del sector de la construcción manipuló las licitaciones de proyectos públicos, como escuelas y hospitales. Las empresas implicadas acordaron precios más altos, lo que provocó sobrecostes para el Estado. La investigación de la CMA reveló que la colusión se mantuvo durante varios años, afectando la competencia y la transparencia del proceso de adjudicación. Como resultado, la autoridad está tomando medidas para sancionar a las compañías involucradas y restaurar la equidad en futuros concursos. La detección del cartel se basó en análisis de datos de ofertas y testimonios de empleados.",
+    "porque": "El caso muestra cómo la colusión puede inflar el gasto público y vulnerar la competencia, lo que afecta directamente al presupuesto del Estado y a la calidad de los servicios.",
+    "relevante": true,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Posibles nuevos empleos en la industria cinematográfica británica gracias a los blockbusters",
+    "explicacion": "Se espera que las grandes producciones cinematográficas previstas para este año generen oportunidades laborales para jóvenes en el sector del cine del Reino Unido. Los estudios y productoras anticipan una mayor demanda de personal técnico, artístico y de apoyo durante las fases de rodaje y postproducción. Estas oportunidades podrían cubrir puestos como asistentes de producción, operadores de cámara, diseñadores de efectos visuales y personal de logística. La expectativa se basa en la tendencia de que los blockbusters requieren equipos numerosos y especializados, lo que podría traducirse en contratos temporales y, en algunos casos, en puestos permanentes para los talentos emergentes.",
+    "porque": "Más empleos en el cine impulsan la economía creativa y ofrecen a los jóvenes una vía de inserción laboral en un sector de alto valor añadido.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Coordinación entre PRA, FCA y Lloyd's para nombramientos senior en el mercado de seguros",
+    "explicacion": "La Prudential Regulation Authority (PRA), la Financial Conduct Authority (FCA) y la Society of Lloyd's han acordado un nuevo enfoque conjunto para la designación de funciones de alta dirección en los agentes administradores de Lloyd's. Este método surge tras la finalización exitosa de un proyecto piloto que probó la colaboración entre los reguladores y la propia entidad de seguros. La iniciativa busca armonizar los criterios de evaluación, simplificar los procesos de aprobación y reforzar la supervisión de los responsables senior. Con la nueva estrategia, se espera una mayor coherencia en la supervisión y una reducción de la carga administrativa para las firmas del mercado.",
+    "porque": "Una coordinación regulatoria más eficaz mejora la estabilidad del mercado de seguros y protege a los asegurados mediante una supervisión más rigurosa de los directivos.",
+    "relevante": true,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market"
+     }
+    ]
+   },
    {
     "titulo": "Lanzamiento de Grand Theft Auto VI impulsa ventas minoristas en Reino Unido",
     "explicacion": "El estreno del videojuego Grand Theft Auto VI coincidió con un repunte en el comercio minorista británico. En noviembre, los volúmenes de venta aumentaron un 0,3% respecto al mes anterior, impulsados también por los descuentos del Black Friday. Este crecimiento ayudó a que las ventas minoristas superaran las previsiones, a pesar de una confianza del consumidor algo débil. Los datos reflejan cómo un lanzamiento de gran entretenimiento puede generar un efecto positivo en la actividad económica de sectores vinculados, como la venta de productos electrónicos y mercancía relacionada con el juego.",
@@ -1970,65 +1958,95 @@
       "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview"
      }
     ]
-   },
-   {
-    "titulo": "La inflación del Reino Unido se mantiene en 3,6% en noviembre",
-    "explicacion": "El Índice de Precios al Consumidor (CPI) del Reino Unido quedó estable en 3,6% en noviembre, igual que en octubre. La Oficina de Estadísticas Nacionales (ONS) señaló que la caída de los precios de la gasolina y el diésel compensó el aumento de los costos de alimentos y ropa. Los analistas de la City habían pronosticado una subida a 3,7%, por lo que la cifra quedó por debajo de esas expectativas. Este dato se publica justo antes de la reunión de los responsables del Banco de Inglaterra, que decidirán si es necesario subir los tipos de interés para controlar la inflación.",
-    "porque": "Muestra que la presión inflacionaria se mantiene moderada y que los precios de la energía siguen influyendo en la economía.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "medio": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates"
-     }
-    ]
-   },
-   {
-    "titulo": "El crecimiento salarial no supera la inflación por primera vez en más de tres años",
-    "explicacion": "En los tres meses hasta octubre, el crecimiento de los salarios regulares en el Reino Unido se redujo al 3,4%, según los datos publicados. Cuando se ajusta por la inflación, el aumento real de los ingresos se mantiene sin cambios, lo que indica que los salarios ya no están superando al ritmo de los precios. Este es el primer periodo en más de tres años en que la evolución salarial no supera la inflación, lo que sugiere una presión creciente sobre el poder adquisitivo de los trabajadores.",
-    "porque": "Implica que los hogares pueden sentir una disminución de su capacidad de compra, lo que afecta al consumo interno.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "El crecimiento de los salarios se detiene y el desempleo aumenta en el Reino Unido",
-    "explicacion": "Los últimos datos del ONS revelan que el crecimiento medio de los salarios totales, incluidos los bonos, cayó al 3,3% en los tres meses hasta octubre, frente al 3,6% registrado en el periodo anterior. Al mismo tiempo, la tasa de desempleo mostró un incremento, señalando un mercado laboral más débil. Estas cifras llegan en una semana en la que se espera que el Banco de Inglaterra eleve los tipos de interés para enfrentar la inflación, lo que sugiere un entorno económico desafiante para los consumidores británicos durante el invierno.",
-    "porque": "Indica una posible desaceleración económica y presiona a la política monetaria para actuar con cautela.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates"
-     }
-    ]
-   },
-   {
-    "titulo": "FCA abandona el esquema de compensación de £9.100 millones para financiación de automóviles tras errores de cálculo",
-    "explicacion": "La Autoridad de Conducta Financiera (FCA) del Reino Unido anunció que no defenderá los desafíos legales contra su esquema de compensación para el sector de financiación de vehículos, que ascendía a £9.1 mil millones. La decisión se produce después de que la FCA detectara un segundo error en sus propios cálculos, lo que la llevó a describir la situación como un \"desastre absoluto\". Según Harry Charalambous, principal de riesgo crediticio en Broadstone, el abandono del esquema representa un cambio sísmico en la forma en que el regulador aborda la resolución de problemas en el mercado de financiación de automóviles. La FCA expresó su decepción natural por los fallos y la imposibilidad de mantener la defensa del plan frente a las demandas judiciales.",
-    "porque": "Este abandono afecta a millones de consumidores que esperaban compensaciones y muestra la fragilidad de los mecanismos regulatorios ante errores internos.",
-    "relevante": false,
-    "fecha": "2026-12-16T11:35:40.921061+00:00",
-    "fuentes": [
-     {
-      "medio": "The Guardian",
-      "url": "https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates"
-     }
-    ]
    }
   ],
   "ar": [
+   {
+    "titulo": "Industria retrocede en noviembre y acumula caída del 4,7% en el año",
+    "explicacion": "En noviembre la actividad del sector industrial disminuyó un 1,9% respecto al mismo mes del año anterior y volvió a contraerse frente a octubre. Siete de los ocho rubros que lo componen registraron caídas, mientras que la utilización de la capacidad instalada alcanzó su nivel más bajo para un noviembre desde 2016, situándose en 42,4%. Sólo los subsectores de energía y minería mostraron resultados positivos, lo que indica una tendencia general de debilitamiento en la producción industrial durante el último mes.",
+    "porque": "Esta contracción refleja una presión sobre la producción nacional y puede anticipar una menor generación de empleo y de ingresos en la economía.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/sectores-claves-industria-volvio-caer-noviembre-acumula-baja-47-ano_0_zVDyChpWKC.html"
+     },
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/la-industria-metalurgica-volvio-caer-noviembre-y-acumula-un-desplome-del-47-2026-n6357278"
+     }
+    ]
+   },
+   {
+    "titulo": "Ingreso disponible de los hogares cae 17% desde el inicio del gobierno de Milei",
+    "explicacion": "El ingreso disponible de los hogares se redujo un 17% respecto al inicio del mandato de Javier Milei, según los últimos datos. La aceleración de la inflación en octubre impactó fuertemente a jubilados, empleados públicos y trabajadores del sector privado, erosionando su poder adquisitivo. Los analistas indican que, si los salarios continúan creciendo al mismo ritmo, el ingreso real podría experimentar una ligera recuperación en noviembre, aunque la tendencia general sigue siendo negativa.",
+    "porque": "La pérdida de poder de compra afecta el consumo interno, un motor clave del crecimiento económico.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/se-derrumbo-17-el-ingreso-disponible-los-hogares-el-inicio-del-gobierno-javier-milei-n6357405"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/el-ingreso-disponible-volvio-a-caer-en-octubre-y-ya-se-ubica-17-por-debajo-de-2023/"
+     }
+    ]
+   },
+   {
+    "titulo": "Gobierno fija tasa del 8% anual para evaluar proyectos de inversión pública",
+    "explicacion": "El Ejecutivo actualizó un parámetro que no había sido revisado en 25 años, estableciendo una tasa del 8% anual como referencia para la evaluación de proyectos de inversión pública nacional. Además, se incrementaron los montos que los organismos pueden aprobar de manera autónoma. Ambas medidas entraron en vigor el 1 de enero de 2027 y buscan modernizar la forma en que se financian y aprueban las obras públicas.",
+    "porque": "Una tasa de descuento clara y mayores límites de aprobación pueden acelerar la ejecución de proyectos, impulsando la inversión y el desarrollo de infraestructura.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/fijan-8-anual-la-tasa-evaluar-los-proyectos-inversion-publica-nacional-n6357254"
+     }
+    ]
+   },
+   {
+    "titulo": "Inicia operación del plan de almacenamiento con baterías de YPF Luz en el AMBA",
+    "explicacion": "Hoy comenzó a funcionar un nuevo sistema de almacenamiento de energía con baterías, desarrollado por YPF Luz en la zona de Dock Sud. Este proyecto forma parte del plan oficial para reforzar la infraestructura eléctrica del Área Metropolitana de Buenos Aires, con el objetivo de evitar cortes de luz durante los períodos de mayor demanda. La iniciativa busca mejorar la capacidad de respuesta del sistema eléctrico ante picos de consumo, utilizando tecnología de baterías para almacenar energía y liberarla cuando sea necesario.",
+    "porque": "Es relevante porque fortalece la seguridad del suministro eléctrico en una zona con alta demanda y reduce el riesgo de apagones.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/como-funcionara-el-plan-de-almacenamiento-de-energia-con-baterias-que-busca-evitar-cortes-de-luz-en-el-amba/"
+     }
+    ]
+   },
+   {
+    "titulo": "Wall Street incrementa su inversión en YPF en un 47,33% durante el tercer trimestre",
+    "explicacion": "El CEO y presidente de YPF, Horacio Marín, presentó ante la SEC una información que muestra que una importante administradora de inversiones de Wall Street aumentó su posición en la petrolera en un 47,33% durante el tercer trimestre. La participación alcanzó 15,77 millones de ADR, valorados en aproximadamente 860 millones de dólares. Este movimiento refleja una mayor confianza de los inversores internacionales en la compañía, impulsada por el desarrollo del campo Vaca Muerta.",
+    "porque": "Indica un mayor interés de capital extranjero en la energía argentina, lo que puede influir en la valoración y financiación de YPF.",
+    "relevante": true,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/cual-es-el-gigante-de-wall-street-que-aumento-en-un-50-su-apuesta-por-acciones-de-ypf-en-medio-del-boom-de-vaca-muerta/"
+     }
+    ]
+   },
+   {
+    "titulo": "Nuevos autos híbridos y eléctricos serán más costosos en 2027 por la política de cupo gubernamental",
+    "explicacion": "El gobierno mantendrá un cupo de 50.000 unidades anuales para la importación de autos híbridos y eléctricos a partir de 2027, pero la proporción de vehículos chinos se reducirá significativamente, pasando de un 85% a cerca del 50%. Con una oferta más limitada, las marcas de menor tamaño deberán tomar decisiones estratégicas para competir en el mercado local, lo que se traducirá en precios más altos para los consumidores.",
+    "porque": "El aumento de precios afectará la accesibilidad de tecnologías limpias para los compradores y puede influir en la adopción de vehículos eléctricos en el país.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/por-que-van-a-ser-mas-caros-los-nuevos-autos-hibridos-y-electricos-que-entraran-al-pais-en-2027-por-el-cupo-del-gobierno/"
+     }
+    ]
+   },
    {
     "titulo": "Wall Street impulsa el riesgo país tras apoyo del Tesoro a la agenda 2027",
     "explicacion": "El principal índice bursátil de Estados Unidos registró una fuerte alza, lo que generó un efecto positivo en el riesgo país de la región. Este movimiento se vio reforzado por la declaración del Tesoro estadounidense de que respaldará al Gobierno en la agenda fiscal prevista para 2027. Además, la inflación mayorista mostró una tasa del 0% en el último mes, indicando una estabilización de los precios al por mayor. Estos datos combinados conforman un panorama financiero favorable para la semana, con expectativas de mayor confianza de los inversores y una posible reducción de los costos de financiamiento externo.",
@@ -2302,6 +2320,97 @@
   ],
   "mx": [
    {
+    "titulo": "El peso se deprecia a 20.05 por día tras decisión del Banxico",
+    "explicacion": "El tipo de cambio del peso mexicano alcanzó los 20.05 unidades por dólar, una subida que se dio un día después de la última decisión del Banco de México. Después de haber tocado su nivel más alto del año en septiembre, la moneda ha registrado varias depreciaciones en los últimos meses, impulsadas por la expectativa de que la diferencia de tasas de interés entre México y Estados Unidos se reduzca. Este movimiento refleja la presión del mercado cambiario ante la posible convergencia de políticas monetarias entre ambos países.",
+    "porque": "Impacta el poder adquisitivo de los mexicanos y la competitividad de las exportaciones.",
+    "relevante": true,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "El Financiero",
+      "url": "https://www.elfinanciero.com.mx/mercados/2026/12/18/peso-dolar-precio-hoy-18-de-diciembre-de-2026/"
+     }
+    ]
+   },
+   {
+    "titulo": "México y EE.UU. negocian T-MEC y aranceles por separado",
+    "explicacion": "Las conversaciones comerciales entre México y Estados Unidos se están llevando a cabo en dos frentes distintos. Por un lado, se revisa el Tratado entre México, Estados Unidos y Canadá (T‑MEC) y, por otro, se discute la sección 232, que regula los aranceles a las exportaciones mexicanas de aluminio, acero y automóviles. La presidenta Claudia Sheinbaum explicó que ambas temáticas se tratan de manera independiente en las negociaciones actuales.",
+    "porque": "Los resultados determinarán el acceso de productos mexicanos al mercado estadounidense y la estabilidad del marco comercial regional.",
+    "relevante": true,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/18/economia/013n4eco?partner=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Evaluación del GAFI a México resulta compleja pero sin incumplimientos",
+    "explicacion": "México fue objeto de una evaluación del Grupo de Acción Financiera Internacional (GAFI) que se describió como \"particularmente compleja\" porque se aplicó una nueva metodología y criterios más exigentes. A pesar de la complejidad, el país no registró incumplimientos. La Secretaría de Hacienda y Crédito Público señaló que ahora el objetivo es convertir las capacidades detectadas en sentencias judiciales y en la recuperación de activos vinculados a actividades ilícitas.",
+    "porque": "Fortalece la lucha contra el lavado de dinero y mejora la reputación financiera internacional de México.",
+    "relevante": true,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/18/economia/014n1eco?partner=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "SAT alerta sobre alto riesgo de lavado de dinero en el sector inmobiliario",
+    "explicacion": "El Servicio de Administración Tributaria informó al Grupo de Acción Financiera Internacional que el sector inmobiliario presenta un aumento significativo en el riesgo de ser utilizado para lavado de dinero y financiamiento de actividades delictivas. Esta información forma parte de la quinta Evaluación Mutua que el país realiza ante el GAFI, con el objetivo de identificar vulnerabilidades y fortalecer los mecanismos de prevención. El comunicado subraya la necesidad de reforzar la vigilancia y los controles en las transacciones inmobiliarias para mitigar estos riesgos.",
+    "porque": "Es crucial porque afecta la integridad del mercado inmobiliario y la confianza de inversionistas y compradores.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/18/economia/015n2eco?partner=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "La economía informal alcanza su mayor participación en el PIB desde 2003",
+    "explicacion": "Según datos del Instituto Nacional de Estadística y Geografía, la contribución de la economía informal al Producto Interno Bruto en 2025 llegó al nivel más alto registrado desde que se tiene información, en 2003. Este incremento refleja la creciente relevancia de actividades no registradas formalmente en la generación de riqueza del país, lo que implica desafíos para la política fiscal y la protección social. El dato destaca la necesidad de considerar a este sector en la planificación económica y en la formulación de medidas que promuevan su formalización.",
+    "porque": "Muestra la magnitud del sector informal y su impacto en la recaudación y la política pública.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/18/economia/013n3eco?partner=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "México registra su mayor crecimiento trimestral desde la pandemia",
+    "explicacion": "En el segundo trimestre de 2026, la economía mexicana creció un 2 % interanual, la tasa más alta en más de dos años y el mayor avance trimestral desde la crisis sanitaria. La demanda final real, que combina el consumo interno y las exportaciones, aumentó aproximadamente un 6 % anual, impulsando este desempeño. Este crecimiento indica una recuperación sostenida y una mayor actividad económica tanto en el mercado interno como en el exterior.",
+    "porque": "Refleja una recuperación económica significativa que puede influir en decisiones de inversión y política monetaria.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "El Financiero",
+      "url": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/18/el-reto-de-capturar-valor-del-auge-de-la-inteligencia-artificial/"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuestionan la posibilidad de lavar 1.600.000 millones de pesos fuera del sistema financiero mexicano",
+    "explicacion": "En una entrevista, Carlos Fernández-Vega plantea la interrogante de si es factible blanquear un billón 600 mil millones de pesos sin pasar por el sistema financiero que opera en México. Según él, la respuesta sería negativa, aunque sugiere que bajo las directrices de los grupos internacionales de lucha contra el lavado de dinero, como el GAFI y el Gafilat, la conclusión podría invertirse. Estos organismos aportan la cifra mencionada y describen la situación como un \"pecado\", sin especificar quiénes serían los responsables. La discusión se centra en la viabilidad de mover una suma tan elevada fuera de los canales oficiales y las implicaciones regulatorias que ello conlleva.",
+    "porque": "El tema es relevante porque involucra una cantidad extremadamente alta de dinero y pone en foco la efectividad de los mecanismos de prevención del lavado de dinero en México.",
+    "relevante": false,
+    "fecha": "2026-12-18T16:21:51.510653+00:00",
+    "fuentes": [
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/18/opinion/016o1eco?partner=rss"
+     }
+    ]
+   },
+   {
     "titulo": "Reforma al ISR encarecerá el abasto en tiendas en el 2027: ANAM",
     "explicacion": "La Asociación Nacional de Tiendas de Autoservicio (ANAM) advierte que la próxima reforma al Impuesto Sobre la Renta (ISR) elevará los costos de los productos en los comercios. Los tienderos ya enfrentan una caída en el consumo y denuncian prácticas de extorsión que dificultan su operación. Con la reforma, se espera que los precios al consumidor aumenten, lo que podría reducir aún más la demanda y presionar a los pequeños y medianos comercios. La medida se proyecta para el año 2027, generando incertidumbre en el sector comercial.",
     "porque": "Afecta directamente a los consumidores y a la viabilidad de los comercios locales.",
@@ -2474,7 +2583,7 @@
    }
   ]
  },
- "actualizado": "2026-12-18T08:26:54.943400+00:00",
+ "actualizado": "2026-12-18T16:21:51.510653+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -2535,7 +2644,19 @@
    "https://cincodias.elpais.com/opinion/2026-12-18/los-billetes-de-avion-subiran-a-la-estratosfera.html",
    "https://cincodias.elpais.com/opinion/2026-12-18/imperial-brands-puede-exigir-una-oferta-mejor.html",
    "https://cincodias.elpais.com/opinion/2026-12-18/cos-se-encontrara-un-sendero-sin-senalizar.html",
-   "https://cincodias.elpais.com/companias/2026-12-18/los-rivales-de-telefonica-vuelven-a-la-carga-en-bruselas-para-frenar-la-subida-de-los-ductos.html"
+   "https://cincodias.elpais.com/companias/2026-12-18/los-rivales-de-telefonica-vuelven-a-la-carga-en-bruselas-para-frenar-la-subida-de-los-ductos.html",
+   "https://www.expansion.com/catalunya/2026/12/18/foment-reclama-feijoo-reforme-financiacion-arregle-rodalies.html",
+   "https://www.expansion.com/economia/2026/12/18/luz-verde-asamblea-madrid-presupuestos-2027-gasto-record-32-911-millones.html",
+   "https://www.expansion.com/economia/2026/12/18/banco-espana-preve-freno-suave-pib-2027-inflacion-moderada.html",
+   "https://www.expansion.com/opinion/2026/12/18/bce-cumple-avisa-llegar.html",
+   "https://www.expansion.com/economia/2026/12/18/deuda-modera-octubre-98-9-pib-aleja-maximos-septiembre.html",
+   "https://www.expansion.com/opinion/2026/12/18/absentismo-laboral-fuera-control.html",
+   "https://www.expansion.com/economia/2026/12/18/seguridad-social-reconoce-pension-cotizo-1-800-dias-1967-llegue-15-anos-cotizados-asi-pension-sovi.html",
+   "https://www.expansion.com/economia/2026/12/18/trabajador-56-anos-queda-paro-sigue-pagando-seguridad-social-bolsillo-convenio-especial-protege-pension-jubilacion.html",
+   "https://www.expansion.com/opinion/2026/12/18/reforma-olvidada.html",
+   "https://elpais.com/economia/2026-12-18/transportes-asume-un-plan-de-choque-para-el-ferrocarril-con-una-auditoria-y-mas-mantenimiento.html",
+   "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+   "https://elpais.com/economia/2026-12-18/el-supremo-frena-las-indemnizaciones-masivas-por-la-reforma-de-montoro-en-el-impuesto-de-hidrocarburos.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -2570,7 +2691,15 @@
    "https://www.scmp.com/economy/economic-indicators/article/3378554/chinas-youth-unemployment-rate-falls-again-beijing-steps-jobs-push",
    "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
    "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
-   "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html"
+   "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+   "https://www.scmp.com/economy/china-economy/article/3378564/winter-warriors-chinas-ai-guided-robots-drones-battle-ice-power-demand-hits-records",
+   "https://www.scmp.com/economy/china-economy/article/3378641/china-steps-food-security-push-strong-el-nino-threatens-2027-harvest",
+   "https://www.scmp.com/economy/global-economy/article/3378616/beijing-wants-exclude-some-investment-eu-rules-targeting-foreign-subsidies-source",
+   "https://www.scmp.com/economy/china-economy/article/3378612/china-sets-out-ambitions-nuclear-technology-breakthroughs-guidelines",
+   "https://www.scmp.com/plus/economy/china-economy/article/3378606/congress-gets-tough-china-us-disputes-xi-trump-summary-chip-curbs-limbo",
+   "https://www.scmp.com/opinion/china-opinion/article/3378247/how-chinas-exporters-can-turn-foreign-rivals-customers",
+   "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
+   "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -2604,7 +2733,11 @@
    "https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html",
    "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
    "https://www.tagesschau.de/video/video-1703242.html",
-   "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1702848.html"
+   "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1702848.html",
+   "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
+   "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
+   "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
+   "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html"
   ],
   "fr": [
    "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
@@ -2714,7 +2847,22 @@
    "https://www.franceinfo.fr/environnement/energie/reportage-je-me-sens-trahi-l-etat-veut-supprimer-les-tarifs-preferentiels-de-rachat-solaire-aux-agriculteurs-des-2027_8334156.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-radio/le-brief-eco/pourquoi-la-banque-centrale-europeenne-releve-pour-la-troisieme-fois-de-l-annee-ses-taux-d-interet_8313486.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-des-centaines-d-hectares-artificialises-un-tarif-prohibitif-un-mois-apres-son-ouverture-l-a69-toujours-sous-le-feu-des-critiques_8313546.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/internet/amazon/fruits-legumes-viande-ufs-amazon-se-lance-dans-la-vente-de-produits-frais_8334495.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/internet/amazon/fruits-legumes-viande-ufs-amazon-se-lance-dans-la-vente-de-produits-frais_8334495.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie-francaise/article/2026/12/18/agriculture-agrial-et-terrena-fusionnent-pour-former-orizera-la-premiere-cooperative-de-france_6822857_1656968.html",
+   "https://www.lemonde.fr/disparitions/article/2026/12/18/serge-moati-disparition-d-un-seigneur-de-la-prise-de-vue-et-compagnon-de-route-de-francois-mitterrand_6822823_3382.html",
+   "https://www.lemonde.fr/economie/article/2026/12/18/le-grossiste-metro-temoin-des-turbulences-dans-la-restauration-depuis-le-17-octobre_6822806_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/18/le-sud-de-la-sarthe-aux-prises-avec-les-fermetures-d-entreprise-ca-a-dure-un-quart-d-heure-on-nous-a-presente-trois-slides-et-c-etait-termine_6822791_3234.html",
+   "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-jt/france-2/13-heures/les-colis-de-noel-seront-ils-livres-a-temps_8335308.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-jt/france-2/13-heures/fruits-legumes-viandes-amazon-se-lance-dans-la-livraison-de-produits-frais_8335203.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/transports/dans-le-val-d-oise-l-un-des-passages-a-niveau-les-plus-dangereux-de-france-definitivement-ferme_8335164.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/internet/amazon/on-n-est-pas-en-mesure-de-rivaliser-mais-on-a-des-atouts-face-a-la-livraison-de-produits-frais-d-amazon-dit-la-federation-nationale-des-primeurs_8335125.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/transports/sncf/a-la-veille-des-departs-en-vacances-de-grosses-perturbations-a-prevoir-sur-la-ligne-intercites-paris-limoges-toulouse-jusqu-a-fin-decembre_8334801.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/transports/trafic/vacances-de-noel-un-eboulement-sur-une-route-menant-a-chamonix-a-affecte-la-circulation-toute-la-matinee-sur-la-rn205_8335080.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/pourquoi-les-carburants-coutent-moins-cher_8334567.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-une-association-interpelle-le-premier-ministre-dans-un-courrier-pour-l-instant-sans-reponse_8334858.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/les-japonaises-vont-pouvoir-retourner-a-la-mine_8313516.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -2804,7 +2952,18 @@
    "https://www.ansa.it/sito/notizie/economia/2026/12/18/istruttoria-dellantitrust-su-enel-energia-per-possibili-clausole-vessatorie-_e1abc7ea-bb3a-40bd-bec9-099838b3f2ca.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/18/prezzo-delloro-in-calo-spot-scambiato-a-3.672-dollari_1dcefe6a-5ec8-4729-91cd-2037d7c99560.html",
    "https://www.ilsole24ore.com/art/suez-traffico-sale-e-si-prefigura-riduzione-noli-AJf0tRpC",
-   "https://www.ilsole24ore.com/art/della-gatta-caserta-via-investimenti-660-milioni-autorizzati-zes-AJTzZQpC"
+   "https://www.ilsole24ore.com/art/della-gatta-caserta-via-investimenti-660-milioni-autorizzati-zes-AJTzZQpC",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/la-fiducia-dei-consumatori-usa-sale-a-564-sopra-le-attese_6ca8f118-f2a2-467e-ae8c-97c3cb3d7121.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/alkeemia-punta-sulla-grafite-il-ministro-urso-visita-lo-stabilimento_39a0ac63-bdf8-4ec0-a338-bff239e1bbd9.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-milano-06-tiene-con-leuropa-dopo-lavvio-di-wall-street_b23c90fe-d909-4777-bb15-80c2a2306d01.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/wall-street-apre-contrastata-dj-044-nasdaq-010_938fe1bb-9409-4ad4-bcc9-cf78a4ae67f8.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/il-petrolio-poco-mosso-a-new-york-a-8150-dollari_e21aaee9-594a-45fc-89ca-2a1ebf258bd1.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/unem-a-novembre-rimbalzo-consumi-petroliferi-10-il-jet-fuel_3e69c6e9-43d1-4cd7-aecc-82c40a2cefc7.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/elettricita-futura-in-manovra-sullidroelettrico-grave-ferita-al-libero-mercato_886b5e0b-6118-4fb9-8a80-712801266c1f.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/un-polo-per-la-nautica-nellex-arsenale-militare-di-la-maddalena_f7a87e1e-d073-44d3-9c88-caf6677fe68c.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/a-fincantieri-contratto-da-12-miliardi-per-4-navi-della-us-navy_6a178812-2526-4ac9-b0b0-72b346dbd9ed.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/abi-liguria-e-autorita-portuale-a-confronto-su-opere-e-scenari-finanziari_10e17df6-52f0-422f-9100-90afea61b1fc.html",
+   "https://www.ilsole24ore.com/art/nucleare-in-italia-fino-500-aziende-pronte-la-filiera-AJkx1HpC"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -2859,7 +3018,12 @@
    "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-   "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates"
+   "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
+   "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+   "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+   "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market"
   ],
   "us": [
    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -2875,7 +3039,8 @@
    "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
    "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-   "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+   "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits"
   ],
   "ar": [
    "https://www.clarin.com/energia-y-mineria/petroleo-baja-nafta-esperar-anticipo-presidente-ypf_0_y8sbKtcNW9.html",
@@ -2923,7 +3088,30 @@
    "https://www.infobae.com/economia/2026/12/18/el-fmi-renovo-su-reclamo-para-que-se-actualice-la-forma-de-medir-la-inflacion-que-respondio-el-gobierno/",
    "https://www.infobae.com/economia/2026/12/18/cayeron-un-60-las-colocaciones-de-empresas-y-limitan-la-disponibilidad-de-dolares-para-las-reservas-del-banco-central/",
    "https://www.infobae.com/economia/2026/12/18/polemica-con-el-nuevo-cupo-para-que-ingresen-autos-electricos-e-hibridos-menos-vehiculos-chinos-y-marcas-muy-enojadas/",
-   "https://www.infobae.com/economia/2026/12/18/el-efecto-bessent-no-llego-solo-los-7-factores-que-impulsaron-al-mercado-y-que-pueden-profundizar-la-caida-del-riesgo-pais/"
+   "https://www.infobae.com/economia/2026/12/18/el-efecto-bessent-no-llego-solo-los-7-factores-que-impulsaron-al-mercado-y-que-pueden-profundizar-la-caida-del-riesgo-pais/",
+   "https://www.clarin.com/economia/sectores-claves-industria-volvio-caer-noviembre-acumula-baja-47-ano_0_zVDyChpWKC.html",
+   "https://www.clarin.com/economia/euro-hoy-en-venezuela-precio-y-cotizacion-de-la-divisa-este-viernes-18-de-diciembre-de-2026_0_MWdwyqqaZ3.html",
+   "https://www.clarin.com/economia/euro-hoy-en-uruguay-precio-y-cotizacion-de-la-divisa-este-viernes-18-de-diciembre-de-2026_0_Qio6pYshHS.html",
+   "https://www.clarin.com/economia/euro-hoy-en-paraguay-precio-y-cotizacion-de-la-divisa-este-viernes-18-de-diciembre-de-2026_0_ByqJou3Pq5.html",
+   "https://www.clarin.com/economia/euro-hoy-en-peru-precio-y-cotizacion-de-la-divisa-este-viernes-18-de-diciembre-de-2026_0_DmLBWDGITR.html",
+   "https://www.clarin.com/economia/euro-hoy-en-panama-precio-y-cotizacion-de-la-divisa-este-viernes-18-de-diciembre-de-2026_0_RvOYWeSYf7.html",
+   "https://www.clarin.com/economia/euro-hoy-en-nicaragua-precio-y-cotizacion-de-la-divisa-este-viernes-18-de-diciembre-de-2026_0_yuGw8312Eq.html",
+   "https://www.clarin.com/economia/euro-hoy-en-mexico-precio-y-cotizacion-de-la-divisa-este-viernes-18-de-diciembre-de-2026_0_Igj39Qet6h.html",
+   "https://www.clarin.com/economia/euro-hoy-en-guatemala-precio-y-cotizacion-de-la-divisa-este-viernes-18-de-diciembre-de-2026_0_cKHruBw4Xg.html",
+   "https://www.clarin.com/economia/euro-hoy-en-honduras-precio-y-cotizacion-de-la-divisa-este-viernes-18-de-diciembre-de-2026_0_lY9SwW3mYx.html",
+   "https://www.ambito.com/economia/se-derrumbo-17-el-ingreso-disponible-los-hogares-el-inicio-del-gobierno-javier-milei-n6357405",
+   "https://www.ambito.com/economia/el-banco-japon-subio-la-tasa-su-nivel-mas-alto-31-anos-y-se-fortalece-el-yen-n6357273",
+   "https://www.ambito.com/economia/la-industria-metalurgica-volvio-caer-noviembre-y-acumula-un-desplome-del-47-2026-n6357278",
+   "https://www.ambito.com/economia/fijan-8-anual-la-tasa-evaluar-los-proyectos-inversion-publica-nacional-n6357254",
+   "https://www.infobae.com/economia/2026/12/18/transferencias-de-autos-usados-100-remotas-y-digitales-como-funcionara-la-nueva-plataforma-que-lanzo-el-gobierno/",
+   "https://www.infobae.com/economia/2026/12/18/auge-de-los-televisores-y-desplome-de-los-celulares-como-se-profundiza-la-brecha-de-consumo-entre-el-amba-y-el-interior/",
+   "https://www.infobae.com/economia/2026/12/18/los-bancos-se-suman-al-paro-de-la-cgt-como-funcionaran-las-sucursales-el-lunes-21/",
+   "https://www.infobae.com/economia/2026/12/18/como-funcionara-el-plan-de-almacenamiento-de-energia-con-baterias-que-busca-evitar-cortes-de-luz-en-el-amba/",
+   "https://www.infobae.com/economia/2026/12/18/cual-es-el-gigante-de-wall-street-que-aumento-en-un-50-su-apuesta-por-acciones-de-ypf-en-medio-del-boom-de-vaca-muerta/",
+   "https://www.infobae.com/economia/2026/12/18/el-pescado-esta-sin-vender-todavia-melconian-cuestiono-la-situacion-del-empleo-y-los-salarios/",
+   "https://www.infobae.com/economia/2026/12/18/el-ingreso-disponible-volvio-a-caer-en-octubre-y-ya-se-ubica-17-por-debajo-de-2023/",
+   "https://www.infobae.com/economia/2026/12/18/menos-brutos-un-empresario-pyme-convoco-a-juntar-mas-de-100000-firmas-y-a-un-cacerolazo-contra-los-4-peores-impuestos/",
+   "https://www.infobae.com/economia/2026/12/18/por-que-van-a-ser-mas-caros-los-nuevos-autos-hibridos-y-electricos-que-entraran-al-pais-en-2027-por-el-cupo-del-gobierno/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -2948,7 +3136,8 @@
    "https://www.japantimes.co.jp/news/2026/12/18/japan/society/online-games-age-checks/",
    "https://www.japantimes.co.jp/sports/2026/12/18/more-sports/browns-giants-playoff-contenders/",
    "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/",
-   "https://www.japantimes.co.jp/sports/2026/12/18/baseball/japanese-baseball/shoki-oda-yomiuri-giants-decision/"
+   "https://www.japantimes.co.jp/sports/2026/12/18/baseball/japanese-baseball/shoki-oda-yomiuri-giants-decision/",
+   "https://www.japantimes.co.jp/commentary/2026/12/18/japan/japan-prostitute-politics/"
   ],
   "sa": [
    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
@@ -2985,7 +3174,17 @@
    "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
    "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
-   "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+   "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
+   "https://www.aljazeera.com/sports/2026/12/18/liverpool-vs-tottenham-hotspur-premier-league-predictions-teams-form?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -3046,7 +3245,27 @@
    "https://www.elfinanciero.com.mx/autos/2026/12/18/nissan-primera-y-arizon-los-nuevos-nissan-para-mexico/",
    "https://www.elfinanciero.com.mx/autos/2026/12/18/suzuki-swift-2027-precio-en-mexico-y-rendimiento/",
    "https://www.elfinanciero.com.mx/autos/2026/12/18/byd-ti7-precio-en-mexico-potencia-y-autonomia/",
-   "https://www.elfinanciero.com.mx/tech/2026/12/18/mejores-tablets-para-trabajar-precios-en-mexico/"
+   "https://www.elfinanciero.com.mx/tech/2026/12/18/mejores-tablets-para-trabajar-precios-en-mexico/",
+   "https://www.jornada.com.mx/2026/12/18/opinion/016o1eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/18/economia/016n1eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/18/economia/015n2eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/18/economia/014a1eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/18/economia/014n1eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/18/economia/013n2eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/18/opinion/008o1eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/18/economia/013n4eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/18/economia/013n3eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/18/economia/016n2eco?partner=rss",
+   "https://www.elfinanciero.com.mx/deportes/2026/12/18/israel-reyes-dio-positivo-a-arimistane-esto-se-sabe-sobre-el-caso-de-dopaje/",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/18/conductores-de-aplicacion-protestan-en-reforma-que-calles-estaran-afectadas-hoy-en-cdmx/",
+   "https://www.elfinanciero.com.mx/nacional/2026/12/18/claudia-sheinbaum-mananera-temas-hoy-18-de-diciembre-de-2026-en-vivo/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/18/los-tigres-del-norte-recuerdan-como-iniciaron-sus-toquines-en-eu-tambien-somos-migrantes/",
+   "https://www.elfinanciero.com.mx/mercados/2026/12/18/peso-dolar-precio-hoy-18-de-diciembre-de-2026/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/18/marco-rubio-reemplazara-a-trump-analizaria-postularse-a-la-presidencia-de-eu-en-2028/",
+   "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/18/el-reto-de-capturar-valor-del-auge-de-la-inteligencia-artificial/",
+   "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/18/el-mole-de-nvidia/",
+   "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/18/un-consejo-fiscal-independiente-para-mexico/",
+   "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/18/churchill-y-el-problema-que-no-venia-del-enemigo/"
   ]
  },
  "version": 2
