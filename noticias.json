@@ -2,6 +2,45 @@
  "paises": {
   "es": [
    {
+    "titulo": "Altas de incapacidad temporal encarecen la factura empresarial",
+    "explicacion": "El 78 % de las horas de trabajo perdidas se deben a procesos de incapacidad temporal. Las empresas tendrán que afrontar en 2026 un coste de 17.500 millones de euros por bajas médicas, una cifra que supera el doble de la que se registraba hace ocho años. Este aumento refleja el peso creciente de los ausentismos por enfermedad en la productividad y los gastos de las compañías.",
+    "porque": "Implica un importante desafío financiero para las empresas y afecta la competitividad del país.",
+    "relevante": false,
+    "fecha": "2026-12-18T01:33:34.101999+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/economia/2026/12/18/absentismo-desbocado-apunta-cierre-ano-record-encima-8.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Envejecimiento y menor inmigración frenarán el crecimiento español",
+    "explicacion": "Una agencia de rating advierte que la combinación de una población cada vez más envejecida y una posible desaceleración de la inmigración limitará el crecimiento económico de España. El envejecimiento reduce la fuerza laboral disponible, mientras que menos inmigrantes implica menos incorporación de trabajadores jóvenes al mercado.",
+    "porque": "Estos factores estructurales pueden debilitar la expansión económica y la sostenibilidad del sistema de pensiones.",
+    "relevante": false,
+    "fecha": "2026-12-18T01:33:34.101999+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/economia/2026/12/18/mensaje-s-p-futuro-gobierno-sostenibilidad-pensiones-exige-nuevas-reformas.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Aumento de la pensión máxima supera la media nacional",
+    "explicacion": "La pensión máxima recibirá un incremento del 3,615 %, situándose en 3.481 euros mensuales, lo que equivale a 48.734 euros al año. Este ajuste está ligeramente por encima del aumento medio del 3,5 % que se aplicará a otras pensiones.",
+    "porque": "Eleva el poder adquisitivo de los pensionistas con la mayor cuantía y refleja la política de protección social.",
+    "relevante": false,
+    "fecha": "2026-12-18T01:33:34.101999+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/economia/2026/12/18/pensiones-2027-asi-aumentaran-nominas-jubilados.html"
+     }
+    ]
+   },
+   {
     "titulo": "La inflación de la eurozona baja a 3,7% en noviembre",
     "explicacion": "Eurostat informó que la tasa de inflación interanual de la zona euro se situó en 3,7% en noviembre, una disminución de tres décimas respecto al mes anterior. La principal razón de este descenso fueron los precios de la energía, cuyo ritmo de crecimiento se desaceleró. Este dato refleja una ligera mejora en la presión de precios a nivel comunitario durante el último mes del año.",
     "porque": "Indica una posible estabilización de la inflación, lo que puede influir en la política monetaria del BCE.",
@@ -320,6 +359,19 @@
    }
   ],
   "cn": [
+   {
+    "titulo": "Congresistas estadounidenses votan prohibición de ventas de vehículos chinos hasta 2042",
+    "explicacion": "El Congreso de EE. UU. aprobó una medida que prohíbe la venta de automóviles fabricados en China hasta el año 2042. La iniciativa tiene un carácter mayormente simbólico, ya que los vehículos chinos ya enfrentan una prohibición práctica en el mercado estadounidense debido a los aranceles elevados que se les aplican. La votación refleja la intención política de reforzar la presión económica sobre China, aunque no modifica la situación real de acceso de estos coches al país. La medida no introduce nuevas sanciones ni cambios regulatorios, sino que sirve como una declaración de postura frente a la competencia china en el sector automotriz.",
+    "porque": "Destaca la tensión comercial entre EE. UU. y China y muestra cómo la política puede usar símbolos para reforzar posiciones económicas.",
+    "relevante": false,
+    "fecha": "2026-12-18T01:33:34.101999+00:00",
+    "fuentes": [
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
    {
     "titulo": "Vuelos China-Japón registran la menor caída mensual en un año",
     "explicacion": "Los asientos disponibles en los vuelos entre China y Japón disminuyeron un 28,6% respecto al mismo mes del año anterior, alcanzando 611.475 asientos, según datos de OAG. Esta reducción es la más moderada del último año, después de una caída del 58,2% en julio. En total se programaron 2.697 vuelos durante el mes, la cifra más alta registrada recientemente, lo que indica que las aerolíneas están retomando el interés por la ruta pese a la disputa política que la había afectado.",
@@ -718,6 +770,19 @@
    }
   ],
   "fr": [
+   {
+    "titulo": "El Congreso de EE. UU. prohíbe la importación de automóviles chinos",
+    "explicacion": "El Congreso de los Estados Unidos ha aprobado una medida que impide la entrada de vehículos fabricados en China al mercado estadounidense. Aunque la prohibición es reciente, los autos chinos ya estaban prácticamente ausentes en EE. UU. debido a los aranceles extremadamente altos que el país había impuesto a esos productos. Estos derechos de aduana elevaban el precio de los vehículos chinos, haciéndolos poco competitivos frente a los fabricantes locales y de otras regiones. La nueva normativa formaliza lo que ya ocurría de facto, cerrando cualquier posibilidad de que los automóviles chinos ingresen al mercado norteamericano bajo las condiciones actuales.",
+    "porque": "Esta decisión refuerza la política comercial de EE. UU. y afecta a la industria automotriz global, limitando la expansión de los fabricantes chinos en uno de los mercados más grandes del mundo.",
+    "relevante": false,
+    "fecha": "2026-12-18T01:33:34.101999+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html"
+     }
+    ]
+   },
    {
     "titulo": "Pérdidas financieras en los medios del grupo LVMH",
     "explicacion": "Los medios pertenecientes al conglomerado LVMH, excepto el diario económico Les Echos, han registrado pérdidas económicas significativas. No se especifican cifras exactas, pero la mención de pérdidas sugiere un deterioro en la rentabilidad de esas publicaciones. La información proviene de un artículo de Le Parisien que también anticipa la presentación de un plan estratégico a principios de 2027.",
@@ -1728,6 +1793,36 @@
   ],
   "ar": [
    {
+    "titulo": "El Central suspende al Banco Masventas y el Galicia asume sus depósitos",
+    "explicacion": "El Banco Masventas, perteneciente a la familia salteña Dakak y con alrededor de 8.000 cuentas, fue suspendido por el Banco Central tras una investigación sobre la ruta del dólar blue. La entidad había sido allanada hace un año por presuntas maniobras con dólares durante el cepo cambiario. El Banco Central autorizó al Banco Galicia a hacerse cargo temporalmente de la totalidad de los depósitos de los clientes del Masventas, que cuenta con sucursales en Salta y Jujuy. La medida tiene una duración de 30 días y busca proteger a los depositantes mientras se resuelven los problemas regulatorios del banco.",
+    "porque": "Protege los ahorros de los clientes y muestra la intervención del regulador ante irregularidades cambiarias.",
+    "relevante": false,
+    "fecha": "2026-12-18T01:33:34.101999+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/central-suspendio-banco-investigado-ruta-dolar-blue-galicia-hara-cargo-depositos_0_46nB5iggk3.html"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/17/el-bcra-suspendio-la-operatoria-de-un-banco-regional-por-30-dias-que-tienen-que-saber-sus-clientes/"
+     }
+    ]
+   },
+   {
+    "titulo": "Aprobado el Presupuesto 2027: claves de dólar, inflación, salarios y actividad",
+    "explicacion": "El Senado aprobó el proyecto de Presupuesto 2027, que ya fue sancionado por el Congreso. Entre los temas destacados están las proyecciones del tipo de cambio, la inflación esperada, los ajustes salariales y la actividad económica. El presidente Javier Milei ahora debe decidir sobre el aumento de fondos destinado a las universidades, una modificación que se aprobó en la Cámara de Diputados. La decisión presidencial será clave para definir el destino final del presupuesto y su impacto en la educación superior.",
+    "porque": "Define la política fiscal y educativa del próximo año, afectando a la economía y al sector universitario.",
+    "relevante": false,
+    "fecha": "2026-12-18T01:33:34.101999+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/dolar-inflacion-salarios-y-actividad-las-claves-del-proyecto-de-presupuesto-2027-que-aprobo-el-senado/"
+     }
+    ]
+   },
+   {
     "titulo": "Riesgo país argentino baja 7% y acciones locales suben hasta 8% en Wall Street",
     "explicacion": "El indicador de riesgo país de Argentina descendió un 7%, situándose cerca de los 800 puntos, mientras los bonos del país aumentaron un 2,1% y el índice de JP Morgan alcanzó su nivel más bajo en seis semanas. En los mercados internacionales, el Nasdaq registró una ganancia del 4,1%, impulsado principalmente por el fuerte repunte del 11,8% de las acciones de Nvidia. En la bolsa local, el índice MSCI Merval subió un 3,7%, reflejando el optimismo de los inversores. El tipo de cambio se mantuvo estable en 1,645 dólares por peso en el Banco Nación, y las reservas internacionales alcanzaron su nivel más alto de la era Milei, tras la intervención del FMI.",
     "porque": "Estos movimientos indican una mejora en la percepción de riesgo de Argentina y un impulso a la confianza de los inversores tanto locales como extranjeros.",
@@ -1892,6 +1987,27 @@
   ],
   "mx": [
    {
+    "titulo": "Farmacias Similares invertirá cerca de 1,000 millones de pesos para triplicar la capacidad de producción de Laboratorios Best",
+    "explicacion": "La cadena Farmacias Similares destinará aproximadamente mil millones de pesos a la ampliación de la planta de Laboratorios Best, que se ubicará en Chalco. Con esta inversión, la capacidad de producción se triplicará, lo que permitirá atender una mayor demanda interna y abrirá la posibilidad de exportar medicamentos a Estados Unidos. La nueva infraestructura busca fortalecer la posición de la empresa en el mercado farmacéutico nacional e internacional.",
+    "porque": "Incrementa la oferta de medicamentos y abre un nuevo mercado de exportación, lo que puede mejorar la balanza comercial del sector salud.",
+    "relevante": false,
+    "fecha": "2026-12-18T01:33:34.101999+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/empresas/2026/12/17/dr-simi-inversion-planta-chalco"
+     },
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/empresas/2026/12/17/tomas-milmo-iguala-oferta-flo-networks-axtel"
+     },
+     {
+      "medio": "El Financiero",
+      "url": "https://www.elfinanciero.com.mx/empresas/2026/12/17/cuanto-debe-pemex-a-sus-proveedores-concamin-calcula-adeudos-por-700-mil-mdp/"
+     }
+    ]
+   },
+   {
     "titulo": "Crecimiento de México proyectado en 1.9% para 2026 por Citi, Cepal y BBVA",
     "explicacion": "Según la última Encuesta de Expectativas de Citi México, la proyección de crecimiento del país para 2026 subió más de medio punto porcentual, situándose en 1.9%. La Cepal también elevó su estimación a 1.9% para 2026 y a 2.3% para 2027, citando mayor inversión pública, aumento del consumo y dinamismo del comercio. Directivos de BBVA, Eduardo Osuna y José Luis Elechiguerra, calificaron los próximos tres años como \"muy buenos\" para el crecimiento, atribuyéndolo a la materialización de proyectos de infraestructura del Plan México, mejor percepción de seguridad y menor incertidumbre del T‑MEC.",
     "porque": "Estas proyecciones convergentes indican un consenso entre instituciones financieras y organismos internacionales sobre una recuperación sostenida de la economía mexicana.",
@@ -2004,7 +2120,7 @@
    }
   ]
  },
- "actualizado": "2026-12-17T22:14:08.138739+00:00",
+ "actualizado": "2026-12-18T01:33:34.101999+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -2050,7 +2166,12 @@
    "https://www.expansion.com/economia/2026/12/17/magistrado-elias-gadea-solicita-personarse-acusacion-caso-leire-diez.html",
    "https://www.expansion.com/economia/2026/12/17/concluye-primera-reunion-traspaso-poderes-gobierno-entregue-documento-pp-vox.html",
    "https://elpais.com/espana/2026-12-17/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-urda-hoy-es-mas-seguro-que-hace-tres-meses.html",
-   "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html"
+   "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
+   "https://www.expansion.com/economia/2026/12/18/absentismo-desbocado-apunta-cierre-ano-record-encima-8.html",
+   "https://www.expansion.com/opinion/2026/12/18/verdadero-reto-feijoo.html",
+   "https://www.expansion.com/opinion/2026/12/18/cree-rajoy-sanchez-conocieran-cloacas.html",
+   "https://www.expansion.com/economia/2026/12/18/mensaje-s-p-futuro-gobierno-sostenibilidad-pensiones-exige-nuevas-reformas.html",
+   "https://www.expansion.com/economia/2026/12/18/pensiones-2027-asi-aumentaran-nominas-jubilados.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -2079,7 +2200,8 @@
    "https://www.scmp.com/economy/global-economy/article/3378471/chinese-investment-east-timor-declines-after-offshore-field-runs-out-gas-analysts",
    "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
    "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
-   "https://www.scmp.com/economy/china-economy/article/3378484/will-safety-concerns-and-subsidy-cutbacks-clip-wings-chinas-drone-makers"
+   "https://www.scmp.com/economy/china-economy/article/3378484/will-safety-concerns-and-subsidy-cutbacks-clip-wings-chinas-drone-makers",
+   "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -2200,7 +2322,9 @@
    "https://www.franceinfo.fr/decouverte/noel/si-ces-jouets-existaient-nous-le-saurions-attention-aux-publicites-dopees-a-l-ia_8334114.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/inflation/avec-la-hausse-des-taux-de-la-bce-votre-credit-immobilier-pourrait-vous-couter-50-euros-de-plus-par-mois_8334006.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/vincent-bollore/proces-bollore-le-delibere-sera-rendu-le-25-mars-2027-a-10h-annonce-le-tribunal-correctionnel-de-paris_8334084.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/economie/immobilier/un-quart-des-menages-en-ile-de-france-vivent-dans-un-logement-plus-grand-que-necessaire_8333925.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/economie/immobilier/un-quart-des-menages-en-ile-de-france-vivent-dans-un-logement-plus-grand-que-necessaire_8333925.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html",
+   "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-jean-castex-parle-de-degats-tres-importants-sur-200-km-de-voies_8334219.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -2277,7 +2401,8 @@
    "https://www.ansa.it/sito/notizie/economia/2026/12/17/stellantis-speculazioni-di-mercato-nessun-aumento-di-capitale_32c69ec9-9414-4d17-84d6-f760f44ecfd7.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-regina-deuropa-204-brillano-technoprobe-ed-stm_cdc6804e-02b6-4a40-87ee-5d993698f29f.html",
    "https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-AJKOsVpC",
-   "https://www.ilsole24ore.com/art/sky-wifi-quota-milione-famiglie-e-tv8-arriva-anche-sciarelli-AJCmvQpC"
+   "https://www.ilsole24ore.com/art/sky-wifi-quota-milione-famiglie-e-tv8-arriva-anche-sciarelli-AJCmvQpC",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-tokyo-apertura-in-rialzo-093_a209060d-babc-4830-999a-a15b3cc5dfff.html"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -2324,7 +2449,10 @@
    "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
    "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain"
+   "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
+   "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
   ],
   "us": [
    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -2339,7 +2467,8 @@
    "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
    "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
    "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-   "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+   "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
   ],
   "ar": [
    "https://www.clarin.com/energia-y-mineria/petroleo-baja-nafta-esperar-anticipo-presidente-ypf_0_y8sbKtcNW9.html",
@@ -2372,7 +2501,15 @@
    "https://www.infobae.com/economia/2026/12/17/el-consumo-tuvo-un-leve-repunte-en-noviembre-segun-una-medicion-privada-que-rubros-todavia-no-repuntan/",
    "https://www.infobae.com/economia/2026/12/17/el-gobierno-volvio-a-tener-superavit-fiscal-en-noviembre/",
    "https://www.infobae.com/economia/2026/12/17/caputo-aclaro-que-el-swap-con-eeuu-es-solo-para-el-tipo-de-cambio-y-que-negocian-otro-mecanismo-para-la-recompra-de-deuda/",
-   "https://www.infobae.com/economia/2026/12/17/el-riesgo-pais-cayo-7-y-quedo-cerca-de-los-800-puntos-mientras-las-acciones-argentinas-se-dispararon-hasta-8-en-wall-street/"
+   "https://www.infobae.com/economia/2026/12/17/el-riesgo-pais-cayo-7-y-quedo-cerca-de-los-800-puntos-mientras-las-acciones-argentinas-se-dispararon-hasta-8-en-wall-street/",
+   "https://www.clarin.com/economia/central-suspendio-banco-investigado-ruta-dolar-blue-galicia-hara-cargo-depositos_0_46nB5iggk3.html",
+   "https://www.clarin.com/economia/medio-crisis-textil-carlos-santo-asumio-presidencia-fundacion-pro-tejer_0_cJG74okmYf.html",
+   "https://www.clarin.com/economia/corporacion-america-amplia-negocio-brasil-control-aeropuerto-brasilia-nuevas-terminales_0_kIt03BE8GJ.html",
+   "https://www.clarin.com/economia/baja-petroleo-clave-desinflar-indice-mayorista-darle-margen-milei-festejar_0_Wu9efznkPz.html",
+   "https://www.ambito.com/economia/compras-navidad-ahorro-todas-las-promociones-bancarias-descuentos-y-reintegros-n6356039",
+   "https://www.infobae.com/economia/2026/12/18/dolar-inflacion-salarios-y-actividad-las-claves-del-proyecto-de-presupuesto-2027-que-aprobo-el-senado/",
+   "https://www.infobae.com/economia/2026/12/17/el-bcra-suspendio-la-operatoria-de-un-banco-regional-por-30-dias-que-tienen-que-saber-sus-clientes/",
+   "https://www.infobae.com/economia/2026/12/17/corporacion-america-airports-se-quedo-con-el-control-total-del-aeropuerto-de-brasilia-por-usd-59-millones/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -2384,7 +2521,10 @@
    "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/xi-charms-trump/",
    "https://www.japantimes.co.jp/news/2026/12/17/japan/tokyo-high-rise-three-dead/",
    "https://www.japantimes.co.jp/news/2026/12/17/japan/2024-haneda-crash-report/",
-   "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/consumption-tax-survey/"
+   "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/consumption-tax-survey/",
+   "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/",
+   "https://www.japantimes.co.jp/news/2026/12/18/world/politics/lutnick-chip-control-gaps/",
+   "https://www.japantimes.co.jp/news/2026/12/18/world/politics/burnham-house-of-lords/"
   ],
   "sa": [
    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
@@ -2401,7 +2541,16 @@
    "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-   "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss"
+   "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+   "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -2435,7 +2584,24 @@
    "https://www.elfinanciero.com.mx/nacional/2026/12/17/llego-al-fallo-piden-expulsar-a-miguel-angel-yunes-de-gym-en-polanco-por-voto-a-la-reforma-judicial/",
    "https://www.elfinanciero.com.mx/economia/2026/12/17/el-ultimo-vuelo-del-halcon-jonathan-heath-se-despide-de-banxico-con-tasa-de-625/",
    "https://expansion.mx/finanzas-personales/2026/12/17/documentos-oficiales-estafadores-datos-tarjetas-bancarias",
-   "https://www.elfinanciero.com.mx/mundo/2026/12/17/ordenan-quitarle-tobillera-electronica-a-cristina-fernandez-planea-diagrama-electoral-para-2027/"
+   "https://www.elfinanciero.com.mx/mundo/2026/12/17/ordenan-quitarle-tobillera-electronica-a-cristina-fernandez-planea-diagrama-electoral-para-2027/",
+   "https://expansion.mx/empresas/2026/12/17/volaris-amplia-vuelos-aicm-seis-ciudad-estadounidenses",
+   "https://expansion.mx/finanzas-personales/2026/12/17/invertir-aguinaldo-cetes-nu-mercado-pago-klar",
+   "https://expansion.mx/mercados/2026/12/17/nvidia-salta-11-75-y-lidera-el-rebote-de-wall-street",
+   "https://expansion.mx/empresas/2026/12/17/dr-simi-inversion-planta-chalco",
+   "https://expansion.mx/tecnologia/2026/12/17/camaras-llegada-a-la-luna-se-venden-en-mexico",
+   "https://expansion.mx/economia/2026/12/17/fernando-chico-pardo-reconocimiento-internacional-arte",
+   "https://expansion.mx/empresas/2026/12/17/tomas-milmo-iguala-oferta-flo-networks-axtel",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/17/sabrina-sabrok-afirma-que-se-le-revento-una-protesis-del-gluteo-por-bache-en-edomex/",
+   "https://www.elfinanciero.com.mx/empresas/2026/12/17/cuanto-debe-pemex-a-sus-proveedores-concamin-calcula-adeudos-por-700-mil-mdp/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/17/juzgado-decreta-caducidad-de-demanda-de-universal-music-contra-christian-nodal/",
+   "https://www.elfinanciero.com.mx/empresas/2026/12/17/samsung-reduce-produccion-en-mexico-que-paso/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/17/que-sabemos-de-la-falla-tectonica-san-ramon-que-lleva-anos-sin-liberar-energia-y-amenaza-chile/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/17/desmantelan-narcolaboratorio-en-sinaloa-incautan-mas-de-25-toneladas-de-metanfetamina-en-cosala/",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/17/hoy-no-circula-en-cdmx-y-edomex-viernes-18-de-diciembre-de-2026-placas-9-y-0-no-salen-source-ia/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/17/netflix-mete-otro-golazo-adquiere-los-derechos-para-retransmitir-mundiales-2030-y-2034-en-eu/",
+   "https://www.elfinanciero.com.mx/mercados/2026/12/17/bmv-wall-street-hoy-17-de-diciembre-de-2026/",
+   "https://www.elfinanciero.com.mx/deportes/2026/12/06/la-historia-del-hijo-de-hugo-sanchez-que-murio-por-un-boiler-en-polanco-ese-maldito-dia-me-quede-paralizado/"
   ]
  },
  "version": 2
