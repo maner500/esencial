@@ -242,58 +242,6 @@
       "url": "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html"
      }
     ]
-   },
-   {
-    "titulo": "Ralentización del crecimiento del sector privado en la zona euro en diciembre",
-    "explicacion": "En diciembre, la actividad del sector privado de la zona euro mostró una nueva desaceleración. El índice PMI compuesto cayó a 51,3 puntos, frente a los 51,9 de noviembre, marcando la peor cifra en seis meses. Esta caída sugiere que el Producto Interno Bruto (PIB) creció solo un 0,2% entre octubre y diciembre, la mitad del ritmo registrado en el tercer trimestre. El descenso del PMI indica que, aunque la economía sigue expandiéndose, lo hace a un ritmo más lento que en los meses anteriores, lo que podría afectar las expectativas de crecimiento futuro.",
-    "porque": "Es importante porque el PMI es un indicador adelantado de la salud económica; una caída sugiere menor dinamismo y posibles retos para la política monetaria y el empleo.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://www.expansion.com/economia/2026/12/16/pmi-eurozona-toca-minimos-6-meses-sugiere-crecimiento-0-2-cuarto-trimestre.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Moncloa anuncia que los decretos del lunes se debatirán en el Pleno del 29 de noviembre",
-    "explicacion": "El Gobierno de España informó que los decretos que se aprobarán el próximo lunes serán presentados al Pleno resultante del 29 de noviembre. Este pleno se constituirá el miércoles siguiente, lo que indica que la discusión y votación de esas normas se realizará en esa sesión. La información proviene de la propia Moncloa, que comunicó la agenda legislativa sin detallar el contenido de los decretos.",
-    "porque": "La relevancia radica en que el calendario parlamentario determina cuándo se debatirán y aprobarán medidas que pueden afectar a la economía y a la sociedad.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://www.expansion.com/economia/2026/12/16/sanchez-estudia-renovar-ayudas-guerra-iran-ultimo-consejo-ministros-lunes.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Los transportistas posponen la huelga navideña y anuncian paro indefinido a partir del 15 de enero",
-    "explicacion": "Los sindicatos de transportistas (CC OO) cancelaron la huelga que habían programado para la época navideña. La medida se tomó como respuesta al retraso de la Seguridad Social en tramitar las solicitudes de jubilación anticipada del colectivo. En su lugar, los sindicatos han llamado a un paro indefinido que comenzará el 15 de enero, indicando su intención de mantener la presión hasta que se resuelvan sus demandas.",
-    "porque": "Este anuncio es significativo porque una paralización del sector del transporte puede afectar la cadena de suministro y la actividad económica a nivel nacional.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html"
-     }
-    ]
-   },
-   {
-    "titulo": "El cibercrimen se consolida como la mayor amenaza para la banca",
-    "explicacion": "Los reguladores han advertido que el sector bancario debe reforzar sus defensas tecnológicas ante el creciente riesgo de ciberataques. Según la fuente, la actividad delictiva en línea se ha convertido en la principal preocupación para las entidades financieras, superando a otras amenazas tradicionales. Se insta a los bancos a implementar medidas preventivas y a actualizar sus sistemas de seguridad para evitar un posible colapso tecnológico. La presión regulatoria busca minimizar el impacto de posibles brechas de datos y garantizar la estabilidad del sistema financiero ante ataques cada vez más sofisticados.",
-    "porque": "Un fallo de seguridad puede generar pérdidas millonarias y erosionar la confianza de los clientes, poniendo en riesgo la estabilidad del sistema bancario.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://elpais.com/economia/2026-12-16/la-ciberseguridad-se-convierte-en-la-principal-amenaza-de-la-banca-estamos-viviendo-unos-meses-freneticos.html"
-     }
-    ]
    }
   ],
   "us": [
@@ -350,6 +298,19 @@
    }
   ],
   "cn": [
+   {
+    "titulo": "China mantiene su ritmo de inversión a pesar de la caída de los acuerdos internacionales",
+    "explicacion": "Entre enero y finales de agosto de 2024, el valor total de los acuerdos de inversión a nivel mundial aumentó un 33%, superando los 4 billones de dólares. Aunque la inversión en Asia disminuyó un 18,1% y los acuerdos dirigidos a China cayeron más de un 20%, el análisis de los datos sugiere que China sigue atrayendo capital de forma distinta, enfocándose en sectores y socios diferentes a los tradicionales estadounidenses y transatlánticos. Este patrón indica que el país está participando en una carrera de inversión alternativa, no necesariamente reflejada en los números globales de acuerdos.",
+    "porque": "Muestra que la percepción de una desaceleración en la inversión china puede ser engañosa y que el país sigue siendo un actor clave en la dinámica global de capital.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3378297/china-isnt-losing-investment-race-its-running-different-one"
+     }
+    ]
+   },
    {
     "titulo": "China emplea robots y drones para deshielo de líneas eléctricas ante récord de demanda invernal",
     "explicacion": "Frente a intensas nevadas y lluvias heladas que afectan varias regiones, China está usando robots y drones con navegación por el satélite BeiDou para eliminar el hielo de las líneas de alta tensión. Según documentos oficiales, al menos nueve provincias, entre ellas Yunnan, Hunan y Sichuan, han desplegado estos equipos para evitar interrupciones en el suministro eléctrico, ya que la demanda de energía en invierno ha alcanzado niveles récord y amenaza la estabilidad de la red.",
@@ -554,6 +515,19 @@
   ],
   "de": [
    {
+    "titulo": "Alemania y Francia duplican su participación en el fabricante de tanques KNDS",
+    "explicacion": "El gobierno alemán ha completado una inversión de gran envergadura en la empresa conjunta de defensa KNDS, alcanzando una participación del 50 por ciento. Con este movimiento, Alemania y Francia pasarán a poseer la misma proporción de acciones en la compañía. KNDS es conocida por producir el famoso tanque de combate Leopard 2, entre otros sistemas militares. La operación se ha formalizado y está lista para entrar en vigor, consolidando la colaboración franco‑alemana en el sector de la defensa. Esta ampliación de la participación estatal refuerza la capacidad productiva y la autonomía estratégica de ambos países en materia de armamento.",
+    "porque": "Refuerza la cooperación europea en defensa y garantiza el control nacional sobre una pieza clave del equipamiento militar.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html"
+     }
+    ]
+   },
+   {
     "titulo": "Fabricantes chinos se benefician de la prima estatal para coches eléctricos",
     "explicacion": "Según un estudio, la bonificación gubernamental para la compra de vehículos eléctricos está favoreciendo a fabricantes fuera de Europa. Aproximadamente un tercio de los coches eléctricos subvencionados se producen fuera de la UE, y la mayor parte de esa proporción proviene de China. Esto indica que la política de incentivos está impulsando la demanda de modelos importados, lo que beneficia a la industria automotriz china en el mercado europeo.",
     "porque": "Muestra cómo las ayudas públicas pueden influir en la competitividad internacional del sector automotriz.",
@@ -716,52 +690,74 @@
       "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
      }
     ]
-   },
-   {
-    "titulo": "La UE e India firman el mayor acuerdo de libre comercio del mundo",
-    "explicacion": "La Unión Europea e India han firmado un acuerdo que crea la zona de libre comercio más grande a nivel global. Las empresas alemanas esperan conseguir más contratos gracias a este pacto, aunque el mercado indio sigue siendo muy competitivo. El acuerdo, que se firmó después de años de negociaciones y una primera ronda de acuerdos en enero, establece nuevas reglas para el intercambio comercial entre ambas partes y busca profundizar sus relaciones económicas.",
-    "porque": "Este tratado puede abrir nuevas oportunidades de negocio para empresas europeas y reforzar los lazos comerciales entre dos grandes economías.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html"
-     },
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Aumento del 4,7 % en las pensiones del sector público",
-    "explicacion": "Este año las pensiones de los empleados del sector público han subido un 4,7 % respecto al año anterior. El incremento se refleja en el promedio de las pensiones percibidas, y al mismo tiempo ha aumentado el número de funcionarios que se han jubilado. Los datos indican una mejora en los ingresos de los pensionistas del Estado.",
-    "porque": "El aumento mejora el poder adquisitivo de los pensionistas y refleja la política salarial del sector público.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Reiche busca reforzar el suministro de gas para el invierno",
-    "explicacion": "Ante niveles bajos de llenado en los depósitos de gas, la ministra de Economía, Reiche, ha anunciado medidas para asegurar el suministro de gas de cara al invierno. Aunque la política de la CDU asegura que no hay motivo de alarma, se están tomando acciones adicionales para garantizar la disponibilidad del recurso durante la temporada fría.",
-    "porque": "Garantizar el suministro de gas es crucial para evitar posibles cortes de energía en los meses de mayor demanda.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html"
-     }
-    ]
    }
   ],
   "fr": [
+   {
+    "titulo": "El gran almacén parisino BHV será liquidado en enero de 2027",
+    "explicacion": "El tribunal de actividades económicas de París celebró una audiencia a puerta cerrada y decidió no aceptar ninguna de las propuestas de compra para el BHV. Por ello, la liquidación judicial del establecimiento se anunciará oficialmente el 11 de enero de 2027, según el abogado de los trabajadores. La medida implica el despido de cerca de 660 empleados del histórico gran almacén.",
+    "porque": "El cierre del BHV afecta a cientos de puestos de trabajo y a la oferta comercial del centro de París.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Descarrilamiento de una prueba de tren Oxygène retrasa la renovación de los Corail",
+    "explicacion": "El 10 de diciembre, un tren de pruebas del fabricante español CAF se descarriló, dañando unos 200 kilómetros de vía y provocando la interrupción del tráfico ferroviario entre París, Orléans, Limoges y Toulouse hasta el 29 de diciembre. Este incidente pone en riesgo la puesta en marcha de los nuevos trenes que deben sustituir a los antiguos Corail a partir del verano de 2027.",
+    "porque": "El retraso compromete la modernización de la flota ferroviaria y afecta la movilidad en varias regiones.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/sncf-le-deraillement-d-une-rame-d-essai-oxygene-perturbe-la-ligne-paris-orleans-limoges-toulouse-et-menace-le-calendrier-du-renouvellement-des-vieux-trains-corail_6822872_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Cierra el paso a nivel más peligroso de Francia tras 70 accidentes en 15 años",
+    "explicacion": "El paso a nivel situado en el Val-d'Oise, catalogado como el más peligroso del país, fue clausurado el viernes 18 de diciembre después de registrar 70 incidentes, incluidos cuatro mortales, en los últimos 15 años. Las autoridades anunciaron que se iniciarán obras y que otros pasos a nivel con riesgos similares podrían cerrarse próximamente.",
+    "porque": "La medida busca prevenir nuevos accidentes y mejorar la seguridad ferroviaria en la zona.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/societe/securite-routiere/le-passage-a-niveau-le-plus-dangereux-de-france-a-ferme-des-travaux-sont-prevus-pour-d-autres-juges-prioritaires_8335809.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "155 000 propietarios de paneles solares afectados por la rescisión de contratos con el Estado",
+    "explicacion": "Según ha señalado Floriane de Brabandère, presidenta de la Federación Nacional de la Energía Solar, más de ciento cincuenta y cinco mil particulares que poseen instalaciones fotovoltaicas verán modificada su relación contractual con el gobierno. La medida consiste en la terminación de los acuerdos que mantenían con el Estado, lo que implica que estos propietarios deberán buscar nuevas condiciones para la venta o el autoconsumo de la energía que generan. La alerta se dio en una entrevista en franceinfo, donde se subrayó la magnitud del grupo afectado y la posible repercusión en el sector de la energía solar doméstica.",
+    "porque": "Afecta directamente a cientos de miles de ciudadanos y puede influir en la confianza del mercado de energía renovable.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/budget/budget-2027-155-000-proprietaires-de-panneaux-solaires-affectes-par-la-resiliation-des-contrats-avec-l-etat_8335749.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "Presupuesto 2027 ejecutable reduce déficit según Banco de Francia",
+    "explicacion": "Emmanuel Moulin, en una intervención en franceinfo, informó que por primera vez desde 2024 el proyecto de presupuesto será aprobado antes de que finalice el año, lo que permite considerarlo \"ejecutable\". La autoridad monetaria asegura que este marco presupuestario facilitará la consecución de una reducción del déficit público. La novedad radica en la anticipación del proceso legislativo, que brinda mayor certidumbre a la planificación económica y financiera del país.",
+    "porque": "Demuestra un avance en la disciplina fiscal y brinda estabilidad a la política económica.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/replay-radio/l-interview-eco/c-est-un-budget-executable-qui-permettra-d-atteindre-une-reduction-du-deficit-assure-la-banque-de-france_8313498.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
    {
     "titulo": "Agrial y Terrena se fusionan y crean Orizera, la mayor cooperativa agroalimentaria de Francia",
     "explicacion": "Agrial y Terrena han unido sus actividades para dar origen a Orizera, la primera cooperativa del país en su sector. La nueva entidad agrupará marcas reconocidas como Paysan Breton, Père Dodu y Tipiak, que pertenecían a Terrena, y Soignon, Florette y Danao, que formaban parte de Agrial. Con esta fusión, la cooperativa ampliará su presencia en el mercado y consolidará una amplia gama de productos bajo un mismo grupo empresarial.",
@@ -1128,113 +1124,78 @@
       "url": "https://www.lemonde.fr/economie/article/2026/12/16/l-oreal-et-essilorluxottica-entrent-au-capital-d-armani_6822271_3234.html"
      }
     ]
-   },
-   {
-    "titulo": "Thibaut Guilluy mantiene su cargo en France Travail pese a críticas internas",
-    "explicacion": "El Parlamento ha aprobado una prórroga de tres años para Thibaut Guilluy como director general de France Travail, la agencia pública de empleo. La decisión se tomó a pesar de que su estilo de gestión y la forma en que ha liderado la transformación de la entidad han generado fuertes críticas dentro de la organización. Los opositores señalan problemas en su método de dirección, aunque no se especifican los detalles de esas críticas. La votación parlamentaria confirma la continuidad de Guilluy en el cargo durante el periodo señalado.",
-    "porque": "Mantener a Guilluy implica que la política de empleo del Estado seguirá bajo su dirección, lo que afecta la gestión de los servicios públicos de trabajo.",
-    "relevante": false,
-    "fecha": "2026-12-16T19:06:49.853803+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/16/thibaut-guilluy-reconduit-a-la-tete-de-france-travail-malgre-les-contestations-internes_6822257_823448.html"
-     }
-    ]
-   },
-   {
-    "titulo": "La fábrica Benta Lyon enfrenta liquidación por falta de liquidez",
-    "explicacion": "La planta industrial de Benta Lyon, considerada un símbolo del fracaso de la reconversión industrial del sector farmacéutico, está bajo riesgo de desaparecer. La empresa, que se encuentra en proceso de concurso de acreedores, será evaluada el jueves 17 de diciembre por el tribunal de actividades económicas de Lyon. El administrador judicial ha solicitado que la fábrica, que emplea a 130 trabajadores, sea puesta en liquidación debido a la ausencia de fondos suficientes para operar.",
-    "porque": "El cierre de la planta implicará la pérdida de cientos de empleos y evidencia los retos de la industria farmacéutica en Francia.",
-    "relevante": false,
-    "fecha": "2026-12-16T19:06:49.853803+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/16/l-usine-benta-lyon-symbole-de-l-echec-de-la-reconquete-industrielle-du-medicament-est-menacee-de-disparition_6822255_3234.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Senadores de derecha y centro abandonan el hemiciclo en protesta contra el presupuesto 2027",
-    "explicacion": "Un número significativo de senadores de la derecha y del centro abandonó la sala del Parlamento como muestra de protesta contra lo que describen como una \"mascarada presupuestaria\" del gobierno. Con esta acción poco frecuente, los legisladores buscan expresar su oposición a las decisiones del Primer Ministro en el proyecto de ley de finanzas, en particular al nivel de esfuerzo fiscal exigido a los gobiernos locales. La medida refleja un descontento con los criterios de distribución del gasto público propuestos para 2027.",
-    "porque": "La protesta subraya la tensión política en torno al presupuesto y podría influir en futuras negociaciones sobre la financiación de los entes locales.",
-    "relevante": false,
-    "fecha": "2026-12-16T19:06:49.853803+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/economie/budget/budget-2027-de-nombreux-senateurs-de-la-droite-et-du-centre-quittent-l-hemicycle-pour-denoncer-la-mascarade-budgetaire-du-gouvernement_8332425.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
-   },
-   {
-    "titulo": "Los cupos de carne de Sudamérica siguen vacíos en la UE",
-    "explicacion": "La Comisión Europea ha comunicado que los cupos de importación de carne de vacuno y pollo procedentes de América del Sur están muy lejos de alcanzarse. A pesar de las expectativas de un aumento de las exportaciones tras el acuerdo con el Mercosur, los volúmenes solicitados por los importadores europeos siguen siendo escasos. La falta de demanda se traduce en que los límites establecidos para estas carnes no se están utilizando, lo que indica que el mercado europeo no está absorbiendo la oferta sudamericana como se había anticipado. Esta situación mantiene la balanza comercial en niveles similares a los anteriores al acuerdo y no genera los ingresos esperados para los productores sudamericanos.",
-    "porque": "Muestra que el acuerdo Mercosur-UE no está generando el impulso comercial previsto y afecta a los exportadores de carne de la región.",
-    "relevante": false,
-    "fecha": "2026-12-16T19:06:49.853803+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/pour-le-bresil-ca-ne-vaut-pas-le-coup-pourquoi-la-catastrophe-redoutee-de-l-accord-avec-le-mercosur-n-a-finalement-pas-eu-lieu_8310273.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
-   },
-   {
-    "titulo": "STMicroelectronics firma un acuerdo multimillonario con Amazon para sus data centers",
-    "explicacion": "STMicroelectronics, el fabricante franco‑italiano de semiconductores, ha cerrado un contrato de varios miles de millones de dólares con la división de nube de Amazon. La empresa suministrará componentes que aumentarán la eficiencia energética de los centros de datos, una pieza clave para el desarrollo de la inteligencia artificial. Además, el acuerdo incluye la posibilidad de que Amazon adquiera una participación accionarial en STMicroelectronics.",
-    "porque": "Mejora la eficiencia de los centros de datos de Amazon y refuerza la presencia de STMicroelectronics en el sector de la nube.",
-    "relevante": true,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html"
-     }
-    ]
-   },
-   {
-    "titulo": "El INSEE prevé escasa recuperación de la economía francesa en 2027",
-    "explicacion": "Según las proyecciones del INSEE, la actividad económica de Francia mostrará un crecimiento muy limitado en 2027. Se espera que el producto interior bruto avance solo un 0,2 % en el cuarto trimestre y un 0,1 % en los dos primeros trimestres del año. Estas cifras reflejan la incertidumbre política y la caída del poder adquisitivo que afectan al país.",
-    "porque": "Indica que la economía francesa seguirá estancada, lo que puede influir en decisiones de inversión y política fiscal.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/16/pas-d-embellie-en-vue-pour-l-economie-francaise-en-2027-sur-laquelle-devraient-peser-les-incertitudes-liees-a-la-presidentielle-la-baisse-du-pouvoir-d-achat-la-remontee-du-chomage-et-le-cout-de-la-dette_6822231_3234.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Los pisos nuevos en Francia encuentran cada vez menos compradores",
-    "explicacion": "A pesar de la escasez de viviendas en Francia, cientos de apartamentos de nueva construcción están teniendo dificultades para venderse. En los últimos tres meses, el número de transacciones ha caído más del 20 %. Los promotores inmobiliarios advierten de una posible crisis histórica en el sector, aunque continúan intentando atraer a los compradores con distintas estrategias.",
-    "porque": "Una caída significativa en la venta de viviendas nuevas puede agravar la falta de oferta habitacional y afectar al mercado inmobiliario.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-les-logements-neufs-trouvent-de-moins-en-moins-d-acheteurs_8332044.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
-   },
-   {
-    "titulo": "La producción agrícola cae casi un 6% en 2026 por la sequía y los precios suben",
-    "explicacion": "En 2026, la producción vegetal experimentó una disminución cercana al 6%, según una estimación del INSEE. Las altas temperaturas y la escasez de lluvias fueron los principales factores que afectaron los cultivos, reduciendo los rendimientos. A pesar de esta caída, el impacto en el mercado se vio atenuado porque los precios de los productos agrícolas aumentaron de forma notable, compensando en parte la pérdida de volumen. El informe destaca que la combinación de condiciones climáticas adversas y la reacción de los precios ha sido clave para entender la evolución del sector agrícola durante el año.",
-    "porque": "Muestra cómo el clima extremo afecta la oferta y cómo los precios pueden amortiguar la caída de la producción, información esencial para agricultores, consumidores y responsables de política económica.",
-    "relevante": true,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/la-production-agricole-a-chute-de-pres-de-6-en-2026-a-cause-de-la-secheresse-les-prix-en-nette-hausse-selon-une-estimation-de-l-insee_8331831.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
    }
   ],
   "it": [
+   {
+    "titulo": "Permira y CDP Equity se suman a Rina como nuevos socios estratégicos",
+    "explicacion": "El fondo italiano de inversión ha decidido vender su participación minoritaria en la compañía Rina, permitiendo que los grupos de inversión Permira y CDP Equity ingresen como nuevos socios estratégicos. Esta operación implica un cambio en la estructura accionarial de Rina, aunque no se especifican los montos ni los porcentajes involucrados. La entrada de estos inversores busca reforzar la posición de la empresa en su sector y aportar capital para futuros proyectos. La noticia se centra en la cesión de la participación minoritaria y la incorporación de los nuevos socios.",
+    "porque": "Modifica la composición accionarial de Rina y puede influir en su estrategia de crecimiento.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/permira-e-cdp-equity-entrano-in-rina-come-nuovi-partner-strategici_769c2f76-f457-4ffb-80a4-c316534ab7fc.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Stellantis cierra en alza tras tocar su mínimo histórico en bolsa",
+    "explicacion": "El valor de las acciones de Stellantis alcanzó su nivel más bajo en la jornada, con caídas de hasta el 5 % durante la sesión. Posteriormente, el precio se recuperó progresivamente, logrando cerrar con un aumento del 2 % respecto al cierre anterior. Analistas mostraron cautela ante la posibilidad de que la compañía vuelva a registrar caja positiva solo en 2027, mientras sindicatos pidieron la intervención del gobierno liderado por Meloni. La volatilidad refleja incertidumbres sobre la rentabilidad futura y la presión de los grupos laborales.",
+    "porque": "Indica la volatilidad del mercado y la preocupación de inversores y sindicatos sobre la recuperación financiera de Stellantis.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-dopo-il-minimo-storico-chiude-in-rialzo-in-borsa-analisti-cauti_b4c7fb13-eca7-4928-8bf9-b155eae34056.html"
+     },
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-tocca-il-minimo-storico-in-borsa-poi-chiude-in-rialzo-del-2_6eb5082f-3973-48f3-a407-b8d1c9af57c6.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Bankitalia confirma crecimiento del PIB pero advierte alta inflación e incertidumbre",
+    "explicacion": "El Banco Central de Italia ha confirmado que el Producto Interno Bruto crecerá un 0,9 % en 2026, manteniendo los niveles de consumo. Sin embargo, advierte que la inflación sigue en aumento y que el entorno económico está marcado por una elevada incertidumbre, influida por conflictos bélicos y la evolución de la inteligencia artificial. Estas observaciones subrayan la dualidad entre crecimiento moderado y presiones inflacionarias en la economía italiana.",
+    "porque": "Resalta la tensión entre crecimiento económico y riesgos inflacionarios, importante para políticas monetarias y decisiones de inversión.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/bankitalia-conferma-la-crescita-ma-cresce-linflazione-incertezza-elevata_24b90e06-6715-4793-8baa-48169785bf18.html"
+     }
+    ]
+   },
+   {
+    "titulo": "El spread entre BTP y Bund se mantiene en 100 puntos básicos",
+    "explicacion": "El diferencial de rentabilidad entre los bonos italianos (BTP) y los alemanes (Bund) se ha estabilizado en 100 puntos básicos. Este nivel indica que los inversores siguen percibiendo un riesgo adicional al comprar deuda italiana en comparación con la alemana. La estabilidad del spread sugiere que, al menos en el corto plazo, no hay movimientos bruscos en la percepción de riesgo de Italia. El dato se complementa con la información de que el rendimiento del bono del Tesoro italiano se sitúa en el 4,18%, lo que refleja la rentabilidad que exigen los mercados por prestar a Italia.",
+    "porque": "Muestra la percepción de riesgo de la deuda italiana frente a la alemana y ayuda a los inversores a valorar la estabilidad del mercado de bonos.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/lo-spread-tra-btp-e-bund-chiude-stabile-a-100-punti-base_0f270323-05af-47c5-a5a7-f158e73ed405.html"
+     }
+    ]
+   },
+   {
+    "titulo": "El gas sube ligeramente en el mercado de Amsterdam",
+    "explicacion": "El precio del gas natural experimentó un aumento del 0,8%, alcanzando los 70,3 euros por megavatio hora en el mercado de referencia de Amsterdam, que sirve como referencia para gran parte de Europa. Este leve alza indica una ligera presión alcista en los precios del gas, aunque el movimiento es moderado. El mercado de Amsterdam es seguido de cerca por los participantes del sector energético europeo, ya que sus precios influyen en los costos de suministro y en la planificación de la producción de energía.",
+    "porque": "El incremento del precio del gas afecta los costos energéticos en Europa y puede influir en la inflación y en la política energética.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/il-gas-in-lieve-rialzo-08-a-703-euro-al-megawattora_3c98e008-233f-4d64-87c2-ab26bb96ccbb.html"
+     }
+    ]
+   },
    {
     "titulo": "Alkeemia inicia nueva producción de grafito",
     "explicacion": "Alkeemia, empresa del sector químico, ha anunciado que entre febrero y marzo pondrá en marcha una nueva línea de producción de grafito. La iniciativa forma parte de su plan de expansión y busca cubrir la creciente demanda de este material en distintas industrias, como la de baterías y la automotriz. La visita del ministro Urso al establecimiento subraya el interés del gobierno en impulsar la industria nacional y en fomentar la creación de empleo. Se espera que la nueva planta genere puestos de trabajo y contribuya al desarrollo tecnológico del país. La información disponible se limita a la fase de inicio de la producción y la presencia del ministro.",
@@ -1554,110 +1515,6 @@
       "url": "https://www.ilsole24ore.com/art/made-italy-54percento-superyacht-portafoglio-ordini-mondiale-AJAjRtoC"
      }
     ]
-   },
-   {
-    "titulo": "Inaugurado el demostrador de reactor de cuarta generación enfriado con plomo en Brasimone",
-    "explicacion": "En Brasimone, Italia, se ha puesto en marcha el demostrador de un reactor nuclear de cuarta generación que utiliza plomo como refrigerante. El proyecto es una colaboración entre la empresa Newcleo y el organismo de investigación Enea. Este tipo de reactor pertenece a la llamada \"cuarta generación\", que busca mejorar la seguridad y la eficiencia frente a los diseños tradicionales. El objetivo a medio plazo es que, para el año 2030, los primeros reactores comerciales de esta tecnología estén operativos. La puesta en funcionamiento del demostrador permite validar los sistemas de enfriamiento y los componentes críticos antes de su escalado a plantas de generación de energía.",
-    "porque": "Es un paso clave para la adopción de tecnologías nucleares más seguras y eficientes, y marca el inicio de una posible expansión comercial a partir de 2030.",
-    "relevante": false,
-    "fecha": "2026-12-16T19:06:49.853803+00:00",
-    "fuentes": [
-     {
-      "medio": "Il Sole 24 Ore",
-      "url": "https://www.ilsole24ore.com/art/nucleare-brasimone-avviato-dimostratore-reattore-raffreddato-piombo-AJf7dFoC"
-     }
-    ]
-   },
-   {
-    "titulo": "El precio del gas cae a 67,74 euros, su nivel más bajo desde agosto pasado",
-    "explicacion": "En los mercados europeos, el precio del gas natural ha descendido a 67,74 euros por megavatio hora, alcanzando su nivel más bajo desde el agosto anterior. La caída se refleja en el índice TTF de Ámsterdam, que registró una disminución del 5,7 % en el mismo periodo. Este descenso indica una presión a la baja en los precios mayoristas del gas, aunque no se especifican las causas detrás de la variación. La información proviene de los datos de precios publicados recientemente y muestra la tendencia actual del mercado energético en la región.",
-    "porque": "Importa porque el precio del gas afecta tanto a los consumidores como a la industria, influyendo en la inflación y en la competitividad de la economía europea.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:38:25.593039+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-prezzo-del-gas-scende-a-6774-euro-ai-minimi-da-agosto-scorso_7b95897a-a3c6-45aa-9326-ebd85fe99442.html"
-     }
-    ]
-   },
-   {
-    "titulo": "La Borsa de Milán cierra a la baja mientras cae Stellantis y Cucinelli",
-    "explicacion": "En la jornada de hoy la bolsa de Milán terminó con una ligera caída, siguiendo la tendencia de los mercados europeos. Las acciones de Stellantis y la firma de moda Cucinelli fueron de las que más descendieron. En contraste, Stm mostró un desempeño brillante y Unipol tuvo resultados positivos. El diferencial entre el rendimiento de los bonos italianos (BTP) y los alemanes (Bund) se situó en 103 puntos, indicando una mayor percepción de riesgo en la deuda italiana respecto a la alemana.",
-    "porque": "Refleja la sensibilidad de los mercados italianos a la evolución de sus principales empresas y al spread de deuda.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html"
-     }
-    ]
-   },
-   {
-    "titulo": "El spread BTP-Bund sube a 103 puntos y el rendimiento del BTP a 10 años alcanza el 4,13%",
-    "explicacion": "El diferencial entre los bonos italianos y alemanes cerró en 103 puntos, señalando un aumento del riesgo percibido sobre la deuda italiana. Al mismo tiempo, el rendimiento del bono italiano a diez años subió hasta el 4,13%, lo que indica una mayor presión sobre los costos de financiación del Estado. Estos indicadores son observados de cerca por inversores y autoridades financieras.",
-    "porque": "Un mayor spread y rendimiento encarecen la financiación pública y pueden influir en la política económica.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/lo-spread-tra-btp-e-bund-chiude-in-rialzo-a-013-punti_9b794334-407f-4b59-a678-0d4345062d95.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Reforma fiscal: cambia la naturaleza del impuesto a los bancos y aumenta el ingreso estatal",
-    "explicacion": "El gobierno aprobó una modificación en la forma de gravar a los bancos, lo que eleva los ingresos fiscales por encima de los 5.000 millones de euros. La medida, conocida como Equita, fue diseñada para reforzar la recaudación sin vulnerar la constitucionalidad, ya que los posibles cuestionamientos fueron descartados. Con este cambio, el Estado espera contar con recursos adicionales para sus finanzas.",
-    "porque": "Incrementa la capacidad de recaudar del Estado y fortalece la sostenibilidad fiscal.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/manovra-cambia-natura-il-prelievo-sulle-banche-il-gettito-per-lo-stato-sale_39478abe-4fd0-49f3-a4aa-eedc606415b6.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Arvedi invierte 2,800 millones en Italia y mantiene líneas de acabado en Génova y Novi Ligure",
-    "explicacion": "El grupo industrial Arvedi ha anunciado una inversión de 2,800 millones de euros destinada a reforzar sus operaciones en Italia. La partida incluye la conservación de las líneas de acabado de los complejos de Génova y Novi Ligure, garantizando su suministro a través del mercado de la Unión Europea. Con esta medida, la empresa busca asegurar la continuidad productiva y preservar los puestos de trabajo vinculados a esas instalaciones. La decisión se enmarca en una estrategia de consolidación de la cadena de valor interno, evitando la externalización de procesos críticos. Además, la inversión total apunta a modernizar la infraestructura y mejorar la competitividad del sector metalúrgico italiano.",
-    "porque": "Mantener la producción local protege empleos y refuerza la capacidad industrial de la región.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/urso-piano-arvedi-da-28-miliardi-di-investimenti-e-oltre-5-mila-occupati_d3b70fcc-6448-4085-afde-548038b7ff37.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Mapei duplica su capacidad productiva con una nueva planta en Baviera",
-    "explicacion": "Mapei, líder mundial en materiales de construcción, continúa su expansión internacional con la construcción de una nueva fábrica en Bruckbach, situada en la Alta Baviera, Alemania. El proyecto forma parte de la estrategia de la compañía para aumentar su presencia en el mercado europeo y responder a la creciente demanda de sus productos. La nueva instalación ampliará significativamente la capacidad productiva de la empresa, permitiendo una mayor oferta de soluciones para la construcción. Se espera que la planta genere empleo y contribuya al desarrollo económico de la zona, reforzando la posición de Mapei como referente del sector.",
-    "porque": "El aumento de capacidad fortalece la oferta de materiales de construcción en Europa y crea empleo local.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "Il Sole 24 Ore",
-      "url": "https://www.ilsole24ore.com/art/mapei-raddoppio-germania-AJ6EoynC"
-     }
-    ]
-   },
-   {
-    "titulo": "Leonardo y la Región de Liguria firman un acuerdo para impulsar IA y ciberseguridad",
-    "explicacion": "El grupo Leonardo y la Región de Liguria han suscrito una intesa destinada a desarrollar proyectos en inteligencia artificial, gestión de datos y ciberseguridad. El objetivo del convenio es integrar las competencias industriales y científicas de ambas partes para crear soluciones tecnológicas avanzadas. La colaboración busca fomentar la innovación, mejorar la protección de infraestructuras críticas y potenciar la competitividad de la región en sectores estratégicos. Se prevé la puesta en marcha de iniciativas conjuntas que involucren a universidades, centros de investigación y empresas locales, con el fin de generar valor añadido y atraer inversiones.",
-    "porque": "Impulsar IA y ciberseguridad refuerza la innovación regional y protege infraestructuras clave.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "Il Sole 24 Ore",
-      "url": "https://www.ilsole24ore.com/art/intesa-leonardo-e-regione-liguria-sviluppo-ai-e-cibersicurezza-AJpBiqnC"
-     }
-    ]
    }
   ],
   "gb": [
@@ -1867,100 +1724,133 @@
       "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss"
      }
     ]
-   },
-   {
-    "titulo": "BBC amplía la cuota de licencia a todos los hogares",
-    "explicacion": "El director general de la BBC, Matt Brittin, anunció un nuevo plan que extiende el pago de la cuota de licencia a todas las viviendas, sin excepción. Según Brittin, la medida aporta \"claridad\" al modelo de financiación de la cadena y permite que el servicio público llegue a un público más amplio. La propuesta, presentada por el responsable de la BBC, busca simplificar el sistema actual y asegurar recursos estables para la producción de contenidos. La iniciativa también pretende evitar confusiones sobre quién debe pagar y garantizar la sostenibilidad financiera de la organización a largo plazo.",
-    "porque": "Importa porque afecta la forma en que se financia la BBC, una de las principales fuentes de información y entretenimiento del Reino Unido, y puede influir en la disponibilidad de contenidos para la población.",
-    "relevante": false,
-    "fecha": "2026-12-16T19:06:49.853803+00:00",
-    "fuentes": [
-     {
-      "medio": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "La inflación del Reino Unido sube en septiembre por los precios de la gasolina y el diésel",
-    "explicacion": "En septiembre, la inflación en el Reino Unido volvió a incrementarse. El principal motor de este repunte fueron los precios más altos de la gasolina y del diésel, que empujaron al alza el índice general de precios al consumo. No se proporcionan datos exactos de la tasa de inflación ni de la magnitud del aumento de los combustibles, pero el mensaje subraya que los costos de la energía siguen siendo un factor clave en la evolución de la inflación británica.",
-    "porque": "Muestra cómo los precios de la energía pueden revertir la tendencia a la baja de la inflación y afectar el poder adquisitivo de los hogares.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "El Gobierno propone una cuota de £150 para financiar la BBC y recortar la licencia a £180",
-    "explicacion": "El primer ministro ha anunciado que, bajo un nuevo modelo de financiación, se solicitará a todos los hogares del Reino Unido una contribución de £150. Esta medida acompañará a la reducción de la tarifa de licencia tradicional, que pasará de £180 a una cifra menor. La propuesta implica que la financiación de la BBC se diversifique, pasando de una licencia única a un aporte generalizado a los hogares, aunque no se especifican los detalles de la reducción exacta de la licencia.",
-    "porque": "Implica un cambio estructural en la forma en que se financia la BBC, afectando a todos los contribuyentes.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "El expresidente de NatWest advierte que el plan de crecimiento de Burnham necesita la ampliación de Heathrow",
-    "explicacion": "Sir Howard Davies, antiguo presidente de NatWest, ha señalado que la agenda de crecimiento del alcalde de Manchester, Andy Burnham, podría verse comprometida si no se avanza con la construcción de una tercera pista en el aeropuerto de Heathrow y si se retrasan los cambios en el gasto del bienestar. Davies, que ha asesorado al gobierno sobre la expansión del aeropuerto, insta al primer ministro a apoyar el proyecto de la tercera pista y a reducir el gasto en bienestar para garantizar el éxito de los planes de desarrollo regional.",
-    "porque": "Destaca la dependencia de grandes infraestructuras y la política de bienestar para impulsar el crecimiento económico regional.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee"
-     }
-    ]
-   },
-   {
-    "titulo": "Plan de 10 años para integrar IA en servicios públicos del Reino Unido",
-    "explicacion": "El alcalde Andy Burnham propone que la inteligencia artificial se convierta en una capa fundamental en todos los ámbitos del sector público y la economía británica durante la próxima década. El documento indica que el NHS debería emplear IA en la detección de cáncer, que las escuelas podrían usarla para tutorías personalizadas y que los ayuntamientos la aplicarían en decisiones de planificación y en la evaluación de apoyos escolares. Además, Burnham iniciará una negociación en el G20 para lograr un acuerdo internacional sobre IA, aunque reconoce que conseguir la participación de EE. UU. y China será complicado.",
-    "porque": "Define la dirección tecnológica del sector público y busca un marco global que influirá en la competitividad y la regulación del país.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "The Guardian",
-      "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology"
-     }
-    ]
-   },
-   {
-    "titulo": "Bonos del Tesoro indexados al IPC en el Reino Unido",
-    "explicacion": "Los bonos indexados al índice de precios al consumidor (Retail Prices Index) son títulos de deuda emitidos por el Gobierno británico, conocidos como gilts. Estos instrumentos pagan intereses dos veces al año y el importe de los pagos se ajusta según la evolución del índice de precios, garantizando que el rendimiento mantenga su poder adquisitivo frente a la inflación.",
-    "porque": "Ofrecen a los inversores una protección contra la inflación, lo que los hace atractivos para fondos de pensiones y ahorradores que buscan preservar el valor real de sus inversiones.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "Bank of England",
-      "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026"
-     }
-    ]
-   },
-   {
-    "titulo": "Publicación del transcript de la entrevista al Gobernador del Banco de Inglaterra",
-    "explicacion": "El Banco de Inglaterra ha anunciado que pondrá a disposición del público la transcripción completa de la entrevista realizada al Gobernador. La declaración oficial indica que el documento será publicado, aunque no se especifican detalles adicionales sobre su contenido o fecha de difusión.",
-    "porque": "Permite la transparencia y el acceso a la información sobre la política monetaria y las decisiones del banco central, lo que es relevante para mercados y ciudadanos.",
-    "relevante": false,
-    "fecha": "2026-12-16T17:13:05.662832+00:00",
-    "fuentes": [
-     {
-      "medio": "Bank of England",
-      "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview"
-     }
-    ]
    }
   ],
   "ar": [
+   {
+    "titulo": "Riesgo país cerca de 800 puntos y el dólar a $1.650 impulsan al Merval",
+    "explicacion": "El indicador de riesgo país de JP Morgan, que mide el sobrecosto de la deuda, cayó más de 2% en la jornada, situándose alrededor de los 800 puntos básicos, su nivel más bajo desde octubre. En paralelo, el dólar minorista avanzó a $1.650. Los mercados locales reaccionaron: el MSCI Merval subió 2,2% y el ADR de Edenor lideró la mejora de acciones argentinas con un 9% de ganancia. El Banco Central de la República Argentina compró USD 36 millones en el mercado, mientras que el dólar oficial también se ubicó en $1.650.",
+    "porque": "Una reducción del riesgo país y la estabilidad del tipo de cambio favorecen la confianza de inversionistas y pueden impulsar la inversión en la bolsa local.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/empuje-buenas-noticias-gobierno-riesgo-pais-perfora-800-puntos-basicos-primera-vez-octubre_0_cfhARvQsgZ.html"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/el-riesgo-pais-cayo-por-cuarto-dia-consecutivo-y-las-acciones-argentinas-repuntaron-con-el-impulso-de-wall-street/"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/los-bonos-argentinos-suben-por-quinta-rueda-seguida-y-el-riesgo-pais-rompe-el-piso-de-los-800-puntos-basicos/"
+     }
+    ]
+   },
+   {
+    "titulo": "Desempleo alcanza 8,3% en el tercer trimestre, con tasas superiores al 13% en varias ciudades",
+    "explicacion": "Según datos del INDEC, la tasa de desempleo nacional subió a 8,3% en el tercer trimestre de 2026, lo que equivale a 1,9 millones de personas sin trabajo. Las regiones con mayor incidencia fueron Santa Rosa-Toay, Gran Córdoba, el conurbano bonaerense y Gran Rosario, donde la desocupación llegó a 13,1%. Además, la informalidad laboral aumentó a 44,1%, reflejando la precariedad del mercado laboral en el país.",
+    "porque": "El aumento del desempleo y la informalidad limitan el consumo interno y pueden presionar la política económica para generar empleo formal.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/desempleo-maximos-la-pandemia-los-5-centros-urbanos-mas-afectados-y-donde-ya-supera-el-13-n6357582"
+     },
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/el-desempleo-salto-83-el-tercer-trimestre-y-toco-un-nuevo-maximo-la-pandemia-n6357526"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/el-nuevo-mapa-de-la-desocupacion-cuales-son-las-ciudades-con-mas-y-menos-personas-sin-empleo/"
+     }
+    ]
+   },
+   {
+    "titulo": "Superávit comercial supera los USD 3.000 millones en noviembre y se proyecta cerca de USD 30.000 millones en 2026",
+    "explicacion": "En noviembre, el superávit comercial de Argentina alcanzó USD 3.259 millones, impulsado por un aumento del 13,1% interanual en las exportaciones y un crecimiento del 6,2% en las importaciones. Las ventas externas superaron los USD 100.000 millones, beneficiadas por el auge de los precios internacionales. Con este ritmo, el saldo acumulado del año podría acercarse a los USD 30.000 millones, consolidando un fuerte desempeño de la balanza comercial.",
+    "porque": "Un superávit comercial amplio refuerza la posición externa del país y brinda espacio para políticas cambiarias y fiscales más flexibles.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/el-superavit-comercial-volvio-superar-los-us3000-millones-noviembre-pese-caida-mensual-las-exportaciones-n6357530"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/tras-un-nuevo-record-exportador-noviembre-cerro-con-un-superavit-comercial-de-3259-millones-de-dolares/"
+     }
+    ]
+   },
+   {
+    "titulo": "El Banco Central supera su meta de compra de dólares y aumenta reservas internacionales",
+    "explicacion": "El Banco Central realizó una compra de dólares de 36 millones de dólares el viernes, lo que llevó a que las reservas internacionales del país se acercaran a los 52.000 millones de dólares. Esta operación supera la meta máxima establecida para la adquisición de divisas en el año 2026. La suma total de compras de dólares durante el año ya supera los 17.000 millones de dólares, según los datos publicados por la autoridad monetaria. La medida refleja la intención del Banco Central de reforzar la posición cambiaria del país y mantener la estabilidad del tipo de cambio ante la volatilidad del mercado.",
+    "porque": "Incrementar las reservas brinda mayor capacidad de intervención en el mercado cambiario y ayuda a estabilizar la moneda.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/el-banco-central-supero-su-meta-maxima-de-compra-de-dolares-tras-sumar-mas-de-usd-17000-millones-en-2026/"
+     }
+    ]
+   },
+   {
+    "titulo": "Financiamiento histórico de USD 1.585 millones para conectar Vaca Muerta con el gasoducto",
+    "explicacion": "BID Invest e IFC anunciaron un crédito inédito de aproximadamente 1.585 millones de dólares destinado a Pampa Energía para avanzar en el mega proyecto que enlaza el gas de Vaca Muerta con el campo. El financiamiento se estructuró en dos tramos y cuenta también con la participación de bancos privados. Además del crédito, el proyecto incluye la exportación de fertilizantes a través de la iniciativa RIGI y contempla un desembolso total estimado en 2.700 millones de dólares. Esta inversión busca potenciar la infraestructura energética y diversificar la oferta de gas en el país.",
+    "porque": "El proyecto fortalecerá la cadena de valor del gas y generará oportunidades de exportación, impulsando el desarrollo económico regional.",
+    "relevante": true,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/el-mega-proyecto-que-une-el-gas-de-vaca-muerta-con-el-campo-argentino-bid-y-cfi-dieron-detalles-del-credito-inedito-a-pampa-energia/"
+     }
+    ]
+   },
+   {
+    "titulo": "Vía Navegable Argentina moderniza la señalización fluvial con tecnología AIS y satélite",
+    "explicacion": "Vía Navegable Argentina (VNA) inició el recambio de la señalización en el Canal Brown, incorporando nuevas boyas, estaciones AIS (identificación automática) y conectividad satelital. Además, se estableció un centro de ciberseguridad para reforzar el monitoreo del tránsito fluvial. Estas mejoras forman parte de un plan tecnológico que busca modernizar la infraestructura de navegación interior, garantizando mayor seguridad y eficiencia en el transporte de mercancías por vía acuática. La iniciativa también permite un seguimiento más preciso de los buques y una respuesta rápida ante incidentes.",
+    "porque": "Una mejor señalización y vigilancia reducen riesgos de accidentes y mejoran la competitividad del transporte fluvial.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/nuevas-boyas-sistemas-de-identificacion-automatico-y-conectividad-satelital-el-plan-tecnologico-de-la-via-navegable-troncal/"
+     }
+    ]
+   },
+   {
+    "titulo": "Comercialización de trigo avanza con salto del 13% en precios",
+    "explicacion": "En las últimas dos semanas la cotización del trigo disponible subió US$24, lo que representa un aumento del 13% en medio de la cosecha. Este movimiento se produce mientras se anticipa la segunda cosecha más grande de la historia del cereal. Los retrasos en la trilla y la presencia de un número récord de barcos para cargar el grano son los factores que están impulsando este incremento de precios.",
+    "porque": "El alza de precios afecta a productores, exportadores y consumidores, influyendo en la balanza comercial y la inflación alimentaria.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/rural/primera-vez-7-anos-avanza-toda-marcha-comercializacion-trigo-salto-precios-13-plena-cosecha_0_ccaJJfOBmB.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Anulan la resolución que cerraba el Plan Estratégico Vitivinícola",
+    "explicacion": "Un tribunal revocó la medida que había cerrado el Plan Estratégico Vitivinícola y desfinanciado a la Coviar, entidad que coordina la cadena del vino, jugo concentrado, pasas y uva de mesa. La sentencia determinó que las contribuciones obligatorias establecidas por la Ley 25.849 son de carácter tributario y solo el Congreso puede modificarlas. Además, el Estado Nacional deberá asumir los costos del proceso por considerar la medida ministerial ilegítima.",
+    "porque": "La decisión mantiene el financiamiento del sector vitivinícola, crucial para la industria agroalimentaria y la generación de empleo.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/reves-judicial-gobierno-anulan-resolucion-cerraba-plan-estrategico-vitivinicola-desfinanciaba-coviar_0_VfvkuB4vy4.html"
+     }
+    ]
+   },
    {
     "titulo": "Industria retrocede en noviembre y acumula caída del 4,7% en el año",
     "explicacion": "En noviembre la actividad del sector industrial disminuyó un 1,9% respecto al mismo mes del año anterior y volvió a contraerse frente a octubre. Siete de los ocho rubros que lo componen registraron caídas, mientras que la utilización de la capacidad instalada alcanzó su nivel más bajo para un noviembre desde 2016, situándose en 42,4%. Sólo los subsectores de energía y minería mostraron resultados positivos, lo que indica una tendencia general de debilitamiento en la producción industrial durante el último mes.",
@@ -2320,6 +2210,23 @@
   ],
   "mx": [
    {
+    "titulo": "El dólar supera los 20 pesos y la moneda mexicana encabeza las pérdidas en mercados emergentes",
+    "explicacion": "El tipo de cambio inició el viernes en 20.04 pesos por dólar, marcando la ruptura de la barrera de los 20 pesos. Este movimiento se produce en un contexto de endurecimiento de las condiciones financieras internacionales y de incertidumbre relacionada con la inteligencia artificial, lo que ha generado cautela entre los inversores. Como resultado, la moneda mexicana lidera las pérdidas entre las divisas de economías emergentes, reflejando la presión sobre los mercados de la región.",
+    "porque": "Indica una mayor vulnerabilidad del peso y posibles repercusiones en la inflación y la política monetaria de México.",
+    "relevante": false,
+    "fecha": "2026-12-18T22:09:13.197605+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/mercados/2026/12/18/peso-pierde-atractivo-dolar-amenaza-consolidarse-20-pesos"
+     },
+     {
+      "medio": "El Financiero",
+      "url": "https://www.elfinanciero.com.mx/edomex/2026/12/18/gobierno-del-edomex-aprueba-presupuesto-record-de-433-mil-802-mdp-para-2027/"
+     }
+    ]
+   },
+   {
     "titulo": "El peso se deprecia a 20.05 por día tras decisión del Banxico",
     "explicacion": "El tipo de cambio del peso mexicano alcanzó los 20.05 unidades por dólar, una subida que se dio un día después de la última decisión del Banco de México. Después de haber tocado su nivel más alto del año en septiembre, la moneda ha registrado varias depreciaciones en los últimos meses, impulsadas por la expectativa de que la diferencia de tasas de interés entre México y Estados Unidos se reduzca. Este movimiento refleja la presión del mercado cambiario ante la posible convergencia de políticas monetarias entre ambos países.",
     "porque": "Impacta el poder adquisitivo de los mexicanos y la competitividad de las exportaciones.",
@@ -2583,7 +2490,7 @@
    }
   ]
  },
- "actualizado": "2026-12-18T16:21:51.510653+00:00",
+ "actualizado": "2026-12-18T22:09:13.197605+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -2656,7 +2563,9 @@
    "https://www.expansion.com/opinion/2026/12/18/reforma-olvidada.html",
    "https://elpais.com/economia/2026-12-18/transportes-asume-un-plan-de-choque-para-el-ferrocarril-con-una-auditoria-y-mas-mantenimiento.html",
    "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
-   "https://elpais.com/economia/2026-12-18/el-supremo-frena-las-indemnizaciones-masivas-por-la-reforma-de-montoro-en-el-impuesto-de-hidrocarburos.html"
+   "https://elpais.com/economia/2026-12-18/el-supremo-frena-las-indemnizaciones-masivas-por-la-reforma-de-montoro-en-el-impuesto-de-hidrocarburos.html",
+   "https://www.expansion.com/economia/2026/12/18/proximo-semana-gratis-expansion-pronosticos-2027-grandes-gurus-globales.html",
+   "https://elpais.com/economia/2026-12-18/una-avalancha-de-peticiones-anomala-alerto-a-hacienda-de-la-fuga-masiva-de-datos-de-la-agencia-tributaria.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -2699,7 +2608,8 @@
    "https://www.scmp.com/plus/economy/china-economy/article/3378606/congress-gets-tough-china-us-disputes-xi-trump-summary-chip-curbs-limbo",
    "https://www.scmp.com/opinion/china-opinion/article/3378247/how-chinas-exporters-can-turn-foreign-rivals-customers",
    "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
-   "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html"
+   "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+   "https://www.scmp.com/opinion/china-opinion/article/3378297/china-isnt-losing-investment-race-its-running-different-one"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -2737,7 +2647,8 @@
    "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
    "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
    "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
-   "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html"
+   "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
+   "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html"
   ],
   "fr": [
    "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
@@ -2862,7 +2773,21 @@
    "https://www.franceinfo.fr/economie/transports/trafic/vacances-de-noel-un-eboulement-sur-une-route-menant-a-chamonix-a-affecte-la-circulation-toute-la-matinee-sur-la-rn205_8335080.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/pourquoi-les-carburants-coutent-moins-cher_8334567.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-une-association-interpelle-le-premier-ministre-dans-un-courrier-pour-l-instant-sans-reponse_8334858.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/les-japonaises-vont-pouvoir-retourner-a-la-mine_8313516.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/les-japonaises-vont-pouvoir-retourner-a-la-mine_8313516.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html",
+   "https://www.lemonde.fr/idees/article/2026/12/18/dans-le-visage-du-capital-laurent-binet-relate-sans-temps-mort-le-proces-lafarge_6822875_3232.html",
+   "https://www.lemonde.fr/economie/article/2026/12/18/sncf-le-deraillement-d-une-rame-d-essai-oxygene-perturbe-la-ligne-paris-orleans-limoges-toulouse-et-menace-le-calendrier-du-renouvellement-des-vieux-trains-corail_6822872_3234.html",
+   "https://www.lemonde.fr/argent/article/2026/12/18/airbags-takata-l-accord-de-mediation-conteste_6822870_1657007.html",
+   "https://www.franceinfo.fr/replay-jt/france-2/20-heures/atterrissage-a-haut-risque-au-groenland-pour-l-a400m-francais_8335827.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/les-plateformes-se-battent-sur-le-marche-de-la-livraison-de-produits-frais-a-domicile_8335824.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/societe/securite-routiere/le-passage-a-niveau-le-plus-dangereux-de-france-a-ferme-des-travaux-sont-prevus-pour-d-autres-juges-prioritaires_8335809.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/societe/manifestations/la-cgt-n-y-sera-pas-reagit-le-co-secretaire-general-du-syndicat-a-paris-a-propos-du-rassemblement-statique-organise-cours-de-vincennes_8335782.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/emploi/pour-boucler-leurs-fins-de-mois-ils-cumulent-trois-emplois-chacun_8335779.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-a-peur-de-ne-pas-remplir-les-objectifs-un-dernier-week-end-avant-noel-sous-tension-pour-les-commercants_8335758.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/budget/budget-2027-155-000-proprietaires-de-panneaux-solaires-affectes-par-la-resiliation-des-contrats-avec-l-etat_8335749.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/commerce/bhv-en-redressement-judiciaire-l-offre-de-reprise-de-cedric-meston-jugee-irrecevable-le-delibere-sera-rendu-le-11-janvier_8335719.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/des-cars-vers-l-espagne-pour-lutter-contre-la-vie-chere_8335536.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/l-interview-eco/c-est-un-budget-executable-qui-permettra-d-atteindre-une-reduction-du-deficit-assure-la-banque-de-france_8313498.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -2963,7 +2888,19 @@
    "https://www.ansa.it/sito/notizie/economia/2026/12/18/un-polo-per-la-nautica-nellex-arsenale-militare-di-la-maddalena_f7a87e1e-d073-44d3-9c88-caf6677fe68c.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/18/a-fincantieri-contratto-da-12-miliardi-per-4-navi-della-us-navy_6a178812-2526-4ac9-b0b0-72b346dbd9ed.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/18/abi-liguria-e-autorita-portuale-a-confronto-su-opere-e-scenari-finanziari_10e17df6-52f0-422f-9100-90afea61b1fc.html",
-   "https://www.ilsole24ore.com/art/nucleare-in-italia-fino-500-aziende-pronte-la-filiera-AJkx1HpC"
+   "https://www.ilsole24ore.com/art/nucleare-in-italia-fino-500-aziende-pronte-la-filiera-AJkx1HpC",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/blitz-sul-condono-fallisce-protesta-delle-opposizioni-in-parlamento_6fea1700-c81f-43e8-932e-61a125f4e8db.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/mef-precisa-nessun-aumento-dei-bolli-sui-condomini_b3ccfbc6-f058-45f9-aeb6-516d18cc9077.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/permira-e-cdp-equity-entrano-in-rina-come-nuovi-partner-strategici_769c2f76-f457-4ffb-80a4-c316534ab7fc.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-dopo-il-minimo-storico-chiude-in-rialzo-in-borsa-analisti-cauti_b4c7fb13-eca7-4928-8bf9-b155eae34056.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/bankitalia-conferma-la-crescita-ma-cresce-linflazione-incertezza-elevata_24b90e06-6715-4793-8baa-48169785bf18.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-milano-sale-con-leuropa-bene-fincantieri-e-tim_98bb6bcf-1ead-46c1-a796-115408e3efe7.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/lo-spread-tra-btp-e-bund-chiude-stabile-a-100-punti-base_0f270323-05af-47c5-a5a7-f158e73ed405.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/il-gas-in-lieve-rialzo-08-a-703-euro-al-megawattora_3c98e008-233f-4d64-87c2-ab26bb96ccbb.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-tocca-il-minimo-storico-in-borsa-poi-chiude-in-rialzo-del-2_6eb5082f-3973-48f3-a407-b8d1c9af57c6.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/il-cardinale-cantoni-visita-lautomobile-club-como-per-il-centenario_70fdc965-3de9-41a4-9917-9a58b3c866ea.html",
+   "https://www.ilsole24ore.com/art/pubblicita-massimo-ghedini-lascia-discovery-media-AJHWqhqC",
+   "https://www.ilsole24ore.com/art/nasce-flowais-piattaforma-unica-concessionarie-informazioni-e-rimborsi-automobilisti-AJ25CYqC"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -3023,7 +2960,8 @@
    "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
    "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-   "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market"
+   "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+   "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi"
   ],
   "us": [
    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -3111,7 +3049,26 @@
    "https://www.infobae.com/economia/2026/12/18/el-pescado-esta-sin-vender-todavia-melconian-cuestiono-la-situacion-del-empleo-y-los-salarios/",
    "https://www.infobae.com/economia/2026/12/18/el-ingreso-disponible-volvio-a-caer-en-octubre-y-ya-se-ubica-17-por-debajo-de-2023/",
    "https://www.infobae.com/economia/2026/12/18/menos-brutos-un-empresario-pyme-convoco-a-juntar-mas-de-100000-firmas-y-a-un-cacerolazo-contra-los-4-peores-impuestos/",
-   "https://www.infobae.com/economia/2026/12/18/por-que-van-a-ser-mas-caros-los-nuevos-autos-hibridos-y-electricos-que-entraran-al-pais-en-2027-por-el-cupo-del-gobierno/"
+   "https://www.infobae.com/economia/2026/12/18/por-que-van-a-ser-mas-caros-los-nuevos-autos-hibridos-y-electricos-que-entraran-al-pais-en-2027-por-el-cupo-del-gobierno/",
+   "https://www.clarin.com/economia/reves-judicial-gobierno-anulan-resolucion-cerraba-plan-estrategico-vitivinicola-desfinanciaba-coviar_0_VfvkuB4vy4.html",
+   "https://www.clarin.com/economia/tramites-presenciales-barato-nuevo-sistema-comprar-autos-motos-transferir-usados_0_TrWEZZBOZQ.html",
+   "https://www.clarin.com/rural/primera-vez-7-anos-avanza-toda-marcha-comercializacion-trigo-salto-precios-13-plena-cosecha_0_ccaJJfOBmB.html",
+   "https://www.clarin.com/economia/empuje-buenas-noticias-gobierno-riesgo-pais-perfora-800-puntos-basicos-primera-vez-octubre_0_cfhARvQsgZ.html",
+   "https://www.ambito.com/economia/desempleo-maximos-la-pandemia-los-5-centros-urbanos-mas-afectados-y-donde-ya-supera-el-13-n6357582",
+   "https://www.ambito.com/economia/precios-pan-dulce-artesanal-argentina-2026-cuanto-cuesta-y-que-opciones-hay-las-fiestas-n6356859",
+   "https://www.ambito.com/economia/el-superavit-comercial-volvio-superar-los-us3000-millones-noviembre-pese-caida-mensual-las-exportaciones-n6357530",
+   "https://www.ambito.com/economia/el-desempleo-salto-83-el-tercer-trimestre-y-toco-un-nuevo-maximo-la-pandemia-n6357526",
+   "https://www.ambito.com/economia/carlos-melconian-critico-la-situacion-del-empleo-y-los-salarios-el-pescado-esta-vender-todavia-n6357451",
+   "https://www.infobae.com/economia/2026/12/18/el-riesgo-pais-cayo-por-cuarto-dia-consecutivo-y-las-acciones-argentinas-repuntaron-con-el-impulso-de-wall-street/",
+   "https://www.infobae.com/economia/2026/12/18/nuevas-boyas-sistemas-de-identificacion-automatico-y-conectividad-satelital-el-plan-tecnologico-de-la-via-navegable-troncal/",
+   "https://www.infobae.com/economia/2026/12/18/los-bonos-argentinos-suben-por-quinta-rueda-seguida-y-el-riesgo-pais-rompe-el-piso-de-los-800-puntos-basicos/",
+   "https://www.infobae.com/economia/2026/12/18/el-nuevo-mapa-de-la-desocupacion-cuales-son-las-ciudades-con-mas-y-menos-personas-sin-empleo/",
+   "https://www.infobae.com/economia/2026/12/18/el-mega-proyecto-que-une-el-gas-de-vaca-muerta-con-el-campo-argentino-bid-y-cfi-dieron-detalles-del-credito-inedito-a-pampa-energia/",
+   "https://www.infobae.com/economia/2026/12/18/el-banco-central-supero-su-meta-maxima-de-compra-de-dolares-tras-sumar-mas-de-usd-17000-millones-en-2026/",
+   "https://www.infobae.com/economia/2026/12/18/tras-un-nuevo-record-exportador-noviembre-cerro-con-un-superavit-comercial-de-3259-millones-de-dolares/",
+   "https://www.infobae.com/economia/2026/12/18/aumento-la-desocupacion-al-83-en-el-tercer-trimestre-de-2026-y-afecto-a-184-millones-de-personas/",
+   "https://www.infobae.com/economia/2026/12/18/la-lista-de-los-100-vuelos-que-quedarian-afectados-por-el-paro-de-ate/",
+   "https://www.infobae.com/economia/2026/12/18/la-camara-argentina-de-turismo-celebro-60-anos-con-autoridades-y-empresarios-del-sector/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -3184,7 +3141,18 @@
    "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
    "https://www.aljazeera.com/sports/2026/12/18/liverpool-vs-tottenham-hotspur-premier-league-predictions-teams-form?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss"
+   "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+   "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+   "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+   "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+   "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -3265,7 +3233,25 @@
    "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/18/el-reto-de-capturar-valor-del-auge-de-la-inteligencia-artificial/",
    "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/18/el-mole-de-nvidia/",
    "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/18/un-consejo-fiscal-independiente-para-mexico/",
-   "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/18/churchill-y-el-problema-que-no-venia-del-enemigo/"
+   "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/18/churchill-y-el-problema-que-no-venia-del-enemigo/",
+   "https://expansion.mx/tecnologia/2026/12/18/daniela-amodei-anthropic-mujer-mas-rica-estados-unidos",
+   "https://expansion.mx/tendencias/2026/12/18/america-vs-rayadas-de-ganar-2-000-pesos-a-dominar-el-futbol",
+   "https://expansion.mx/mercados/2026/12/18/peso-pierde-atractivo-dolar-amenaza-consolidarse-20-pesos",
+   "https://expansion.mx/mundo/2026/12/18/videos-muestran-como-el-terremoto-de-7-2-sacudio-japon",
+   "https://expansion.mx/opinion/2026/12/18/no-automatices-lo-roto-el-error-que-mas-le-esta-costando-a-las-empresas-con-ia",
+   "https://expansion.mx/opinion/2026/12/18/la-mesa-navidena-no-es-la-sala-del-consejo",
+   "https://expansion.mx/opinion/2026/12/18/b2a-la-dulce-venganza-del-consumidor",
+   "https://expansion.mx/economia/2026/12/18/la-crisis-de-precios-en-los-seguros-medicos-obliga-a-las-aseguradoras-a-reinventar-sus-polizas",
+   "https://expansion.mx/empresas/2026/12/18/jac-cierre-agencias-autos-2027-deducciones-rentabilidad",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/18/madre-de-horacio-beamonte-revela-que-el-actor-esta-grave-tras-contraer-neumonia/",
+   "https://www.elfinanciero.com.mx/empresas/2026/12/18/mexico-se-juega-la-categoria-1-en-seguridad-aerea-faa-termina-revision-y-alista-decision-para-marzo/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/18/condena-a-elizabeth-holmes-que-pruebas-escondio-el-gobierno-de-eu-durante-su-juicio-segun-la-defensa/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/18/audiencia-de-luigi-mangione-viuda-de-brian-thompson-dice-entre-lagrimas-que-destrozo-a-su-familia/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/18/reaprehenden-en-nayarit-a-hilario-n-exalcalde-que-robo-poquito-lo-acusan-de-presunto-despojo/",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/18/balacera-en-antara-hay-una-persona-herida-por-intento-de-robo-afuera-de-la-plaza-comercial/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/18/samuel-garcia-obtiene-amparo-por-bloqueo-de-cuentas-mariana-rodriguez-tambien-recibe-proteccion/",
+   "https://www.elfinanciero.com.mx/edomex/2026/12/18/gobierno-del-edomex-aprueba-presupuesto-record-de-433-mil-802-mdp-para-2027/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/18/japon-advierte-por-posible-gran-terremoto-tras-sismo-de-magnitud-72-cerca-de-hokkaido/"
   ]
  },
  "version": 2
