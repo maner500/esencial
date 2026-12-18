@@ -2,6 +2,27 @@
  "paises": {
   "es": [
    {
+    "titulo": "El Gobierno contempla prorrogar el escudo antiopas para compañías estratégicas",
+    "explicacion": "El Ejecutivo español está valorando la extensión del mecanismo de protección conocido como escudo antiopas, que impide que inversores extranjeros adquieran participaciones mayoritarias en empresas consideradas estratégicas para el país. La medida busca mantener el control nacional sobre sectores clave, aunque aún no se ha definido qué ocurrirá con aquellas compañías que registraron pérdidas durante la pandemia. La decisión se debatirá en el próximo Consejo de Ministros, donde se decidirá si se mantiene el blindaje y bajo qué condiciones. Esta prórroga podría influir en la confianza de los inversores y en la estabilidad de los sectores protegidos.",
+    "porque": "Mantener el escudo antiopas afecta la soberanía económica y la capacidad de atraer inversión extranjera.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html"
+     },
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html"
+     },
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/2026-12-18/bruselas-plantea-un-fondo-de-garantia-de-depositos-comun-solo-para-los-bancos-mas-grandes.html"
+     }
+    ]
+   },
+   {
     "titulo": "Altas de incapacidad temporal encarecen la factura empresarial",
     "explicacion": "El 78 % de las horas de trabajo perdidas se deben a procesos de incapacidad temporal. Las empresas tendrán que afrontar en 2026 un coste de 17.500 millones de euros por bajas médicas, una cifra que supera el doble de la que se registraba hace ocho años. Este aumento refleja el peso creciente de los ausentismos por enfermedad en la productividad y los gastos de las compañías.",
     "porque": "Implica un importante desafío financiero para las empresas y afecta la competitividad del país.",
@@ -360,6 +381,32 @@
   ],
   "cn": [
    {
+    "titulo": "Nuevo secretario del Partido en Shanghái visita la fundición de semiconductores Hua Hong",
+    "explicacion": "El nuevo secretario del Partido Comunista de Shanghái, Zhang Guoqing, realizó una visita a la empresa de semiconductores Hua Hong menos de dos semanas después de asumir el cargo. La visita forma parte de un recorrido más amplio que incluyó también a la farmacéutica Roche y otras compañías locales. Con esta acción, Zhang muestra que la política de apoyo al sector tecnológico de la ciudad continuará pese al reciente cambio de liderazgo. La presencia del viceprimer ministro, que también dirige la cartera de industria y tecnología de la información, refuerza la importancia estratégica del sector de chips para la economía de Shanghái.",
+    "porque": "Indica la continuidad del impulso a la industria de semiconductores, clave para la competitividad tecnológica de China.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/policy/article/3378585/shanghai-party-chief-urges-breakthroughs-hua-hong-visit-signalling-tech-push-continuity"
+     }
+    ]
+   },
+   {
+    "titulo": "El desempleo juvenil en China disminuye por tercer mes consecutivo",
+    "explicacion": "En noviembre, la tasa de desempleo entre los jóvenes urbanos de 16 a 24 años sin contar a los estudiantes cayó al 16,7 %, frente al 17,2 % de octubre, según datos del Buró Nacional de Estadísticas. Esta reducción representa una disminución de 0,2 puntos porcentuales respecto al mismo mes del año anterior. La caída se produce mientras el gobierno central ha puesto la estabilización del mercado laboral como una de sus prioridades de política económica, intensificando medidas para generar empleo entre los jóvenes.",
+    "porque": "Una menor tasa de desempleo juvenil sugiere una mejora en el mercado laboral y reduce riesgos sociales y de consumo.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/economic-indicators/article/3378554/chinas-youth-unemployment-rate-falls-again-beijing-steps-jobs-push"
+     }
+    ]
+   },
+   {
     "titulo": "Congresistas estadounidenses votan prohibición de ventas de vehículos chinos hasta 2042",
     "explicacion": "El Congreso de EE. UU. aprobó una medida que prohíbe la venta de automóviles fabricados en China hasta el año 2042. La iniciativa tiene un carácter mayormente simbólico, ya que los vehículos chinos ya enfrentan una prohibición práctica en el mercado estadounidense debido a los aranceles elevados que se les aplican. La votación refleja la intención política de reforzar la presión económica sobre China, aunque no modifica la situación real de acceso de estos coches al país. La medida no introduce nuevas sanciones ni cambios regulatorios, sino que sirve como una declaración de postura frente a la competencia china en el sector automotriz.",
     "porque": "Destaca la tensión comercial entre EE. UU. y China y muestra cómo la política puede usar símbolos para reforzar posiciones económicas.",
@@ -571,6 +618,19 @@
   ],
   "de": [
    {
+    "titulo": "¿Puede el 'Hexensabbat' frenar la recuperación del DAX?",
+    "explicacion": "Los analistas observan con atención si el llamado \"Hexensabbat\", considerado un día de gran volatilidad, detendrá la reciente recuperación del índice alemán DAX. El índice está intentando mantenerse por encima de los 25.000 puntos, una cifra que ha sido un punto de referencia clave. Mientras tanto, en Estados Unidos, los mercados bursátiles mostraron un notable repunte el día anterior, lo que añade contexto internacional a la situación europea. La incertidumbre se centra en si la presión de venta típica de este día afectará la tendencia alcista del DAX o si el índice logrará sostener su nivel actual.",
+    "porque": "El DAX es un barómetro importante de la economía alemana; su comportamiento influye en decisiones de inversión y en la percepción de la estabilidad del mercado europeo.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html"
+     }
+    ]
+   },
+   {
     "titulo": "La subida de tipos de la ECB impulsa rendimientos de depósitos y refleja inflación alta",
     "explicacion": "La Reserva Federal europea (ECB) ha elevado por tercera vez este año sus tipos de referencia, citando una presión inflacionaria que se mantiene por encima de sus objetivos. La medida se produce en un contexto de conflicto energético derivado de la guerra entre Irán y EE. UU., que ha encarecido la energía y alimentado la inflación. Los bancos están trasladando esos tipos más altos a los consumidores, lo que ha hecho que los intereses de cuentas de ahorro a la vista y a plazo fijo alcancen niveles no vistos en años. Sin embargo, los analistas advierten que los ahorradores deben considerar plazos y riesgos antes de comprometer sus fondos. La decisión busca enfriar la demanda y estabilizar los precios en la zona euro.",
     "porque": "Importa porque afecta directamente al coste del crédito y al rendimiento de los ahorros de los hogares y empresas, influyendo en el consumo y la inversión.",
@@ -770,6 +830,84 @@
    }
   ],
   "fr": [
+   {
+    "titulo": "Patrick Drahi cede el control de Optimum tras acuerdo con acreedores",
+    "explicacion": "El multimillonario franco-israelí Patrick Drahi ha llegado a un acuerdo con los acreedores de Optimum, su operador de cable y servicios de internet en EE. UU., para reducir la enorme deuda de la compañía. Como condición del acuerdo, Drahi debe entregar el control total de la empresa a los acreedores. La medida busca aliviar la carga financiera del operador, que estaba muy endeudado, pero implica la pérdida de la dirección por parte de su fundador.",
+    "porque": "Importa porque muestra cómo la presión de la deuda puede forzar la reestructuración de activos estratégicos en el sector de telecomunicaciones.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/apres-la-france-patrick-drahi-en-passe-de-quitter-les-etats-unis-en-lachant-les-renes-d-optimum-son-cablo-operateur-lourdement-endette_6822783_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Octave Klaba impulsa IA europea para garantizar la independencia tecnológica",
+    "explicacion": "Octave Klaba, fundador y director ejecutivo de OVHcloud, ha anunciado el lanzamiento de sus propios modelos y servicios de inteligencia artificial. En una entrevista con Le Monde, Klaba subrayó que la iniciativa responde a la necesidad de que Europa controle sus propias tecnologías, evitando depender de proveedores externos. OVHcloud, reconocido como uno de los principales proveedores de alojamiento empresarial en Europa, busca así reforzar la soberanía digital del continente.",
+    "porque": "Es relevante porque refleja la creciente preocupación por la autonomía tecnológica europea frente a los gigantes de IA internacionales.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/octave-klaba-fondateur-d-ovhcloud-on-n-a-pas-d-autre-choix-que-de-maitriser-nos-technologies-en-europe_6822782_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Francia depende en gran medida de fertilizantes y soja importados",
+    "explicacion": "Según un análisis, Francia importa más del 70 % de sus fertilizantes, una situación que se ha agravado por el aumento de precios provocado por los conflictos en Ucrania y Oriente Medio. Además, el país depende de importaciones para la alimentación animal, especialmente del pollo, cuya producción nacional se quiere revitalizar. La fabricación local de fertilizantes descarbonizados enfrenta incertidumbre frente a la competencia de China, lo que complica los planes de autosuficiencia agrícola.",
+    "porque": "Este dato destaca vulnerabilidades en la seguridad alimentaria y ambiental de Francia, y la necesidad de desarrollar una producción nacional más sostenible.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/engrais-et-soja-les-angles-morts-de-la-souverainete-agricole-francaise_6822772_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Nexity recorta un 25% de su personal por la crisis inmobiliaria",
+    "explicacion": "El promotor inmobiliario francés Nexity, líder en el sector de la vivienda nueva, anunció que eliminará un cuarto de sus empleados. La medida responde a una crisis prolongada que afecta al mercado de la construcción. Aunque el segmento de viviendas usadas muestra una desaceleración desde el otoño, el número de operaciones sigue siendo similar al de 2025. La empresa busca ajustar su estructura a la caída de la demanda de inmuebles nuevos y a la presión de los tipos de interés más altos.",
+    "porque": "Muestra la gravedad de la desaceleración del sector inmobiliario nuevo en Francia y sus efectos en el empleo.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/en-france-l-immobilier-neuf-mis-a-terre-par-la-hausse-des-taux-d-interet-l-ancien-resiste_6822763_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "El CNRS enfrenta una reducción de 76 millones de euros en su presupuesto 2027",
+    "explicacion": "Maud Leriche, portavoz del sindicato de investigadores científicos, denunció en France Inter que el presupuesto inicial del Centro Nacional de Investigación Científica (CNRS) para 2027 se ha recortado en 76 millones de euros. La reducción se considera crítica por parte del sindicato, que advierte sobre sus posibles consecuencias para la investigación y el empleo en el sector científico.",
+    "porque": "Una caída del financiamiento del CNRS puede afectar la investigación y la competitividad científica de Francia.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/budget/le-syndicat-des-chercheurs-scientifiques-denonce-une-situation-critique-face-a-la-baisse-du-budget-du-cnrs_8334657.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "El Gobierno planea acabar con los precios preferenciales de la energía solar para agricultores en 2027",
+    "explicacion": "El Estado había garantizado a los agricultores que producían energía solar la compra de su electricidad a un precio fijo durante 20 años, con el objetivo de fomentar la instalación de paneles solares en los años 2000. Sin embargo, la administración ahora prevé terminar ese esquema antes de lo previsto, con la intención de ahorrar mil millones de euros. La medida genera descontento entre los productores solares agrícolas, que se sienten traicionados por la decisión.",
+    "porque": "El cambio de política afecta la rentabilidad de la energía solar agrícola y la confianza en los compromisos gubernamentales.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/environnement/energie/reportage-je-me-sens-trahi-l-etat-veut-supprimer-les-tarifs-preferentiels-de-rachat-solaire-aux-agriculteurs-des-2027_8334156.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
    {
     "titulo": "El Congreso de EE. UU. prohíbe la importación de automóviles chinos",
     "explicacion": "El Congreso de los Estados Unidos ha aprobado una medida que impide la entrada de vehículos fabricados en China al mercado estadounidense. Aunque la prohibición es reciente, los autos chinos ya estaban prácticamente ausentes en EE. UU. debido a los aranceles extremadamente altos que el país había impuesto a esos productos. Estos derechos de aduana elevaban el precio de los vehículos chinos, haciéndolos poco competitivos frente a los fabricantes locales y de otras regiones. La nueva normativa formaliza lo que ya ocurría de facto, cerrando cualquier posibilidad de que los automóviles chinos ingresen al mercado norteamericano bajo las condiciones actuales.",
@@ -1122,6 +1260,62 @@
    }
   ],
   "it": [
+   {
+    "titulo": "El gas sube al iniciar negociaciones en Ámsterdam",
+    "explicacion": "Los futuros del gas TTF comenzaron a cotizar a 70,3 euros por megavatio hora, lo que representa un aumento del 0,7% respecto al nivel anterior. Este movimiento se produjo al inicio de la sesión de negociación en la bolsa de Ámsterdam, donde los operadores ajustan sus posiciones según la oferta y la demanda. La subida indica una mayor presión alcista en el mercado del gas europeo, aunque el incremento es moderado. Los precios del gas son un indicador clave para la industria energética y para los consumidores que dependen de este combustible para la calefacción y la generación eléctrica.",
+    "porque": "El alza del gas afecta los costos de energía y la inflación, impactando tanto a empresas como a hogares.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/il-gas-sale-in-avvio-di-contrattazioni-ad-amsterdam-07_1136efda-fc35-4e60-8372-0a29b7d954f4.html"
+     }
+    ]
+   },
+   {
+    "titulo": "El spread Btp-Bund se mantiene cerca de los 100 puntos básicos",
+    "explicacion": "El diferencial entre los bonos italianos a diez años (Btp) y los bonos alemanes (Bund) abrió la jornada ligeramente por encima de los 100 puntos base. Al mismo tiempo, el rendimiento de los bonos italianos se mantuvo estable en el 4,193%. Este spread es un indicador de la percepción de riesgo de la deuda italiana frente a la alemana. Un nivel cercano a los 100 puntos sugiere una percepción de riesgo moderada, sin cambios bruscos en la confianza de los inversores hacia la economía italiana.",
+    "porque": "El spread refleja la confianza del mercado en la deuda italiana y puede influir en los costos de financiación del país.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/lo-spread-btp-bund-apre-poco-mosso-a-100-punti-base_2a6193c7-fcc6-48ca-8d34-044afbb26d35.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Antitrust investiga a Enel Energia por posibles cláusulas abusivas",
+    "explicacion": "La autoridad antimonopolio ha abierto una investigación sobre Enel Energia para examinar si la compañía incluye cláusulas que podrían considerarse abusivas. Según la información disponible, en caso de impago, Enel podría cortar el suministro de energía a un cliente diferente del que tiene la deuda pendiente. Esta práctica, si se confirma, podría vulnerar los derechos de los consumidores al desconectar servicios sin una relación contractual directa con la deuda. La investigación busca determinar si existen cláusulas que restrinjan la libre elección del suministro y si se están aplicando de forma justa.",
+    "porque": "Proteger a los consumidores de prácticas contractuales injustas es esencial para mantener la confianza en el mercado energético.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/antitrust-istruttoria-su-enel-energia-possibili-clausole-vessatorie_d5b54ec1-1892-456a-879e-894ef355a34f.html"
+     },
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/istruttoria-dellantitrust-su-enel-energia-per-possibili-clausole-vessatorie-_e1abc7ea-bb3a-40bd-bec9-099838b3f2ca.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Caserta impulsa una vía de inversión de 660 millones autorizada por la ZES",
+    "explicacion": "En Caserta se ha puesto en marcha un proyecto de inversión que asciende a 660 millones de euros, autorizado por la Zona Especial de Desarrollo (ZES). El objetivo es fomentar la actividad económica en la región, a pesar de la preocupación expresada por los responsables sobre la capacidad de la Unión Europea para responder a los retos actuales. Se ha señalado que los recortes a los fondos de cohesión generan inquietud, sobre todo en el sur de Italia, donde se observa un crecimiento de la inversión pese a esas limitaciones. El plan busca aprovechar los recursos disponibles para impulsar el desarrollo local y contrarrestar los efectos de la reducción de fondos europeos.",
+    "porque": "Es importante porque muestra cómo una región del sur de Italia intenta impulsar su economía pese a la reducción de fondos de cohesión de la UE, lo que refleja desafíos de financiación y desarrollo en áreas menos favorecidas.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "Il Sole 24 Ore",
+      "url": "https://www.ilsole24ore.com/art/della-gatta-caserta-via-investimenti-660-milioni-autorizzati-zes-AJTzZQpC"
+     }
+    ]
+   },
    {
     "titulo": "Nuevas medidas fiscales y sociales en la Manovra italiana",
     "explicacion": "El gobierno italiano ha anunciado varias novedades en su proyecto de ley de finanzas, conocido como Manovra. Entre las propuestas se incluye la creación de un subsidio destinado a las víctimas de errores judiciales. Además, se ha descartado la posibilidad de aplicar una reducción fiscal para tratamientos dentales realizados fuera de la Unión Europea. Estas medidas forman parte de un paquete más amplio que también aborda temas como el impuesto de salida, incentivos para jóvenes, devoluciones de impuestos y disposiciones para el personal militar. La información disponible se limita a estos puntos sin detallar montos ni plazos específicos.",
@@ -1519,6 +1713,49 @@
   ],
   "gb": [
    {
+    "titulo": "Lanzamiento de Grand Theft Auto VI impulsa ventas minoristas en Reino Unido",
+    "explicacion": "El estreno del videojuego Grand Theft Auto VI coincidió con un repunte en el comercio minorista británico. En noviembre, los volúmenes de venta aumentaron un 0,3% respecto al mes anterior, impulsados también por los descuentos del Black Friday. Este crecimiento ayudó a que las ventas minoristas superaran las previsiones, a pesar de una confianza del consumidor algo débil. Los datos reflejan cómo un lanzamiento de gran entretenimiento puede generar un efecto positivo en la actividad económica de sectores vinculados, como la venta de productos electrónicos y mercancía relacionada con el juego.",
+    "porque": "Muestra la capacidad de eventos de consumo masivo para estimular la economía y superar expectativas de crecimiento.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "medio": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates"
+     }
+    ]
+   },
+   {
+    "titulo": "Fase de caos en ciberseguridad: IA acelera los ataques de hackers",
+    "explicacion": "Recientes informes señalan una explosión de incidentes de hacking durante los últimos dos meses, afectando tanto a servicios como a grandes marcas. Un nuevo instrumento basado en inteligencia artificial está siendo utilizado para potenciar la capacidad de los atacantes, facilitando la ejecución de vulnerabilidades y la automatización de técnicas de intrusión. Este aumento de la actividad maliciosa indica que los defensores de la seguridad deben adaptarse rápidamente a herramientas más sofisticadas y a un entorno de amenazas en constante evolución.",
+    "porque": "Resalta la creciente amenaza de ciberataques impulsados por IA, lo que obliga a empresas y gobiernos a reforzar sus defensas.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Robo de criptomonedas supera los 9.000 millones de dólares, liderado por el asalto a Binance",
+    "explicacion": "Investigadores han constatado que los hurtos de criptomonedas alcanzaron un nuevo máximo, superando los 9.000 millones de dólares en total. La mayor parte de esta cifra está vinculada a un robo sin precedentes de 6,3 mil millones de dólares que se produjo en la plataforma de intercambio Binance. Este episodio subraya la vulnerabilidad de los mercados de criptoactivos y la magnitud de los riesgos financieros asociados a la falta de regulación y a la seguridad de los custodios digitales.",
+    "porque": "Ilustra el enorme riesgo financiero que representan los robos de criptoactivos y la necesidad de mejorar la seguridad y la supervisión del sector.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
     "titulo": "Burnham quiere eliminar la Cámara de los Lores en su plan de diez años",
     "explicacion": "El primer ministro ha manifestado confianza en que puede responder a las inquietudes del Palacio de Buckingham sobre su propuesta de sustituir la Cámara de los Lores por un Senado elegido indirectamente. La iniciativa forma parte del programa de diez años del líder de la oposición, Andy Burnham, que busca reformar la estructura parlamentaria del Reino Unido. Según la información disponible, el objetivo es modernizar la cámara alta y garantizar que el proceso de selección sea aceptable para la monarquía y la sociedad.",
     "porque": "Implica un cambio constitucional importante que podría alterar el equilibrio de poder en el Parlamento británico.",
@@ -1793,6 +2030,71 @@
   ],
   "ar": [
    {
+    "titulo": "Wall Street impulsa el riesgo país tras apoyo del Tesoro a la agenda 2027",
+    "explicacion": "El principal índice bursátil de Estados Unidos registró una fuerte alza, lo que generó un efecto positivo en el riesgo país de la región. Este movimiento se vio reforzado por la declaración del Tesoro estadounidense de que respaldará al Gobierno en la agenda fiscal prevista para 2027. Además, la inflación mayorista mostró una tasa del 0% en el último mes, indicando una estabilización de los precios al por mayor. Estos datos combinados conforman un panorama financiero favorable para la semana, con expectativas de mayor confianza de los inversores y una posible reducción de los costos de financiamiento externo.",
+    "porque": "Mejora la percepción de estabilidad económica y reduce la presión sobre los costos de endeudamiento.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/con-viento-a-favor-de-los-mercados-el-gobierno-completa-una-semana-financiera-con-un-abanico-de-datos-positivos/"
+     }
+    ]
+   },
+   {
+    "titulo": "FMI insiste en actualizar la canasta del Índice de Precios al Consumidor y el Gobierno pospone la medida",
+    "explicacion": "El Fondo Monetario Internacional volvió a solicitar al Instituto Nacional de Estadística y Censos que ajuste la canasta del índice de precios al consumidor, de modo que refleje de forma más precisa los patrones de consumo actuales. Ante esta petición, el Ejecutivo anunció que la implementación de la nueva canasta será aplazada hasta que la desaceleración de la inflación sea más consistente. La postura del gobierno busca evitar cambios metodológicos mientras la tendencia de precios no se consolide, manteniendo la comparabilidad de los datos inflacionarios en el corto plazo.",
+    "porque": "Afecta la forma en que se mide la inflación, lo que influye en la política monetaria y la credibilidad de los datos económicos.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/el-fmi-renovo-su-reclamo-para-que-se-actualice-la-forma-de-medir-la-inflacion-que-respondio-el-gobierno/"
+     }
+    ]
+   },
+   {
+    "titulo": "Emisiones de deuda corporativa caen 60% y limitan la disponibilidad de dólares para reservas del Banco Central",
+    "explicacion": "Un estudio realizado por una entidad privada reveló que las colocaciones de deuda por parte de empresas experimentaron una caída del 60% en noviembre, alcanzando apenas 400 millones de dólares. En lo que va del año 2026, la suma total de emisiones corporativas se sitúa alrededor de 16.000 millones de dólares, una cifra comparable al volumen de dólares que el Banco Central ha adquirido para sus reservas. Esta reducción en la emisión de deuda corporativa reduce la oferta de dólares en el mercado interno, lo que puede afectar la disponibilidad de divisas para la autoridad monetaria.",
+    "porque": "Limita la capacidad del Banco Central para reforzar sus reservas y puede presionar el tipo de cambio.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/cayeron-un-60-las-colocaciones-de-empresas-y-limitan-la-disponibilidad-de-dolares-para-las-reservas-del-banco-central/"
+     }
+    ]
+   },
+   {
+    "titulo": "Distribución de 50.000 autos híbridos y eléctricos genera polémica entre fabricantes e importadores",
+    "explicacion": "El gobierno anunció una nueva forma de asignar los 50.000 vehículos híbridos y eléctricos que entrarán al país. La medida provocó dudas y cuestionamientos, ya que varios fabricantes y importadores manifestaron su inconformidad. Entre los reclamos se destaca la reducción de la cuota destinada a automóviles de origen chino y el descontento de marcas que consideran la distribución injusta. Las críticas se centran en la falta de claridad del proceso y en el posible impacto negativo para los actores del sector que ven limitada su participación en el mercado nacional.",
+    "porque": "Importa porque la forma en que se asignan los vehículos eléctricos influye en la competitividad del sector automotriz y en la transición hacia una movilidad más sostenible.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/polemica-con-el-nuevo-cupo-para-que-ingresen-autos-electricos-e-hibridos-menos-vehiculos-chinos-y-marcas-muy-enojadas/"
+     }
+    ]
+   },
+   {
+    "titulo": "Factores que impulsaron el mercado tras el efecto Bessent y podrían profundizar la caída del riesgo país",
+    "explicacion": "Tras el llamado efecto Bessent, el mercado local se vio favorecido por una combinación de siete elementos. Entre ellos se encuentran la estabilidad cambiaria, el aumento de las reservas internacionales, señales de menor presión inflacionaria y el respaldo percibido de Estados Unidos. Estos factores reactivaron el apetito de los inversores por los activos locales, a pesar de un entorno externo adverso. La confluencia de estas condiciones sugiere que, si persisten, podrían intensificar la reducción del riesgo país al reforzar la confianza en la economía nacional.",
+    "porque": "Es relevante porque muestra cómo variables macroeconómicas y externas pueden mejorar la percepción de riesgo, afectando la inversión y el costo de financiamiento del país.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/18/el-efecto-bessent-no-llego-solo-los-7-factores-que-impulsaron-al-mercado-y-que-pueden-profundizar-la-caida-del-riesgo-pais/"
+     }
+    ]
+   },
+   {
     "titulo": "El Central suspende al Banco Masventas y el Galicia asume sus depósitos",
     "explicacion": "El Banco Masventas, perteneciente a la familia salteña Dakak y con alrededor de 8.000 cuentas, fue suspendido por el Banco Central tras una investigación sobre la ruta del dólar blue. La entidad había sido allanada hace un año por presuntas maniobras con dólares durante el cepo cambiario. El Banco Central autorizó al Banco Galicia a hacerse cargo temporalmente de la totalidad de los depósitos de los clientes del Masventas, que cuenta con sucursales en Salta y Jujuy. La medida tiene una duración de 30 días y busca proteger a los depositantes mientras se resuelven los problemas regulatorios del banco.",
     "porque": "Protege los ahorros de los clientes y muestra la intervención del regulador ante irregularidades cambiarias.",
@@ -1944,6 +2246,19 @@
   ],
   "jp": [
    {
+    "titulo": "Se endurecen las normas para la eliminación de baterías de ion de litio",
+    "explicacion": "Las nuevas regulaciones exigen que los ayuntamientos y los operadores comerciales recojan y transporten los productos que contienen baterías de ion de litio, así como las baterías en sí, de forma separada de los residuos domésticos habituales. Esta medida busca evitar que las baterías se mezclen con la basura general, lo que dificulta su reciclaje y aumenta los riesgos ambientales. La obligación recae tanto en la gestión municipal como en las empresas que venden o utilizan estos dispositivos, que deberán establecer sistemas de recogida específicos para cumplir con la normativa.",
+    "porque": "Garantiza una gestión más segura y eficiente de los residuos peligrosos, reduciendo la contaminación y facilitando el reciclaje de materiales valiosos.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/lithium-ion-battery-disposal/"
+     }
+    ]
+   },
+   {
     "titulo": "Japón ampliará la redistribución de los ingresos fiscales de Tokio",
     "explicacion": "El gobierno japonés propone ampliar el mecanismo de reparto de los ingresos tributarios generados en la capital hacia otras prefecturas. La medida busca equilibrar la diferencia de recursos entre Tokio y el resto del país, donde la mayor parte de la recaudación se concentra en la metrópolis. Con este ajuste, se pretende que las regiones menos favorecidas reciban una mayor parte del presupuesto nacional, reduciendo la brecha fiscal existente.",
     "porque": "Reduce la desigualdad financiera entre regiones y fortalece la cohesión económica nacional.",
@@ -1986,6 +2301,45 @@
    }
   ],
   "mx": [
+   {
+    "titulo": "Reforma al ISR encarecerá el abasto en tiendas en el 2027: ANAM",
+    "explicacion": "La Asociación Nacional de Tiendas de Autoservicio (ANAM) advierte que la próxima reforma al Impuesto Sobre la Renta (ISR) elevará los costos de los productos en los comercios. Los tienderos ya enfrentan una caída en el consumo y denuncian prácticas de extorsión que dificultan su operación. Con la reforma, se espera que los precios al consumidor aumenten, lo que podría reducir aún más la demanda y presionar a los pequeños y medianos comercios. La medida se proyecta para el año 2027, generando incertidumbre en el sector comercial.",
+    "porque": "Afecta directamente a los consumidores y a la viabilidad de los comercios locales.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "El Financiero",
+      "url": "https://www.elfinanciero.com.mx/empresas/2026/12/18/reforma-al-isr-encarecera-el-abasto-en-tiendas-en-el-2027-anam/"
+     }
+    ]
+   },
+   {
+    "titulo": "La piñata de 15 mil millones de pesos del IMSS",
+    "explicacion": "El Instituto Mexicano del Seguro Social (IMSS) destinará 15 mil millones de pesos a 45 partidas que cubren la operación de 30 delegaciones y 16 hospitales de alta especialidad. Estos recursos financiarán servicios críticos como la atención de infartos y cateterismos, con cobertura prevista hasta 2031. La distribución del presupuesto busca reforzar la infraestructura y la capacidad de atención médica en todo el país, garantizando la continuidad de servicios especializados durante la próxima década.",
+    "porque": "Representa una inversión significativa en salud pública y en la capacidad de atención de emergencias médicas.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "El Financiero",
+      "url": "https://www.elfinanciero.com.mx/opinion/lourdes-mendoza/2026/12/18/la-pinata-de-15-mil-millones-de-pesos-del-imss/"
+     }
+    ]
+   },
+   {
+    "titulo": "Bloqueo de cuentas es ‘una medida preventiva’: ASF explica cómo aplica la medida contra funcionarios",
+    "explicacion": "La Auditoría Superior de la Federación (ASF) detalló, en cuatro pasos, el procedimiento que sigue para bloquear cuentas bancarias de funcionarios públicos. La medida se describe como preventiva y busca evitar la disposición de recursos mientras se investiga posible irregularidad. El proceso incluye la identificación de la cuenta, la notificación al titular, la orden de bloqueo y la eventual liberación o sanción según los resultados de la auditoría.",
+    "porque": "Refuerza los mecanismos de control y prevención de actos de corrupción en la administración pública.",
+    "relevante": false,
+    "fecha": "2026-12-18T08:26:54.943400+00:00",
+    "fuentes": [
+     {
+      "medio": "El Financiero",
+      "url": "https://www.elfinanciero.com.mx/nacional/2026/12/17/asf-explica-como-aplica-el-bloqueo-de-cuentas-de-funcionarios-como-samuel-garcia-es-una-medida-preventiva/"
+     }
+    ]
+   },
    {
     "titulo": "Farmacias Similares invertirá cerca de 1,000 millones de pesos para triplicar la capacidad de producción de Laboratorios Best",
     "explicacion": "La cadena Farmacias Similares destinará aproximadamente mil millones de pesos a la ampliación de la planta de Laboratorios Best, que se ubicará en Chalco. Con esta inversión, la capacidad de producción se triplicará, lo que permitirá atender una mayor demanda interna y abrirá la posibilidad de exportar medicamentos a Estados Unidos. La nueva infraestructura busca fortalecer la posición de la empresa en el mercado farmacéutico nacional e internacional.",
@@ -2120,7 +2474,7 @@
    }
   ]
  },
- "actualizado": "2026-12-18T01:33:34.101999+00:00",
+ "actualizado": "2026-12-18T08:26:54.943400+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -2171,7 +2525,17 @@
    "https://www.expansion.com/opinion/2026/12/18/verdadero-reto-feijoo.html",
    "https://www.expansion.com/opinion/2026/12/18/cree-rajoy-sanchez-conocieran-cloacas.html",
    "https://www.expansion.com/economia/2026/12/18/mensaje-s-p-futuro-gobierno-sostenibilidad-pensiones-exige-nuevas-reformas.html",
-   "https://www.expansion.com/economia/2026/12/18/pensiones-2027-asi-aumentaran-nominas-jubilados.html"
+   "https://www.expansion.com/economia/2026/12/18/pensiones-2027-asi-aumentaran-nominas-jubilados.html",
+   "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
+   "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
+   "https://elpais.com/economia/2026-12-18/bruselas-plantea-un-fondo-de-garantia-de-depositos-comun-solo-para-los-bancos-mas-grandes.html",
+   "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
+   "https://cincodias.elpais.com/opinion/2026-12-18/g20-lo-peor-en-el-multilateralismo-ha-pasado.html",
+   "https://cincodias.elpais.com/opinion/2026-12-18/la-deuda-publica-se-dispara-y-casi-supera-a-la-de-empresas-y-familias.html",
+   "https://cincodias.elpais.com/opinion/2026-12-18/los-billetes-de-avion-subiran-a-la-estratosfera.html",
+   "https://cincodias.elpais.com/opinion/2026-12-18/imperial-brands-puede-exigir-una-oferta-mejor.html",
+   "https://cincodias.elpais.com/opinion/2026-12-18/cos-se-encontrara-un-sendero-sin-senalizar.html",
+   "https://cincodias.elpais.com/companias/2026-12-18/los-rivales-de-telefonica-vuelven-a-la-carga-en-bruselas-para-frenar-la-subida-de-los-ductos.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -2201,7 +2565,12 @@
    "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
    "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
    "https://www.scmp.com/economy/china-economy/article/3378484/will-safety-concerns-and-subsidy-cutbacks-clip-wings-chinas-drone-makers",
-   "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+   "https://www.scmp.com/economy/policy/article/3378585/shanghai-party-chief-urges-breakthroughs-hua-hong-visit-signalling-tech-push-continuity",
+   "https://www.scmp.com/economy/economic-indicators/article/3378554/chinas-youth-unemployment-rate-falls-again-beijing-steps-jobs-push",
+   "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+   "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
+   "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -2230,7 +2599,12 @@
    "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-bus-2091-rdf",
    "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
    "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-bus-2091-rdf",
-   "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html"
+   "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
+   "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
+   "https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html",
+   "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
+   "https://www.tagesschau.de/video/video-1703242.html",
+   "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1702848.html"
   ],
   "fr": [
    "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
@@ -2324,7 +2698,23 @@
    "https://www.franceinfo.fr/economie/vincent-bollore/proces-bollore-le-delibere-sera-rendu-le-25-mars-2027-a-10h-annonce-le-tribunal-correctionnel-de-paris_8334084.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/immobilier/un-quart-des-menages-en-ile-de-france-vivent-dans-un-logement-plus-grand-que-necessaire_8333925.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html",
-   "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-jean-castex-parle-de-degats-tres-importants-sur-200-km-de-voies_8334219.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-jean-castex-parle-de-degats-tres-importants-sur-200-km-de-voies_8334219.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2026/12/18/apres-la-france-patrick-drahi-en-passe-de-quitter-les-etats-unis-en-lachant-les-renes-d-optimum-son-cablo-operateur-lourdement-endette_6822783_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/18/octave-klaba-fondateur-d-ovhcloud-on-n-a-pas-d-autre-choix-que-de-maitriser-nos-technologies-en-europe_6822782_3234.html",
+   "https://www.lemonde.fr/idees/article/2026/12/18/la-taxation-des-plus-hauts-patrimoines-est-a-la-fois-necessaire-et-juste_6822773_3232.html",
+   "https://www.lemonde.fr/economie/article/2026/12/18/engrais-et-soja-les-angles-morts-de-la-souverainete-agricole-francaise_6822772_3234.html",
+   "https://www.lemonde.fr/argent/article/2026/12/18/epargne-non-reclamee-quand-les-banques-oublient-de-prevenir-leurs-clients_6822769_1657007.html",
+   "https://www.lemonde.fr/economie/article/2026/12/18/en-france-l-immobilier-neuf-mis-a-terre-par-la-hausse-des-taux-d-interet-l-ancien-resiste_6822763_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/18/amazon-lance-la-livraison-de-produits-frais-en-ile-de-france-et-met-fin-a-son-partenariat-avec-monoprix_6822761_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/18/aux-etats-unis-le-marche-immobilier-s-effondre-lourdement-penalise-par-le-cout-eleve-des-credits_6822754_3234.html",
+   "https://www.franceinfo.fr/politique/taxe-sur-les-indemnites-de-licenciement-au-dela-de-48-060-euros-beaucoup-de-gens-se-sentent-concernes-en-realite-95-ne-le-sont-pas-assure-david-amiel-ministre-des-comptes-publics_8334678.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/transports/trafic/la-route-vers-chamonix-et-le-tunnel-du-mont-blanc-coupee-apres-une-chute-de-pierres_8334669.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/budget/le-syndicat-des-chercheurs-scientifiques-denonce-une-situation-critique-face-a-la-baisse-du-budget-du-cnrs_8334657.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/retraites-etudiants-entreprises-ce-qui-va-changer-avec-l-adoption-du-budget-2027_8313543.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/environnement/energie/reportage-je-me-sens-trahi-l-etat-veut-supprimer-les-tarifs-preferentiels-de-rachat-solaire-aux-agriculteurs-des-2027_8334156.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/le-brief-eco/pourquoi-la-banque-centrale-europeenne-releve-pour-la-troisieme-fois-de-l-annee-ses-taux-d-interet_8313486.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-des-centaines-d-hectares-artificialises-un-tarif-prohibitif-un-mois-apres-son-ouverture-l-a69-toujours-sous-le-feu-des-critiques_8313546.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/internet/amazon/fruits-legumes-viande-ufs-amazon-se-lance-dans-la-vente-de-produits-frais_8334495.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -2402,7 +2792,19 @@
    "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-regina-deuropa-204-brillano-technoprobe-ed-stm_cdc6804e-02b6-4a40-87ee-5d993698f29f.html",
    "https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-AJKOsVpC",
    "https://www.ilsole24ore.com/art/sky-wifi-quota-milione-famiglie-e-tv8-arriva-anche-sciarelli-AJCmvQpC",
-   "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-tokyo-apertura-in-rialzo-093_a209060d-babc-4830-999a-a15b3cc5dfff.html"
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-tokyo-apertura-in-rialzo-093_a209060d-babc-4830-999a-a15b3cc5dfff.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-leuropa-apre-poco-mossa-francoforte-006_104cc00a-2acd-4b0f-97c1-f1aec16cccc7.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-milano-apre-in-calo-036_cf4b93bf-6adf-4534-b1bf-b8b67b8132d1.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/il-gas-sale-in-avvio-di-contrattazioni-ad-amsterdam-07_1136efda-fc35-4e60-8372-0a29b7d954f4.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/lo-spread-btp-bund-apre-poco-mosso-a-100-punti-base_2a6193c7-fcc6-48ca-8d34-044afbb26d35.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-asia-in-rialzo-in-scia-a-wall-street-male-il-bitcoin_97eeac13-af67-4960-b7f1-c5e9aaa04908.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/euro-poco-mosso-scambiato-a-10739-dollari_ead13b07-0c39-428c-9bc5-f58a2cd2d13b.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/antitrust-istruttoria-su-enel-energia-possibili-clausole-vessatorie_d5b54ec1-1892-456a-879e-894ef355a34f.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/da-sanlorenzo-unofferta-per-rilevare-the-italian-sea-group_a4511f86-4185-42cf-bd6f-d0d0f7fc1ec8.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/istruttoria-dellantitrust-su-enel-energia-per-possibili-clausole-vessatorie-_e1abc7ea-bb3a-40bd-bec9-099838b3f2ca.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/18/prezzo-delloro-in-calo-spot-scambiato-a-3.672-dollari_1dcefe6a-5ec8-4729-91cd-2037d7c99560.html",
+   "https://www.ilsole24ore.com/art/suez-traffico-sale-e-si-prefigura-riduzione-noli-AJf0tRpC",
+   "https://www.ilsole24ore.com/art/della-gatta-caserta-via-investimenti-660-milioni-autorizzati-zes-AJTzZQpC"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -2452,7 +2854,12 @@
    "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
    "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-   "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+   "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates"
   ],
   "us": [
    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -2509,7 +2916,14 @@
    "https://www.ambito.com/economia/compras-navidad-ahorro-todas-las-promociones-bancarias-descuentos-y-reintegros-n6356039",
    "https://www.infobae.com/economia/2026/12/18/dolar-inflacion-salarios-y-actividad-las-claves-del-proyecto-de-presupuesto-2027-que-aprobo-el-senado/",
    "https://www.infobae.com/economia/2026/12/17/el-bcra-suspendio-la-operatoria-de-un-banco-regional-por-30-dias-que-tienen-que-saber-sus-clientes/",
-   "https://www.infobae.com/economia/2026/12/17/corporacion-america-airports-se-quedo-con-el-control-total-del-aeropuerto-de-brasilia-por-usd-59-millones/"
+   "https://www.infobae.com/economia/2026/12/17/corporacion-america-airports-se-quedo-con-el-control-total-del-aeropuerto-de-brasilia-por-usd-59-millones/",
+   "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-la-bendicion-del-fmi-el-guino-scott-bessent-y-las-suspicacias-la-city-n6357204",
+   "https://www.infobae.com/economia/2026/12/18/una-por-una-todas-las-claves-del-super-rigi-y-los-cambios-que-propone-el-senado/",
+   "https://www.infobae.com/economia/2026/12/18/con-viento-a-favor-de-los-mercados-el-gobierno-completa-una-semana-financiera-con-un-abanico-de-datos-positivos/",
+   "https://www.infobae.com/economia/2026/12/18/el-fmi-renovo-su-reclamo-para-que-se-actualice-la-forma-de-medir-la-inflacion-que-respondio-el-gobierno/",
+   "https://www.infobae.com/economia/2026/12/18/cayeron-un-60-las-colocaciones-de-empresas-y-limitan-la-disponibilidad-de-dolares-para-las-reservas-del-banco-central/",
+   "https://www.infobae.com/economia/2026/12/18/polemica-con-el-nuevo-cupo-para-que-ingresen-autos-electricos-e-hibridos-menos-vehiculos-chinos-y-marcas-muy-enojadas/",
+   "https://www.infobae.com/economia/2026/12/18/el-efecto-bessent-no-llego-solo-los-7-factores-que-impulsaron-al-mercado-y-que-pueden-profundizar-la-caida-del-riesgo-pais/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -2524,7 +2938,17 @@
    "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/consumption-tax-survey/",
    "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/",
    "https://www.japantimes.co.jp/news/2026/12/18/world/politics/lutnick-chip-control-gaps/",
-   "https://www.japantimes.co.jp/news/2026/12/18/world/politics/burnham-house-of-lords/"
+   "https://www.japantimes.co.jp/news/2026/12/18/world/politics/burnham-house-of-lords/",
+   "https://www.japantimes.co.jp/news/2026/12/18/japan/lithium-ion-battery-disposal/",
+   "https://www.japantimes.co.jp/sports/2026/12/18/more-sports/texas-tech-castellanos-cleared/",
+   "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/koizumi-gsdf-deaths/",
+   "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+   "https://www.japantimes.co.jp/news/2026/12/18/japan/disaster-bathing-access/",
+   "https://www.japantimes.co.jp/culture/2026/12/18/books/japanese-poetry-competitions-senryu/",
+   "https://www.japantimes.co.jp/news/2026/12/18/japan/society/online-games-age-checks/",
+   "https://www.japantimes.co.jp/sports/2026/12/18/more-sports/browns-giants-playoff-contenders/",
+   "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/",
+   "https://www.japantimes.co.jp/sports/2026/12/18/baseball/japanese-baseball/shoki-oda-yomiuri-giants-decision/"
   ],
   "sa": [
    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
@@ -2550,7 +2974,18 @@
    "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss"
+   "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+   "https://www.aljazeera.com/features/2026/12/18/world-arabic-language-day-the-push-to-promote-modern-standard-arabic?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
+   "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
+   "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
+   "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
+   "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -2601,7 +3036,17 @@
    "https://www.elfinanciero.com.mx/cdmx/2026/12/17/hoy-no-circula-en-cdmx-y-edomex-viernes-18-de-diciembre-de-2026-placas-9-y-0-no-salen-source-ia/",
    "https://www.elfinanciero.com.mx/entretenimiento/2026/12/17/netflix-mete-otro-golazo-adquiere-los-derechos-para-retransmitir-mundiales-2030-y-2034-en-eu/",
    "https://www.elfinanciero.com.mx/mercados/2026/12/17/bmv-wall-street-hoy-17-de-diciembre-de-2026/",
-   "https://www.elfinanciero.com.mx/deportes/2026/12/06/la-historia-del-hijo-de-hugo-sanchez-que-murio-por-un-boiler-en-polanco-ese-maldito-dia-me-quede-paralizado/"
+   "https://www.elfinanciero.com.mx/deportes/2026/12/06/la-historia-del-hijo-de-hugo-sanchez-que-murio-por-un-boiler-en-polanco-ese-maldito-dia-me-quede-paralizado/",
+   "https://www.elfinanciero.com.mx/empresas/2026/12/18/reforma-al-isr-encarecera-el-abasto-en-tiendas-en-el-2027-anam/",
+   "https://www.elfinanciero.com.mx/opinion/lourdes-mendoza/2026/12/18/la-pinata-de-15-mil-millones-de-pesos-del-imss/",
+   "https://www.elfinanciero.com.mx/autos/2026/12/18/mecdsbn-uv22pese-xccimoien-or-70-sze-eer/",
+   "https://www.elfinanciero.com.mx/autos/2026/12/18/audi-q6-sportback-e-tron-precio-en-mexico-y-autonomia/",
+   "https://www.elfinanciero.com.mx/nacional/2026/12/17/asf-explica-como-aplica-el-bloqueo-de-cuentas-de-funcionarios-como-samuel-garcia-es-una-medida-preventiva/",
+   "https://www.elfinanciero.com.mx/autos/2026/12/18/ki-ets22pecioe-eioyvesoesnir-cxmn-r-70-olsa/",
+   "https://www.elfinanciero.com.mx/autos/2026/12/18/nissan-primera-y-arizon-los-nuevos-nissan-para-mexico/",
+   "https://www.elfinanciero.com.mx/autos/2026/12/18/suzuki-swift-2027-precio-en-mexico-y-rendimiento/",
+   "https://www.elfinanciero.com.mx/autos/2026/12/18/byd-ti7-precio-en-mexico-potencia-y-autonomia/",
+   "https://www.elfinanciero.com.mx/tech/2026/12/18/mejores-tablets-para-trabajar-precios-en-mexico/"
   ]
  },
  "version": 2
