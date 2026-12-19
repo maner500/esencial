@@ -164,58 +164,6 @@
       "url": "https://www.expansion.com/economia/2026/12/18/pensiones-2027-asi-aumentaran-nominas-jubilados.html"
      }
     ]
-   },
-   {
-    "titulo": "La inflación de la eurozona baja a 3,7% en noviembre",
-    "explicacion": "Eurostat informó que la tasa de inflación interanual de la zona euro se situó en 3,7% en noviembre, una disminución de tres décimas respecto al mes anterior. La principal razón de este descenso fueron los precios de la energía, cuyo ritmo de crecimiento se desaceleró. Este dato refleja una ligera mejora en la presión de precios a nivel comunitario durante el último mes del año.",
-    "porque": "Indica una posible estabilización de la inflación, lo que puede influir en la política monetaria del BCE.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://www.expansion.com/economia/2026/12/17/inflacion-eurozona-modera-tres-decimas-noviembre-3-7.html"
-     }
-    ]
-   },
-   {
-    "titulo": "El coste laboral medio en España alcanza su nivel más alto desde 2000",
-    "explicacion": "Según el Instituto Nacional de Estadística, el coste laboral medio por trabajador y mes aumentó un 3,5% en el tercer trimestre respecto al mismo periodo de 2025, situándose en 3.219,28 euros. Este es el valor más elevado registrado en un tercer trimestre desde que la serie comenzó en el año 2000. El incremento incluye tanto las remuneraciones como las cotizaciones sociales.",
-    "porque": "Un coste laboral más alto afecta la competitividad de las empresas y puede presionar la inflación.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://www.expansion.com/economia/2026/12/17/costes-laborales-salarios-marcan-cifras-record-26-anos-tercer-trimestre.html"
-     }
-    ]
-   },
-   {
-    "titulo": "El BCE eleva el tipo de interés al 2,75% en su penúltima reunión",
-    "explicacion": "En su penúltima reunión, la presidenta del Banco Central Europeo, Christine Lagarde, incrementó los tipos de interés por tercera vez en el año, situándolos en el 2,75%. Además, dejó abierta la posibilidad de nuevas subidas en 2027 mientras revisaba al alza sus previsiones de inflación. Esta decisión se produce antes de una importante renovación de la política monetaria del BCE.",
-    "porque": "El aumento de tipos busca contener la inflación y afecta al coste del crédito para hogares y empresas.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html"
-     }
-    ]
-   },
-   {
-    "titulo": "La construcción de vivienda protegida se duplica en lo que va de año, con Cataluña a la cabeza",
-    "explicacion": "Según los datos publicados por el Ministerio de Vivienda, la construcción de viviendas protegidas ha experimentado un crecimiento del 100 % en lo que lleva de 2024. Cataluña lidera este impulso, situándose como la comunidad autónoma con mayor número de unidades iniciadas. Le siguen de cerca Castilla y León, Navarra y el País Vasco, que también registran incrementos significativos. Madrid, aunque mantiene una posición destacada, ocupa el segundo puesto en el ranking nacional. Estos resultados reflejan una tendencia al alza en la oferta de vivienda asequible en varias regiones del país durante el primer semestre del año.",
-    "porque": "El aumento de la vivienda protegida responde a la necesidad de ampliar la oferta de hogares asequibles, lo que puede aliviar la presión sobre los precios de alquiler y compra en el mercado inmobiliario.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://elpais.com/economia/vivienda/2026-12-17/la-construccion-de-vivienda-protegida-se-duplica-en-lo-que-va-de-ano-con-cataluna-a-la-cabeza.html"
-     }
-    ]
    }
   ],
   "us": [
@@ -242,44 +190,6 @@
      {
       "medio": "Reserva Federal",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
-     }
-    ]
-   },
-   {
-    "titulo": "Howard Lutnick bajo interrogatorio del Senado por exportaciones de chips de Nvidia",
-    "explicacion": "El secretario de Comercio, Howard Lutnick, ha sido llamado a comparecer ante el Senado tras críticas de congresistas y del propio gobierno, que lo acusan de ser demasiado laxo en la supervisión de exportaciones tecnológicas. En una reciente visita a la Casa Blanca, Lutnick estuvo acompañado por la fiscal general Todd Blanche, donde se anunciaron nuevos cargos en un caso de contrabando de chips de inteligencia artificial. Los críticos señalan que, antes del escándalo de Nvidia, Lutnick habría retrasado medidas contra el tráfico ilícito de chips. La empresa Nvidia, liderada por Jensen Huang, está en el centro de una disputa geopolítica entre EE. UU. y China por el dominio de la IA.",
-    "porque": "El caso pone en evidencia posibles fallas en la regulación de tecnología crítica y su impacto en la competencia global en IA.",
-    "relevante": true,
-    "fecha": "2026-12-17T17:07:52.338735+00:00",
-    "fuentes": [
-     {
-      "medio": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
-     },
-     {
-      "medio": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html"
-     },
-     {
-      "medio": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html"
-     }
-    ]
-   },
-   {
-    "titulo": "La Reserva Federal cierra acciones de cumplimiento contra bancos",
-    "explicacion": "La Junta de la Reserva Federal emitió una acción de cumplimiento contra un ex empleado del Heritage State Bank y, simultáneamente, anunció la terminación de una acción de cumplimiento previamente iniciada contra Peoples‑Marion Bancorp, Inc. y The Peoples Bank. Ambas decisiones fueron comunicadas en comunicados oficiales de la Reserva Federal, indicando el cierre de los procesos regulatorios correspondientes. No se proporcionaron detalles adicionales sobre las razones o consecuencias de estas acciones.",
-    "porque": "Estas decisiones reflejan la supervisión continua del sector bancario y la finalización de investigaciones regulatorias.",
-    "relevante": false,
-    "fecha": "2026-12-17T17:07:52.338735+00:00",
-    "fuentes": [
-     {
-      "medio": "Reserva Federal",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
-     },
-     {
-      "medio": "Reserva Federal",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
      }
     ]
    }
@@ -464,30 +374,22 @@
       "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
      }
     ]
-   },
-   {
-    "titulo": "Vuelos China-Japón registran la menor caída mensual en un año",
-    "explicacion": "Los asientos disponibles en los vuelos entre China y Japón disminuyeron un 28,6% respecto al mismo mes del año anterior, alcanzando 611.475 asientos, según datos de OAG. Esta reducción es la más moderada del último año, después de una caída del 58,2% en julio. En total se programaron 2.697 vuelos durante el mes, la cifra más alta registrada recientemente, lo que indica que las aerolíneas están retomando el interés por la ruta pese a la disputa política que la había afectado.",
-    "porque": "Muestra una recuperación parcial del tráfico aéreo entre ambos países, importante para el comercio y el turismo regional.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/china-economy/article/3378473/china-japan-flights-hit-political-spat-see-mildest-monthly-decline-year"
-     },
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/global-economy/article/3378471/chinese-investment-east-timor-declines-after-offshore-field-runs-out-gas-analysts"
-     },
-     {
-      "medio": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html"
-     }
-    ]
    }
   ],
   "de": [
+   {
+    "titulo": "¿Vale la pena cambiar los autobuses diésel por hidrógeno en un distrito de Brandeburgo?",
+    "explicacion": "Los precios elevados de los combustibles están encareciendo el transporte público local. En un distrito de Brandeburgo, las autoridades están considerando la adquisición de autobuses alimentados con hidrógeno, una alternativa más respetuosa con el clima. El objetivo es reducir la dependencia del diésel y disminuir las emisiones de gases de efecto invernadero. Sin embargo, la cuestión central es si la inversión en esta tecnología resulta rentable frente a los costos actuales y futuros del combustible. El artículo, escrito por Tom Garus y Phillip Manske, analiza los factores económicos y medioambientales que influyen en la decisión.",
+    "porque": "Importa porque afecta el presupuesto del transporte público y la estrategia de descarbonización regional.",
+    "relevante": false,
+    "fecha": "2026-12-19T19:52:50.415653+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html"
+     }
+    ]
+   },
    {
     "titulo": "Crisis del sector automotriz en Niedersachsen: una oportunidad para algunos empleados de VW",
     "explicacion": "El sector automotriz atraviesa una fase de dificultad, y la crisis del grupo Volkswagen afecta de manera notable al estado de Niedersachsen, donde la empresa tiene una presencia importante. Según el artículo de Helmut Eickhoff, aunque la situación genera incertidumbre, algunos trabajadores perciben en ella una posibilidad de desarrollo profesional o de cambio de posición dentro de la compañía. La crisis, sin embargo, no se limita a VW, sino que impacta a toda la industria automovilística regional, lo que podría traducirse en ajustes estructurales y nuevas dinámicas laborales. La perspectiva de los empleados muestra que, pese a los retos, existen espacios para la reinvención y el crecimiento personal dentro del contexto económico actual.",
@@ -604,56 +506,30 @@
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html"
      }
     ]
-   },
-   {
-    "titulo": "La subida de tipos de la ECB impulsa rendimientos de depósitos y refleja inflación alta",
-    "explicacion": "La Reserva Federal europea (ECB) ha elevado por tercera vez este año sus tipos de referencia, citando una presión inflacionaria que se mantiene por encima de sus objetivos. La medida se produce en un contexto de conflicto energético derivado de la guerra entre Irán y EE. UU., que ha encarecido la energía y alimentado la inflación. Los bancos están trasladando esos tipos más altos a los consumidores, lo que ha hecho que los intereses de cuentas de ahorro a la vista y a plazo fijo alcancen niveles no vistos en años. Sin embargo, los analistas advierten que los ahorradores deben considerar plazos y riesgos antes de comprometer sus fondos. La decisión busca enfriar la demanda y estabilizar los precios en la zona euro.",
-    "porque": "Importa porque afecta directamente al coste del crédito y al rendimiento de los ahorros de los hogares y empresas, influyendo en el consumo y la inversión.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html"
-     },
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html"
-     },
-     {
-      "medio": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf"
-     }
-    ]
-   },
-   {
-    "titulo": "El índice Ifo muestra un leve repunte de la confianza empresarial en Alemania",
-    "explicacion": "Según el último informe del instituto Ifo, la confianza de los empresarios alemanes ha mejorado ligeramente en diciembre, marcando el octavo aumento consecutivo. El índice alcanzó su nivel más alto desde la primavera de 2023, indicando una percepción más optimista sobre la actividad económica de cara al cierre del año. Este repunte sugiere que, pese a los retos macroeconómicos, las empresas ven señales de recuperación y esperan un entorno más favorable para la producción y el empleo en los próximos meses.",
-    "porque": "Este dato es relevante porque la confianza empresarial suele anticipar la evolución del crecimiento y del mercado laboral.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html"
-     }
-    ]
-   },
-   {
-    "titulo": "El Bundestag aprueba medidas para acelerar el despliegue de fibra óptica y 5G en Alemania",
-    "explicacion": "El parlamento alemán ha aprobado una reforma destinada a acelerar la expansión de la infraestructura de telecomunicaciones. La iniciativa busca reducir los plazos de los procedimientos de autorización y simplificar la burocracia para facilitar la instalación de redes de fibra óptica y de telefonía móvil de alta velocidad. Con estas acciones, se pretende mejorar la cobertura y la calidad del internet en todo el país, especialmente en zonas rurales y poco servidas, impulsando la digitalización de la economía y la sociedad.",
-    "porque": "Una conectividad más rápida es clave para la competitividad de las empresas y para el acceso de la población a servicios digitales.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/glasfaserausbau-internet-mobilfunk-reform-100.html"
-     }
-    ]
    }
   ],
   "fr": [
+   {
+    "titulo": "Les librairies Gibert obtienen seis meses para buscar inversores o un plan de cesión",
+    "explicacion": "El tribunal de actividades económicas de París concedió al grupo de venta de libros Gibert un plazo adicional de seis meses. La medida busca dar al negocio la oportunidad de encontrar una solución viable, ya sea mediante la incorporación de nuevos inversores o la elaboración de un plan de cesión. La decisión se tomó el martes, según informó la dirección de la empresa el sábado. Este tiempo extra pretende evitar la liquidación inmediata y permitir una reestructuración que pueda salvar la cadena de librerías, que se encuentra en proceso de redressement judiciaire (procedimiento concursal).",
+    "porque": "El aplazamiento puede ser crucial para preservar empleos y mantener la oferta cultural de las librerías en París.",
+    "relevante": false,
+    "fecha": "2026-12-19T19:52:50.415653+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/les-librairies-gibert-en-redressement-judiciaire-obtiennent-six-mois-supplementaires-pour-trouver-de-nouveaux-investisseurs-ou-un-plan-de-cession_8336643.html#xtor=RSS-3-%5Beconomie%5D"
+     },
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/grande-distribution-les-supermarches-gagnent-ils-vraiment-si-peu-d-argent-sur-nos-achats_8336628.html#xtor=RSS-3-%5Beconomie%5D"
+     },
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-c-est-une-journee-de-commerce-completement-gachee-a-paris-deplore-l-umih_8336781.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
    {
     "titulo": "Los presupuestos 2027 reducen personal y aumentan impuestos a prestaciones sociales",
     "explicacion": "Los presupuestos del Estado y de la Seguridad Social para 2027, aprobados el 18 de diciembre, contemplan una importante disminución del personal en el Ministerio de Trabajo y en la agencia France Travail. Además, se incrementará la carga fiscal sobre las prestaciones por desempleo, las indemnizaciones por despido y por ruptura convencional, así como sobre las indemnizaciones diarias por bajas laborales. Estas medidas forman parte del ajuste fiscal que el gobierno ha decidido aplicar a los gastos sociales. La reducción de plantillas y el mayor gravamen buscan equilibrar las cuentas públicas mientras se mantiene la cobertura de los seguros sociales.",
@@ -998,78 +874,30 @@
       "url": "https://www.franceinfo.fr/economie/vincent-bollore/proces-bollore-le-delibere-sera-rendu-le-25-mars-2027-a-10h-annonce-le-tribunal-correctionnel-de-paris_8334084.html#xtor=RSS-3-%5Beconomie%5D"
      }
     ]
-   },
-   {
-    "titulo": "La BCE eleva su tipo de interés al 2,75% y advierte riesgos para la economía",
-    "explicacion": "La Banco Central Europeo ha incrementado por tercera vez este año su tasa de interés, situándola en el 2,75%. Este ajuste afecta a toda la actividad económica de la zona euro, generando preocupación entre analistas sobre un posible enfriamiento del crecimiento. La medida se percibe como un intento de controlar la inflación, aunque algunos la comparan con una lucha contra obstáculos difíciles de superar. El impacto se siente en los préstamos, el consumo y la inversión, aunque aún no se conocen cifras exactas de su efecto inmediato.",
-    "porque": "Importa porque el nivel de los tipos de interés influye directamente en el coste del crédito para empresas y hogares, afectando el ritmo de crecimiento económico.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/17/en-europe-en-rehaussant-les-taux-la-bce-prend-le-risque-d-etouffer-peu-a-peu-l-economie-on-dirait-don-quichotte-qui-se-bat-contre-les-moulins-a-vent_6822585_3234.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Société Générale planea eliminar 229 puestos en Francia antes de 2028",
-    "explicacion": "El banco francés Société Générale ha anunciado un plan para suprimir 229 empleos en su territorio nacional antes de finales de 2028. Los sindicatos critican la iniciativa, calificándola de engañosa y señalando que podría ocultar una externalización masiva de servicios informáticos. La medida forma parte de una reestructuración interna que busca reducir costos, aunque genera incertidumbre entre los trabajadores y debate sobre su verdadero objetivo.",
-    "porque": "La reducción de empleo y la posible externalización pueden afectar la estabilidad laboral y la competitividad del sector financiero en Francia.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-societe-generale-prevoit-de-supprimer-700-postes-en-informatique-dont-229-en-france-alertent-les-syndicats-du-groupe_6822579_3234.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Verkor entrega sus primeras baterías a Renault tras retrasos",
-    "explicacion": "La gigafábrica de Verkor, ubicada en Dunkerque, ha comenzado a suministrar sus primeras baterías al fabricante de automóviles Renault. Los vehículos de la marca están probando estos nuevos módulos, mientras que la producción a gran escala está prevista para iniciar a principios del próximo año, después de dos años de retraso en el proyecto. Este avance marca un paso importante en la cadena de suministro de baterías en Francia.",
-    "porque": "El suministro de baterías es clave para la expansión de la movilidad eléctrica y la reducción de la dependencia de importaciones en la industria automotriz.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-gigafactory-de-verkor-a-dunkerque-livre-enfin-ses-premieres-batteries-a-renault_6822541_3234.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Debate sobre el presupuesto 2027 y la oposición del Senado",
-    "explicacion": "En el programa \"Les informés\" se discute el presupuesto 2027, mientras que en el debate parlamentario el ministro Sébastien Lecornu recibió una fuerte crítica de los senadores de derecha y centristas, que forman la mayoría del Senado. La reacción muestra tensiones entre el gobierno y la bancada senatorial en torno a las decisiones presupuestarias. No se detallan los contenidos específicos del proyecto de ley, pero la oposición se manifestó de forma visible durante la sesión del miércoles 16 de diciembre de 2026.",
-    "porque": "Revela la resistencia del Senado a las propuestas del Ejecutivo, lo que puede influir en la aprobación del presupuesto.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/budget-malgre-les-promesses-plus-d-impots-en-2027-les-informes-du-mercredi-16-decembre-2026_8310291.html#xtor=RSS-3-%5Beconomie%5D"
-     },
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/economie/budget/edito-budget-2027-avez-vous-deja-vu-un-senateur-centriste-en-colere_8333709.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
-   },
-   {
-    "titulo": "Propuesta de gravar indemnizaciones por despido superiores a 48.000 euros",
-    "explicacion": "El proyecto de ley de finanzas del gobierno incluye una medida que impondría un impuesto a las indemnizaciones por ruptura de contrato que superen los 48.000 euros. La iniciativa se aplicaría de forma retroactiva, afectando a los trabajadores que fueron despedidos durante el presente año. La medida busca recaudar ingresos adicionales, pero genera incertidumbre entre los empleados que podrían ver reducidos sus pagos de compensación.",
-    "porque": "Afecta directamente a los salarios de los trabajadores despedidos y podría generar controversia política y social.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/economie/budget/mauvaise-surprise-pour-les-salaries-en-situation-de-licenciement-ou-de-rupture-conventionnelle-le-gouvernement-veut-instaurer-une-taxe-sur-les-indemnites-et-la-rendre-retroactive_8333109.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
    }
   ],
   "it": [
+   {
+    "titulo": "Recursos para investigadores precarios y 1 millón para \"Culle della vita\"",
+    "explicacion": "El gobierno ha anunciado nuevas partidas destinadas a los investigadores con contratos temporales, con el objetivo de mejorar su situación laboral y financiar proyectos de investigación. Además, se ha asignado un millón de euros a la iniciativa \"Culle della vita\", destinada a apoyar programas específicos en el ámbito de la salud y el bienestar. Estas medidas forman parte de la última maniobra económica del país, que busca reforzar la investigación y la protección social. La financiación se destina a cubrir gastos operativos y a crear oportunidades de empleo estable para los investigadores. La iniciativa \"Culle della vita\" se enfocará en proyectos que promuevan la calidad de vida de la población.",
+    "porque": "Refuerza la investigación y la salud pública, sectores clave para el desarrollo económico y social.",
+    "relevante": false,
+    "fecha": "2026-12-19T19:52:50.415653+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/dal-fondo-per-crans-allindipendenza-economica-delle-donne-le-novita-della_0539bc14-3c69-4056-9747-187054ea5f5f.html"
+     },
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_8f0d840e-f595-42f0-a534-46f7ed917510.html"
+     },
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/salvini-sono-convinto-che-la-norma-sullidroelettrico-si-possa-cambiare_fbdee8da-a37d-4179-89d0-b2bd7d50f9a9.html"
+     }
+    ]
+   },
    {
     "titulo": "Manovra aprueba recorte del IRPF del 30% para menores de 30 años en su primer empleo fijo",
     "explicacion": "La nueva legislación fiscal, prevista para entrar en vigor en 2027, establece una reducción del 30 % del Impuesto sobre la Renta de las Personas Físicas (IRPF) para los trabajadores menores de 30 años que perciban un salario anual de hasta 40.000 euros y que ocupen su primer puesto fijo. El beneficio fiscal se mantiene incluso si el trabajador cambia de empresa durante el periodo de vigencia. Esta medida busca aliviar la carga tributaria de los jóvenes que inician su vida laboral y fomentar la estabilidad en el empleo.",
@@ -1535,71 +1363,6 @@
       "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-regina-deuropa-204-brillano-technoprobe-ed-stm_cdc6804e-02b6-4a40-87ee-5d993698f29f.html"
      }
     ]
-   },
-   {
-    "titulo": "Nel 2026 record di interventi per il Golden Power con 47 provvedimenti",
-    "explicacion": "Nel 2026 l'Osservatorio ha registrato un numero record di interventi di Golden Power, per un totale di 47 provvedimenti. La maggior parte di queste misure è stata accompagnata da prescrizioni operative. Un terzo degli interventi riguarda specificamente il settore della difesa, indicando un'attenzione particolare alle aziende strategiche di questo ambito.",
-    "porque": "Rappresenta un aumento significativo dell'uso del potere di intervento statale, soprattutto in settori chiave come la difesa.",
-    "relevante": true,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/nel-2026-record-interventi-per-golden-power-a-47-provvedimenti_8f64303d-b728-4e92-b07a-b404eedb68f1.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Urso e Arvedi definiscono il contratto per la ri‑industrializzazione di Taranto entro il 29 gennaio",
-    "explicacion": "Il nuovo presidente di Eni, Urso, ha avviato un accordo con il gruppo Arvedi, da concludere entro il 29 gennaio. L'obiettivo è elaborare un piano di ri‑industrializzazione per l'ex Ilva di Taranto, che sarà discusso nel prossimo Consiglio di Direzione di Management (Cdm).",
-    "porque": "Il progetto mira a rilanciare l'economia locale e a risolvere le criticità dell'impianto di Taranto.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/ex-ilva-per-urso-contratto-con-arvedi-da-definire-entro-il-29-gennaio_8240baee-edda-4ff9-bfcb-6ff39757302f.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Enel completa l'acquisto di un parco eolico statunitense da 205 MW per 355 milioni di dollari",
-    "explicacion": "Enel ha finalizzato l'acquisizione di un impianto eolico negli Stati Uniti con una capacità installata di 205 megawatt. L'operazione, del valore di 355 milioni di dollari, è stata finanziata interamente con i flussi di cassa generati dalla gestione corrente dell'azienda.",
-    "porque": "L'acquisizione rafforza la presenza di Enel nel mercato delle energie rinnovabili negli Stati Uniti.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/enel-perfeziona-lacquisizione-di-un-impianto-eolico-da-205-mw-negli-stati-uniti_ee87166d-2850-44bc-80cf-c7f00913006e.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Crecimiento de la zona euro impulsado por la IA y el gasto en defensa",
-    "explicacion": "El presidente del BCE, Christine Lagarde, señaló que la economía de la zona euro sigue expandiéndose, gracias en parte a la incorporación de la inteligencia artificial y al aumento del gasto en defensa. Estos factores están estimulando la demanda y la productividad en varios sectores. La IA está mejorando la eficiencia de las empresas, mientras que la inversión en defensa genera empleo y compras de equipos. Ambos elementos contribuyen a un entorno más dinámico que favorece el crecimiento económico regional.",
-    "porque": "Muestra cómo la tecnología y la defensa pueden ser motores de recuperación económica en Europa.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/lagarde-crescita-euro-area-prosegue-spinta-dallai_9b9dd83f-42da-4420-a5c2-052425d86d4f.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Más de la mitad de los superyates del mundo son de fabricación italiana",
-    "explicacion": "Según datos de Confindustria Nautica, el 54 % de los superyates incluidos en la cartera de pedidos global pertenece a la industria italiana, lo que representa un aumento del 2 % respecto al año anterior. El presidente de la asociación, Formenti, destacó este crecimiento, y la primera ministra Meloni subrayó la importancia de reducir la burocracia y apoyar la inversión para mantener este impulso. La cifra refleja la posición dominante de Italia en el mercado de embarcaciones de lujo.",
-    "porque": "Indica la fortaleza del sector náutico italiano y la relevancia de políticas que favorezcan la inversión y la competitividad.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "Il Sole 24 Ore",
-      "url": "https://www.ilsole24ore.com/art/made-italy-54percento-superyacht-portafoglio-ordini-mondiale-AJAjRtoC"
-     }
-    ]
    }
   ],
   "gb": [
@@ -1723,56 +1486,61 @@
       "url": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain"
      }
     ]
-   },
-   {
-    "titulo": "El tipo de interés del Banco de Inglaterra impacta en hipotecas y ahorros",
-    "explicacion": "El tipo de interés fijado por el Banco de Inglaterra es el referente que determina las condiciones de los préstamos hipotecarios, los créditos al consumo y los rendimientos de los depósitos de ahorro. Cuando el banco central ajusta este tipo, los bancos y otras entidades financieras trasladan el cambio a sus productos, lo que afecta directamente a millones de hogares y empresas. Un aumento encarece los pagos mensuales de las hipotecas y reduce la rentabilidad de los ahorros, mientras que una bajada tiene el efecto contrario. Por ello, la evolución del tipo de interés es observada de cerca por los consumidores y los mercados financieros.",
-    "porque": "Porque influye en el coste de la vivienda y en la rentabilidad del ahorro, dos pilares de la economía doméstica.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "El Banco de Inglaterra mantiene el tipo de interés en el 4% tras una votación ajustada",
-    "explicacion": "En su última reunión, el Comité de Política Monetaria del Banco de Inglaterra decidió mantener el tipo de interés base en el 4%, con una votación de cinco a cuatro. El gobernador, Andrew Bailey, emitió el voto decisivo que impidió una subida. La decisión refleja la preocupación del banco por la debilidad de la economía británica, en un contexto de aumento de las facturas de energía invernales impulsado por el conflicto en Oriente Medio. La medida contradeció las expectativas de los analistas financieros, que habían pronosticado un alza para contener la inflación.",
-    "porque": "Porque la decisión afecta al coste del crédito y al nivel de consumo de los hogares en un entorno económico incierto.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy"
-     },
-     {
-      "medio": "Bank of England",
-      "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026"
-     },
-     {
-      "medio": "Bank of England",
-      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
-     }
-    ]
-   },
-   {
-    "titulo": "Intercambio de cartas entre el Gobernador y el Canciller sobre la inflación CPI",
-    "explicacion": "Se ha publicado un intercambio de correspondencia entre el Gobernador del Banco de Inglaterra y el Canciller del Tesoro, centrado en la inflación medida por el Índice de Precios al Consumidor (CPI). El contenido de las cartas no se detalla, pero el hecho de que ambas autoridades discutan la CPI indica la importancia que le dan a la evolución de los precios para la política económica.",
-    "porque": "Porque la coordinación entre el banco central y el gobierno es clave para definir la respuesta ante la inflación.",
-    "relevante": false,
-    "fecha": "2026-12-17T16:40:44.726068+00:00",
-    "fuentes": [
-     {
-      "medio": "Bank of England",
-      "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026"
-     }
-    ]
    }
   ],
   "ar": [
+   {
+    "titulo": "Caputo acumula cerca de 2.000 millones de dólares para el vencimiento de 2027",
+    "explicacion": "El ministro de Economía ha reunido aproximadamente dos mil millones de dólares destinados al primer vencimiento de la deuda que vence en 2027. Con esa suma ya disponible, el próximo paso es decidir cómo obtener el resto de la divisa que aún falta para cubrir el total requerido. La operación forma parte de la estrategia del gobierno para cumplir con sus compromisos financieros internacionales y evitar retrasos en los pagos.",
+    "porque": "Es clave para garantizar la solvencia del Estado y mantener la confianza de los mercados internacionales.",
+    "relevante": false,
+    "fecha": "2026-12-19T19:52:50.415653+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/19/caputo-empezo-sumar-dolares-para-enero-expectativa-sobre-cuantos-le-comprara-el-tesoro-al-banco-central/"
+     }
+    ]
+   },
+   {
+    "titulo": "Nucleoeléctrica Argentina lanza licitación para un nuevo reactor de 200-400 MW en Zárate",
+    "explicacion": "La empresa Nucleoeléctrica Argentina ha anunciado una licitación, que será publicada en el Boletín Oficial, para la construcción de una planta nuclear de entre 200 y 400 megavatios en la zona de Lima, Zárate. La convocatoria exige que la inversión provenga de capital privado y que la operadora proporcione apoyo técnico remunerado durante el proyecto. El objetivo es ampliar la capacidad de generación eléctrica del país mediante energía nuclear.",
+    "porque": "Amplía la oferta energética y diversifica la matriz de generación, reduciendo la dependencia de fuentes tradicionales.",
+    "relevante": false,
+    "fecha": "2026-12-19T19:52:50.415653+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/"
+     }
+    ]
+   },
+   {
+    "titulo": "El FMI insta a los beneficiarios del modelo económico a generar más empleo",
+    "explicacion": "El Fondo Monetario Internacional subrayó que los sectores que se han favorecido con el modelo económico actual deben traducir ese impulso en una mayor creación de puestos de trabajo. Señaló que el crecimiento de la energía y la minería está cambiando la estructura productiva y mejorando la sostenibilidad externa de la economía, pero pidió que los beneficios se extiendan a los sectores que aún están rezagados.",
+    "porque": "Una mayor generación de empleo es esencial para que el crecimiento económico sea inclusivo y sostenible.",
+    "relevante": false,
+    "fecha": "2026-12-19T19:52:50.415653+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/19/el-fmi-enfatizo-la-necesidad-de-que-los-ganadores-del-modelo-economico-generen-mas-empleo/"
+     }
+    ]
+   },
+   {
+    "titulo": "Banco Masventas bajo medida restrictiva mientras otro banco absorbe sus depósitos",
+    "explicacion": "El Banco Masventas fue objeto de una medida que limita sus operaciones durante 30 días, según informó el BCRA. La restricción forma parte de una reestructuración en curso, cuyo objetivo es proteger a los clientes y al sistema financiero. En paralelo, una entidad bancaria de mayor tamaño asumirá los depósitos que tenía Masventas, garantizando la continuidad del acceso a los fondos para los usuarios. La medida busca evitar riesgos de contagio y asegurar la estabilidad del sector bancario mientras se lleva a cabo la reestructuración. No se detallan más acciones específicas ni plazos adicionales más allá de los 30 días de suspensión.",
+    "porque": "Es importante porque afecta directamente a los depositantes de Masventas y muestra cómo el regulador actúa para mantener la confianza en el sistema bancario.",
+    "relevante": false,
+    "fecha": "2026-12-19T19:52:50.415653+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/19/por-que-el-bcra-suspendio-un-banco-por-30-dias-y-que-pasara-con-sus-clientes/"
+     }
+    ]
+   },
    {
     "titulo": "El Gobierno necesita un colchón de pesos para diciembre y evitar incumplir la meta fiscal",
     "explicacion": "El Ejecutivo tiene como objetivo cerrar el año con un superávit primario de 16.256 billones de pesos y, en los primeros once meses, ya acumuló 17,08 billones. Sin embargo, el mes de diciembre suele presentar déficit porque el gasto público aumenta de forma estacional, principalmente por el pago de aguinaldos a los trabajadores. Por eso, el Gobierno debe contar con un margen de maniobra en la tesorería que le permita absorber ese gasto adicional sin romper la meta establecida.",
@@ -2355,6 +2123,19 @@
   ],
   "mx": [
    {
+    "titulo": "Barclays advierte que la Ley de rentas en CDMX podría frenar la inversión y agravar la escasez de vivienda",
+    "explicacion": "El banco de inversión Barclays ha señalado que la reciente Ley de rentas en la Ciudad de México podría complicar el acceso a la vivienda, especialmente para los jóvenes. Según el análisis de la entidad, la normativa podría encarecer los costos de los proyectos inmobiliarios y desalentar la inversión privada en el sector. Además, Barclays advierte que estos efectos podrían repercutir en la política económica nacional, generando riesgos para los objetivos de desarrollo previstos hasta 2030. La preocupación se centra en que la medida, aunque busca regular los alquileres, podría tener consecuencias no deseadas en la oferta de viviendas y en la dinámica del mercado inmobiliario.",
+    "porque": "Importa porque una menor inversión en vivienda puede profundizar la escasez de hogares asequibles y afectar el crecimiento económico a largo plazo.",
+    "relevante": false,
+    "fecha": "2026-12-19T19:52:50.415653+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/economia/2026/12/19/ley-de-rentas-en-cdmx-amenaza-la-inversion-y-puede-agravar-la-escasez-de-vivienda-advierte-barclays"
+     }
+    ]
+   },
+   {
     "titulo": "Producción de la construcción cae 2.3% en octubre, la mayor baja en un año",
     "explicacion": "Según el Instituto Nacional de Estadística y Geografía (Inegi), el valor de la producción de las empresas constructoras se redujo un 2.3 por ciento en octubre respecto a septiembre. Esta caída no solo representa la mayor disminución registrada en los últimos doce meses, sino que también es la más pronunciada dentro de los primeros diez meses del año 2026. El dato refleja una contracción en la actividad del sector de la construcción, que suele ser un indicador sensible de la demanda interna y de la inversión en infraestructura. La caída sugiere que los proyectos inmobiliarios y de obra pública podrían estar enfrentando retrasos o menor financiamiento durante ese periodo.",
     "porque": "Una caída significativa en la construcción indica presión sobre la inversión y el empleo en un sector clave para el crecimiento económico.",
@@ -2843,7 +2624,7 @@
    }
   ]
  },
- "actualizado": "2026-12-19T14:18:47.504189+00:00",
+ "actualizado": "2026-12-19T19:52:50.415653+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -2931,7 +2712,8 @@
    "https://cincodias.elpais.com/opinion/2026-12-19/el-enfriamiento-economico-calienta-el-debate-sobre-los-tipos.html",
    "https://cincodias.elpais.com/opinion/2026-12-19/los-fondos-de-inversion-cambian-de-tuberias.html",
    "https://elpais.com/economia/negocios/2026-12-19/la-cena-de-empresa-es-un-termometro-de-la-salud-laboral-si-hay-poca-asistencia-saltan-las-alarmas.html",
-   "https://www.expansion.com/expansion-empleo/2026/12/19/empresa-cierra-pagar-nominas-indemnizacion-estatuto-trabajadores-obliga-fogasa-pagarlas-limites.html"
+   "https://www.expansion.com/expansion-empleo/2026/12/19/empresa-cierra-pagar-nominas-indemnizacion-estatuto-trabajadores-obliga-fogasa-pagarlas-limites.html",
+   "https://cincodias.elpais.com/opinion/2026-12-19/los-reyes-de-la-banca-italiana-desataran-el-miedo-a-quedarse-fuera.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -3025,7 +2807,8 @@
    "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
    "https://www.tagesschau.de/video/video-1703840.html",
    "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
-   "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html"
+   "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
+   "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html"
   ],
   "fr": [
    "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
@@ -3195,7 +2978,15 @@
    "https://www.franceinfo.fr/economie/commerce/un-gachis-abominable-apres-170-ans-le-bhv-se-dirige-vers-une-liquidation-judiciaire-les-salaries-desabuses_8336265.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html",
+   "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-a-du-sortir-en-catastrophe-dans-des-conditions-horribles-un-vol-air-france-paris-miami-deroute_8336838.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-c-est-une-journee-de-commerce-completement-gachee-a-paris-deplore-l-umih_8336781.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/les-librairies-gibert-en-redressement-judiciaire-obtiennent-six-mois-supplementaires-pour-trouver-de-nouveaux-investisseurs-ou-un-plan-de-cession_8336643.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/l-info-de-l-histoire/les-gilets-jaunes-sont-nes-d-une-contestation-rurale-et-periurbaine_8315580.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-villes-architecture-conseils-de-lecture_8315556.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/vrai-ou-fake/grande-distribution-les-supermarches-gagnent-ils-vraiment-si-peu-d-argent-sur-nos-achats_8336628.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/sante/alimentation/la-viande-vegetale-est-elle-bonne-pour-la-sante_8336607.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -3326,7 +3117,13 @@
    "https://www.ansa.it/sito/notizie/economia/2026/12/19/leal-i-botti-non-sono-una-tradizione-innocente-per-gli-animali_266e2883-941d-4793-8886-26793b34faaf.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/19/poste-entrate-nessuno-scontro-sulla-riscossione_c846034b-9d65-4732-96bd-43b11e970de5.html",
    "https://www.ilsole24ore.com/art/dai-terreni-palazzine-societa-igea-patrimonio-immobiliare-3700-pezzi-AJPPAOrC",
-   "https://www.ilsole24ore.com/art/stmicroelectronics-potenzia-rete-italiana-ricerca-AJVN9HqC"
+   "https://www.ilsole24ore.com/art/stmicroelectronics-potenzia-rete-italiana-ricerca-AJVN9HqC",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/19/dal-fondo-per-crans-allindipendenza-economica-delle-donne-le-novita-della_0539bc14-3c69-4056-9747-187054ea5f5f.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_8f0d840e-f595-42f0-a534-46f7ed917510.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/19/fonti-mit-costo-ponte-stretto-non-cambia-fondi-gia-previsti_54e84848-54db-4573-99a0-796f623f7f13.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/19/salvini-sono-convinto-che-la-norma-sullidroelettrico-si-possa-cambiare_fbdee8da-a37d-4179-89d0-b2bd7d50f9a9.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/19/le-spese-per-la-scuola-nella-precompilata-dai-comuni-i-dati_6aba0c56-3361-425f-a2dd-00a2c8904144.html",
+   "https://www.ilsole24ore.com/art/e-l-ora-selezione-comunicazione-taglia-contenuti-fotocopia-AJJ1efgC"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -3531,7 +3328,17 @@
    "https://www.clarin.com/economia/euro-hoy-en-guatemala-precio-y-cotizacion-de-la-divisa-este-sabado-19-de-diciembre-de-2026_0_cVVfdKkgCz.html",
    "https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-sabado-19-de-diciembre-de-2026_0_qpMq36HWEH.html",
    "https://www.ambito.com/economia/crisis-2001-el-dia-que-la-city-se-transformo-un-set-the-walking-dead-n6357587",
-   "https://www.infobae.com/economia/2026/12/19/paso-a-paso-como-es-el-tramite-de-transferencia-remota-y-digital-para-vender-o-comprar-un-auto-usado/"
+   "https://www.infobae.com/economia/2026/12/19/paso-a-paso-como-es-el-tramite-de-transferencia-remota-y-digital-para-vender-o-comprar-un-auto-usado/",
+   "https://www.clarin.com/economia/g-20-salio-rescate-crisis-global-vez-podra-nuevo-hace-falta_0_8Cs6JYnFR0.html",
+   "https://www.clarin.com/economia/impactos-rigi-alla-promesa-inversion_0_ZizCy2FPsH.html",
+   "https://www.clarin.com/economia/galperin-biografia-autorizada-fundador-mercado-libre_0_758IAfg5G2.html",
+   "https://www.ambito.com/economia/las-tres-grandes-secuelas-que-dejo-la-crisis-2001-la-y-que-aun-persisten-25-anos-despues-n6357608",
+   "https://www.ambito.com/economia/aguinaldo-2026-conviene-comprar-dolares-o-hacer-un-plazo-fijo-y-que-diferencia-hay-n6357079",
+   "https://www.infobae.com/economia/2026/12/19/caputo-empezo-sumar-dolares-para-enero-expectativa-sobre-cuantos-le-comprara-el-tesoro-al-banco-central/",
+   "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+   "https://www.infobae.com/economia/2026/12/19/la-mora-de-las-familias-volvio-a-caer-pero-una-parte-de-los-creditos-impagos-dejo-de-figurar-en-los-balances-bancarios/",
+   "https://www.infobae.com/economia/2026/12/19/el-fmi-enfatizo-la-necesidad-de-que-los-ganadores-del-modelo-economico-generen-mas-empleo/",
+   "https://www.infobae.com/economia/2026/12/19/por-que-el-bcra-suspendio-un-banco-por-30-dias-y-que-pasara-con-sus-clientes/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -3660,7 +3467,18 @@
    "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss"
+   "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+   "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -3804,7 +3622,20 @@
    "https://www.jornada.com.mx/2026/12/19/economia/015n1eco?partner=rss",
    "https://www.elfinanciero.com.mx/cdmx/2026/12/19/cdmx-ruidosa-que-alcaldias-concentran-la-mayor-contaminacion-auditiva-y-como-hacer-una-denuncia/",
    "https://www.elfinanciero.com.mx/entretenimiento/2026/12/19/candy-candy-con-amor-y-gratitud-el-libro-que-cuenta-la-historia-detras-de-la-serie/",
-   "https://www.elfinanciero.com.mx/mis-finanzas/2026/12/19/pon-tu-aguinaldo-a-trabajar-5-inversiones-con-interes-compuesto-para-incrementar-tu-dinero/"
+   "https://www.elfinanciero.com.mx/mis-finanzas/2026/12/19/pon-tu-aguinaldo-a-trabajar-5-inversiones-con-interes-compuesto-para-incrementar-tu-dinero/",
+   "https://expansion.mx/tecnologia/2026/12/19/nuevos-ciberataques-a-empresas-en-espana-afectan-a-renfe-y-a-gls",
+   "https://expansion.mx/economia/2026/12/19/ley-de-rentas-en-cdmx-amenaza-la-inversion-y-puede-agravar-la-escasez-de-vivienda-advierte-barclays",
+   "https://expansion.mx/tecnologia/2026/12/19/consolas-retro-portatiles-chinas-precios-resena",
+   "https://expansion.mx/finanzas-personales/2026/12/19/aguinaldo-ppr-deducir-isr-2026-devolucion-sat-2027",
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/19/quienes-compiten-por-2-millones-de-pesos-en-el-reality-show-secreto-millonario/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/19/soldado-de-eu-es-declarado-culpable-de-fraude-por-apuestas-sobre-la-caida-de-maduro-gano-400-mil-dolares/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/19/un-chernobil-de-la-ia-exinvestigador-de-google-advierte-de-un-posible-desastre-por-falta-de-controles/",
+   "https://www.elfinanciero.com.mx/nacional/2026/12/19/nevara-antes-de-navidad-estados-donde-podria-caer-nieve-o-aguanieve-y-habra-temperaturas-de-hasta-15/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/19/van-por-el-presidente-esto-sabemos-del-plan-de-eu-para-un-despliegue-militar-en-cuba/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/19/alejandro-marcoivh-reaparece-tras-sufrir-un-derrame-cerebral/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/19/santiago-campos-empresario-relacionado-con-belinda-aclara-rumores-de-supuesta-infidelidad/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/19/muerte-de-la-canguro-paquita-mauricio-kuri-llama-a-regular-el-uso-de-pirotecnia-en-queretaro/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/19/y-la-austeridad-lorena-cuellar-aumenta-su-sueldo-53-ganara-mas-de-171-mil-pesos/"
   ]
  },
  "version": 2
