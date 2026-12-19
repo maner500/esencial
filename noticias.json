@@ -216,35 +216,22 @@
       "url": "https://cincodias.elpais.com/opinion/2026-12-17/espana-crece-pero-su-competitividad-no-seis-tareas-para-el-nuevo-gobierno.html"
      }
     ]
-   },
-   {
-    "titulo": "UE confirma a Hernández de Cos como futuro presidente del BCE",
-    "explicacion": "El Consejo Europeo ha formalizado el nombramiento de el español Hernández de Cos como sucesor de Christine Lagarde en la presidencia del Banco Central Europeo, con inicio previsto en febrero. La decisión se produce tras la ratificación por parte de la Unión Europea, consolidando el proceso de transición en la máxima autoridad monetaria de la zona euro. Hernández de Cos asumirá la dirección del BCE en un contexto de desafíos económicos y financieros en Europa.",
-    "porque": "Define la política monetaria de la zona euro y afecta a la estabilidad financiera del bloque.",
-    "relevante": true,
-    "fecha": "2026-12-17T00:18:44.566536+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Telefónica vende su filial mexicana a Melissa por 420 millones de euros",
-    "explicacion": "Telefónica ha concluido la venta de su operación en México a la empresa Melissa, con un precio total de 420 millones de euros. De esa suma, la operadora española recibirá 93 millones en efectivo y el resto será cubierto mediante un crédito otorgado al comprador. La transacción marca la salida de Telefónica del mercado mexicano y la reorientación de sus activos internacionales.",
-    "porque": "Impacta la estructura de ingresos de Telefónica y la presencia de operadores extranjeros en México.",
-    "relevante": false,
-    "fecha": "2026-12-17T00:18:44.566536+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html"
-     }
-    ]
    }
   ],
   "us": [
+   {
+    "titulo": "EE.UU. incorpora decenas de empresas a la lista negra comercial",
+    "explicacion": "Estados Unidos amplió su lista de entidades restringidas, añadiendo decenas de compañías y organizaciones de varios países, entre ellos China. Entre los nuevos incluidos se encuentra el puerto de Yangluo, situado en el río Yangtsé, que forma parte de la infraestructura portuaria china. La medida forma parte de la lista conocida como \"entity list\", que impide a las empresas estadounidenses realizar transacciones con los sujetos enlistados sin una autorización específica. La ampliación de la lista se anunció el viernes y afecta a entidades de diferentes naciones, reflejando una política más estricta en el control de exportaciones y tecnología.",
+    "porque": "Esta acción puede limitar el acceso de las empresas incluidas a tecnología y financiamiento estadounidense, afectando sus operaciones internacionales y la dinámica del comercio global.",
+    "relevante": false,
+    "fecha": "2026-12-19T01:24:24.251655+00:00",
+    "fuentes": [
+     {
+      "medio": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
+     }
+    ]
+   },
    {
     "titulo": "La Reserva Federal solicita comentarios para actualizar más de 20 umbrales monetarios en sus regulaciones bancarias",
     "explicacion": "La Junta de la Reserva Federal ha abierto un periodo de comentarios públicos sobre una propuesta que busca revisar más de veinte límites fijos expresados en dólares dentro de sus normas bancarias. La iniciativa pretende alinear esos umbrales con la evolución reciente de la economía, asegurando que las reglas sigan siendo relevantes y efectivas. La actualización abarcaría diferentes áreas regulatorias, aunque el anuncio no detalla cada uno de los cambios específicos. El proceso de consulta permitirá a instituciones financieras, expertos y otras partes interesadas aportar opiniones antes de que se finalice la revisión. La propuesta forma parte de un esfuerzo continuo de la Fed para mantener la estabilidad del sistema financiero ante cambios macroeconómicos.",
@@ -298,6 +285,19 @@
    }
   ],
   "cn": [
+   {
+    "titulo": "El C919 de China Eastern inicia vuelos diarios a Macao",
+    "explicacion": "China Eastern Airlines comenzará a operar vuelos diarios con el avión de fabricación nacional C919 entre el Aeropuerto Internacional de Shanghai Pudong y Macao. El primer vuelo está programado para el sábado, con una salida a las 12:50 p.m. desde Shanghai. Este itinerario cubre una distancia de aproximadamente 1.290 km (802 millas) y representa el primer uso del C919 en una ruta que sale del territorio continental hacia una región administrativa especial. La incorporación del C919 a esta ruta forma parte de la estrategia del fabricante para ampliar la presencia del avión fuera de la China continental y demostrar su competitividad en el mercado regional.",
+    "porque": "Amplía la red de operaciones del C919, mostrando su viabilidad fuera del mercado interno y reforzando la autonomía aeroespacial de China.",
+    "relevante": false,
+    "fecha": "2026-12-19T01:24:24.251655+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378646/chinas-c919-jet-expands-network-outside-mainland-china-macau-flights"
+     }
+    ]
+   },
    {
     "titulo": "China mantiene su ritmo de inversión a pesar de la caída de los acuerdos internacionales",
     "explicacion": "Entre enero y finales de agosto de 2024, el valor total de los acuerdos de inversión a nivel mundial aumentó un 33%, superando los 4 billones de dólares. Aunque la inversión en Asia disminuyó un 18,1% y los acuerdos dirigidos a China cayeron más de un 20%, el análisis de los datos sugiere que China sigue atrayendo capital de forma distinta, enfocándose en sectores y socios diferentes a los tradicionales estadounidenses y transatlánticos. Este patrón indica que el país está participando en una carrera de inversión alternativa, no necesariamente reflejada en los números globales de acuerdos.",
@@ -677,19 +677,6 @@
       "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html"
      }
     ]
-   },
-   {
-    "titulo": "Los líderes de la UE nombran a Pablo Hernández de Cos como próximo presidente del BCE",
-    "explicacion": "En la cumbre de la Unión Europea, los jefes de Estado y de Gobierno acordaron que Pablo Hernández de Cos, de 55 años, será el siguiente presidente del Banco Central Europeo. La decisión confirma el apoyo unánime de los líderes europeos al candidato español, quien sustituirá a la actual mandataria, la francesa Christine Lagarde. El nombramiento se produce tras la aprobación definitiva del proceso de sucesión, sin que se hayan anunciado cambios en la política monetaria. Hernández de Cos, con experiencia en la supervisión bancaria, asumirá el cargo en el próximo periodo de mandato del BCE, marcando una transición de liderazgo en la institución.",
-    "porque": "Este nombramiento define la dirección futura de la política monetaria de la zona euro y refleja la confianza de la UE en la experiencia española en finanzas.",
-    "relevante": false,
-    "fecha": "2026-12-17T00:18:44.566536+00:00",
-    "fuentes": [
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
-     }
-    ]
    }
   ],
   "fr": [
@@ -1059,74 +1046,22 @@
       "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/16/france-televisions-malgre-un-budget-boucle-in-extremis-les-personnels-sont-appeles-a-se-mettre-en-greve-jeudi-17-decembre_6822274_3236.html"
      }
     ]
-   },
-   {
-    "titulo": "Pablo Hernández de Cos será presidente del BCE en 2027",
-    "explicacion": "El actual director de la Banque des règlements internationaux, Pablo Hernández de Cos, de 55 años, ha sido nombrado formalmente presidente del Banco Central Europeo. Asumirá el cargo el 8 de febrero de 2027, justo después de la salida de Christine Lagarde. Este nombramiento se produce en el contexto de la próxima renovación de la dirección del BCE, una institución clave para la política monetaria de la zona euro.",
-    "porque": "Definirá la política monetaria de la eurozona en los próximos años, influyendo en la inflación y el crecimiento.",
-    "relevante": true,
-    "fecha": "2026-12-17T00:18:44.566536+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Últimas discusiones parlamentarias sobre los presupuestos de Estado y Seguridad Social 2027",
-    "explicacion": "El proyecto de ley de presupuestos del Estado y el de la Seguridad Social para 2027 están próximos a su aprobación definitiva, prevista para el viernes. Se están llevando a cabo las últimas negociaciones en el Parlamento, donde los grupos de izquierda planean presentar nuevas mociones de censura. Estas discusiones finales podrían modificar algunos aspectos de los presupuestos antes de su adopción final.",
-    "porque": "Los presupuestos determinan el gasto público y la financiación de la Seguridad Social, afectando a la economía y a los servicios sociales.",
-    "relevante": false,
-    "fecha": "2026-12-17T00:18:44.566536+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-active-deux-derniers-49-3-sur-le-budget-de-l-etat-et-le-budget-de-la-secu-pour-2027-leur-adoption-definitive-attendue-vendredi_8332641.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
-   },
-   {
-    "titulo": "Insee prevé un crecimiento muy bajo para Francia a principios de 2027",
-    "explicacion": "Según la última nota de conjoncture del Insee, la economía francesa mostrará una \"morosidad persistente\" al inicio de 2027. La agencia anticipa un crecimiento del 0,1 % durante los dos primeros trimestres del año, indicando una expansión prácticamente nula. Este pronóstico refleja la continuidad de la debilidad económica observada en los últimos meses.",
-    "porque": "Un crecimiento tan bajo implica retos para el empleo y la demanda interna, y condiciona la política económica del gobierno.",
-    "relevante": false,
-    "fecha": "2026-12-17T00:18:44.566536+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/economie/croissance/l-insee-prevoit-une-morosite-persistante-pour-l-economie-francaise-debut-2027_8332569.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
-   },
-   {
-    "titulo": "Las marcas de lujo francesas pierden terreno en China",
-    "explicacion": "Un reportaje realizado en Shanghai muestra que las principales casas de lujo de Francia están viendo disminuir su popularidad entre los consumidores chinos. Los productos tradicionales como bolsos, ropa y cosméticos ya no son los preferidos; cada vez más compradores optan por marcas locales. Este cambio de preferencia se refleja en una caída de las ventas de las firmas francesas en el mercado chino, aunque no se citan cifras específicas. La tendencia sugiere una reorientación del gusto del consumidor chino hacia productos nacionales.",
-    "porque": "Es relevante porque afecta a la exportación de lujo francesa y a la estrategia de marcas europeas en uno de sus mercados más grandes.",
-    "relevante": false,
-    "fecha": "2026-12-17T00:18:44.566536+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/monde/chine/en-chine-les-marques-de-luxe-francaises-en-perte-de-vitesse_8332599.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
-   },
-   {
-    "titulo": "L'Oréal y EssilorLuxottica adquieren participación en Armani",
-    "explicacion": "La fundación Giorgio Armani ha comunicado que, según el testamento del diseñador, el grupo francés de cosméticos L'Oréal y la empresa italiana de gafas EssilorLuxottica recibirán conjuntamente el 12 % del capital de la firma de moda italiana. Los herederos de Giorgio Armani obtendrán, por su parte, un 3 % de la compañía. La operación se realiza para cumplir con la voluntad del fundador y no se menciona un cambio de control inmediato.",
-    "porque": "Este movimiento altera la estructura accionarial de Armani, lo que puede influir en su dirección estratégica y en la relación con los sectores de belleza y óptica.",
-    "relevante": false,
-    "fecha": "2026-12-17T00:18:44.566536+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/16/l-oreal-et-essilorluxottica-entrent-au-capital-d-armani_6822271_3234.html"
-     }
-    ]
    }
   ],
   "it": [
+   {
+    "titulo": "Trabajo intermitente en la comisión de la maniobra y suspensión de la sesión tras voto hidroeléctrico",
+    "explicacion": "En la comisión encargada de examinar la maniobra presupuestaria se ha registrado un avance irregular, con interrupciones frecuentes que retrasan la discusión de los artículos. Los legisladores están a la espera de nuevas reformulaciones antes de poder avanzar de manera continua. Además, la sesión parlamentaria fue suspendida durante una hora y media después de que se emitiera el último voto relacionado con el proyecto hidroeléctrico, lo que indica tensiones y la necesidad de tiempo adicional para evaluar el impacto de esa medida. Estos hechos reflejan la complejidad del proceso legislativo y la falta de consenso en torno a la política energética y fiscal.",
+    "porque": "El retraso en la maniobra presupuestaria y la pausa tras el voto hidroeléctrico pueden afectar la aprobación de fondos y la planificación energética del país.",
+    "relevante": false,
+    "fecha": "2026-12-19T01:24:24.251655+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/lavori-a-singhiozzo-in-commissione-sulla-manovra-attese-riformulazioni_dddaa4ff-e3a4-4bbe-94d7-73a59470c517.html"
+     }
+    ]
+   },
    {
     "titulo": "Permira y CDP Equity se suman a Rina como nuevos socios estratégicos",
     "explicacion": "El fondo italiano de inversión ha decidido vender su participación minoritaria en la compañía Rina, permitiendo que los grupos de inversión Permira y CDP Equity ingresen como nuevos socios estratégicos. Esta operación implica un cambio en la estructura accionarial de Rina, aunque no se especifican los montos ni los porcentajes involucrados. La entrada de estos inversores busca reforzar la posición de la empresa en su sector y aportar capital para futuros proyectos. La noticia se centra en la cesión de la participación minoritaria y la incorporación de los nuevos socios.",
@@ -1698,35 +1633,22 @@
       "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates"
      }
     ]
-   },
-   {
-    "titulo": "Posible aumento de tipos de interés al 4,25%",
-    "explicacion": "Los analistas anticipan que el próximo jueves se podría subir el tipo de interés del 4% al 4,25%. Aunque la mayoría espera este ajuste, la decisión aún no está confirmada y dependerá del voto final de la autoridad monetaria.",
-    "porque": "Un incremento de los tipos afecta al coste del crédito y a la inflación, influyendo en la economía de hogares y empresas.",
-    "relevante": false,
-    "fecha": "2026-12-17T00:18:44.566536+00:00",
-    "fuentes": [
-     {
-      "medio": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "Plan decenal del primer ministro para devolver el poder a los ciudadanos",
-    "explicacion": "El primer ministro presentará un programa a diez años que, según sus palabras, representará el mayor cambio en la gestión del país en la historia reciente. El objetivo es devolver más control y decisiones a la población.",
-    "porque": "Un plan de esta magnitud puede transformar la forma en que se toman decisiones públicas y la relación entre el Estado y la ciudadanía.",
-    "relevante": false,
-    "fecha": "2026-12-17T00:18:44.566536+00:00",
-    "fuentes": [
-     {
-      "medio": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
    }
   ],
   "ar": [
+   {
+    "titulo": "Mindlin refuerza su presencia en Argentina con nuevas inversiones y compra de acciones",
+    "explicacion": "El ministro de Economía, Sergio Mindlin, confirmó que mantendrá y ampliará sus inversiones en el país a pesar de la inestabilidad de los mercados financieros. En el marco de un acuerdo con el Banco Interamericano de Desarrollo y el Banco Mundial, se estructuró un préstamo de 1.600 millones de dólares para financiar proyectos locales. Las negociaciones de este crédito comenzaron en marzo y ya están en fase avanzada. Además, Mindlin adquirió una mayor participación en la empresa energética Pampa Energía y anunció que sus compañías invertirán más de 11.000 millones de dólares en distintas áreas de la economía argentina. Estas decisiones buscan impulsar el crecimiento y la generación de empleo en un contexto de volatilidad.",
+    "porque": "Refuerza la confianza del sector privado en la economía argentina y muestra la disposición de organismos internacionales a apoyar proyectos locales pese a la incertidumbre financiera.",
+    "relevante": false,
+    "fecha": "2026-12-19T01:24:24.251655+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/energia-y-mineria/mindlin-ratifica-inversiones-argentina-pese-volatilidad-financiera_0_zha0oo1f5F.html"
+     }
+    ]
+   },
    {
     "titulo": "Riesgo país cerca de 800 puntos y el dólar a $1.650 impulsan al Merval",
     "explicacion": "El indicador de riesgo país de JP Morgan, que mide el sobrecosto de la deuda, cayó más de 2% en la jornada, situándose alrededor de los 800 puntos básicos, su nivel más bajo desde octubre. En paralelo, el dólar minorista avanzó a $1.650. Los mercados locales reaccionaron: el MSCI Merval subió 2,2% y el ADR de Edenor lideró la mejora de acciones argentinas con un 9% de ganancia. El Banco Central de la República Argentina compró USD 36 millones en el mercado, mientras que el dólar oficial también se ubicó en $1.650.",
@@ -2154,6 +2076,36 @@
   ],
   "jp": [
    {
+    "titulo": "El yen cae mientras el gobernador del BOJ busca contrarrestar la política de la Fed",
+    "explicacion": "El yen japonés se depreció a 161,67 yenes por dólar en la sesión matutina de Nueva York, tras haber subido hasta un 0,5% en momentos anteriores. El gobernador del Banco de Japón, Kazuo Ueda, enfrenta el desafío de decidir cuándo frenar el ritmo de aumentos de los tipos de interés, que se han realizado cada tres meses. La presión proviene de una Reserva Federal estadounidense con una postura más agresiva, lo que complica la política monetaria japonesa.",
+    "porque": "El tipo de cambio del yen afecta al comercio exterior y a la inflación en Japón, mientras que la política del BOJ influye en la estabilidad financiera del país.",
+    "relevante": false,
+    "fecha": "2026-12-19T01:24:24.251655+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/"
+     },
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/"
+     }
+    ]
+   },
+   {
+    "titulo": "Japón evalúa cuatro opciones de umbral de ingresos para costos médicos de ancianos",
+    "explicacion": "El Ministerio de Salud de Japón está analizando cuatro posibles niveles de ingresos que determinarían la participación de los mayores en el pago de sus gastos médicos. Si se reduce el umbral, más personas mayores tendrían que cubrir el 30 % de sus costos sanitarios de su propio bolsillo, aumentando la carga financiera sobre este segmento de la población.",
+    "porque": "Cambiar el umbral de ingresos impactará directamente la capacidad de los ancianos para acceder a la atención médica y la sostenibilidad del sistema de salud.",
+    "relevante": false,
+    "fecha": "2026-12-19T01:24:24.251655+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/science-health/income-threshold-elderly-medical-costs/"
+     }
+    ]
+   },
+   {
     "titulo": "Se endurecen las normas para la eliminación de baterías de ion de litio",
     "explicacion": "Las nuevas regulaciones exigen que los ayuntamientos y los operadores comerciales recojan y transporten los productos que contienen baterías de ion de litio, así como las baterías en sí, de forma separada de los residuos domésticos habituales. Esta medida busca evitar que las baterías se mezclen con la basura general, lo que dificulta su reciclaje y aumenta los riesgos ambientales. La obligación recae tanto en la gestión municipal como en las empresas que venden o utilizan estos dispositivos, que deberán establecer sistemas de recogida específicos para cumplir con la normativa.",
     "porque": "Garantiza una gestión más segura y eficiente de los residuos peligrosos, reduciendo la contaminación y facilitando el reciclaje de materiales valiosos.",
@@ -2209,6 +2161,97 @@
    }
   ],
   "mx": [
+   {
+    "titulo": "Flō Networks eleva su oferta por Axtel a 4.65 pesos por CPO",
+    "explicacion": "Transtelco Holding, el vehículo financiero de Flō Networks, incrementó el precio que ofrece por cada CPO de Axtel a 4.65 pesos. Con este ajuste, la propuesta de Flō supera en 9.4% a la oferta presentada por 4 TechPlus, la empresa de Tomás Milmo. El aumento representa una mejora de 1,100 millones de pesos respecto a la oferta anterior. La diferencia de precio busca hacer la propuesta más atractiva para los accionistas de Axtel y reforzar la posición de Flō en la negociación.",
+    "porque": "Este movimiento intensifica la competencia por Axtel y puede influir en el valor de la empresa objetivo.",
+    "relevante": false,
+    "fecha": "2026-12-19T01:24:24.251655+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/empresas/2026/12/18/flo-networks-mejora-oferta-tomas-milmo-axtel"
+     }
+    ]
+   },
+   {
+    "titulo": "Plan Anual de Financiamiento 2025 proyecta deuda pública entre 54% y 55% del PIB",
+    "explicacion": "El próximo Plan Anual de Financiamiento, presentado por Hacienda, indica que la deuda pública de México se mantendrá entre el 54% y el 55% del Producto Interno Bruto. La estrategia del gobierno es financiarse principalmente en el mercado interno, lo que reduciría la necesidad de recurrir a fuentes externas de endeudamiento para el año 2027. Este enfoque busca contener el nivel de endeudamiento y mejorar la sostenibilidad fiscal a mediano plazo.",
+    "porque": "Una deuda contenida favorece la estabilidad macroeconómica y la confianza de los inversionistas.",
+    "relevante": false,
+    "fecha": "2026-12-19T01:24:24.251655+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/economia/2026/12/18/hacienda-deuda-publica-mexico-financiamiento-2027"
+     }
+    ]
+   },
+   {
+    "titulo": "Pemex queda en último lugar en ranking de transición energética",
+    "explicacion": "Según el estudio de México Evalúa, Pemex se posicionó en el último puesto entre ocho compañías petroleras estatales evaluadas por sus avances en transición energética. El análisis muestra que las emisiones de gases de efecto invernadero de Pemex crecieron un 22.4% entre 2013 y 2024, mientras que otras empresas como PetroChina y Saudi Aramco obtuvieron mejores resultados. El bajo desempeño coloca a la empresa mexicana por detrás de sus pares internacionales en la reducción de su huella de carbono.",
+    "porque": "El rezago en la transición energética puede afectar la competitividad de Pemex y su alineación con políticas climáticas globales.",
+    "relevante": false,
+    "fecha": "2026-12-19T01:24:24.251655+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/empresas/2026/12/18/pemex-ultimo-lugar-transicion-energetica-ocho-petroleras"
+     }
+    ]
+   },
+   {
+    "titulo": "Palacio de Hierro consigue 3,500 millones de pesos en la BMV",
+    "explicacion": "La cadena de tiendas departamentales Palacio de Hierro realizó una colocación de valores en la Bolsa Mexicana de Valores que le generó 3,500 millones de pesos. El objetivo de esos recursos es refinanciar pasivos, entre ellos certificados bursátiles por 2,500 millones que vencen en septiembre de 2027. Con esta operación la empresa busca aliviar la presión sobre su plan de inversión y mejorar su estructura de deuda.",
+    "porque": "Al refinanciar deuda, Palacio de Hierro puede liberar recursos para sus proyectos de expansión y reducir el costo financiero.",
+    "relevante": false,
+    "fecha": "2026-12-19T01:24:24.251655+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/mercados/2026/12/18/palacio-hierro-emite-deuda-bmv-presiones-plan-inversiones"
+     }
+    ]
+   },
+   {
+    "titulo": "México lidera el valor del e‑commerce con tarjetas",
+    "explicacion": "Según el Global Payments Report 2026, el 57 % del valor de las compras en línea en México se paga con tarjetas de crédito, débito o prepago. Este dato muestra que la mayor parte del comercio electrónico del país se realiza mediante medios de pago digitales, lo que indica una rápida adopción de estas herramientas por parte de consumidores y comercios.",
+    "porque": "El predominio de pagos con tarjeta impulsa la digitalización del sector financiero y abre oportunidades para nuevos servicios de pago.",
+    "relevante": false,
+    "fecha": "2026-12-19T01:24:24.251655+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/economia/2026/12/18/el-mercado-mexicano-acelera-la-transicion-hacia-los-pagos-digitales"
+     }
+    ]
+   },
+   {
+    "titulo": "HPE y AMD presentan infraestructura para la IA empresarial",
+    "explicacion": "Hewlett Packard Enterprise y AMD anunciaron el lanzamiento de una nueva generación de soluciones de infraestructura dirigidas a empresas que buscan soportar cargas de trabajo de inteligencia artificial. Los productos combinan la capacidad de procesamiento de AMD con la experiencia de HPE en sistemas empresariales, reforzando su oferta para la evolución tecnológica actual.",
+    "porque": "Esta alianza permite a las empresas contar con plataformas más potentes para IA, acelerando la adopción de tecnologías avanzadas en el entorno corporativo.",
+    "relevante": false,
+    "fecha": "2026-12-19T01:24:24.251655+00:00",
+    "fuentes": [
+     {
+      "medio": "El Financiero",
+      "url": "https://www.elfinanciero.com.mx/mundo-empresa/2026/12/18/hpe-y-amd-impulsan-una-nueva-generacion-de-infraestructura-empresarial-para-la-era-de-la-ia/"
+     }
+    ]
+   },
+   {
+    "titulo": "La Bolsa Mexicana de Valores avanza 2.4% en la jornada",
+    "explicacion": "En la jornada más reciente, la Bolsa Mexicana de Valores (BMV) registró un incremento del 2.4 por ciento en su cotización. Este movimiento positivo se tradujo en una ganancia acumulada del 1.02 por ciento durante la semana. Los datos reflejan un desempeño favorable del mercado mexicano, impulsado por la confianza de los inversionistas locales. La variación diaria indica que los precios de las acciones cotizadas en la BMV subieron de manera sostenida, contribuyendo al avance semanal. Este comportamiento sugiere un entorno de mayor optimismo en el sector financiero del país.",
+    "porque": "El avance de la BMV muestra un entorno de mayor confianza entre los inversionistas mexicanos, lo que puede traducirse en mayor liquidez y actividad económica.",
+    "relevante": false,
+    "fecha": "2026-12-19T01:24:24.251655+00:00",
+    "fuentes": [
+     {
+      "medio": "El Financiero",
+      "url": "https://www.elfinanciero.com.mx/mercados/2026/12/18/wall-street-abre-con-ganancias-encabezadas-por-el-dow-jones-como-opera-hoy/"
+     }
+    ]
+   },
    {
     "titulo": "El dólar supera los 20 pesos y la moneda mexicana encabeza las pérdidas en mercados emergentes",
     "explicacion": "El tipo de cambio inició el viernes en 20.04 pesos por dólar, marcando la ruptura de la barrera de los 20 pesos. Este movimiento se produce en un contexto de endurecimiento de las condiciones financieras internacionales y de incertidumbre relacionada con la inteligencia artificial, lo que ha generado cautela entre los inversores. Como resultado, la moneda mexicana lidera las pérdidas entre las divisas de economías emergentes, reflejando la presión sobre los mercados de la región.",
@@ -2490,7 +2533,7 @@
    }
   ]
  },
- "actualizado": "2026-12-18T22:09:13.197605+00:00",
+ "actualizado": "2026-12-19T01:24:24.251655+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -2565,7 +2608,9 @@
    "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
    "https://elpais.com/economia/2026-12-18/el-supremo-frena-las-indemnizaciones-masivas-por-la-reforma-de-montoro-en-el-impuesto-de-hidrocarburos.html",
    "https://www.expansion.com/economia/2026/12/18/proximo-semana-gratis-expansion-pronosticos-2027-grandes-gurus-globales.html",
-   "https://elpais.com/economia/2026-12-18/una-avalancha-de-peticiones-anomala-alerto-a-hacienda-de-la-fuga-masiva-de-datos-de-la-agencia-tributaria.html"
+   "https://elpais.com/economia/2026-12-18/una-avalancha-de-peticiones-anomala-alerto-a-hacienda-de-la-fuga-masiva-de-datos-de-la-agencia-tributaria.html",
+   "https://www.expansion.com/economia/politica/2026/12/18/trenes-vivienda-regeneracion.html",
+   "https://www.expansion.com/economia/2026/12/18/economistas-piden-reducir-peso-irpf-puntal-sostener-gasto-publico.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -2609,7 +2654,11 @@
    "https://www.scmp.com/opinion/china-opinion/article/3378247/how-chinas-exporters-can-turn-foreign-rivals-customers",
    "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
    "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
-   "https://www.scmp.com/opinion/china-opinion/article/3378297/china-isnt-losing-investment-race-its-running-different-one"
+   "https://www.scmp.com/opinion/china-opinion/article/3378297/china-isnt-losing-investment-race-its-running-different-one",
+   "https://www.scmp.com/economy/china-economy/article/3378646/chinas-c919-jet-expands-network-outside-mainland-china-macau-flights",
+   "https://www.scmp.com/business/china-business/article/3378647/star-born-pop-marts-twinkle-twinkle-chases-labubus-success-china-gala-role",
+   "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+   "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -2900,7 +2949,8 @@
    "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-tocca-il-minimo-storico-in-borsa-poi-chiude-in-rialzo-del-2_6eb5082f-3973-48f3-a407-b8d1c9af57c6.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/18/il-cardinale-cantoni-visita-lautomobile-club-como-per-il-centenario_70fdc965-3de9-41a4-9917-9a58b3c866ea.html",
    "https://www.ilsole24ore.com/art/pubblicita-massimo-ghedini-lascia-discovery-media-AJHWqhqC",
-   "https://www.ilsole24ore.com/art/nasce-flowais-piattaforma-unica-concessionarie-informazioni-e-rimborsi-automobilisti-AJ25CYqC"
+   "https://www.ilsole24ore.com/art/nasce-flowais-piattaforma-unica-concessionarie-informazioni-e-rimborsi-automobilisti-AJ25CYqC",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/19/lavori-a-singhiozzo-in-commissione-sulla-manovra-attese-riformulazioni_dddaa4ff-e3a4-4bbe-94d7-73a59470c517.html"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -2978,7 +3028,8 @@
    "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
    "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits"
+   "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+   "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
   ],
   "ar": [
    "https://www.clarin.com/energia-y-mineria/petroleo-baja-nafta-esperar-anticipo-presidente-ypf_0_y8sbKtcNW9.html",
@@ -3068,7 +3119,14 @@
    "https://www.infobae.com/economia/2026/12/18/tras-un-nuevo-record-exportador-noviembre-cerro-con-un-superavit-comercial-de-3259-millones-de-dolares/",
    "https://www.infobae.com/economia/2026/12/18/aumento-la-desocupacion-al-83-en-el-tercer-trimestre-de-2026-y-afecto-a-184-millones-de-personas/",
    "https://www.infobae.com/economia/2026/12/18/la-lista-de-los-100-vuelos-que-quedarian-afectados-por-el-paro-de-ate/",
-   "https://www.infobae.com/economia/2026/12/18/la-camara-argentina-de-turismo-celebro-60-anos-con-autoridades-y-empresarios-del-sector/"
+   "https://www.infobae.com/economia/2026/12/18/la-camara-argentina-de-turismo-celebro-60-anos-con-autoridades-y-empresarios-del-sector/",
+   "https://www.clarin.com/economia/secretaria-turismo-personal-firmaron-convenio-colaboracion-promover-biodiversidad_0_FYhfcWBzFF.html",
+   "https://www.clarin.com/economia/pese-noviembre-volvieron-crecer-importaciones-superavit-comercial-afloja-alcanzo-us-3259-millones_0_iR12GuofzE.html",
+   "https://www.clarin.com/energia-y-mineria/mindlin-ratifica-inversiones-argentina-pese-volatilidad-financiera_0_zha0oo1f5F.html",
+   "https://www.clarin.com/economia/desempleo-subio-83-numero-alto-2021_0_lB7OI4M3eW.html",
+   "https://www.ambito.com/economia/ganancias-y-monotributo-como-quedarian-las-escalas-2027-si-la-inflacion-diciembre-fuera-del-15-n6357501",
+   "https://www.ambito.com/economia/cuanto-cuesta-llenar-el-tanque-y-viajar-auto-la-costa-o-brasil-n6357452",
+   "https://www.infobae.com/economia/2026/12/18/no-tengo-miedo-ni-voy-a-bajar-los-brazos-el-mensaje-del-ceo-de-ypf-tras-el-intento-de-atentado-contra-el/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -3094,7 +3152,13 @@
    "https://www.japantimes.co.jp/sports/2026/12/18/more-sports/browns-giants-playoff-contenders/",
    "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/",
    "https://www.japantimes.co.jp/sports/2026/12/18/baseball/japanese-baseball/shoki-oda-yomiuri-giants-decision/",
-   "https://www.japantimes.co.jp/commentary/2026/12/18/japan/japan-prostitute-politics/"
+   "https://www.japantimes.co.jp/commentary/2026/12/18/japan/japan-prostitute-politics/",
+   "https://www.japantimes.co.jp/news/2026/12/19/japan/politics/upper-house-debates-seat-cut-bill/",
+   "https://www.japantimes.co.jp/news/2026/12/19/japan/science-health/income-threshold-elderly-medical-costs/",
+   "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/",
+   "https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/",
+   "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
+   "https://www.japantimes.co.jp/life/2026/12/19/lifestyle/hit-products-2026-chiikawa-hormuz-banzuke-nikkei/"
   ],
   "sa": [
    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
@@ -3152,7 +3216,17 @@
    "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-   "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+   "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+   "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+   "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+   "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+   "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -3251,7 +3325,26 @@
    "https://www.elfinanciero.com.mx/cdmx/2026/12/18/balacera-en-antara-hay-una-persona-herida-por-intento-de-robo-afuera-de-la-plaza-comercial/",
    "https://www.elfinanciero.com.mx/estados/2026/12/18/samuel-garcia-obtiene-amparo-por-bloqueo-de-cuentas-mariana-rodriguez-tambien-recibe-proteccion/",
    "https://www.elfinanciero.com.mx/edomex/2026/12/18/gobierno-del-edomex-aprueba-presupuesto-record-de-433-mil-802-mdp-para-2027/",
-   "https://www.elfinanciero.com.mx/mundo/2026/12/18/japon-advierte-por-posible-gran-terremoto-tras-sismo-de-magnitud-72-cerca-de-hokkaido/"
+   "https://www.elfinanciero.com.mx/mundo/2026/12/18/japon-advierte-por-posible-gran-terremoto-tras-sismo-de-magnitud-72-cerca-de-hokkaido/",
+   "https://expansion.mx/tecnologia/2026/12/18/microsoft-recomienda-reinstalar-windows-11-despues-del-fallo",
+   "https://expansion.mx/empresas/2026/12/18/flo-networks-mejora-oferta-tomas-milmo-axtel",
+   "https://expansion.mx/mercadotecnia/2026/12/18/miller-high-life-beer-card-oxxo-experiencias",
+   "https://expansion.mx/economia/2026/12/18/hacienda-deuda-publica-mexico-financiamiento-2027",
+   "https://expansion.mx/tendencias/2026/12/18/avengers-aporta-casi-una-cuarta-parte-de-ingresos-de-marvel",
+   "https://expansion.mx/empresas/2026/12/18/pemex-ultimo-lugar-transicion-energetica-ocho-petroleras",
+   "https://expansion.mx/mercados/2026/12/18/palacio-hierro-emite-deuda-bmv-presiones-plan-inversiones",
+   "https://expansion.mx/finanzas-personales/2026/12/18/issste-pago-cuatro-meses-pension-fallecimiento-jubilado",
+   "https://expansion.mx/empresas/2026/12/18/ollamani-2026-azcarraga-america-y-estadio-banorte",
+   "https://expansion.mx/economia/2026/12/18/el-mercado-mexicano-acelera-la-transicion-hacia-los-pagos-digitales",
+   "https://www.elfinanciero.com.mx/nacional/2026/12/18/hugo-aguilar-seguira-al-frente-de-la-corte-monreal-deja-para-enero-la-revision-de-las-reglas-de-sucesion/",
+   "https://www.elfinanciero.com.mx/economia/2026/12/18/justo-en-el-pago-del-aguinaldo-2026-bancos-y-transferencias-fallan-este-viernes/",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/18/buscan-a-akari-yaretzi-sanchez-estudiante-del-cch-sur-que-desaparecio-en-tlalpan/",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/18/hallan-sin-vida-a-olin-hernando-vargas-estudiante-de-la-unam-desaparecido-en-el-ajusco-desde-2024/",
+   "https://www.elfinanciero.com.mx/food-and-drink/2026/12/18/asi-es-la-palapa-restaurante-donde-ha-comido-samuel-garcia-y-mariana-rodriguez/",
+   "https://www.elfinanciero.com.mx/mundo-empresa/2026/12/18/hpe-y-amd-impulsan-una-nueva-generacion-de-infraestructura-empresarial-para-la-era-de-la-ia/",
+   "https://www.elfinanciero.com.mx/mercados/2026/12/18/wall-street-abre-con-ganancias-encabezadas-por-el-dow-jones-como-opera-hoy/",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/18/hoy-no-circula-sabado-19-de-diciembre-de-2026-holograma-2-descansa-source-ia/",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/18/balacera-en-plaza-antara-captan-a-presuntos-agresores-en-camaras-de-seguridad/"
   ]
  },
  "version": 2
