@@ -168,6 +168,19 @@
   ],
   "us": [
    {
+    "titulo": "Los préstamos 'compra ahora, paga después' se usan cada vez más para la compra de alimentos",
+    "explicacion": "En Estados Unidos, el aumento de los precios de los alimentos ha coincidido con una mayor utilización de los préstamos de tipo \"compra ahora, paga después\" para cubrir la compra de comestibles. Cada vez más consumidores eligen pagar sus facturas de supermercado en cuotas, aprovechando la disponibilidad de este tipo de crédito. Esta tendencia refleja una adaptación de los hogares a la presión inflacionaria en los alimentos, recurriendo a soluciones de financiamiento a corto plazo para mantener su consumo. El uso de estos préstamos para gastos cotidianos, como la compra de alimentos, indica un cambio en los patrones de gasto y en la forma en que los consumidores gestionan sus finanzas frente a la alta inflación.",
+    "porque": "Muestra cómo la inflación alimentaria está impulsando a los consumidores a financiar compras básicas, lo que puede afectar su endeudamiento y la estabilidad financiera de los hogares.",
+    "relevante": false,
+    "fecha": "2026-12-19T23:10:23.257307+00:00",
+    "fuentes": [
+     {
+      "medio": "NPR",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries"
+     }
+    ]
+   },
+   {
     "titulo": "EE.UU. incorpora decenas de empresas a la lista negra comercial",
     "explicacion": "Estados Unidos amplió su lista de entidades restringidas, añadiendo decenas de compañías y organizaciones de varios países, entre ellos China. Entre los nuevos incluidos se encuentra el puerto de Yangluo, situado en el río Yangtsé, que forma parte de la infraestructura portuaria china. La medida forma parte de la lista conocida como \"entity list\", que impide a las empresas estadounidenses realizar transacciones con los sujetos enlistados sin una autorización específica. La ampliación de la lista se anunció el viernes y afecta a entidades de diferentes naciones, reflejando una política más estricta en el control de exportaciones y tecnología.",
     "porque": "Esta acción puede limitar el acceso de las empresas incluidas a tecnología y financiamiento estadounidense, afectando sus operaciones internacionales y la dinámica del comercio global.",
@@ -179,22 +192,22 @@
       "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
      }
     ]
-   },
-   {
-    "titulo": "La Reserva Federal solicita comentarios para actualizar más de 20 umbrales monetarios en sus regulaciones bancarias",
-    "explicacion": "La Junta de la Reserva Federal ha abierto un periodo de comentarios públicos sobre una propuesta que busca revisar más de veinte límites fijos expresados en dólares dentro de sus normas bancarias. La iniciativa pretende alinear esos umbrales con la evolución reciente de la economía, asegurando que las reglas sigan siendo relevantes y efectivas. La actualización abarcaría diferentes áreas regulatorias, aunque el anuncio no detalla cada uno de los cambios específicos. El proceso de consulta permitirá a instituciones financieras, expertos y otras partes interesadas aportar opiniones antes de que se finalice la revisión. La propuesta forma parte de un esfuerzo continuo de la Fed para mantener la estabilidad del sistema financiero ante cambios macroeconómicos.",
-    "porque": "Mantener los límites regulatorios actualizados es clave para evitar distorsiones en la supervisión bancaria y proteger la estabilidad del sistema financiero.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "Reserva Federal",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
-     }
-    ]
    }
   ],
   "cn": [
+   {
+    "titulo": "Cadena de suministro mina‑puerto de China en Perú abre un canal directo para minerales clave",
+    "explicacion": "En noviembre de 2024, el presidente chino Xi Jinping y la entonces presidenta peruana Dina Boluarte ordenaron, mediante videollamada, la apertura del puerto de Chancay. Tras la señal, grúas comenzaron a mover carga en la terminal y un buque de la naviera estatal Cosco emitió su bocina antes de zarpar al Pacífico. Perú, que se sitúa como el segundo mayor productor mundial de plata y zinc, cuenta con una base de recursos que le permite co‑financiar parcialmente el puerto de 1.300 millones de dólares, parte del proyecto Belt and Road de China. La infraestructura busca crear una ruta directa para exportar estos minerales desde las minas peruanas hasta los mercados internacionales bajo control logístico chino.",
+    "porque": "Este enlace fortalece la exportación de minerales estratégicos de Perú y profundiza la cooperación económica entre China y América Latina.",
+    "relevante": false,
+    "fecha": "2026-12-19T23:10:23.257307+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/global-economy/article/3378635/chinas-mine-port-supply-chain-peru-opens-direct-channel-major-minerals"
+     }
+    ]
+   },
    {
     "titulo": "China prolonga 5 años los aranceles antidumping al caucho sintético de EE.UU., UE y Corea del Sur",
     "explicacion": "El Ministerio de Comercio de China anunció que mantendrá durante otros cinco años los derechos antidumping sobre el caucho sintético conocido como etileno propileno dieno monómero (EPDM). Este material, empleado en la fabricación de automóviles, la construcción y la producción de cables, fue objeto de aranceles iniciales en 2020. La medida se tomó tras una solicitud de la industria nacional, que busca proteger su producción frente a importaciones consideradas a precios inferiores al costo. Los aranceles siguen aplicándose a productos procedentes de Estados Unidos, la Unión Europea y Corea del Sur.",
@@ -835,45 +848,6 @@
       "url": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html"
      }
     ]
-   },
-   {
-    "titulo": "Pérdidas financieras en los medios del grupo LVMH",
-    "explicacion": "Los medios pertenecientes al conglomerado LVMH, excepto el diario económico Les Echos, han registrado pérdidas económicas significativas. No se especifican cifras exactas, pero la mención de pérdidas sugiere un deterioro en la rentabilidad de esas publicaciones. La información proviene de un artículo de Le Parisien que también anticipa la presentación de un plan estratégico a principios de 2027.",
-    "porque": "Indica problemas de rentabilidad en un sector mediático importante y anticipa cambios estratégicos que podrían afectar al mercado publicitario.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/17/le-parisien-un-plan-strategique-attendu-debut-2027-apres-35-millions-d-euros-de-pertes-en-2026_6822599_3234.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Derrumbe de una prueba en la línea París‑Toulouse y graves daños en la vía",
-    "explicacion": "El 10 de diciembre una unidad de prueba descarriló en la línea Intercités que une París y Toulouse, provocando daños muy importantes en unos 200 kilómetros de vía. El Ministerio de Transportes ha ordenado tres investigaciones para determinar las causas del accidente. El presidente de la SNCF, Jean Castex, declaró que aún no dispone de conclusiones definitivas.",
-    "porque": "El incidente afecta la operatividad de una importante ruta ferroviaria y la respuesta de la autoridad reguladora será clave para la seguridad y la confianza del público.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/17/paris-toulouse-des-degats-tres-importants-sur-200-kilometres-de-voies-sur-la-ligne-intercites-selon-la-sncf_6822617_3234.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Sentencia del proceso contra Vincent Bolloró en París prevista para 2027",
-    "explicacion": "El tribunal correctional de París ha fijado el 25 de marzo de 2027 a las 10 h como la fecha en la que se dará a conocer el veredicto del proceso penal por presunta corrupción en Togo que involucra a Vincent Bolloró. La información fue confirmada por Franceinfo el jueves.",
-    "porque": "La decisión judicial tendrá repercusiones legales y reputacionales para una figura empresarial de alto perfil y podría influir en futuras relaciones comerciales internacionales.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/economie/vincent-bollore/proces-bollore-le-delibere-sera-rendu-le-25-mars-2027-a-10h-annonce-le-tribunal-correctionnel-de-paris_8334084.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
    }
   ],
   "it": [
@@ -1255,114 +1229,6 @@
       "url": "https://www.ilsole24ore.com/art/della-gatta-caserta-via-investimenti-660-milioni-autorizzati-zes-AJTzZQpC"
      }
     ]
-   },
-   {
-    "titulo": "Nuevas medidas fiscales y sociales en la Manovra italiana",
-    "explicacion": "El gobierno italiano ha anunciado varias novedades en su proyecto de ley de finanzas, conocido como Manovra. Entre las propuestas se incluye la creación de un subsidio destinado a las víctimas de errores judiciales. Además, se ha descartado la posibilidad de aplicar una reducción fiscal para tratamientos dentales realizados fuera de la Unión Europea. Estas medidas forman parte de un paquete más amplio que también aborda temas como el impuesto de salida, incentivos para jóvenes, devoluciones de impuestos y disposiciones para el personal militar. La información disponible se limita a estos puntos sin detallar montos ni plazos específicos.",
-    "porque": "Impacta directamente a los ciudadanos afectados por errores judiciales y a quienes buscan tratamientos dentales en el exterior, modificando la carga fiscal y los apoyos sociales.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/manovra-exit-tax-giovani-payback-e-militari-le-novita_ab92c1d2-991f-41f4-9da3-8827c09b320e.html"
-     }
-    ]
-   },
-   {
-    "titulo": "El BCE eleva nuevamente los tipos de interés y mantiene la incertidumbre sobre su futuro",
-    "explicacion": "El Banco Central Europeo ha decidido subir otra vez los tipos de interés, continuando con la política de endurecimiento monetario. En la misma sesión, la presidenta del BCE, Christine Lagarde, advirtió que la inflación podría mantenerse más alta y por un período más prolongado de lo esperado. Asimismo, se señaló que la inteligencia artificial está impulsando el crecimiento económico, aunque sin comprometerse a una guía clara sobre la evolución futura de la política monetaria. La decisión refleja la preocupación por la persistencia de la presión inflacionaria en la zona euro.",
-    "porque": "Una mayor tasa de interés encarece el crédito, afecta el consumo y la inversión, y la falta de claridad sobre la política futura genera incertidumbre en los mercados.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-ancora-i-tassi-e-non-si-impegna-sul-futuro_524ab908-9b2e-42d2-abe3-474f757968fb.html"
-     }
-    ]
-   },
-   {
-    "titulo": "El precio del gas natural alcanza los 70 euros en el mercado TTF de Ámsterdam",
-    "explicacion": "En la bolsa de gas natural TTF de Ámsterdam, el precio del gas ha subido hasta los 70 euros por megavatio hora. Los contratos de futuros para el mes de enero han registrado un aumento del 4,48 % respecto al día anterior, indicando una tendencia alcista en el mercado energético. Este movimiento se produce en un contexto de alta demanda y posibles tensiones en el suministro, aunque la información proporcionada no especifica las causas exactas del repunte.",
-    "porque": "El alza del gas eleva los costos de energía para empresas y hogares, lo que puede repercutir en la inflación y la competitividad económica.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/il-gas-sale-ancora-e-si-porta-a-70-euro-sulla-piazza-ttf-di-amsterdam_fe255b00-1a54-4a85-9b73-787c09d84372.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Arvedi planea invertir hasta 5.800 millones en la ex Ilva",
-    "explicacion": "El plan de Arvedi para Acciaierie d’Italia, la antigua Ilva, contempla dos fases de inversión. La primera fase, de 2.800 millones de euros, incluye la instalación de un nuevo horno eléctrico integrado con una línea ESP, que permitirá producir acero con menor emisión de CO₂. La segunda fase completaría la inversión total, alcanzando los 5.800 millones previstos. Estas inversiones buscan modernizar la planta, mejorar su competitividad y alinearla con los estándares medioambientales europeos.",
-    "porque": "Modernizar la ex Ilva es clave para mantener la capacidad productiva del acero en Italia y reducir su impacto ambiental.",
-    "relevante": true,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "Il Sole 24 Ore",
-      "url": "https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-AJKOsVpC"
-     }
-    ]
-   },
-   {
-    "titulo": "P.Chigi apunta a cerrar el acuerdo con Arvedi para la ex Ilva antes de julio",
-    "explicacion": "El presidente del Consejo de Administración, P. Chigi, ha indicado que la propuesta de venta de la ex Ilva a Arvedi está aceptada en términos generales. Se espera que antes del 29 de enero se presenten mejoras a la oferta, con el objetivo de concluir el proceso de cierre antes del mes de julio. La intención es avanzar rápidamente para asegurar la continuidad operativa y la reestructuración de la empresa.",
-    "porque": "Un cierre rápido facilitará la estabilidad laboral y la reactivación de la producción en la planta.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/p.chigi-obiettivo-closing-con-arvedi-per-lex-ilva-entro-luglio_3f92f06b-e29b-477b-b613-cca3562686e2.html"
-     },
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/p.chigi-obiettivo-closing-con-arvedi-per-lex-ilva-entro-luglio_37b0e8fc-d214-4c91-948a-e8671d0e95eb.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Los sindicatos de metalmecánicos anuncian una mesa de trabajo en el Ministerio de Trabajo el 22 de diciembre",
-    "explicacion": "Los sindicatos de la industria metalmecánica han comunicado que se ha programado una reunión en el Ministerio de Trabajo para el 22 de diciembre. El objetivo de este encuentro es discutir la situación de la ex Ilva y posibles medidas para su futuro, en un contexto de negociaciones entre el Estado, los trabajadores y los posibles compradores. La convocatoria refleja la preocupación de los sindicatos por la seguridad laboral y la gestión del proceso de transición.",
-    "porque": "La mesa de trabajo puede influir en decisiones que afecten a miles de empleados y al futuro del sector siderúrgico italiano.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/ex-ilva-ipotesi-tavolo-al-ministero-del-lavoro-il-22-dicembre_582ff337-4b6f-43ec-97a7-26021d9a64c5.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Stellantis descarta aumento de capital ante especulaciones del mercado",
-    "explicacion": "La empresa automotriz Stellantis ha respondido a los rumores que circulan en los mercados financieros, aclarando que no tiene previsto realizar una ampliación de capital. En su comunicado, la compañía también ha señalado que las conversaciones sobre los pagos a sus proveedores forman parte de la gestión habitual de la empresa y no indican problemas de liquidez. Esta información busca tranquilizar a inversores y socios comerciales, subrayando que la operativa financiera sigue siendo normal y que no se esperan cambios estructurales en la financiación de la compañía.",
-    "porque": "Importa porque elimina la incertidumbre de los accionistas y mantiene la confianza en la estabilidad financiera de Stellantis.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/stellantis-speculazioni-di-mercato-nessun-aumento-di-capitale_32c69ec9-9414-4d17-84d6-f760f44ecfd7.html"
-     }
-    ]
-   },
-   {
-    "titulo": "La Bolsa de Milán lidera en Europa con +2,04% y destaca Technoprobe, Stm, Prysmian y Eni",
-    "explicacion": "El índice de la Bolsa de Milán cerró la jornada con una subida del 2,04%, situándose como la mejor bolsa de Europa en la sesión. Entre los valores que más brillaron se encuentran Technoprobe y Stm, que registraron importantes ganancias. También destacaron los resultados positivos de Prysmian y Eni. Por otro lado, Stellantis mostró una recuperación en su cotización, mientras que la acción de Cucinelli experimentó una caída. Estos movimientos reflejan la variada dinámica del mercado italiano, con sectores tecnológicos y energéticos impulsando el rendimiento general.",
-    "porque": "Este desempeño resalta la fortaleza del mercado italiano y la influencia de sectores clave en la evolución de los índices europeos.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-regina-deuropa-204-brillano-technoprobe-ed-stm_cdc6804e-02b6-4a40-87ee-5d993698f29f.html"
-     }
-    ]
    }
   ],
   "gb": [
@@ -1460,35 +1326,52 @@
       "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
      }
     ]
-   },
-   {
-    "titulo": "Burnham quiere eliminar la Cámara de los Lores en su plan de diez años",
-    "explicacion": "El primer ministro ha manifestado confianza en que puede responder a las inquietudes del Palacio de Buckingham sobre su propuesta de sustituir la Cámara de los Lores por un Senado elegido indirectamente. La iniciativa forma parte del programa de diez años del líder de la oposición, Andy Burnham, que busca reformar la estructura parlamentaria del Reino Unido. Según la información disponible, el objetivo es modernizar la cámara alta y garantizar que el proceso de selección sea aceptable para la monarquía y la sociedad.",
-    "porque": "Implica un cambio constitucional importante que podría alterar el equilibrio de poder en el Parlamento británico.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "Financiación limitada para el plan de diez años de Burnham",
-    "explicacion": "En el contexto del programa de diez años de Andy Burnham, se ha señalado que, aunque el primer ministro ha calculado el coste de algunas medidas, como el aumento de la construcción de viviendas sociales, el margen para incrementar el gasto público es muy estrecho. La información indica que la disponibilidad de recursos financieros es un factor crítico para la viabilidad de las propuestas del plan, especialmente en áreas que requieren inversión significativa.",
-    "porque": "Sin recursos suficientes, las reformas propuestas podrían no llevarse a cabo, afectando la efectividad del plan.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "The Guardian",
-      "url": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain"
-     }
-    ]
    }
   ],
   "ar": [
+   {
+    "titulo": "El Gobierno abre licitación para un nuevo reactor nuclear privado cerca de Atucha",
+    "explicacion": "El Estado anunció que la empresa Nucleoeléctrica Argentina ha lanzado una licitación para la construcción de un cuarto reactor nuclear de potencia eléctrica. La obra se ubicará en el predio contiguo a la central de Atucha y podrá ser ejecutada por capital privado. La iniciativa surgió tras la propuesta de la compañía estadounidense Meitner Energy, que ahora abre la convocatoria a otros interesados. El nuevo reactor tendría una capacidad de hasta 400 megavatios, ampliando la infraestructura nuclear del país. La medida busca diversificar la financiación y acelerar la puesta en marcha del proyecto.",
+    "porque": "Impulsa la generación de energía limpia y reduce la dependencia del financiamiento público.",
+    "relevante": false,
+    "fecha": "2026-12-19T23:10:23.257307+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/gobierno-milei-abre-juego-privados-construir-nuevo-reactor-nuclear_0_oY6afCcBqb.html"
+     },
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/energia-y-mineria/gobierno-convoca-licitacion-construir-atucha-iii-fondos-privados-podria-ganar-empresa-eeuu_0_8xTXUhE3Tz.html"
+     }
+    ]
+   },
+   {
+    "titulo": "YPF proyecta inversiones de 189.000 millones de dólares en Vaca Muerta y otros desarrollos",
+    "explicacion": "La petrolera estatal YPF presentó un plan de inversión que incluye nueve proyectos aprobados por un total de 138.000 millones de dólares ante el Registro de Inversiones del Gobierno de Inversión (RIGI). El CEO Horacio Marín indicó que se esperan entre tres y cuatro proyectos adicionales antes de que el actual régimen de inversión finalice en julio de 2027. Estas inversiones están orientadas a la expansión de la producción de gas natural licuado (LNG) y al desarrollo de nuevos campos en la cuenca de Vaca Muerta, una de las mayores reservas de hidrocarburos del país.",
+    "porque": "Aumentará la producción energética y atraerá capitales al sector de hidrocarburos.",
+    "relevante": false,
+    "fecha": "2026-12-19T23:10:23.257307+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/19/los-planes-de-ypf-de-argentina-lng-a-nuevos-desarrollos-en-vaca-muerta-apunta-a-inversiones-por-usd-189000-millones/"
+     }
+    ]
+   },
+   {
+    "titulo": "Gobierno negocia recompra de deuda estadounidense con aval multilateral",
+    "explicacion": "Las autoridades argentinas están estudiando una operación para recomprar bonos estadounidenses que cotizan con descuento. La estrategia consiste en utilizar fondos respaldados por organismos multilaterales para adquirir esos bonos a precios reducidos. Los analistas señalan que, aunque la medida podría generar un ahorro limitado, no eliminará la incertidumbre política que se avecina con las elecciones de 2027. La operación busca mejorar la gestión de la deuda externa y aprovechar oportunidades de mercado favorables.",
+    "porque": "Busca reducir el costo de la deuda y mejorar la sostenibilidad financiera del país.",
+    "relevante": false,
+    "fecha": "2026-12-19T23:10:23.257307+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/19/el-gobierno-negocia-una-recompra-de-deuda-con-estados-unidos-como-funciona-y-para-que-sirve/"
+     }
+    ]
+   },
    {
     "titulo": "Caputo acumula cerca de 2.000 millones de dólares para el vencimiento de 2027",
     "explicacion": "El ministro de Economía ha reunido aproximadamente dos mil millones de dólares destinados al primer vencimiento de la deuda que vence en 2027. Con esa suma ya disponible, el próximo paso es decidir cómo obtener el resto de la divisa que aún falta para cubrir el total requerido. La operación forma parte de la estrategia del gobierno para cumplir con sus compromisos financieros internacionales y evitar retrasos en los pagos.",
@@ -1914,125 +1797,6 @@
       "url": "https://www.infobae.com/economia/2026/12/18/dolar-inflacion-salarios-y-actividad-las-claves-del-proyecto-de-presupuesto-2027-que-aprobo-el-senado/"
      }
     ]
-   },
-   {
-    "titulo": "Riesgo país argentino baja 7% y acciones locales suben hasta 8% en Wall Street",
-    "explicacion": "El indicador de riesgo país de Argentina descendió un 7%, situándose cerca de los 800 puntos, mientras los bonos del país aumentaron un 2,1% y el índice de JP Morgan alcanzó su nivel más bajo en seis semanas. En los mercados internacionales, el Nasdaq registró una ganancia del 4,1%, impulsado principalmente por el fuerte repunte del 11,8% de las acciones de Nvidia. En la bolsa local, el índice MSCI Merval subió un 3,7%, reflejando el optimismo de los inversores. El tipo de cambio se mantuvo estable en 1,645 dólares por peso en el Banco Nación, y las reservas internacionales alcanzaron su nivel más alto de la era Milei, tras la intervención del FMI.",
-    "porque": "Estos movimientos indican una mejora en la percepción de riesgo de Argentina y un impulso a la confianza de los inversores tanto locales como extranjeros.",
-    "relevante": false,
-    "fecha": "2026-12-17T22:14:08.138739+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/17/el-riesgo-pais-cayo-7-y-quedo-cerca-de-los-800-puntos-mientras-las-acciones-argentinas-se-dispararon-hasta-8-en-wall-street/"
-     }
-    ]
-   },
-   {
-    "titulo": "La inflación mayorista se estabiliza en 0% en noviembre",
-    "explicacion": "El Instituto Nacional de Estadística y Censos (INDEC) informó que el índice de precios mayorista cerró noviembre sin variación, registrando un 0% de inflación. Este resultado representa una caída de 1,6 puntos porcentuales respecto al mes anterior y quedó por debajo del índice de precios al consumidor (IPC) de ese mismo período. La principal explicación del descenso proviene de la fuerte reducción de los precios del petróleo y del gas, así como de la caída de los productos agropecuarios. En contraste, la inflación minorista del mismo mes se situó en 1,5%.",
-    "porque": "Indica una desaceleración de la presión inflacionaria en la economía mayorista, lo que puede aliviar la transmisión de precios al consumidor.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "Clarín",
-      "url": "https://www.clarin.com/economia/inflacion-mayorista-indice-mira-milei-dio-0-noviembre_0_U539UMyaUI.html"
-     },
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/17/la-inflacion-mayorista-en-noviembre-fue-0-y-acumulo-277-en-los-ultimos-doce-meses/"
-     }
-    ]
-   },
-   {
-    "titulo": "Riesgo país baja más de 100 puntos y bonos suben tras buenas noticias al gobierno",
-    "explicacion": "En dos días, el indicador de riesgo país de JP Morgan descendió más de 100 puntos, ubicándose en 832 y luego en 816 puntos básicos, su nivel más bajo en seis semanas. Este movimiento se dio tras el respaldo del Fondo Monetario Internacional, la garantía del Tesoro de Estados Unidos, la suspensión de las PASO y datos favorables de inflación. Las acciones locales repuntaron y el dólar se mantuvo estable, mientras que los bonos argentinos en dólares ganaron un promedio del 2,1% por tercer día consecutivo. La brecha cambiaria también se redujo.",
-    "porque": "Una menor percepción de riesgo favorece la inversión extranjera y reduce el costo del financiamiento externo para el país.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "Clarín",
-      "url": "https://www.clarin.com/economia/bonos-alza-riesgo-pais-baja-escalon-retrocede-860-puntos_0_o1bduNCbEK.html"
-     },
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/17/los-bonos-argentinos-suben-por-tercer-dia-seguido-y-el-riesgo-pais-cae-a-su-nivel-mas-bajo-en-un-mes/"
-     }
-    ]
-   },
-   {
-    "titulo": "Caputo aclara uso exclusivo del swap con EE.UU. para intervenir el tipo de cambio",
-    "explicacion": "El ministro de Economía, Luis Caputo, precisó que los 20 mil millones de dólares que el Tesoro estadounidense pondrá a disposición del país se destinarán exclusivamente a operaciones de intervención cambiaria, es decir, a estabilizar el dólar. Subrayó que el swap no será utilizado para recomprar deuda pública. Además, indicó que el gobierno está negociando por separado otro mecanismo para la recompra de bonos, aunque no ofreció detalles sobre montos, plazos o condiciones. Estas declaraciones se produjeron después de la ratificación del apoyo financiero por parte de Scott Bessent, secretario del Tesoro de EE.UU., y tras la participación de Caputo en el G20 junto al presidente Milei.",
-    "porque": "Clarifica el objetivo del financiamiento externo y separa la política cambiaria de la gestión de la deuda, reduciendo incertidumbres en los mercados.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "Clarín",
-      "url": "https://www.clarin.com/economia/caputo-dijo-swap-eeuu-solo-usara-intervenir-dolar-negocia-separado-recompra-bonos_0_WLmcJEI7uQ.html"
-     },
-     {
-      "medio": "Ámbito",
-      "url": "https://www.ambito.com/economia/luis-caputo-aclaro-que-el-swap-eeuu-es-solo-intervenir-el-dolar-n6357039"
-     },
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/17/caputo-aclaro-que-el-swap-con-eeuu-es-solo-para-el-tipo-de-cambio-y-que-negocian-otro-mecanismo-para-la-recompra-de-deuda/"
-     }
-    ]
-   },
-   {
-    "titulo": "Superávit fiscal primario en noviembre acercó al Gobierno a la meta del FMI",
-    "explicacion": "En noviembre, el sector público nacional registró un superávit primario de dos billones de pesos, lo que sumó un margen acumulado del 1,5 % del Producto Bruto Interno en los primeros once meses del año. Este resultado se alinea con los objetivos pactados con el Fondo Monetario Internacional y supera la meta anual en unos 824 000 millones de pesos. El superávit se logró antes del cierre del año, cuando tradicionalmente se observan déficits estacionales, por lo que se espera que el balance final de diciembre sea negativo y reduzca el exceso acumulado.",
-    "porque": "El dato muestra que la política fiscal está cumpliendo los compromisos con el FMI, lo que refuerza la credibilidad macroeconómica del país.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "Clarín",
-      "url": "https://www.clarin.com/economia/gobierno-superavit-noviembre-quedo-cerca-cumplir-meta-fiscal-fmi_0_QVMuya2lNF.html"
-     },
-     {
-      "medio": "Ámbito",
-      "url": "https://www.ambito.com/economia/luis-caputo-informo-que-noviembre-hubo-un-superavit-fiscal-primario-2-billones-n6357012"
-     },
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/17/el-gobierno-volvio-a-tener-superavit-fiscal-en-noviembre/"
-     }
-    ]
-   },
-   {
-    "titulo": "Reservas internacionales del BCRA alcanzan máximos desde 2019 tras ingreso de fondos del FMI",
-    "explicacion": "Las reservas del Banco Central de la República Argentina crecieron a 51.574 millones de dólares, el nivel más alto registrado desde septiembre de 2019. El principal impulso provino de una transferencia de 845 millones de dólares del Fondo Monetario Internacional, complementada por la compra de 36 millones de dólares en el mercado de cambios y variaciones en las cotizaciones. Esta compra se realizó por tercer día consecutivo, consolidando la tendencia alcista de las tenencias brutas del banco central durante la gestión actual.",
-    "porque": "Un nivel elevado de reservas brinda mayor capacidad de intervención cambiaria y reduce la vulnerabilidad ante shocks externos.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "Ámbito",
-      "url": "https://www.ambito.com/economia/dolar-ingresaron-us845-millones-del-fmi-y-las-reservas-tocaron-maximos-2019-n6357136"
-     },
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/17/el-banco-central-compro-dolares-por-tercer-dia-consecutivo-y-las-reservas-alcanzaron-el-nivel-mas-alto-en-la-era-milei/"
-     }
-    ]
-   },
-   {
-    "titulo": "El dólar se mantuvo estable mientras el FMI desembolsó recursos y las reservas crecieron",
-    "explicacion": "En la jornada, el tipo de cambio mayorista cerró en 1.619 pesos por dólar, con poca actividad y demanda limitada. En el mercado al público, el precio fue de 1.645 pesos por dólar en el Banco Nación. Simultáneamente, las reservas internacionales del Banco Central alcanzaron su nivel más alto en la era del actual gobierno, impulsadas por el desembolso del Fondo Monetario Internacional. La estabilidad del dólar se dio en un contexto de bajo volumen de operaciones.",
-    "porque": "La estabilidad cambiaria y el aumento de reservas indican que el ingreso de fondos del FMI está reforzando la posición financiera del país.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/17/el-dolar-se-mantuvo-calmo-en-todos-los-mercados-a-la-espera-del-desembolso-del-fmi/"
-     }
-    ]
    }
   ],
   "jp": [
@@ -2078,45 +1842,19 @@
       "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/lithium-ion-battery-disposal/"
      }
     ]
-   },
-   {
-    "titulo": "Japón ampliará la redistribución de los ingresos fiscales de Tokio",
-    "explicacion": "El gobierno japonés propone ampliar el mecanismo de reparto de los ingresos tributarios generados en la capital hacia otras prefecturas. La medida busca equilibrar la diferencia de recursos entre Tokio y el resto del país, donde la mayor parte de la recaudación se concentra en la metrópolis. Con este ajuste, se pretende que las regiones menos favorecidas reciban una mayor parte del presupuesto nacional, reduciendo la brecha fiscal existente.",
-    "porque": "Reduce la desigualdad financiera entre regiones y fortalece la cohesión económica nacional.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/tokyo-tax-revenue/"
-     }
-    ]
-   },
-   {
-    "titulo": "Más de la mitad de los japoneses consideran ineficaz la reducción del impuesto al consumo",
-    "explicacion": "Una reciente ley aprobó la reducción del impuesto al consumo sobre alimentos, pasando del 8 % al 1 % durante dos años a partir de abril próximo. A pesar de la medida, más del 50 % de la población la percibe como poco eficaz para estimular el consumo. La expectativa era que la rebaja impulsara el gasto, pero la opinión pública muestra escepticismo respecto a su impacto real.",
-    "porque": "Indica que la política fiscal puede no estar cumpliendo sus objetivos de reactivar la demanda interna.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/consumption-tax-survey/"
-     }
-    ]
    }
   ],
   "sa": [
    {
-    "titulo": "Incendio en petrolero vinculado a Arabia Saudita deja siete desaparecidos frente a la costa de Yibuti",
-    "explicacion": "Un incendio se desató en un buque tanque con vínculos saudíes mientras navegaba cerca de la costa de Yibuti. Las autoridades yemeníes no han determinado la causa del siniestro, aunque el gobierno de la India ha señalado que el barco habría sido atacado. Entre los desaparecidos se encuentran dos marineros indios. El incidente ha generado preocupación en la región, donde el tráfico marítimo es vital para el comercio internacional. Las autoridades locales continúan las labores de búsqueda y rescate mientras investigan el origen del fuego.",
-    "porque": "El suceso afecta la seguridad del transporte marítimo y la estabilidad del comercio en una zona estratégica del Océano Índico.",
+    "titulo": "Los hutíes acusan a Arabia Saudí de ataques a estaciones eléctricas y piden evacuaciones portuarias",
+    "explicacion": "Según los medios controlados por los hutíes, Arabia Saudí habría llevado a cabo ataques contra estaciones de energía en Yemen, lo que habría provocado muertes en la capital, Saná, y un aumento de la intensidad del conflicto. Los hutíes han utilizado estas supuestas agresiones para solicitar la evacuación de los puertos y advertir sobre los riesgos para la población civil. La denuncia se produce en un contexto de escalada de los combates entre las fuerzas saudíes y los rebeldes hutíes, que controlan gran parte del norte del país. Los reclamos de los hutíes buscan movilizar la opinión internacional y presionar a los actores involucrados en la guerra.",
+    "porque": "El anuncio afecta la seguridad energética de Yemen y la operatividad de sus puertos, elementos críticos para la ayuda humanitaria y la economía del país.",
     "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
+    "fecha": "2026-12-19T23:10:23.257307+00:00",
     "fuentes": [
      {
-      "medio": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
+      "medio": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
      }
     ]
    }
@@ -2510,121 +2248,10 @@
       "url": "https://www.elfinanciero.com.mx/empresas/2026/12/17/cuanto-debe-pemex-a-sus-proveedores-concamin-calcula-adeudos-por-700-mil-mdp/"
      }
     ]
-   },
-   {
-    "titulo": "Crecimiento de México proyectado en 1.9% para 2026 por Citi, Cepal y BBVA",
-    "explicacion": "Según la última Encuesta de Expectativas de Citi México, la proyección de crecimiento del país para 2026 subió más de medio punto porcentual, situándose en 1.9%. La Cepal también elevó su estimación a 1.9% para 2026 y a 2.3% para 2027, citando mayor inversión pública, aumento del consumo y dinamismo del comercio. Directivos de BBVA, Eduardo Osuna y José Luis Elechiguerra, calificaron los próximos tres años como \"muy buenos\" para el crecimiento, atribuyéndolo a la materialización de proyectos de infraestructura del Plan México, mejor percepción de seguridad y menor incertidumbre del T‑MEC.",
-    "porque": "Estas proyecciones convergentes indican un consenso entre instituciones financieras y organismos internacionales sobre una recuperación sostenida de la economía mexicana.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "La Jornada",
-      "url": "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss"
-     },
-     {
-      "medio": "La Jornada",
-      "url": "https://www.jornada.com.mx/2026/12/17/economia/017n2eco?partner=rss"
-     },
-     {
-      "medio": "La Jornada",
-      "url": "https://www.jornada.com.mx/2026/12/17/economia/017n1eco?partner=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "Incremento del salario mínimo en México alcanza 10.5% y la presidenta descarta sobreproducción manufacturera",
-    "explicacion": "El gobierno de la Cuarta Transformación logró elevar el salario mínimo en 10.5%, quedando en 10,588 pesos mensuales, lo que representa un aumento real del 169% respecto a 2017 y permite a los trabajadores comprar 2.5 canastas básicas. En otro tema, la presidenta Claudia Sheinbaum rechazó las acusaciones de Estados Unidos sobre una supuesta sobreproducción manufacturera en México, señalando que ese asunto debe quedar fuera de las negociaciones comerciales bilaterales.",
-    "porque": "El aumento salarial mejora el poder de compra de los trabajadores, mientras que la postura de Sheinbaum busca evitar tensiones comerciales con EE. UU.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "La Jornada",
-      "url": "https://www.jornada.com.mx/2026/12/17/economia/016a1eco?partner=rss"
-     },
-     {
-      "medio": "La Jornada",
-      "url": "https://www.jornada.com.mx/2026/12/17/economia/019n1eco?partner=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "CNA abre investigación por posibles prácticas anticompetitivas en hospitales y seguros médicos",
-    "explicacion": "La Comisión Nacional Antimonopolio (CNA) inició una investigación para determinar si existen barreras a la competencia en los mercados de hospitales privados, seguros de gastos médicos mayores y servicios relacionados. La Asociación Mexicana de Instituciones de Seguros (AMIS) negó la existencia de restricciones competitivas en esos sectores.",
-    "porque": "Una posible falta de competencia podría elevar los costos de salud para los usuarios y afectar la calidad del servicio.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "La Jornada",
-      "url": "https://www.jornada.com.mx/2026/12/17/economia/016n1eco?partner=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "CFE destinará 72,470 millones de pesos a subestaciones y transmisión",
-    "explicacion": "La presidenta Claudia Sheinbaum anunció que la Comisión Federal de Electricidad invertirá 72,470 millones de pesos durante el sexenio actual para construir y ampliar subestaciones y mejorar las redes de transmisión. El objetivo es llevar energía eléctrica a más comunidades aisladas y reforzar el suministro en todo el país. La medida forma parte de la agenda de \"justicia energética\" que busca reducir la desigualdad en el acceso a la electricidad. Sheinbaum también reiteró, en la cumbre del G‑20, que ningún país debe impedir la entrega de petróleo a Cuba, señalando el sufrimiento de su población y criticando el uso de recursos energéticos como herramienta de coerción.",
-    "porque": "Mejora el acceso a la energía en zonas vulnerables y refuerza la infraestructura eléctrica nacional, lo que impacta directamente en la calidad de vida y la competitividad del país.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "La Jornada",
-      "url": "https://www.jornada.com.mx/2026/12/17/economia/015n2eco?partner=rss"
-     },
-     {
-      "medio": "La Jornada",
-      "url": "https://www.jornada.com.mx/2026/12/17/opinion/018o1eco?partner=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "México concluye favorablemente la evaluación del GAFI",
-    "explicacion": "El Ministerio de Hacienda informó que México ha finalizado con resultados positivos la evaluación realizada por el Grupo de Acción Financiera Internacional (GAFI). La autoridad se comprometió a atender las recomendaciones del organismo para fortalecer los mecanismos de prevención y combate al lavado de dinero. Este proceso forma parte de los esfuerzos del país por alinearse con estándares internacionales en materia financiera y de seguridad.",
-    "porque": "Cumplir con las normas del GAFI ayuda a proteger el sistema financiero mexicano y a mantener la confianza de inversionistas y socios internacionales.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/economia/2026/12/17/mexico-concluye-favorablemente-la-evaluacion-del-gafi-dice-hacienda"
-     }
-    ]
-   },
-   {
-    "titulo": "PACCAR y Dana crean joint venture en Nuevo León para producir ejes y transmisiones de camiones",
-    "explicacion": "Las compañías PACCAR y Dana anunciaron la formación de una empresa conjunta con sede en el estado de Nuevo León. La nueva entidad se dedicará a la fabricación y suministro de ejes motrices y sistemas de transmisión para los camiones comerciales de las marcas Kenworth y Peterbilt, que se ensamblan en Norteamérica. Esta alianza busca reforzar la cadena de suministro y ampliar la capacidad productiva en México.",
-    "porque": "La joint venture impulsa la industria manufacturera mexicana, genera empleos y fortalece la posición del país como proveedor clave en el sector de vehículos comerciales.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/empresas/2026/12/17/paccar-kenworth-y-dana-empresa-conjunta-sede-nuevo-leon"
-     }
-    ]
-   },
-   {
-    "titulo": "Banxico mantiene la tasa de interés en 6.25% y el peso se cotiza a 20.46 pesos por dólar",
-    "explicacion": "La Junta de Gobierno del Banco de México decidió, en línea con lo que esperaban los analistas, pausar el ajuste de la tasa de referencia y conservarla en 6.25%. Esta decisión se tomó durante la reunión de fin de año, sin introducir cambios inesperados en la política monetaria. En el mismo día, el tipo de cambio mostró que el dólar se negociaba a 20.46 pesos por billete verde en las ventanillas bancarias, según datos de Banamex. La estabilidad de la tasa y la cotización del peso reflejan una continuidad en la estrategia del banco central para controlar la inflación mientras se observa la evolución del mercado cambiario.",
-    "porque": "Mantener la tasa evita sorpresas que podrían desestabilizar la inflación y los mercados financieros. La cotización del peso es relevante para consumidores y empresas que dependen del tipo de cambio para sus transacciones.",
-    "relevante": false,
-    "fecha": "2026-12-17T21:50:32.949362+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/economia/2026/12/17/banxico-mantiene-tasa-interes-6-25-ultimo-anuncio-2026"
-     },
-     {
-      "medio": "El Financiero",
-      "url": "https://www.elfinanciero.com.mx/mercados/2026/12/17/peso-dolar-precio-hoy-17-de-diciembre-de-2026/"
-     }
-    ]
    }
   ]
  },
- "actualizado": "2026-12-19T19:52:50.415653+00:00",
+ "actualizado": "2026-12-19T23:10:23.257307+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -2765,7 +2392,8 @@
    "https://www.scmp.com/economy/china-economy/article/3377961/uk-singer-raye-perform-scenic-chinese-city-signalling-return-global-artists",
    "https://www.scmp.com/economy/china-economy/article/3378664/china-start-issuing-zero-carbon-certificates-nuclear-power-2027",
    "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
-   "https://www.scmp.com/economy/global-economy/article/3378708/china-extend-anti-dumping-duties-synthetic-rubber-us-eu-korea-5-years"
+   "https://www.scmp.com/economy/global-economy/article/3378708/china-extend-anti-dumping-duties-synthetic-rubber-us-eu-korea-5-years",
+   "https://www.scmp.com/economy/global-economy/article/3378635/chinas-mine-port-supply-chain-peru-opens-direct-channel-major-minerals"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -2986,7 +2614,8 @@
    "https://www.franceinfo.fr/replay-radio/l-info-de-l-histoire/les-gilets-jaunes-sont-nes-d-une-contestation-rurale-et-periurbaine_8315580.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-villes-architecture-conseils-de-lecture_8315556.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/vrai-ou-fake/grande-distribution-les-supermarches-gagnent-ils-vraiment-si-peu-d-argent-sur-nos-achats_8336628.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/sante/alimentation/la-viande-vegetale-est-elle-bonne-pour-la-sante_8336607.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/sante/alimentation/la-viande-vegetale-est-elle-bonne-pour-la-sante_8336607.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/environnement/biodiversite/animaux/face-a-l-inquietude-des-eleveurs-le-gouvernement-assouplit-les-regles-d-abattage-pour-les-loups_8336883.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -3207,7 +2836,8 @@
    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
    "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
    "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
-   "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
+   "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+   "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries"
   ],
   "ar": [
    "https://www.clarin.com/energia-y-mineria/petroleo-baja-nafta-esperar-anticipo-presidente-ypf_0_y8sbKtcNW9.html",
@@ -3338,7 +2968,13 @@
    "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
    "https://www.infobae.com/economia/2026/12/19/la-mora-de-las-familias-volvio-a-caer-pero-una-parte-de-los-creditos-impagos-dejo-de-figurar-en-los-balances-bancarios/",
    "https://www.infobae.com/economia/2026/12/19/el-fmi-enfatizo-la-necesidad-de-que-los-ganadores-del-modelo-economico-generen-mas-empleo/",
-   "https://www.infobae.com/economia/2026/12/19/por-que-el-bcra-suspendio-un-banco-por-30-dias-y-que-pasara-con-sus-clientes/"
+   "https://www.infobae.com/economia/2026/12/19/por-que-el-bcra-suspendio-un-banco-por-30-dias-y-que-pasara-con-sus-clientes/",
+   "https://www.clarin.com/economia/gobierno-milei-abre-juego-privados-construir-nuevo-reactor-nuclear_0_oY6afCcBqb.html",
+   "https://www.clarin.com/energia-y-mineria/gobierno-convoca-licitacion-construir-atucha-iii-fondos-privados-podria-ganar-empresa-eeuu_0_8xTXUhE3Tz.html",
+   "https://www.ambito.com/economia/19-12-2026-m-plazo-fijo-30-dias-que-bancos-pagan-tasas-encima-la-inflacion-noviembre-n6357173",
+   "https://www.ambito.com/economia/desempleo-83-la-advertencia-del-fmi-que-pone-foco-un-riesgo-javier-milei-cara-2027-n6357762",
+   "https://www.infobae.com/economia/2026/12/19/los-planes-de-ypf-de-argentina-lng-a-nuevos-desarrollos-en-vaca-muerta-apunta-a-inversiones-por-usd-189000-millones/",
+   "https://www.infobae.com/economia/2026/12/19/el-gobierno-negocia-una-recompra-de-deuda-con-estados-unidos-como-funciona-y-para-que-sirve/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -3379,7 +3015,9 @@
    "https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/",
    "https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/",
    "https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/",
-   "https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/"
+   "https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/",
+   "https://www.japantimes.co.jp/life/2026/12/20/food-drink/red-bean-velvet-cake-recipe/",
+   "https://www.japantimes.co.jp/sports/2026/12/20/soccer/erling-haaland-man-city-win/"
   ],
   "sa": [
    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
@@ -3478,7 +3116,17 @@
    "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-   "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+   "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
+   "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -3635,7 +3283,16 @@
    "https://www.elfinanciero.com.mx/espectaculos/2026/12/19/alejandro-marcoivh-reaparece-tras-sufrir-un-derrame-cerebral/",
    "https://www.elfinanciero.com.mx/espectaculos/2026/12/19/santiago-campos-empresario-relacionado-con-belinda-aclara-rumores-de-supuesta-infidelidad/",
    "https://www.elfinanciero.com.mx/estados/2026/12/19/muerte-de-la-canguro-paquita-mauricio-kuri-llama-a-regular-el-uso-de-pirotecnia-en-queretaro/",
-   "https://www.elfinanciero.com.mx/estados/2026/12/19/y-la-austeridad-lorena-cuellar-aumenta-su-sueldo-53-ganara-mas-de-171-mil-pesos/"
+   "https://www.elfinanciero.com.mx/estados/2026/12/19/y-la-austeridad-lorena-cuellar-aumenta-su-sueldo-53-ganara-mas-de-171-mil-pesos/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/19/localizan-16-cuerpos-en-fosas-clandestinas-de-mazatlan-madres-buscadoras-piden-ayuda-para-identificarlos/",
+   "https://www.elfinanciero.com.mx/deportes/2026/12/19/isaac-del-toro-sera-capitan-en-el-giro-de-italia-cuando-inicia-y-cuantas-etapas-tiene/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/19/un-infierno-en-la-tierra-diaz-canel-lanza-advertencia-ante-una-posible-invasion-de-eu-a-cuba/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/19/quien-es-santiago-campos-el-supuesto-nuevo-novio-de-belinda-acusado-de-infidelidad/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/19/ari-telch-actor-de-mirada-de-mujer-es-detenido-tras-presuntas-agresiones-verbales/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/19/trump-se-la-sentencia-a-cuba-asegura-que-algo-muy-dramatico-ocurrira-en-la-isla-antes-de-2-anos/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/19/eu-revisara-caso-de-silverio-villegas-mexicano-que-murio-durante-operativo-de-ice-en-chicago/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/19/no-habra-piedad-zar-antidrogas-de-trump-lanza-amenaza-a-los-carteles-y-pone-ejemplo-al-chapo-isidro/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/19/jueza-prohibe-a-trump-usar-guantanamo-para-detener-a-migrantes-con-orden-de-deportacion/"
   ]
  },
  "version": 2
