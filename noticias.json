@@ -2,6 +2,19 @@
  "paises": {
   "es": [
    {
+    "titulo": "Fondo de Garantía Social cubrirá indemnizaciones de trabajadores despedidos por cierre de empresas",
+    "explicacion": "El Fondo de Garantía Social ha anunciado que asumirá el pago de las indemnizaciones correspondientes a los empleados cuyas compañías hayan cesado sus actividades. Esta medida busca garantizar que los trabajadores reciban la compensación que les corresponde cuando sus empleadores cierran y no pueden cumplir con sus obligaciones. La iniciativa se aplicará a todos los casos en los que la empresa haya dejado de operar, sin especificar montos ni plazos de pago. Con esta acción, el fondo pretende proteger los derechos laborales y ofrecer una red de seguridad económica a los afectados por cierres empresariales.",
+    "porque": "Es importante porque asegura que los trabajadores reciban su indemnización aun cuando la empresa no pueda pagarla, evitando mayores vulnerabilidades económicas.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/expansion-empleo/2026/12/19/empresa-cierra-pagar-nominas-indemnizacion-estatuto-trabajadores-obliga-fogasa-pagarlas-limites.html"
+     }
+    ]
+   },
+   {
     "titulo": "Gobierno prepara decreto ley de medidas urgentes para blindajes económicos",
     "explicacion": "El Ejecutivo en funciones está elaborando un paquete legislativo que reunirá las prórrogas de los escudos anti‑inflación y anti‑desempleo. Este conjunto de medidas, denominado \"medidas urgentes\", será presentado en un decreto ley el próximo lunes y requerirá la aprobación del nuevo Congreso, donde predominan el PP y Vox. La iniciativa busca mantener activos los mecanismos de protección económica mientras se consolida la nueva mayoría parlamentaria.",
     "porque": "Es clave porque determinará la continuidad de los apoyos económicos en un contexto de incertidumbre política.",
@@ -203,58 +216,6 @@
       "url": "https://elpais.com/economia/vivienda/2026-12-17/la-construccion-de-vivienda-protegida-se-duplica-en-lo-que-va-de-ano-con-cataluna-a-la-cabeza.html"
      }
     ]
-   },
-   {
-    "titulo": "El Instituto Vasco de Finanzas desembolsa 500 millones en 33 operaciones y avanza un tercio del objetivo de la estrategia Euskadi Eraldatuz 2030",
-    "explicacion": "El Instituto Vasco de Finanzas ha entregado 500 millones de euros en 33 operaciones financieras. Con esta inyección de recursos, la estrategia regional \"Euskadi Eraldatuz 2030\" ha alcanzado ya un tercio del objetivo que se había fijado para el año 2030. La información indica que la financiación está destinada a impulsar proyectos y medidas previstas en la estrategia, aunque no se detallan los sectores beneficiados ni los criterios de selección de las operaciones.",
-    "porque": "Este avance muestra que la política financiera vasca está cumpliendo parcialmente sus metas a medio plazo, lo que puede reforzar la confianza de inversores y ciudadanos en la gestión regional.",
-    "relevante": false,
-    "fecha": "2026-12-17T08:35:13.672505+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://www.expansion.com/empresas/2026/12/17/gobierno-vasco-moviliza-1-000-millones-capital-privado-primer-ano-plan-inversion-empresarial.html"
-     }
-    ]
-   },
-   {
-    "titulo": "El Gobierno evalúa prorrogar un mes el escudo contra la crisis energética y las ayudas fiscales a transportistas",
-    "explicacion": "Los equipos de transición del PSOE y del PP se reunirán para debatir la posible extensión de un mes del escudo de protección frente a la crisis energética. En la misma agenda se discute si mantener o modificar las ayudas fiscales destinadas a los transportistas, aunque aún no hay una decisión definitiva al respecto. La reunión busca equilibrar la necesidad de apoyo económico con la sostenibilidad fiscal.",
-    "porque": "La decisión afectará directamente a los costes energéticos de empresas y consumidores, y a la competitividad del sector del transporte, sectores clave para la economía nacional.",
-    "relevante": false,
-    "fecha": "2026-12-17T08:35:13.672505+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://elpais.com/economia/2026-12-17/el-gobierno-sopesa-prorrogar-solo-un-mes-el-escudo-contra-la-crisis-energetica.html"
-     }
-    ]
-   },
-   {
-    "titulo": "El BCE revisa sus previsiones a 2027 y mantiene la subida de tipos en la penúltima reunión de Lagarde",
-    "explicacion": "En la penúltima reunión bajo la presidencia de Christine Lagarde, el Banco Central Europeo actualizó sus proyecciones para 2027. Las nuevas previsiones sitúan la economía en una posición intermedia entre un enfriamiento económico y una inflación que se mantiene por encima del 3,5%. A pesar de la revisión, el BCE confirmó la subida de los tipos de interés, manteniendo su política monetaria restrictiva.",
-    "porque": "Estas previsiones y la política de tipos influyen en las decisiones de inversión y gasto de empresas y hogares, y marcan la dirección de la política monetaria europea en los próximos años.",
-    "relevante": false,
-    "fecha": "2026-12-17T08:35:13.672505+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://elpais.com/economia/2026-12-17/el-bce-llega-a-la-penultima-reunion-de-lagarde-con-los-deberes-hechos-y-una-subida-de-tipos.html"
-     }
-    ]
-   },
-   {
-    "titulo": "España crece pero su competitividad queda muy por debajo del potencial",
-    "explicacion": "El crecimiento económico de España avanza, sin embargo, la competitividad del país sigue siendo insuficiente. Los analistas señalan que la baja productividad de las empresas y la ineficiencia de la administración pública son los principales obstáculos. Estas limitaciones hacen que la capacidad de competir en el mercado internacional sea mucho menor de lo que el país podría alcanzar. Se identifican seis áreas prioritarias que el nuevo Gobierno debe abordar para mejorar la eficiencia y fomentar una mayor productividad. Sin cambios estructurales, el crecimiento podría mantenerse, pero la brecha competitiva persistirá.",
-    "porque": "Porque la competitividad influye directamente en la capacidad de atraer inversión, generar empleo de calidad y asegurar un crecimiento sostenible a largo plazo.",
-    "relevante": false,
-    "fecha": "2026-12-17T08:35:13.672505+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://cincodias.elpais.com/opinion/2026-12-17/espana-crece-pero-su-competitividad-no-seis-tareas-para-el-nuevo-gobierno.html"
-     }
-    ]
    }
   ],
   "us": [
@@ -324,6 +285,19 @@
    }
   ],
   "cn": [
+   {
+    "titulo": "China prolonga 5 años los aranceles antidumping al caucho sintético de EE.UU., UE y Corea del Sur",
+    "explicacion": "El Ministerio de Comercio de China anunció que mantendrá durante otros cinco años los derechos antidumping sobre el caucho sintético conocido como etileno propileno dieno monómero (EPDM). Este material, empleado en la fabricación de automóviles, la construcción y la producción de cables, fue objeto de aranceles iniciales en 2020. La medida se tomó tras una solicitud de la industria nacional, que busca proteger su producción frente a importaciones consideradas a precios inferiores al costo. Los aranceles siguen aplicándose a productos procedentes de Estados Unidos, la Unión Europea y Corea del Sur.",
+    "porque": "Mantener los aranceles protege a los fabricantes chinos de competencia desleal y asegura la estabilidad del mercado interno del caucho sintético.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/global-economy/article/3378708/china-extend-anti-dumping-duties-synthetic-rubber-us-eu-korea-5-years"
+     }
+    ]
+   },
    {
     "titulo": "China emitirá certificados de energía cero‑carbono para la nuclear a partir de 2027",
     "explicacion": "China comenzará a otorgar certificados de electricidad cero‑carbono para la energía nuclear en 2027, según un aviso conjunto de la Comisión Nacional de Desarrollo y Reforma y la Administración Nacional de Energía. Estos certificados permitirán a provincias y empresas demostrar que su consumo eléctrico proviene de fuentes no fósiles, cerrando una brecha contable interna. El mecanismo servirá tanto para declarar el consumo de electricidad libre de carbono como para gestionar la huella de carbono de productos, facilitando la trazabilidad y la certificación de energía limpia dentro del país.",
@@ -511,61 +485,22 @@
       "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html"
      }
     ]
-   },
-   {
-    "titulo": "EE.UU. y China amplían su tregua comercial",
-    "explicacion": "Tras una reunión de sus líderes en Miami, China y Estados Unidos acordaron prolongar la tregua comercial que habían establecido en las consultas económicas de Kuala Lumpur. La ministra de Comercio de China, Huang Ling, explicó que la extensión busca ofrecer expectativas estables y un entorno favorable para las empresas de ambos países. La medida pretende mantener la estabilidad en el intercambio bilateral mientras se continúan las negociaciones comerciales.",
-    "porque": "Mantener la tregua ayuda a evitar tensiones en el comercio global y protege a los negocios de ambos países.",
-    "relevante": false,
-    "fecha": "2026-12-17T08:35:13.672505+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce"
-     }
-    ]
-   },
-   {
-    "titulo": "Acuerdo para terminar el puente ferroviario del Mekong antes de 2030",
-    "explicacion": "China, Laos y Tailandia firmaron un pacto para concluir la construcción de un puente ferroviario sobre el río Mekong antes de 2030. El proyecto conecta la capital de Laos, Vientián, con la provincia tailandesa de Nong Khai y forma parte de una red ferroviaria que pretende enlazar el suroeste de China con Singapur. El acuerdo, anunciado por la agencia estatal de noticias de Laos, acelera los planes para integrar la infraestructura regional.",
-    "porque": "El puente reforzará la conectividad del sudeste asiático y facilitará el comercio transfronterizo.",
-    "relevante": false,
-    "fecha": "2026-12-17T08:35:13.672505+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/global-economy/article/3378430/chinas-pan-asian-railway-vision-takes-shape-mekong-river-bridge-deal"
-     }
-    ]
-   },
-   {
-    "titulo": "Geely y Volvo negocian la venta de fábricas en Bélgica y Chengdu",
-    "explicacion": "Geely Holding, el conglomerado automotriz del empresario chino Li Shufu, está en conversaciones con Volvo Cars, su filial sueca, sobre posibles transacciones que involucrarían la fábrica de Ghent, en Bélgica, y la planta de Chengdu, en China. Volvo confirmó que se están discutiendo los términos, aunque aún no se ha llegado a un acuerdo definitivo. Estas negociaciones forman parte de la reestructuración global de Geely y su estrategia de expansión internacional.",
-    "porque": "Los posibles cambios de propiedad podrían afectar la producción y la presencia de ambas marcas en mercados clave.",
-    "relevante": false,
-    "fecha": "2026-12-17T08:35:13.672505+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/business/china-business/article/3378416/chinas-geely-holding-explores-two-volvo-factory-deals-widen-global-footprint"
-     }
-    ]
-   },
-   {
-    "titulo": "China avanza en la producción en serie de cruceros con nueva base en Shanghái",
-    "explicacion": "China ha completado la construcción de dos grandes cruceros de fabricación nacional y ahora está impulsando la producción en serie mediante la creación de una base de fabricación en Shanghái. La empresa estatal China State Shipbuilding Corporation (CSSC) está preparando la fase previa a la construcción de un complejo verde e inteligente para el ensamblaje final de buques de crucero en la ciudad. Este proyecto, valorado en varios miles de millones de yuanes, representa un paso clave para que la industria china de construcción de cruceros compita a nivel mundial, según analistas del sector. La iniciativa busca consolidar la capacidad productiva y tecnológica del país en este segmento marítimo.",
-    "porque": "Es importante porque muestra la intención de China de convertirse en un actor relevante en el mercado global de cruceros, lo que puede alterar la competencia y la cadena de suministro internacional.",
-    "relevante": false,
-    "fecha": "2026-12-17T08:35:13.672505+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/china-economy/article/3378303/scaling-crown-jewel-china-pushes-cruise-ship-serial-production-shanghai-base"
-     }
-    ]
    }
   ],
   "de": [
+   {
+    "titulo": "Crisis del sector automotriz en Niedersachsen: una oportunidad para algunos empleados de VW",
+    "explicacion": "El sector automotriz atraviesa una fase de dificultad, y la crisis del grupo Volkswagen afecta de manera notable al estado de Niedersachsen, donde la empresa tiene una presencia importante. Según el artículo de Helmut Eickhoff, aunque la situación genera incertidumbre, algunos trabajadores perciben en ella una posibilidad de desarrollo profesional o de cambio de posición dentro de la compañía. La crisis, sin embargo, no se limita a VW, sino que impacta a toda la industria automovilística regional, lo que podría traducirse en ajustes estructurales y nuevas dinámicas laborales. La perspectiva de los empleados muestra que, pese a los retos, existen espacios para la reinvención y el crecimiento personal dentro del contexto económico actual.",
+    "porque": "Es relevante porque muestra cómo una crisis sectorial puede generar tanto riesgos como oportunidades en el empleo local, afectando la economía de Niedersachsen y la estabilidad de la industria automotriz.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html"
+     }
+    ]
+   },
    {
     "titulo": "Wirtschaft vor acht del 18 de diciembre de 2026",
     "explicacion": "El programa \"Wirtschaft vor acht\" se emitió el 18 de diciembre de 2026, ofreciendo información económica en su formato habitual. No se proporcionan detalles adicionales sobre los contenidos o los temas tratados en esa edición.",
@@ -716,48 +651,56 @@
       "url": "https://www.tagesschau.de/inland/innenpolitik/glasfaserausbau-internet-mobilfunk-reform-100.html"
      }
     ]
-   },
-   {
-    "titulo": "Saarlouis un año después del cierre de la planta de Ford",
-    "explicacion": "En Saarlouis, la producción de automóviles de Ford se detuvo hace un año, tal como se anunció previamente en Colonia. La noticia analiza las consecuencias de este cierre para el mercado laboral local y la ciudad en general. Se examinan los efectos sobre el empleo y la economía regional, sin ofrecer cifras específicas. El artículo está escrito por Jimmy Both y Lars Ohlinger y se centra en la situación actual tras la salida de la fábrica.",
-    "porque": "Muestra el impacto económico y social de la pérdida de una gran industria en una comunidad local.",
-    "relevante": false,
-    "fecha": "2026-12-17T08:35:13.672505+00:00",
-    "fuentes": [
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Mercados anticipan tercera subida de tipos de la ECB este año",
-    "explicacion": "Los mercados financieros esperan que, debido a la elevada inflación, la Reserva Federal Europea (ECB) anuncie una tercera subida de los tipos de interés este jueves. Sin embargo, persiste la incertidumbre sobre si este aumento marcará el pico de los tipos o si habrá más ajustes en el futuro. La expectativa se basa en la presión inflacionaria y la política monetaria actual.",
-    "porque": "Indica la dirección de la política monetaria europea y su posible efecto sobre la economía y los precios.",
-    "relevante": false,
-    "fecha": "2026-12-17T08:35:13.672505+00:00",
-    "fuentes": [
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Bundestag vota reforma del derecho de alquiler",
-    "explicacion": "El Bundestag está programado para aprobar hoy un paquete de reformas destinado a reforzar la protección de los inquilinos. Entre las medidas propuestas se incluyen normas más estrictas para los alquileres indexados, la regulación de los contratos de alquiler a corto plazo y la normativa sobre el alquiler de viviendas amuebladas. La iniciativa busca mejorar la seguridad y los derechos de los arrendatarios.",
-    "porque": "Puede cambiar las condiciones del mercado de alquiler y afectar a propietarios e inquilinos en toda Alemania.",
-    "relevante": false,
-    "fecha": "2026-12-17T08:35:13.672505+00:00",
-    "fuentes": [
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html"
-     }
-    ]
    }
   ],
   "fr": [
+   {
+    "titulo": "Los presupuestos 2027 reducen personal y aumentan impuestos a prestaciones sociales",
+    "explicacion": "Los presupuestos del Estado y de la Seguridad Social para 2027, aprobados el 18 de diciembre, contemplan una importante disminución del personal en el Ministerio de Trabajo y en la agencia France Travail. Además, se incrementará la carga fiscal sobre las prestaciones por desempleo, las indemnizaciones por despido y por ruptura convencional, así como sobre las indemnizaciones diarias por bajas laborales. Estas medidas forman parte del ajuste fiscal que el gobierno ha decidido aplicar a los gastos sociales. La reducción de plantillas y el mayor gravamen buscan equilibrar las cuentas públicas mientras se mantiene la cobertura de los seguros sociales.",
+    "porque": "Impacta directamente en el empleo público y en el coste neto de las prestaciones para los trabajadores.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html"
+     },
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/budget/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes_8336331.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "Bouygues, Orange y Free cierran la compra de SFR por 20.35 mil millones de euros",
+    "explicacion": "Tras seis meses de negociaciones y la resolución de un conflicto con los sindicatos de SFR sobre el aspecto social de la operación, el consorcio formado por Bouygues Telecom, Orange y Free firmó el contrato definitivo para adquirir el segundo operador de telecomunicaciones de Francia. El acuerdo, que asciende a 20,35 mil millones de euros, sigue pendiente de autorización regulatoria, pero ya se ha concretado el compromiso de los compradores. La operación consolida la posición del grupo en el mercado francés y marca el fin de una larga fase de discusiones entre las partes involucradas.",
+    "porque": "Reconfigura el panorama competitivo del sector de telecomunicaciones en Francia.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html"
+     },
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "Airbus planea una nueva fábrica en Cornebarrieu para ampliar su producción",
+    "explicacion": "Airbus, el fabricante europeo de aviones, anunció su intención de construir una nueva instalación en Cornebarrieu, cerca de Toulouse, bajo el nombre de \"Saint‑Eloi du futur\". El proyecto responde a la necesidad de ampliar la capacidad productiva para cumplir con la meta de fabricar 9 436 aviones en la próxima década. La iniciativa ha generado debate entre los residentes locales, que están divididos entre los beneficios económicos esperados y las preocupaciones sobre el impacto urbano y ambiental de la nueva planta.",
+    "porque": "Aumentará la capacidad de producción de aviones y afectará a la comunidad local.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html"
+     }
+    ]
+   },
    {
     "titulo": "Francia depende cada vez más de infraestructuras de telecomunicaciones extranjeras",
     "explicacion": "Aunque los principales operadores de telefonía como Orange, SFR, Bouygues Telecom y Free siguen bajo control estatal o de grandes empresarios franceses, el país está aumentando su dependencia de intereses extranjeros, sobre todo de EE. UU., en áreas estratégicas como los cables submarinos y el internet por satélite. Esta tendencia se señala como una vulnerabilidad para la soberanía tecnológica de Francia.",
@@ -1124,30 +1067,104 @@
       "url": "https://www.franceinfo.fr/economie/budget/mauvaise-surprise-pour-les-salaries-en-situation-de-licenciement-ou-de-rupture-conventionnelle-le-gouvernement-veut-instaurer-une-taxe-sur-les-indemnites-et-la-rendre-retroactive_8333109.html#xtor=RSS-3-%5Beconomie%5D"
      }
     ]
-   },
-   {
-    "titulo": "Francia sigue dependiente en sectores clave pese a la reindustrialización",
-    "explicacion": "El informe \"La France sous dépendances\" señala que, a pesar de los planes de reindustrialización y de los esfuerzos para asegurar el suministro, Francia sigue dependiendo de otros países para medicamentos, semiconductores, inteligencia artificial y automóviles. Estas áreas son estratégicas para la economía y la seguridad nacional, y la falta de autonomía limita la capacidad del país para controlar su propia cadena de suministro. El documento, que forma parte de una serie de ocho partes, muestra la brecha entre la ambición de independencia y la realidad de la dependencia externa en sectores críticos.",
-    "porque": "Revela la vulnerabilidad de la economía francesa y la necesidad de políticas más efectivas para reducir la dependencia.",
-    "relevante": false,
-    "fecha": "2026-12-17T08:35:13.672505+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-souverainete-economique-nouvel-imperatif-de-la-france-pour-contrer-le-recul-du-multilateralisme_6822505_3234.html"
-     },
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/17/la-lourde-charge-du-parquet-national-financier-contre-vincent-bollore-juge-pour-corruption-au-togo_6822358_3224.html"
-     },
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/16/france-televisions-malgre-un-budget-boucle-in-extremis-les-personnels-sont-appeles-a-se-mettre-en-greve-jeudi-17-decembre_6822274_3236.html"
-     }
-    ]
    }
   ],
   "it": [
+   {
+    "titulo": "Manovra aprueba recorte del IRPF del 30% para menores de 30 años en su primer empleo fijo",
+    "explicacion": "La nueva legislación fiscal, prevista para entrar en vigor en 2027, establece una reducción del 30 % del Impuesto sobre la Renta de las Personas Físicas (IRPF) para los trabajadores menores de 30 años que perciban un salario anual de hasta 40.000 euros y que ocupen su primer puesto fijo. El beneficio fiscal se mantiene incluso si el trabajador cambia de empresa durante el periodo de vigencia. Esta medida busca aliviar la carga tributaria de los jóvenes que inician su vida laboral y fomentar la estabilidad en el empleo.",
+    "porque": "Facilita la inserción laboral de los jóvenes y puede estimular el consumo al aumentar su renta disponible.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-via-libera-al-taglio-irpef-del-30-per-under-30-al-primo-posto_3f5c5b3d-decd-44e4-bb6e-a1f9abfe02ae.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Manovra autoriza la reapertura de la rottamazione quinquies para entes locales",
+    "explicacion": "El gobierno ha dado luz verde a la reactivación del programa de amortización quinquenal (rottamazione quinquies) dirigido a regiones y municipios. Las administraciones locales deberán aprobar la correspondiente deliberación antes del 31 de marzo de 2027 para poder beneficiarse de los incentivos fiscales previstos. Esta iniciativa permite a los entes locales regularizar deudas y mejorar su situación financiera mediante la aplicación de la medida de amortización.",
+    "porque": "Ayuda a los gobiernos locales a gestionar sus deudas y a liberar recursos para inversiones públicas.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-alla-riapertura-della-rottamazione-quinquies-per-gli-enti-locali_f1f9ae1f-0108-45a8-9a46-67288224c1c9.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Manovra aprueba 635 millones adicionales para el Puente del Estrecho en 2033‑2035, financiados con recursos de movilidad sostenible",
+    "explicacion": "En el marco de la nueva ley de presupuestos, se ha aprobado un aumento de 635 millones de euros destinado al proyecto del Puente del Estrecho, con ejecución prevista entre 2033 y 2035. Los fondos provienen de la partida destinada a la movilidad sostenible y también cubren la financiación de la Alta Velocidad Adriática. Sin embargo, el presidente del consejo de administración del proyecto ha señalado que el coste total del puente sigue siendo de 13,5 mil millones de euros, sin incrementos adicionales en la obra dentro de la manovra.",
+    "porque": "Refuerza la infraestructura de transporte y promueve la movilidad sostenible, aunque el coste total del puente permanece sin cambios.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/bonelli-635-milioni-in-piu-al-ponte-nel-2033-35-risorse-da-mobilita-sostenibile_e98e16ba-32e4-4d4b-a7f6-9bb43d7f6a6c.html"
+     },
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ciucci-il-costo-del-ponte-sullo-stretto-non-cambia-e-sempre-135_7d7a7fee-f0f3-4d30-95ad-409e7d783535.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Riesgo para los trabajadores subcontratados de la ex Ilva según los sindicatos",
+    "explicacion": "Los sindicatos Fim, Fiom, Uilm y Usb han alertado sobre la posible vulneración de los compromisos asumidos por la Prefectura respecto a la seguridad y condiciones laborales de los empleados subcontratados en la antigua planta de Ilva. Exigen que se cumplan las garantías pactadas para evitar riesgos en el entorno de trabajo. La denuncia se produce en un contexto de preocupación por la salud y la protección de los trabajadores que siguen operando bajo contratos de obra. Los sindicatos piden una supervisión estricta y la aplicación de las medidas acordadas.",
+    "porque": "Porque la seguridad de los trabajadores subcontratados es esencial para prevenir accidentes y garantizar derechos laborales.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/tredicesime-a-rischio-per-i-lavoratori-in-appalto-dellex-ilva-sindacati-in-allarme_85996376-ad51-47b5-9015-f4eb76fc13f4.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Poste-Entrate asegura que no habrá conflictos en la recaudación, pero advierte posible paro del servicio",
+    "explicacion": "Según un informe de Il Sole 24 Ore, Poste-Enti ha declarado que no existen disputas que afecten la recaudación de impuestos. Sin embargo, advierten que el servicio podría detenerse a partir del primero de enero si no se resuelven ciertos problemas operativos. La entidad subraya que la continuidad del servicio es crucial para la recaudación y para evitar retrasos en los pagos de los contribuyentes. Se mantiene la vigilancia para garantizar que el proceso siga funcionando sin interrupciones.",
+    "porque": "Porque la continuidad del servicio de recaudación es vital para el flujo de ingresos del Estado y para los contribuyentes.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/poste-entrate-nessuno-scontro-sulla-riscossione_c846034b-9d65-4732-96bd-43b11e970de5.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Igea amplía su patrimonio inmobiliario a 3.700 bienes, desde terrenos hasta palacios históricos",
+    "explicacion": "La sociedad Igea ha revelado que su cartera inmobiliaria incluye 3.700 activos que abarcan una amplia variedad de propiedades: terrenos, áreas rehabilitadas, zonas por rehabilitar, edificios de alto valor y estructuras industriales. Entre los bienes destacan palacios históricos y edificios de prestigio, además de terrenos destinados a futuros desarrollos. Esta diversificación muestra la estrategia de la empresa de gestionar un portafolio amplio y de alto valor, combinando propiedades residenciales, comerciales e industriales.",
+    "porque": "Porque la magnitud y diversidad del patrimonio inmobiliario de Igea pueden influir en el mercado de bienes raíces y en la inversión institucional.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "Il Sole 24 Ore",
+      "url": "https://www.ilsole24ore.com/art/dai-terreni-palazzine-societa-igea-patrimonio-immobiliare-3700-pezzi-AJPPAOrC"
+     }
+    ]
+   },
+   {
+    "titulo": "STMicroelectronics refuerza su red de investigación en Italia",
+    "explicacion": "La empresa STMicroelectronics está ampliando su presencia en Italia mediante la apertura de nuevas sedes y la expansión de las ya existentes. Además, está estrechando la colaboración con universidades y centros de investigación del país. Esta estrategia busca consolidar y potenciar las actividades de I+D que la compañía lleva a cabo en territorio italiano, facilitando la transferencia de conocimientos y la innovación tecnológica. Con estas acciones, la compañía pretende crear un ecosistema más integrado entre la industria y el mundo académico, favoreciendo proyectos conjuntos y el desarrollo de nuevas soluciones tecnológicas. La iniciativa forma parte del plan de la empresa para fortalecer su capacidad investigadora en Italia.",
+    "porque": "Impulsa la innovación y la competitividad del sector tecnológico italiano al unir recursos académicos y empresariales.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "Il Sole 24 Ore",
+      "url": "https://www.ilsole24ore.com/art/stmicroelectronics-potenzia-rete-italiana-ricerca-AJVN9HqC"
+     }
+    ]
+   },
    {
     "titulo": "Comisión aprueba mandato a los ponentes y avanza la reforma fiscal",
     "explicacion": "La comisión de Presupuesto dio el visto bueno al mandato para los ponentes tras una noche de votaciones. Además, aprobó un enmienda para los investigadores temporales, financiada con recursos de la oposición y del gobierno, y cubrió gran parte de la propuesta de modificación con el fondo de cambios del PD-Avs. En la misma sesión se aceptó la medida de la Cuota 64, que se implementará de forma experimental a partir de mayo de 2027, aunque solo será válida para el próximo año. Las votaciones se realizaron de manera rápida.",
@@ -1587,6 +1604,19 @@
   ],
   "gb": [
    {
+    "titulo": "Las facturas de gas subirán £237 al año a partir de enero",
+    "explicacion": "En la Isla de Man se ha anunciado que las tarifas energéticas aumentarán un 26,5 % en el nuevo año. Este incremento se traduce en un alza de £237 en la factura de gas para cada consumidor durante un año. La medida afecta a todos los hogares y empresas que dependen del gas para calefacción y agua caliente, lo que supondrá un mayor gasto mensual. Las autoridades energéticas han justificado el ajuste en los precios por los costes crecientes de suministro y la necesidad de mantener la sostenibilidad del sector. Los usuarios deberán ajustar sus presupuestos familiares para hacer frente a este nuevo nivel de gasto.",
+    "porque": "Impacta directamente en el bolsillo de los consumidores y puede influir en el consumo energético y la inflación local.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
     "titulo": "Cartel ilegal de constructoras sobreprecios en obras públicas",
     "explicacion": "La Competition and Markets Authority (CMA) ha descubierto que un cartel ilegal dentro del sector de la construcción manipuló las licitaciones de proyectos públicos, como escuelas y hospitales. Las empresas implicadas acordaron precios más altos, lo que provocó sobrecostes para el Estado. La investigación de la CMA reveló que la colusión se mantuvo durante varios años, afectando la competencia y la transparencia del proceso de adjudicación. Como resultado, la autoridad está tomando medidas para sancionar a las compañías involucradas y restaurar la equidad en futuros concursos. La detección del cartel se basó en análisis de datos de ofertas y testimonios de empleados.",
     "porque": "El caso muestra cómo la colusión puede inflar el gasto público y vulnerar la competencia, lo que afecta directamente al presupuesto del Estado y a la calidad de los servicios.",
@@ -1738,32 +1768,6 @@
      {
       "medio": "Bank of England",
       "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026"
-     }
-    ]
-   },
-   {
-    "titulo": "Poundland evita la administración tras un rescate de última hora",
-    "explicacion": "El minorista de descuento Poundland ha sido salvado de la administración gracias a un acuerdo de rescate alcanzado en el último momento. La medida impide que la empresa entre en un proceso de liquidación que habría puesto en riesgo más de 10.000 puestos de trabajo. El acuerdo se centró en encontrar una solución que preservara el valor de la compañía y protegiera los empleos. La intervención se produce en un contexto de incertidumbre para el sector minorista, donde la presión de los costes y la competencia son factores críticos.",
-    "porque": "Mantener los empleos y la continuidad del negocio es crucial para la economía local y para los consumidores que dependen de los precios bajos de Poundland.",
-    "relevante": false,
-    "fecha": "2026-12-17T08:35:13.672505+00:00",
-    "fuentes": [
-     {
-      "medio": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "El Banco de Inglaterra evalúa subir los tipos de interés mientras el gobierno propone la gestión pública de empresas de agua en dificultades",
-    "explicacion": "El Banco de Inglaterra se encuentra ante una decisión delicada sobre si elevar los tipos de interés, en medio de una subida del 2 % del precio del crudo Brent, que alcanzó los 87,84 dólares por barril tras nuevos ataques a buques comerciales en el estrecho de Ormuz. Al mismo tiempo, el gobierno británico ha anunciado planes para colocar bajo gestión pública a las compañías de agua que están fallando, con el objetivo de garantizar su funcionamiento. Estas dos cuestiones se presentan como parte de la lucha contra la inflación y la necesidad de asegurar servicios esenciales.",
-    "porque": "Una posible subida de tipos afecta al coste del crédito y la inflación, mientras que la gestión pública de las empresas de agua busca evitar interrupciones en un servicio vital.",
-    "relevante": false,
-    "fecha": "2026-12-17T08:35:13.672505+00:00",
-    "fuentes": [
-     {
-      "medio": "The Guardian",
-      "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates"
      }
     ]
    }
@@ -2351,6 +2355,71 @@
   ],
   "mx": [
    {
+    "titulo": "Producción de la construcción cae 2.3% en octubre, la mayor baja en un año",
+    "explicacion": "Según el Instituto Nacional de Estadística y Geografía (Inegi), el valor de la producción de las empresas constructoras se redujo un 2.3 por ciento en octubre respecto a septiembre. Esta caída no solo representa la mayor disminución registrada en los últimos doce meses, sino que también es la más pronunciada dentro de los primeros diez meses del año 2026. El dato refleja una contracción en la actividad del sector de la construcción, que suele ser un indicador sensible de la demanda interna y de la inversión en infraestructura. La caída sugiere que los proyectos inmobiliarios y de obra pública podrían estar enfrentando retrasos o menor financiamiento durante ese periodo.",
+    "porque": "Una caída significativa en la construcción indica presión sobre la inversión y el empleo en un sector clave para el crecimiento económico.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/19/economia/016n1eco?partner=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Banca comercial supera los 10 billones de pesos en captación de ahorradores",
+    "explicacion": "La Comisión Nacional Bancaria y de Valores (CNBV) registró que, por primera vez, el saldo de captación de recursos del público ahorrador por parte de la banca comercial mexicana superó los 10 billones de pesos en octubre. Este nivel es el más alto desde que la CNBV lleva registros, lo que muestra un aumento notable en la confianza de los ahorradores hacia el sistema bancario. La cifra refleja la suma de depósitos y otros instrumentos de captación que los bancos han recibido de particulares y empresas durante ese mes, señalando una mayor disponibilidad de fondos en el sector financiero.",
+    "porque": "Un mayor nivel de captación fortalece la liquidez de los bancos y puede facilitar el crédito a la economía.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/19/economia/014n1eco?partner=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Indicador Oportuno muestra avance del PIB en octubre y leve retroceso en noviembre",
+    "explicacion": "El Instituto Nacional de Estadística y Geografía (Inegi) informó, a través de su Indicador Oportuno de la Actividad Económica (IOAE), que la economía mexicana registró un crecimiento mensual del 0.7 por ciento en octubre. Sin embargo, en noviembre se observó una disminución de 0.1 por ciento. El IOAE, que anticipa el comportamiento del Indicador Global de la Actividad Económica (IGAE), sugiere que, pese a la desaceleración reciente, la tendencia del Producto Interno Bruto (PIB) se mantiene positiva hacia el final del año.",
+    "porque": "Este comportamiento indica que la economía sigue creciendo, aunque con señales de enfriamiento que podrían afectar decisiones de política económica.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/19/economia/014n3eco?partner=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "El peso registra cinco semanas consecutivas de pérdida y cierra en 20.13 por dólar",
+    "explicacion": "El tipo de cambio terminó la última sesión de la semana en 20.13 pesos por dólar, lo que representa una depreciación del 1.35% respecto al cierre del viernes anterior. Esta caída se suma a un retroceso que ya lleva cinco semanas seguidas, marcando una tendencia a la baja para la moneda mexicana en el corto plazo. El movimiento refleja la presión del mercado cambiario sobre el peso, que ha venido perdiendo valor de forma sostenida durante este periodo.",
+    "porque": "Indica una tendencia de debilitamiento del peso que puede afectar precios de importaciones y la inflación.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/19/economia/016n2eco?partner=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "México registra déficit comercial de 87 mil millones de dólares en componentes de cómputo",
+    "explicacion": "Entre enero y septiembre, las exportaciones mexicanas crecieron 30.4% en conjunto, pero en el sector de componentes de cómputo el balance fue negativo. El país importó 100,500 millones de dólares de circuitos integrados y otros componentes, mientras que solo exportó 12,800 millones, generando un déficit comercial de 87,000 millones de dólares en ese rubro, según datos del Banco de México analizados por Monex.",
+    "porque": "El déficit muestra una dependencia importante de México en la importación de tecnología, lo que puede impactar su balanza comercial y su industria tecnológica.",
+    "relevante": false,
+    "fecha": "2026-12-19T14:18:47.504189+00:00",
+    "fuentes": [
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2026/12/19/economia/015n1eco?partner=rss"
+     }
+    ]
+   },
+   {
     "titulo": "Hacienda cobrará el 100% del IEPS a gasolina Magna y Premium",
     "explicacion": "En la penúltima semana del año, la Secretaría de Hacienda aplicará el impuesto especial a los combustibles (IEPS) al 100% sobre la gasolina Magna y Premium. El cobro será de 6.70 pesos por litro para la gasolina regular y de 5.65 pesos por litro para la gasolina roja. Esta medida implica un aumento del costo del combustible para los usuarios finales durante ese periodo.",
     "porque": "Aumenta el precio de la gasolina y afecta el gasto de los consumidores y la inflación de los productos que dependen del transporte.",
@@ -2774,7 +2843,7 @@
    }
   ]
  },
- "actualizado": "2026-12-19T08:03:40.663702+00:00",
+ "actualizado": "2026-12-19T14:18:47.504189+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -2861,7 +2930,8 @@
    "https://cincodias.elpais.com/opinion/2026-12-19/lutnick-da-mas-municion-al-congreso-de-ee-uu.html",
    "https://cincodias.elpais.com/opinion/2026-12-19/el-enfriamiento-economico-calienta-el-debate-sobre-los-tipos.html",
    "https://cincodias.elpais.com/opinion/2026-12-19/los-fondos-de-inversion-cambian-de-tuberias.html",
-   "https://elpais.com/economia/negocios/2026-12-19/la-cena-de-empresa-es-un-termometro-de-la-salud-laboral-si-hay-poca-asistencia-saltan-las-alarmas.html"
+   "https://elpais.com/economia/negocios/2026-12-19/la-cena-de-empresa-es-un-termometro-de-la-salud-laboral-si-hay-poca-asistencia-saltan-las-alarmas.html",
+   "https://www.expansion.com/expansion-empleo/2026/12/19/empresa-cierra-pagar-nominas-indemnizacion-estatuto-trabajadores-obliga-fogasa-pagarlas-limites.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -2912,7 +2982,8 @@
    "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
    "https://www.scmp.com/economy/china-economy/article/3377961/uk-singer-raye-perform-scenic-chinese-city-signalling-return-global-artists",
    "https://www.scmp.com/economy/china-economy/article/3378664/china-start-issuing-zero-carbon-certificates-nuclear-power-2027",
-   "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html"
+   "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+   "https://www.scmp.com/economy/global-economy/article/3378708/china-extend-anti-dumping-duties-synthetic-rubber-us-eu-korea-5-years"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -2953,7 +3024,8 @@
    "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
    "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
    "https://www.tagesschau.de/video/video-1703840.html",
-   "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html"
+   "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
+   "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html"
   ],
   "fr": [
    "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
@@ -3106,7 +3178,24 @@
    "https://www.franceinfo.fr/economie/budget/ce-qui-change-pour-les-entreprises-dans-le-budget-2027_8335800.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/societe/manifestations/reportage-ils-sont-en-train-de-tuer-tout-le-commerce-des-commercants-parisiens-resignes-a-l-aube-d-une-nouvelle-journee-de-mobilisation_8335761.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-y-a-t-il-vraiment-eu-2-5-millions-d-emplois-crees-depuis-l-arrivee-au-pouvoir-d-emmanuel-macron-comme-l-affirme-le-porte-parole-du-gouvernement_8333412.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-comment-les-autorites-comptent-elles-securiser-les-centres-villes-les-centres-commerciaux-et-les-gares_8334807.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-comment-les-autorites-comptent-elles-securiser-les-centres-villes-les-centres-commerciaux-et-les-gares_8334807.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2026/12/19/toulouse-perpetuellement-embouteillee-cherche-des-voies-de-sortie_6823426_3234.html",
+   "https://www.lemonde.fr/politique/article/2026/12/19/frontieres-un-organe-d-influence-a-but-lucratif-pour-erik-tegner-je-suis-plus-chef-d-entreprise-que-journaliste_6823418_823448.html",
+   "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html",
+   "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html",
+   "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
+   "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-bhv-grand-magasin-historique-place-en-liquidation-judiciaire-650-emplois-menaces_8336559.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/transports/un-vol-d-air-france-reliant-paris-a-miami-deroute-en-islande-apres-le-declenchement-d-une-alarme-en-soute_8336556.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-jt/france-2/13-heures/un-vol-paris-miami-deroute-en-islande-que-s-est-il-passe_8336502.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/societe/manifestations/l-impact-du-17-octobre-a-ete-majeur-les-restaurateurs-parisiens-notent-une-baisse-de-la-frequentation-depuis-le-debut-de-la-mobilisation_8335674.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/les-debats-de-l-eco/pour-reduire-les-deficits-et-lutter-contre-l-inflation-risque-t-on-d-etouffer-la-croissance-economique_8315592.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/budget/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes_8336331.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/commerce/un-gachis-abominable-apres-170-ans-le-bhv-se-dirige-vers-une-liquidation-judiciaire-les-salaries-desabuses_8336265.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -3225,7 +3314,19 @@
    "https://www.ansa.it/sito/notizie/economia/2026/12/19/ok-commissione-a-emendamento-per-precari-ricerca-risorse-da-opposizioni-e-governo_ed532292-6953-4ce1-b72c-cb0903efec2f.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-commissione-a-quota-64-in-via-sperimentale-da-maggio-2027_b3f1f972-eb3b-4fe1-b614-49c0a7f28123.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/19/lavori-ripresi-sulla-manovra-riformulazioni-su-precari-della-ricerca-e-crans_75210b8a-d700-4ae5-ae97-b21545fc0e04.html",
-   "https://www.ilsole24ore.com/art/fonderie-frenano-produzione-e-ricavi-terzo-trimestre-AJ1HjkqC"
+   "https://www.ilsole24ore.com/art/fonderie-frenano-produzione-e-ricavi-terzo-trimestre-AJ1HjkqC",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/19/la-parola-al-veterinario-con-i-botti-enorme-sofferenza-animali_5c8bdeb2-cfd0-4335-ac9c-9ba988d863d0.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-via-libera-al-taglio-irpef-del-30-per-under-30-al-primo-posto_3f5c5b3d-decd-44e4-bb6e-a1f9abfe02ae.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-alla-riapertura-della-rottamazione-quinquies-per-gli-enti-locali_f1f9ae1f-0108-45a8-9a46-67288224c1c9.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/19/bonelli-635-milioni-in-piu-al-ponte-nel-2033-35-risorse-da-mobilita-sostenibile_e98e16ba-32e4-4d4b-a7f6-9bb43d7f6a6c.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/19/pesce-a-natale-conto-da-165-euro-a-famiglia-e-lia-aiuta-a-risparmiare_75672d05-5516-419d-915d-00cc33288578.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/19/tredicesime-a-rischio-per-i-lavoratori-in-appalto-dellex-ilva-sindacati-in-allarme_85996376-ad51-47b5-9015-f4eb76fc13f4.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/19/il-natalino-tra-colleghi-e-amici-conquista-litalia-spesa-a-16-miliardi_2814c3b8-8fc4-4c14-bee9-0cd07df8ca1e.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/19/ciucci-il-costo-del-ponte-sullo-stretto-non-cambia-e-sempre-135_7d7a7fee-f0f3-4d30-95ad-409e7d783535.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/19/leal-i-botti-non-sono-una-tradizione-innocente-per-gli-animali_266e2883-941d-4793-8886-26793b34faaf.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/19/poste-entrate-nessuno-scontro-sulla-riscossione_c846034b-9d65-4732-96bd-43b11e970de5.html",
+   "https://www.ilsole24ore.com/art/dai-terreni-palazzine-societa-igea-patrimonio-immobiliare-3700-pezzi-AJPPAOrC",
+   "https://www.ilsole24ore.com/art/stmicroelectronics-potenzia-rete-italiana-ricerca-AJVN9HqC"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -3286,7 +3387,12 @@
    "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
    "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
    "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
-   "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi"
+   "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+   "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss"
   ],
   "us": [
    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -3413,7 +3519,19 @@
    "https://www.infobae.com/economia/2026/12/19/el-riesgo-pais-argentino-bajo-la-lupa-version-pura-manejo-de-pasivos-y-el-contundente-informe-de-reconocido-economista/",
    "https://www.infobae.com/opinion/2026/12/19/turbulencia-cambiaria-en-2027/",
    "https://www.infobae.com/opinion/2026/12/19/mal-que-les-pese-a-los-politicos-liechtenstein-es-el-camino/",
-   "https://www.infobae.com/opinion/2026/12/19/el-super-rigi-podria-impulsar-la-inversion-en-centros-de-datos-en-argentina/"
+   "https://www.infobae.com/opinion/2026/12/19/el-super-rigi-podria-impulsar-la-inversion-en-centros-de-datos-en-argentina/",
+   "https://www.clarin.com/economia/euro-hoy-en-venezuela-precio-y-cotizacion-de-la-divisa-este-sabado-19-de-diciembre-de-2026_0_9UhzYbkLYC.html",
+   "https://www.clarin.com/economia/euro-hoy-en-uruguay-precio-y-cotizacion-de-la-divisa-este-sabado-19-de-diciembre-de-2026_0_tQLLCwfZmn.html",
+   "https://www.clarin.com/economia/euro-hoy-en-peru-precio-y-cotizacion-de-la-divisa-este-sabado-19-de-diciembre-de-2026_0_HYYuqKYtNu.html",
+   "https://www.clarin.com/economia/euro-hoy-en-paraguay-precio-y-cotizacion-de-la-divisa-este-sabado-19-de-diciembre-de-2026_0_PbHnpSDOqm.html",
+   "https://www.clarin.com/economia/euro-hoy-en-panama-precio-y-cotizacion-de-la-divisa-este-sabado-19-de-diciembre-de-2026_0_gFBbbYwpMO.html",
+   "https://www.clarin.com/economia/euro-hoy-en-mexico-precio-y-cotizacion-de-la-divisa-este-sabado-19-de-diciembre-de-2026_0_e8RzGWZPRn.html",
+   "https://www.clarin.com/economia/euro-hoy-en-nicaragua-precio-y-cotizacion-de-la-divisa-este-sabado-19-de-diciembre-de-2026_0_i9ywMaQebV.html",
+   "https://www.clarin.com/economia/euro-hoy-en-honduras-precio-y-cotizacion-de-la-divisa-este-sabado-19-de-diciembre-de-2026_0_uAgZZliUGP.html",
+   "https://www.clarin.com/economia/euro-hoy-en-guatemala-precio-y-cotizacion-de-la-divisa-este-sabado-19-de-diciembre-de-2026_0_cVVfdKkgCz.html",
+   "https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-sabado-19-de-diciembre-de-2026_0_qpMq36HWEH.html",
+   "https://www.ambito.com/economia/crisis-2001-el-dia-que-la-city-se-transformo-un-set-the-walking-dead-n6357587",
+   "https://www.infobae.com/economia/2026/12/19/paso-a-paso-como-es-el-tramite-de-transferencia-remota-y-digital-para-vender-o-comprar-un-auto-usado/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -3532,7 +3650,17 @@
    "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss",
    "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
-   "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss"
+   "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
+   "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -3665,7 +3793,18 @@
    "https://www.elfinanciero.com.mx/espectaculos/2026/12/18/moncho-el-conejo-por-el-que-se-conocieron-samuel-garcia-y-mariana-rodriguez/",
    "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/18/iva-en-servicios-de-logistica/",
    "https://www.elfinanciero.com.mx/estados/2026/12/18/que-pasara-con-los-delfines-de-punta-nizuc-crisis-de-dolphin-company-los-deja-en-incertidumbre/",
-   "https://www.elfinanciero.com.mx/opinion/alberto-tovar/2026/12/19/terminaras-el-2027-tambien-agotado/"
+   "https://www.elfinanciero.com.mx/opinion/alberto-tovar/2026/12/19/terminaras-el-2027-tambien-agotado/",
+   "https://www.jornada.com.mx/2026/12/19/opinion/016o1eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/19/economia/016n1eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/19/economia/014n1eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/19/economia/014n2eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/19/economia/014n3eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/19/economia/016n2eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/19/economia/015a1eco?partner=rss",
+   "https://www.jornada.com.mx/2026/12/19/economia/015n1eco?partner=rss",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/19/cdmx-ruidosa-que-alcaldias-concentran-la-mayor-contaminacion-auditiva-y-como-hacer-una-denuncia/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/19/candy-candy-con-amor-y-gratitud-el-libro-que-cuenta-la-historia-detras-de-la-serie/",
+   "https://www.elfinanciero.com.mx/mis-finanzas/2026/12/19/pon-tu-aguinaldo-a-trabajar-5-inversiones-con-interes-compuesto-para-incrementar-tu-dinero/"
   ]
  },
  "version": 2
