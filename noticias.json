@@ -2,6 +2,45 @@
  "paises": {
   "es": [
    {
+    "titulo": "El mercado inmobiliario se desacelera en octubre",
+    "explicacion": "En octubre, el ritmo del mercado inmobiliario muestra una desaceleración notable. Tanto propietarios como potenciales compradores están obligados a reconsiderar sus estrategias y opciones ante este nuevo escenario. La caída de la actividad sugiere que la demanda está disminuyendo o que los precios están ajustándose, lo que obliga a los agentes del sector a replantear sus planes de venta y compra. Esta tendencia puede reflejar cambios en la confianza de los consumidores o en las condiciones de financiación, aunque el texto no especifica causas concretas.",
+    "porque": "Indica un cambio en la dinámica de un sector clave para la economía y afecta a compradores, vendedores y al sector financiero.",
+    "relevante": false,
+    "fecha": "2026-12-20T05:16:12.677990+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://cincodias.elpais.com/opinion/2026-12-20/las-claves-el-freno-del-mercado-inmobiliario-en-octubre-es-otra-senal-del-cambio-de-ritmo.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Crecimiento de la IA impulsa inversión, pero plantea riesgos de seguridad",
+    "explicacion": "La inteligencia artificial está experimentando un fuerte impulso de inversión, lo que está acelerando su desarrollo y expansión en distintos sectores. Sin embargo, este rápido crecimiento trae consigo incertidumbres sobre su sostenibilidad a largo plazo y la seguridad frente a posibles ciberataques. La falta de claridad sobre cómo gestionar estos riesgos podría afectar la confianza de inversores y usuarios, mientras que la presión por mantener el ritmo de innovación sigue siendo alta.",
+    "porque": "Resalta la dualidad entre oportunidades de crecimiento y vulnerabilidades de seguridad que pueden influir en políticas y decisiones de inversión.",
+    "relevante": false,
+    "fecha": "2026-12-20T05:16:12.677990+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/negocios/2026-12-20/la-inteligencia-artificial-del-despegue-a-los-ciberataques.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Productividad alta, pero su reparto futuro es incierto",
+    "explicacion": "Se destaca que la productividad ha alcanzado niveles elevados, una condición rara en la historia reciente. A pesar de este aumento, persiste la incertidumbre sobre cómo se distribuirán los beneficios de esa mayor productividad entre la sociedad. La falta de claridad en la distribución de los frutos productivos plantea dudas sobre el impacto real en el bienestar económico y social a largo plazo.",
+    "porque": "La forma en que se repartan los beneficios de la productividad influirá en la equidad y el crecimiento económico futuro.",
+    "relevante": false,
+    "fecha": "2026-12-20T05:16:12.677990+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/negocios/2026-12-20/con-este-crecimiento-no-pagamos-el-futuro.html"
+     }
+    ]
+   },
+   {
     "titulo": "Fondo de Garantía Social cubrirá indemnizaciones de trabajadores despedidos por cierre de empresas",
     "explicacion": "El Fondo de Garantía Social ha anunciado que asumirá el pago de las indemnizaciones correspondientes a los empleados cuyas compañías hayan cesado sus actividades. Esta medida busca garantizar que los trabajadores reciban la compensación que les corresponde cuando sus empleadores cierran y no pueden cumplir con sus obligaciones. La iniciativa se aplicará a todos los casos en los que la empresa haya dejado de operar, sin especificar montos ni plazos de pago. Con esta acción, el fondo pretende proteger los derechos laborales y ofrecer una red de seguridad económica a los afectados por cierres empresariales.",
     "porque": "Es importante porque asegura que los trabajadores reciban su indemnización aun cuando la empresa no pueda pagarla, evitando mayores vulnerabilidades económicas.",
@@ -123,45 +162,6 @@
      {
       "medio": "El País",
       "url": "https://elpais.com/economia/2026-12-18/bruselas-plantea-un-fondo-de-garantia-de-depositos-comun-solo-para-los-bancos-mas-grandes.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Altas de incapacidad temporal encarecen la factura empresarial",
-    "explicacion": "El 78 % de las horas de trabajo perdidas se deben a procesos de incapacidad temporal. Las empresas tendrán que afrontar en 2026 un coste de 17.500 millones de euros por bajas médicas, una cifra que supera el doble de la que se registraba hace ocho años. Este aumento refleja el peso creciente de los ausentismos por enfermedad en la productividad y los gastos de las compañías.",
-    "porque": "Implica un importante desafío financiero para las empresas y afecta la competitividad del país.",
-    "relevante": false,
-    "fecha": "2026-12-18T01:33:34.101999+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://www.expansion.com/economia/2026/12/18/absentismo-desbocado-apunta-cierre-ano-record-encima-8.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Envejecimiento y menor inmigración frenarán el crecimiento español",
-    "explicacion": "Una agencia de rating advierte que la combinación de una población cada vez más envejecida y una posible desaceleración de la inmigración limitará el crecimiento económico de España. El envejecimiento reduce la fuerza laboral disponible, mientras que menos inmigrantes implica menos incorporación de trabajadores jóvenes al mercado.",
-    "porque": "Estos factores estructurales pueden debilitar la expansión económica y la sostenibilidad del sistema de pensiones.",
-    "relevante": false,
-    "fecha": "2026-12-18T01:33:34.101999+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://www.expansion.com/economia/2026/12/18/mensaje-s-p-futuro-gobierno-sostenibilidad-pensiones-exige-nuevas-reformas.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Aumento de la pensión máxima supera la media nacional",
-    "explicacion": "La pensión máxima recibirá un incremento del 3,615 %, situándose en 3.481 euros mensuales, lo que equivale a 48.734 euros al año. Este ajuste está ligeramente por encima del aumento medio del 3,5 % que se aplicará a otras pensiones.",
-    "porque": "Eleva el poder adquisitivo de los pensionistas con la mayor cuantía y refleja la política de protección social.",
-    "relevante": false,
-    "fecha": "2026-12-18T01:33:34.101999+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://www.expansion.com/economia/2026/12/18/pensiones-2027-asi-aumentaran-nominas-jubilados.html"
      }
     ]
    }
@@ -374,19 +374,6 @@
       "url": "https://www.scmp.com/economy/economic-indicators/article/3378554/chinas-youth-unemployment-rate-falls-again-beijing-steps-jobs-push"
      }
     ]
-   },
-   {
-    "titulo": "Congresistas estadounidenses votan prohibición de ventas de vehículos chinos hasta 2042",
-    "explicacion": "El Congreso de EE. UU. aprobó una medida que prohíbe la venta de automóviles fabricados en China hasta el año 2042. La iniciativa tiene un carácter mayormente simbólico, ya que los vehículos chinos ya enfrentan una prohibición práctica en el mercado estadounidense debido a los aranceles elevados que se les aplican. La votación refleja la intención política de reforzar la presión económica sobre China, aunque no modifica la situación real de acceso de estos coches al país. La medida no introduce nuevas sanciones ni cambios regulatorios, sino que sirve como una declaración de postura frente a la competencia china en el sector automotriz.",
-    "porque": "Destaca la tensión comercial entre EE. UU. y China y muestra cómo la política puede usar símbolos para reforzar posiciones económicas.",
-    "relevante": false,
-    "fecha": "2026-12-18T01:33:34.101999+00:00",
-    "fuentes": [
-     {
-      "medio": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
-     }
-    ]
    }
   ],
   "de": [
@@ -522,6 +509,19 @@
    }
   ],
   "fr": [
+   {
+    "titulo": "La soberanía farmacéutica prometida por Macron sigue pendiente",
+    "explicacion": "El artículo titulado \"Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre\" forma parte de la serie \"La France sous dépendances\" (parte 4 de 8). Señala que, pese a algunas mejoras, el balance de los planes de acción lanzados tras la crisis del Covid‑19 es mixto. Esa crisis había puesto de relieve la pérdida de control de Francia sobre el suministro de medicamentos y productos críticos. Los planes implementados buscan revertir esa dependencia, pero los resultados hasta ahora son contrastados y no se ha alcanzado la autonomía esperada.",
+    "porque": "Es importante porque la falta de control sobre suministros médicos críticos puede afectar la salud pública y la capacidad de respuesta ante futuras emergencias.",
+    "relevante": false,
+    "fecha": "2026-12-20T05:16:12.677990+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html"
+     }
+    ]
+   },
    {
     "titulo": "Les librairies Gibert obtienen seis meses para buscar inversores o un plan de cesión",
     "explicacion": "El tribunal de actividades económicas de París concedió al grupo de venta de libros Gibert un plazo adicional de seis meses. La medida busca dar al negocio la oportunidad de encontrar una solución viable, ya sea mediante la incorporación de nuevos inversores o la elaboración de un plan de cesión. La decisión se tomó el martes, según informó la dirección de la empresa el sábado. Este tiempo extra pretende evitar la liquidación inmediata y permitir una reestructuración que pueda salvar la cadena de librerías, que se encuentra en proceso de redressement judiciaire (procedimiento concursal).",
@@ -833,19 +833,6 @@
      {
       "medio": "France Info",
       "url": "https://www.franceinfo.fr/environnement/energie/reportage-je-me-sens-trahi-l-etat-veut-supprimer-les-tarifs-preferentiels-de-rachat-solaire-aux-agriculteurs-des-2027_8334156.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
-   },
-   {
-    "titulo": "El Congreso de EE. UU. prohíbe la importación de automóviles chinos",
-    "explicacion": "El Congreso de los Estados Unidos ha aprobado una medida que impide la entrada de vehículos fabricados en China al mercado estadounidense. Aunque la prohibición es reciente, los autos chinos ya estaban prácticamente ausentes en EE. UU. debido a los aranceles extremadamente altos que el país había impuesto a esos productos. Estos derechos de aduana elevaban el precio de los vehículos chinos, haciéndolos poco competitivos frente a los fabricantes locales y de otras regiones. La nueva normativa formaliza lo que ya ocurría de facto, cerrando cualquier posibilidad de que los automóviles chinos ingresen al mercado norteamericano bajo las condiciones actuales.",
-    "porque": "Esta decisión refuerza la política comercial de EE. UU. y afecta a la industria automotriz global, limitando la expansión de los fabricantes chinos en uno de los mercados más grandes del mundo.",
-    "relevante": false,
-    "fecha": "2026-12-18T01:33:34.101999+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html"
      }
     ]
    }
@@ -1330,6 +1317,27 @@
   ],
   "ar": [
    {
+    "titulo": "Propuesta de la Fundación Mediterránea para reducir impuestos al crédito",
+    "explicacion": "La Fundación Mediterránea plantea una coordinación entre el gobierno nacional, las provincias y los municipios para asumir todas las pérdidas generadas por el crédito. A cambio, se buscaría incrementar la recaudación mediante la formalización de la actividad económica. La medida pretende aliviar la carga tributaria sobre los créditos, facilitando el acceso al financiamiento para los sectores productivos. La propuesta retoma una idea previamente presentada por la organización Ahora 12, aunque no se detallan los mecanismos específicos de financiación ni los plazos para su implementación.",
+    "porque": "Importa porque busca mejorar la disponibilidad de crédito y potenciar la formalización, lo que podría estimular la actividad económica y la recaudación fiscal.",
+    "relevante": false,
+    "fecha": "2026-12-20T05:16:12.677990+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/impuestos-credito-propuesta-fundacion-mediterranea-recupera-idea-ahora-12_0_cSj4tYdTh7.html"
+     },
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/paradoja-modelo-cordillera-actividad-mayor-desocupacion_0_mZSa0yfdki.html"
+     },
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/la-canasta-servicios-publicos-subio-64-diciembre-y-rozo-los-310000-acumula-un-alza-del-1016-milei-n6357769"
+     }
+    ]
+   },
+   {
     "titulo": "El Gobierno abre licitación para un nuevo reactor nuclear privado cerca de Atucha",
     "explicacion": "El Estado anunció que la empresa Nucleoeléctrica Argentina ha lanzado una licitación para la construcción de un cuarto reactor nuclear de potencia eléctrica. La obra se ubicará en el predio contiguo a la central de Atucha y podrá ser ejecutada por capital privado. La iniciativa surgió tras la propuesta de la compañía estadounidense Meitner Energy, que ahora abre la convocatoria a otros interesados. El nuevo reactor tendría una capacidad de hasta 400 megavatios, ampliando la infraestructura nuclear del país. La medida busca diversificar la financiación y acelerar la puesta en marcha del proyecto.",
     "porque": "Impulsa la generación de energía limpia y reduce la dependencia del financiamiento público.",
@@ -1767,39 +1775,65 @@
       "url": "https://www.infobae.com/economia/2026/12/18/el-efecto-bessent-no-llego-solo-los-7-factores-que-impulsaron-al-mercado-y-que-pueden-profundizar-la-caida-del-riesgo-pais/"
      }
     ]
-   },
-   {
-    "titulo": "El Central suspende al Banco Masventas y el Galicia asume sus depósitos",
-    "explicacion": "El Banco Masventas, perteneciente a la familia salteña Dakak y con alrededor de 8.000 cuentas, fue suspendido por el Banco Central tras una investigación sobre la ruta del dólar blue. La entidad había sido allanada hace un año por presuntas maniobras con dólares durante el cepo cambiario. El Banco Central autorizó al Banco Galicia a hacerse cargo temporalmente de la totalidad de los depósitos de los clientes del Masventas, que cuenta con sucursales en Salta y Jujuy. La medida tiene una duración de 30 días y busca proteger a los depositantes mientras se resuelven los problemas regulatorios del banco.",
-    "porque": "Protege los ahorros de los clientes y muestra la intervención del regulador ante irregularidades cambiarias.",
-    "relevante": false,
-    "fecha": "2026-12-18T01:33:34.101999+00:00",
-    "fuentes": [
-     {
-      "medio": "Clarín",
-      "url": "https://www.clarin.com/economia/central-suspendio-banco-investigado-ruta-dolar-blue-galicia-hara-cargo-depositos_0_46nB5iggk3.html"
-     },
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/17/el-bcra-suspendio-la-operatoria-de-un-banco-regional-por-30-dias-que-tienen-que-saber-sus-clientes/"
-     }
-    ]
-   },
-   {
-    "titulo": "Aprobado el Presupuesto 2027: claves de dólar, inflación, salarios y actividad",
-    "explicacion": "El Senado aprobó el proyecto de Presupuesto 2027, que ya fue sancionado por el Congreso. Entre los temas destacados están las proyecciones del tipo de cambio, la inflación esperada, los ajustes salariales y la actividad económica. El presidente Javier Milei ahora debe decidir sobre el aumento de fondos destinado a las universidades, una modificación que se aprobó en la Cámara de Diputados. La decisión presidencial será clave para definir el destino final del presupuesto y su impacto en la educación superior.",
-    "porque": "Define la política fiscal y educativa del próximo año, afectando a la economía y al sector universitario.",
-    "relevante": false,
-    "fecha": "2026-12-18T01:33:34.101999+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/18/dolar-inflacion-salarios-y-actividad-las-claves-del-proyecto-de-presupuesto-2027-que-aprobo-el-senado/"
-     }
-    ]
    }
   ],
   "jp": [
+   {
+    "titulo": "Aumento del cupo de acero libre de aranceles de Japón a la UE",
+    "explicacion": "Según el acuerdo reciente, Japón incrementará su cuota libre de aranceles para la Unión Europea, pasando de aproximadamente 798.000 toneladas anuales a cerca de 891.000 toneladas al año. Este ajuste representa un aumento del 10 por ciento en la cantidad de acero que puede exportarse sin pagar derechos aduaneros. La medida busca facilitar el comercio entre ambas regiones y reforzar la cadena de suministro de acero, un material esencial para la industria manufacturera y la construcción. Al elevar la cuota, se espera que más empresas europeas accedan a acero japonés a precios competitivos, lo que podría influir en los precios internos y la disponibilidad del producto.",
+    "porque": "Impacta directamente en los costos de producción de sectores clave en la UE y fortalece la relación comercial Japón-UE.",
+    "relevante": false,
+    "fecha": "2026-12-20T05:16:12.677990+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/20/japan-eu-tariff-free-quota-agreement/"
+     }
+    ]
+   },
+   {
+    "titulo": "EE.UU. incluye a tres empresas japonesas en la lista de control de exportaciones",
+    "explicacion": "El gobierno de Estados Unidos ha añadido a tres compañías japonesas a su lista de control de exportaciones, lo que implica la prohibición de enviarles bienes y tecnologías estadounidenses. Esta acción forma parte de la política de control de exportaciones de EE.UU., diseñada para limitar el acceso a productos estratégicos a entidades consideradas riesgosas. La inclusión en la lista obliga a los exportadores a obtener licencias especiales o a abstenerse de vender a esas empresas, lo que puede afectar sus operaciones internacionales y sus cadenas de suministro. La medida refleja la creciente vigilancia de Washington sobre la transferencia de tecnología sensible.",
+    "porque": "Restringe el flujo de tecnología estadounidense a empresas japonesas, lo que puede alterar relaciones comerciales y cadenas de suministro.",
+    "relevante": false,
+    "fecha": "2026-12-20T05:16:12.677990+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/"
+     }
+    ]
+   },
+   {
+    "titulo": "Japón destinará 3.500 millones de dólares en ayuda presupuestaria a Ucrania",
+    "explicacion": "El gobierno japonés ha anunciado que proporcionará a Ucrania una ayuda presupuestaria de 3.500 millones de dólares, según informó el presidente ucraniano Zelenskyy. Esta asistencia se suma a la necesidad expresada por el primer ministro ucraniano Sergii Koretskyi, quien indicó en noviembre que el país requerirá alrededor de 17.000 millones de euros (18.100 millones de dólares) para cubrir sus necesidades financieras hasta 2027. La contribución japonesa forma parte de los esfuerzos internacionales para apoyar la estabilidad económica y la reconstrucción de Ucrania en medio del conflicto en curso.",
+    "porque": "Refuerza el apoyo internacional a Ucrania y muestra el compromiso financiero de Japón en la crisis europea.",
+    "relevante": false,
+    "fecha": "2026-12-20T05:16:12.677990+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/japan-ukraine-budget-aid/"
+     }
+    ]
+   },
+   {
+    "titulo": "Japón presenta nuevos documentos de seguridad y genera protestas de China",
+    "explicacion": "Japón ha publicado recientemente nuevos documentos de seguridad que describen su política de defensa. El gobierno chino ha presentado protestas formales, calificándolas de graves, según un portavoz del Ministerio de Relaciones Exteriores de China. En Estados Unidos, los documentos han sido recibidos de manera positiva, aunque algunos analistas señalan que existen diferencias de opinión entre Washington y Tokio respecto al nivel de gasto militar que Japón debería alcanzar. Estas divergencias reflejan distintas percepciones sobre la postura defensiva de Japón en la región y su alineación con los aliados occidentales.",
+    "porque": "El tema es relevante porque muestra tensiones entre China y Japón y revela posibles desajustes entre Japón y EE. UU. en materia de defensa, lo que afecta la estabilidad de la seguridad en Asia Oriental.",
+    "relevante": false,
+    "fecha": "2026-12-20T05:16:12.677990+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/china-protests-japans-new-security-documents/"
+     },
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/us-views-japan-security-documents-positively/"
+     }
+    ]
+   },
    {
     "titulo": "El yen cae mientras el gobernador del BOJ busca contrarrestar la política de la Fed",
     "explicacion": "El yen japonés se depreció a 161,67 yenes por dólar en la sesión matutina de Nueva York, tras haber subido hasta un 0,5% en momentos anteriores. El gobernador del Banco de Japón, Kazuo Ueda, enfrenta el desafío de decidir cuándo frenar el ritmo de aumentos de los tipos de interés, que se han realizado cada tres meses. La presión proviene de una Reserva Federal estadounidense con una postura más agresiva, lo que complica la política monetaria japonesa.",
@@ -1860,6 +1894,19 @@
    }
   ],
   "mx": [
+   {
+    "titulo": "Bancos advierten que el aumento del salario mínimo y la depreciación del peso encarecerán los costos empresariales en 2027",
+    "explicacion": "Según un comunicado conjunto de BBVA, Santander, Banorte y HSBC, los incrementos previstos en el salario mínimo para 2027 podrían elevar significativamente los costos operativos de las empresas mexicanas. Además, los bancos señalan que la depreciación esperada del peso frente al dólar también contribuirá a un aumento de los gastos, especialmente en insumos importados y financiamiento externo. Ambos factores, según los analistas, ejercerán presión sobre la rentabilidad y podrían limitar la capacidad de inversión de las compañías. Por ello, los bancos recomiendan moderar los aumentos salariales para aliviar la carga laboral y mantener la competitividad del sector empresarial.",
+    "porque": "Este pronóstico es relevante porque afecta la planificación financiera de las empresas y la política salarial del país, influyendo en la inflación y el crecimiento económico.",
+    "relevante": false,
+    "fecha": "2026-12-20T05:16:12.677990+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/economia/2026/12/19/bancos-advierten-mayores-costos-para-empresas-ante-aumento-de-salario-y-depreciacion-del-peso-en-2027"
+     }
+    ]
+   },
    {
     "titulo": "Barclays advierte que la Ley de rentas en CDMX podría frenar la inversión y agravar la escasez de vivienda",
     "explicacion": "El banco de inversión Barclays ha señalado que la reciente Ley de rentas en la Ciudad de México podría complicar el acceso a la vivienda, especialmente para los jóvenes. Según el análisis de la entidad, la normativa podría encarecer los costos de los proyectos inmobiliarios y desalentar la inversión privada en el sector. Además, Barclays advierte que estos efectos podrían repercutir en la política económica nacional, generando riesgos para los objetivos de desarrollo previstos hasta 2030. La preocupación se centra en que la medida, aunque busca regular los alquileres, podría tener consecuencias no deseadas en la oferta de viviendas y en la dinámica del mercado inmobiliario.",
@@ -2227,31 +2274,10 @@
       "url": "https://www.elfinanciero.com.mx/nacional/2026/12/17/asf-explica-como-aplica-el-bloqueo-de-cuentas-de-funcionarios-como-samuel-garcia-es-una-medida-preventiva/"
      }
     ]
-   },
-   {
-    "titulo": "Farmacias Similares invertirá cerca de 1,000 millones de pesos para triplicar la capacidad de producción de Laboratorios Best",
-    "explicacion": "La cadena Farmacias Similares destinará aproximadamente mil millones de pesos a la ampliación de la planta de Laboratorios Best, que se ubicará en Chalco. Con esta inversión, la capacidad de producción se triplicará, lo que permitirá atender una mayor demanda interna y abrirá la posibilidad de exportar medicamentos a Estados Unidos. La nueva infraestructura busca fortalecer la posición de la empresa en el mercado farmacéutico nacional e internacional.",
-    "porque": "Incrementa la oferta de medicamentos y abre un nuevo mercado de exportación, lo que puede mejorar la balanza comercial del sector salud.",
-    "relevante": false,
-    "fecha": "2026-12-18T01:33:34.101999+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/empresas/2026/12/17/dr-simi-inversion-planta-chalco"
-     },
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/empresas/2026/12/17/tomas-milmo-iguala-oferta-flo-networks-axtel"
-     },
-     {
-      "medio": "El Financiero",
-      "url": "https://www.elfinanciero.com.mx/empresas/2026/12/17/cuanto-debe-pemex-a-sus-proveedores-concamin-calcula-adeudos-por-700-mil-mdp/"
-     }
-    ]
    }
   ]
  },
- "actualizado": "2026-12-19T23:10:23.257307+00:00",
+ "actualizado": "2026-12-20T05:16:12.677990+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -2340,7 +2366,15 @@
    "https://cincodias.elpais.com/opinion/2026-12-19/los-fondos-de-inversion-cambian-de-tuberias.html",
    "https://elpais.com/economia/negocios/2026-12-19/la-cena-de-empresa-es-un-termometro-de-la-salud-laboral-si-hay-poca-asistencia-saltan-las-alarmas.html",
    "https://www.expansion.com/expansion-empleo/2026/12/19/empresa-cierra-pagar-nominas-indemnizacion-estatuto-trabajadores-obliga-fogasa-pagarlas-limites.html",
-   "https://cincodias.elpais.com/opinion/2026-12-19/los-reyes-de-la-banca-italiana-desataran-el-miedo-a-quedarse-fuera.html"
+   "https://cincodias.elpais.com/opinion/2026-12-19/los-reyes-de-la-banca-italiana-desataran-el-miedo-a-quedarse-fuera.html",
+   "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
+   "https://elpais.com/economia/2026-12-20/como-prevenir-estafas-bancarias-y-que-hacer-si-ya-le-han-robado-dinero-de-la-cuenta.html",
+   "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
+   "https://cincodias.elpais.com/opinion/2026-12-20/elizabeth-holmes-un-personaje-de-pelicula-en-silicon-valley.html",
+   "https://cincodias.elpais.com/opinion/2026-12-20/las-claves-el-freno-del-mercado-inmobiliario-en-octubre-es-otra-senal-del-cambio-de-ritmo.html",
+   "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
+   "https://elpais.com/economia/negocios/2026-12-20/la-inteligencia-artificial-del-despegue-a-los-ciberataques.html",
+   "https://elpais.com/economia/negocios/2026-12-20/con-este-crecimiento-no-pagamos-el-futuro.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -2615,7 +2649,9 @@
    "https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-villes-architecture-conseils-de-lecture_8315556.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/vrai-ou-fake/grande-distribution-les-supermarches-gagnent-ils-vraiment-si-peu-d-argent-sur-nos-achats_8336628.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/sante/alimentation/la-viande-vegetale-est-elle-bonne-pour-la-sante_8336607.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/environnement/biodiversite/animaux/face-a-l-inquietude-des-eleveurs-le-gouvernement-assouplit-les-regles-d-abattage-pour-les-loups_8336883.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/environnement/biodiversite/animaux/face-a-l-inquietude-des-eleveurs-le-gouvernement-assouplit-les-regles-d-abattage-pour-les-loups_8336883.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -2974,7 +3010,21 @@
    "https://www.ambito.com/economia/19-12-2026-m-plazo-fijo-30-dias-que-bancos-pagan-tasas-encima-la-inflacion-noviembre-n6357173",
    "https://www.ambito.com/economia/desempleo-83-la-advertencia-del-fmi-que-pone-foco-un-riesgo-javier-milei-cara-2027-n6357762",
    "https://www.infobae.com/economia/2026/12/19/los-planes-de-ypf-de-argentina-lng-a-nuevos-desarrollos-en-vaca-muerta-apunta-a-inversiones-por-usd-189000-millones/",
-   "https://www.infobae.com/economia/2026/12/19/el-gobierno-negocia-una-recompra-de-deuda-con-estados-unidos-como-funciona-y-para-que-sirve/"
+   "https://www.infobae.com/economia/2026/12/19/el-gobierno-negocia-una-recompra-de-deuda-con-estados-unidos-como-funciona-y-para-que-sirve/",
+   "https://www.clarin.com/economia/impuestos-credito-propuesta-fundacion-mediterranea-recupera-idea-ahora-12_0_cSj4tYdTh7.html",
+   "https://www.clarin.com/economia/paradoja-modelo-cordillera-actividad-mayor-desocupacion_0_mZSa0yfdki.html",
+   "https://www.ambito.com/economia/la-canasta-servicios-publicos-subio-64-diciembre-y-rozo-los-310000-acumula-un-alza-del-1016-milei-n6357769",
+   "https://www.ambito.com/economia/el-impacto-la-inteligencia-artificial-el-empleo-la-mayoria-las-empresas-no-piensa-despedir-sino-aumentar-productividad-n6357759",
+   "https://www.infobae.com/economia/2026/12/20/el-cheque-de-bessent-y-el-fin-de-las-paso-le-dan-un-gran-impulso-al-gobierno-para-enfrentar-al-ano-electoral/",
+   "https://www.infobae.com/economia/2026/12/20/clima-de-negocios-marcelo-mindlin-el-zar-de-un-imperio-energetico-que-participa-en-mega-proyectos-por-mas-de-usd-40000-millones/",
+   "https://www.infobae.com/economia/2026/12/20/como-seguira-la-desinflacion-tras-la-sorpresa-positiva-de-noviembre-el-limite-que-ponen-los-precios-de-servicios/",
+   "https://www.infobae.com/economia/2026/12/20/por-que-el-nuevo-cupo-para-que-entren-autos-sin-arancel-cambiara-el-mercado-local-y-como-impacta-en-las-marcas-y-los-precios/",
+   "https://www.infobae.com/economia/2026/12/20/a-25-anos-del-derrumbe-economico-de-2001-cavallo-el-no-del-fmi-el-corralito-y-otras-postales-de-un-diciembre-tragico/",
+   "https://www.infobae.com/opinion/2026/12/20/los-desafios-de-una-transformacion-todavia-incompleta/",
+   "https://www.infobae.com/opinion/2026/12/20/inestabilidad-financiera/",
+   "https://www.infobae.com/opinion/2026/12/20/a-3-anos-de-gobierno-lo-que-se-logro-vs-lo-que-falta/",
+   "https://www.infobae.com/economia/2026/12/20/alivio-para-la-industria-de-buenos-aires-el-impacto-de-la-ley-de-emergencia-textil-y-la-baja-de-alicuotas-para-sectores-clave/",
+   "https://www.infobae.com/economia/2026/12/19/el-gobierno-volvio-a-criticar-los-datos-de-pobreza-de-agustin-salvia-el-investigador-de-la-uca/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -3017,7 +3067,17 @@
    "https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/",
    "https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/",
    "https://www.japantimes.co.jp/life/2026/12/20/food-drink/red-bean-velvet-cake-recipe/",
-   "https://www.japantimes.co.jp/sports/2026/12/20/soccer/erling-haaland-man-city-win/"
+   "https://www.japantimes.co.jp/sports/2026/12/20/soccer/erling-haaland-man-city-win/",
+   "https://www.japantimes.co.jp/business/2026/12/20/japan-eu-tariff-free-quota-agreement/",
+   "https://www.japantimes.co.jp/sports/2026/12/20/more-sports/iowa-edges-tennessee-cfp/",
+   "https://www.japantimes.co.jp/news/2026/12/20/asia-pacific/society/christmas-cheer-indonesia/",
+   "https://www.japantimes.co.jp/news/2026/12/20/japan/assault-video-on-gsdf-member-found/",
+   "https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/",
+   "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/japan-ukraine-budget-aid/",
+   "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/china-protests-japans-new-security-documents/",
+   "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/us-views-japan-security-documents-positively/",
+   "https://www.japantimes.co.jp/life/2026/12/20/language/japanese-guest-home-visit/",
+   "https://www.japantimes.co.jp/sports/2026/12/20/tennis/wawrinka-final-farewell-tennis-backhand/"
   ],
   "sa": [
    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
@@ -3126,7 +3186,17 @@
    "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
-   "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss"
+   "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
+   "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -3292,7 +3362,15 @@
    "https://www.elfinanciero.com.mx/mundo/2026/12/19/trump-se-la-sentencia-a-cuba-asegura-que-algo-muy-dramatico-ocurrira-en-la-isla-antes-de-2-anos/",
    "https://www.elfinanciero.com.mx/mundo/2026/12/19/eu-revisara-caso-de-silverio-villegas-mexicano-que-murio-durante-operativo-de-ice-en-chicago/",
    "https://www.elfinanciero.com.mx/mundo/2026/12/19/no-habra-piedad-zar-antidrogas-de-trump-lanza-amenaza-a-los-carteles-y-pone-ejemplo-al-chapo-isidro/",
-   "https://www.elfinanciero.com.mx/mundo/2026/12/19/jueza-prohibe-a-trump-usar-guantanamo-para-detener-a-migrantes-con-orden-de-deportacion/"
+   "https://www.elfinanciero.com.mx/mundo/2026/12/19/jueza-prohibe-a-trump-usar-guantanamo-para-detener-a-migrantes-con-orden-de-deportacion/",
+   "https://expansion.mx/economia/2026/12/19/bancos-advierten-mayores-costos-para-empresas-ante-aumento-de-salario-y-depreciacion-del-peso-en-2027",
+   "https://expansion.mx/mundo/2026/12/19/presidente-de-cuba-promete-el-infierno-en-la-tierra-ante-eventual-agresion-tras-amenazas-de-trump",
+   "https://www.elfinanciero.com.mx/estilo/2026/12/19/nochebuena-la-flor-mexicana-que-se-volvio-simbolo-navideno-mundial/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/19/paseos-en-turibus-cdmx-precios-rutas-y-mas/",
+   "https://www.elfinanciero.com.mx/nacional/2026/12/19/pri-y-pan-van-juntos-en-diputaciones-federales-forman-alianza-mexico-merece-mas-en-elecciones-2027/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/19/jose-bahena-aspirante-de-mc-en-puente-de-ixtla-denuncia-amenazas-tras-asesinato-de-oswaldo-castaneda/",
+   "https://www.elfinanciero.com.mx/economia/2026/12/19/ano-nuevo-con-mas-aranceles-trump-amenaza-con-impuesto-del-50-a-autos-canadienses/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/19/videos-lluvias-por-el-nino-dejan-74-muertos-en-ecuador-y-21-en-peru-buscan-a-desaparecidos/"
   ]
  },
  "version": 2
