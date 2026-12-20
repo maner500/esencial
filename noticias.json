@@ -155,6 +155,26 @@
   ],
   "us": [
    {
+    "titulo": "Los futuros de EE.UU. suben pese a la nueva ley que limita IA a China",
+    "explicacion": "Los contratos de futuros de los índices bursátiles estadounidenses mostraron una ligera alza, aunque la reciente legislación destinada a restringir el acceso de China a tecnologías de inteligencia artificial generó incertidumbre en los mercados asiáticos. La medida busca frenar la transferencia de chips y software avanzado, lo que podría afectar la cadena de suministro de semiconductores. A pesar de ello, los inversores estadounidenses mantuvieron una postura optimista, impulsados por expectativas de crecimiento en sectores tecnológicos internos. La semana comercial será más corta por un feriado, lo que añade cautela a la operativa de los traders.",
+    "porque": "Este movimiento refleja la tensión entre la regulación geopolítica y el apetito por la tecnología en EE.UU., lo que puede influir en la valoración de empresas de chips y IA.",
+    "claves": [
+     "futuros",
+     "legislación",
+     "china",
+     "inteligencia artificial",
+     "semiconductores"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-20T23:40:31.249501+00:00",
+    "fuentes": [
+     {
+      "medio": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates"
+     }
+    ]
+   },
+   {
     "titulo": "Micron se posiciona como uno de los mayores generadores de beneficios en EE.UU.",
     "explicacion": "Dentro del índice S&P 500, Micron destaca como uno de los pocos componentes que pueden superar a Nvidia en beneficios operativos el próximo año. Este dato subraya la capacidad de la empresa de semiconductores para crecer en un entorno competitivo y aprovechar la demanda de memoria y almacenamiento. La comparación con Nvidia, líder en chips de IA, muestra que Micron está consolidando su papel como motor financiero dentro del sector tecnológico estadounidense.",
     "porque": "Indica que Micron puede generar importantes ganancias, lo que atrae a inversores y refuerza su relevancia en el mercado de semiconductores.",
@@ -1130,6 +1150,47 @@
   ],
   "ar": [
    {
+    "titulo": "Industria pide al gobierno que mantenga el Mercosur",
+    "explicacion": "Los representantes de la Unión Industrial Argentina (UIA) se reunieron con el ministro Caputo para expresar su preocupación por la competencia desleal del contrabando y de productos importados con precios subsidiados. Reconocieron algunas medidas del gobierno, pero insistieron en que el Mercosur sigue siendo clave, ya que concentra el 62% de las exportaciones fabriles del país. La reunión tuvo lugar este lunes y buscó evitar que se rompan los lazos comerciales regionales.",
+    "porque": "El Mercosur es fundamental para la economía exportadora de Argentina; su ruptura afectaría a la industria manufacturera.",
+    "claves": [
+     "uia",
+     "caputo",
+     "mercosur",
+     "exportaciones fabriles",
+     "contrabando"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-20T23:40:31.249501+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/medio-parate-industria-uia-reune-caputo-pide-rompa-mercosur_0_jgEFwjucvY.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Minería apunta a récord de exportaciones y crecimiento explosivo",
+    "explicacion": "Un informe privado señala que las exportaciones mineras podrían alcanzar un nuevo récord este año, impulsadas por los precios internacionales del oro y la expansión del litio. El sector espera un salto aún mayor a partir de 2030, cuando entren en operación los proyectos de cobre, lo que podría quintuplicar la producción en la próxima década. Este crecimiento está ligado a la demanda global de minerales estratégicos y a la inversión en nuevos proyectos.",
+    "porque": "El auge minero puede transformar la balanza comercial y generar empleo, pero también plantea desafíos de sostenibilidad y dependencia de precios internacionales.",
+    "claves": [
+     "minería",
+     "exportaciones",
+     "oro",
+     "litio",
+     "cobre",
+     "crecimiento"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-20T23:40:31.249501+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/20/el-boom-de-la-mineria-las-exportaciones-podrian-alcanzar-un-nuevo-record-este-ano-y-quintuplicarse-en-la-proxima-decada/"
+     }
+    ]
+   },
+   {
     "titulo": "Buenos Aires reduce ingresos brutos a cinco sectores industriales",
     "explicacion": "La Legislatura de la provincia de Buenos Aires aprobó una medida temporal que exime del impuesto a los ingresos brutos a la producción textil, de indumentaria, cuero y calzado. Además, se redujo la carga tributaria para la fabricación de cerveza, papel y cartón. La iniciativa busca aliviar la presión fiscal a estos sectores y estimular la actividad productiva. Las cámaras empresarias, sin embargo, consideran que la medida es insuficiente y piden una reforma impositiva más amplia que beneficie a un mayor número de empresas. La medida entrará en vigor de forma inmediata y tendrá una vigencia limitada.",
     "porque": "Aliviar la carga tributaria puede mejorar la competitividad de los sectores afectados y preservar empleos. La presión de las cámaras empresarias indica un debate fiscal más amplio en la provincia.",
@@ -1767,6 +1828,26 @@
   ],
   "mx": [
    {
+    "titulo": "Funcionarios de la SICT desiertos concursos para favorecer a constructoras",
+    "explicacion": "Según la información disponible, varios empleados de la Secretaría de Industria, Comercio y Turismo (SICT) habrían declarado desiertos al menos diez procesos de licitación. Posteriormente, esos concursos fueron reabiertos con el objetivo de beneficiar a determinadas empresas constructoras. La práctica sugiere una manipulación de los procedimientos de contratación pública, lo que podría distorsionar la competencia y generar ventajas indebidas para ciertos actores del sector. La denuncia plantea la necesidad de investigar si existieron irregularidades y de reforzar los mecanismos de transparencia en la adjudicación de obras y servicios. La situación también pone en relieve la importancia de la vigilancia ciudadana y de los organismos de control interno para prevenir actos de corrupción en la administración pública.",
+    "porque": "Afecta la integridad de la contratación pública y la confianza en las instituciones.",
+    "claves": [
+     "sict",
+     "licitaciones",
+     "corrupción",
+     "constructoras",
+     "transparencia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-20T23:40:31.249501+00:00",
+    "fuentes": [
+     {
+      "medio": "El Financiero",
+      "url": "https://www.elfinanciero.com.mx/nacional/2026/12/20/bajo-sospecha-de-corrupcion-licitaciones-de-la-sict/"
+     }
+    ]
+   },
+   {
     "titulo": "Calendario de pagos de la pensión IMSS 2027",
     "explicacion": "El Instituto Mexicano del Seguro Social (IMSS) ha publicado el calendario de depósitos de la pensión para el año 2027. Según la información, el primer abono se realizará el 4 de enero y, a lo largo del año, habrá cuatro ajustes en las fechas de pago. Esto significa que los pensionados no recibirán su dinero el mismo día cada mes, sino que deberán estar atentos a los cambios programados. El calendario busca organizar los desembolsos y evitar retrasos, pero también implica que los beneficiarios deben planificar sus finanzas de acuerdo con las distintas fechas establecidas.",
     "porque": "Es relevante porque afecta directamente el flujo de ingresos de los pensionados del IMSS, quienes deben organizar sus gastos según las fechas de pago.",
@@ -2104,7 +2185,7 @@
    }
   ]
  },
- "actualizado": "2026-12-20T21:24:42.641018+00:00",
+ "actualizado": "2026-12-20T23:40:31.249501+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -2205,7 +2286,12 @@
    "https://www.expansion.com/economia/2026/12/20/nueva-formula-calcular-pension-jubilacion-permitira-descartar-dos-peores-anos-cotizacion.html",
    "https://www.expansion.com/expansion-empleo/2026/12/20/victor-arpa-abogado-laboralista-sobre-cuanto-cobra-accidente-laboral-2026-operacion-valora-500-2-000-euros.html",
    "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html",
-   "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html"
+   "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
+   "https://www.expansion.com/economia/2026/12/21/semana-clave-traspaso-poderes-constitucion-cortes-navidad.html",
+   "https://www.expansion.com/economia/2026/12/21/ceoe-urgira-nuevo-gobierno-derogar-prevalencia-convenio-autonomico.html",
+   "https://www.expansion.com/fiscal/2026/12/21/burocracia-fiscal-aprieta-gran-empresa-europa.html",
+   "https://www.expansion.com/opinion/2026/12/20/gordo-repartira.html",
+   "https://www.expansion.com/economia/2026/12/20/gobierno-indultara-lunes-ex-fiscal-general-alvaro-garcia-ortiz.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -2782,7 +2868,10 @@
    "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video",
    "https://www.bloomberg.com/news/articles/2026-12-20/south-east-water-mulls-funding-options-including-new-investors",
    "https://www.bloomberg.com/news/videos/2026-12-20/what-it-takes-to-rebuild-black-wall-street-video",
-   "https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video"
+   "https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video",
+   "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
+   "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
+   "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates"
   ],
   "ar": [
    "https://www.clarin.com/energia-y-mineria/petroleo-baja-nafta-esperar-anticipo-presidente-ypf_0_y8sbKtcNW9.html",
@@ -2964,7 +3053,12 @@
    "https://www.infobae.com/economia/2026/12/20/menos-dolares-para-el-gobierno-en-2027-empresas-y-provincias-reducen-la-emision-de-deuda-por-el-riesgo-politico/",
    "https://www.ambito.com/economia/la-provincia-buenos-aires-redujo-ingresos-brutos-cinco-sectores-industriales-quienes-aplica-n6357896",
    "https://www.ambito.com/economia/bajo-la-carne-noviembre-cuanto-cuesta-hacer-vitel-tone-las-fiestas-n6357468",
-   "https://www.infobae.com/economia/2026/12/20/mas-alla-de-vaca-muerta-el-futuro-del-petroleo-y-el-gas-no-convencionales-y-el-temor-por-su-impacto-sobre-la-actividad-y-el-empleo/"
+   "https://www.infobae.com/economia/2026/12/20/mas-alla-de-vaca-muerta-el-futuro-del-petroleo-y-el-gas-no-convencionales-y-el-temor-por-su-impacto-sobre-la-actividad-y-el-empleo/",
+   "https://www.clarin.com/economia/medio-parate-industria-uia-reune-caputo-pide-rompa-mercosur_0_jgEFwjucvY.html",
+   "https://www.clarin.com/economia/foro-davos-puso-salud-cerebro-humano-agenda-expositor-argentino-perdidas-sienten-economia_0_ZY0azJHJFW.html",
+   "https://www.ambito.com/economia/wall-street-le-cedio-el-paso-los-toros-la-mano-la-recuperacion-las-tecnologicas-n6357936",
+   "https://www.infobae.com/economia/2026/12/20/segun-un-nobel-de-economia-y-un-execonomista-jefe-del-fmi-la-ia-aun-no-se-ve-en-la-productividad-y-puede-provocar-una-recesion-global/",
+   "https://www.infobae.com/economia/2026/12/20/el-boom-de-la-mineria-las-exportaciones-podrian-alcanzar-un-nuevo-record-este-ano-y-quintuplicarse-en-la-proxima-decada/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -3029,7 +3123,9 @@
    "https://www.japantimes.co.jp/news/2026/12/20/japan/rescued-kitten-mayors-secretary/",
    "https://www.japantimes.co.jp/news/2026/12/20/japan/crime-legal/us-marine-arrest-robbery/",
    "https://www.japantimes.co.jp/commentary/2026/12/20/world/japan-needs-stronger-voice/",
-   "https://www.japantimes.co.jp/commentary/2026/12/20/world/japans-drones-cant-wait/"
+   "https://www.japantimes.co.jp/commentary/2026/12/20/world/japans-drones-cant-wait/",
+   "https://www.japantimes.co.jp/culture/2026/12/21/music/lisa-anime-singer-anison/",
+   "https://www.japantimes.co.jp/culture/2026/12/21/film/christmas-film-japan-taniguchi-oshima-mifune-sakamoto-bowie/"
   ],
   "sa": [
    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
@@ -3175,7 +3271,9 @@
    "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss"
+   "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+   "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -3372,7 +3470,13 @@
    "https://www.elfinanciero.com.mx/espectaculos/2026/12/20/ari-telch-explica-por-que-fue-detenido-tras-llamada-de-su-vecino-a-la-policia/",
    "https://www.elfinanciero.com.mx/estados/2026/12/20/desmantelan-laboratorio-de-metanfetaminas-en-durango/",
    "https://www.elfinanciero.com.mx/nacional/2026/12/20/clima-en-mexico-hoy-domingo-20-de-diciembre-lluvias-fuertes-por-frente-frio-14/",
-   "https://www.elfinanciero.com.mx/espectaculos/2026/12/20/muere-daniel-betancourth-de-masterchef-y-la-voz-ecuador-a-los-46-anos/"
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/20/muere-daniel-betancourth-de-masterchef-y-la-voz-ecuador-a-los-46-anos/",
+   "https://www.elfinanciero.com.mx/nacional/2026/12/20/bajo-sospecha-de-corrupcion-licitaciones-de-la-sict/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/20/donald-trump-anuncia-informe-sobre-presunto-fraude-en-las-elecciones-intermedias-que-perdio/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/20/quien-es-el-ganador-de-la-granja-vip-2026/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/20/quien-es-el-eliminado-17-de-exatlon-mexico/",
+   "https://www.elfinanciero.com.mx/food-and-drink/2026/12/20/asi-es-hisaki-el-restaurante-mas-personal-del-chef-marcelo-hisaki/",
+   "https://www.elfinanciero.com.mx/edomex/2026/12/20/edomex-abre-clinica-en-jiquipilco-dara-atencion-ginecologica-a-mujeres-sin-seguro-social/"
   ]
  },
  "version": 2
