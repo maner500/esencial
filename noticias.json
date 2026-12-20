@@ -155,6 +155,147 @@
   ],
   "us": [
    {
+    "titulo": "Micron se posiciona como uno de los mayores generadores de beneficios en EE.UU.",
+    "explicacion": "Dentro del índice S&P 500, Micron destaca como uno de los pocos componentes que pueden superar a Nvidia en beneficios operativos el próximo año. Este dato subraya la capacidad de la empresa de semiconductores para crecer en un entorno competitivo y aprovechar la demanda de memoria y almacenamiento. La comparación con Nvidia, líder en chips de IA, muestra que Micron está consolidando su papel como motor financiero dentro del sector tecnológico estadounidense.",
+    "porque": "Indica que Micron puede generar importantes ganancias, lo que atrae a inversores y refuerza su relevancia en el mercado de semiconductores.",
+    "claves": [
+     "micron",
+     "s&p 500",
+     "beneficio operativo",
+     "nvidia",
+     "semiconductores"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-20T21:24:42.641018+00:00",
+    "fuentes": [
+     {
+      "medio": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories"
+     }
+    ]
+   },
+   {
+    "titulo": "Las acciones de ciberseguridad son una apuesta contra la IA, según BofA",
+    "explicacion": "Un analista de Bank of America afirma que la demanda de soluciones de ciberseguridad se mantiene robusta sin importar el ritmo de inversión en inteligencia artificial. Los modelos avanzados siguen siendo vulnerables y atractivos para los atacantes, lo que garantiza un flujo constante de clientes para las empresas del sector. Esta resistencia hace que las acciones de ciberseguridad sean consideradas una inversión defensiva en distintos escenarios económicos.",
+    "porque": "Resalta la estabilidad de la demanda en ciberseguridad, ofreciendo a los inversores una opción menos volátil frente a la incertidumbre del gasto en IA.",
+    "claves": [
+     "ciberseguridad",
+     "bofa",
+     "demanda",
+     "inteligencia artificial",
+     "acciones"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-20T21:24:42.641018+00:00",
+    "fuentes": [
+     {
+      "medio": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
+     }
+    ]
+   },
+   {
+    "titulo": "SpaceX aborta el vuelo de prueba del Starship por una fuga de combustible",
+    "explicacion": "Durante el intento de lanzamiento del Starship, el cohete más grande jamás volado, SpaceX detuvo la operación al detectar una fuga en el sistema de propulsión en tierra. La empresa informó que la seguridad del vehículo y del personal era la prioridad, por lo que se tomó la decisión de abortar el vuelo. Este incidente retrasa temporalmente el cronograma de pruebas, pero permite corregir el problema antes de futuros intentos.",
+    "porque": "Demuestra el compromiso de SpaceX con la seguridad y la importancia de resolver fallas técnicas antes de avanzar con misiones críticas.",
+    "claves": [
+     "spacex",
+     "starship",
+     "fuga",
+     "propulsión",
+     "prueba"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-20T21:24:42.641018+00:00",
+    "fuentes": [
+     {
+      "medio": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Senado aprueba proyectos de ley de control de exportación de chips de IA",
+    "explicacion": "El Senado aprobó varios proyectos de ley que incluyen disposiciones del AI Overwatch Act, el Chip Security Act y el MATCH Act, enfocándose en reforzar el control de exportaciones de chips de inteligencia artificial. Estas iniciativas buscan limitar la transferencia de tecnología avanzada a países considerados riesgosos, en medio de la controversia alrededor de Nvidia. La medida refleja una creciente preocupación por la seguridad tecnológica y la competencia global en el sector de semiconductores.",
+    "porque": "Fortalece la seguridad nacional al restringir la difusión de tecnología de IA crítica.",
+    "claves": [
+     "senado",
+     "chips",
+     "ia",
+     "exportaciones",
+     "nvidia"
+    ],
+    "relevante": true,
+    "fecha": "2026-12-20T21:24:42.641018+00:00",
+    "fuentes": [
+     {
+      "medio": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Operadores de bonos vigilan datos de inflación y empleo de enero",
+    "explicacion": "Los mercados de bonos del Tesoro de EE. UU. miran más allá de las fiestas de fin de año, esperando los datos de inflación y empleo de enero para decidir si los rendimientos de los bonos a 10 años se mantendrán cerca del 5%. Este nivel está apenas por debajo de los máximos de varias décadas, lo que indica una alta sensibilidad a los indicadores macroeconómicos. Los operadores buscan señales que confirmen la trayectoria de la política monetaria de la Reserva Federal.",
+    "porque": "Los rendimientos de los bonos influyen en los costos de financiación y la política monetaria.",
+    "claves": [
+     "bonos",
+     "tesoro",
+     "inflación",
+     "empleo",
+     "rendimientos"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-20T21:24:42.641018+00:00",
+    "fuentes": [
+     {
+      "medio": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake"
+     }
+    ]
+   },
+   {
+    "titulo": "Rep. Ivey exige salida de Howard Lutnick y mayor control de chips de IA",
+    "explicacion": "El representante Glenn Ivey, demócrata de Maryland, pidió la destitución del secretario de Comercio Howard Lutnick, argumentando la necesidad de un liderazgo más fuerte en el Tesoro y de controles más estrictos sobre la exportación de chips de IA. Ivey también demandó mayor responsabilidad corporativa en el contexto de la polémica de Nvidia y propuso supervisión del Congreso sobre ataques militares estadounidenses en el Caribe, además de destacar la cooperación bipartidista tras la aprobación de la Ley de Acceso Seguro al Efectivo.",
+    "porque": "Busca reforzar la supervisión gubernamental y la responsabilidad empresarial en tecnología crítica.",
+    "claves": [
+     "glenn ivey",
+     "exportaciones",
+     "chips",
+     "ia",
+     "nvidia",
+     "seguridad"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-20T21:24:42.641018+00:00",
+    "fuentes": [
+     {
+      "medio": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video"
+     }
+    ]
+   },
+   {
+    "titulo": "Grandes empleadores estadounidenses limitan beneficios de salud para cónyuges",
+    "explicacion": "Según Bloomberg, el aumento de los costos de la atención médica está llevando a casi un tercio de los grandes empleadores de EE. UU. a aplicar recargos o a restringir la cobertura de salud para los cónyuges que ya disponen de seguro a través de su propio trabajo. En el programa Bloomberg This Weekend, la analista Taylor Nicole Rogers explicó que compañías como Disney y Albertsons están reduciendo estos beneficios, lo que obliga a las familias a enfrentar gastos mayores y decisiones más complejas sobre su atención médica. La medida refleja una tendencia a trasladar parte del costo de la salud al empleado y su familia, generando incertidumbre en la planificación financiera doméstica.",
+    "porque": "Este cambio afecta directamente a millones de trabajadores y sus familias, aumentando el gasto de bolsillo y complicando el acceso a la atención médica. Además, muestra cómo la presión de los costos de salud está remodelando los paquetes de beneficios laborales en EE. UU.",
+    "claves": [
+     "empleadores",
+     "beneficios de salud",
+     "cónyuges",
+     "disney",
+     "albertsons"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-20T21:24:42.641018+00:00",
+    "fuentes": [
+     {
+      "medio": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video"
+     }
+    ]
+   },
+   {
     "titulo": "Los préstamos 'compra ahora, paga después' se usan cada vez más para la compra de alimentos",
     "explicacion": "En Estados Unidos, el aumento de los precios de los alimentos ha coincidido con una mayor utilización de los préstamos de tipo \"compra ahora, paga después\" para cubrir la compra de comestibles. Cada vez más consumidores eligen pagar sus facturas de supermercado en cuotas, aprovechando la disponibilidad de este tipo de crédito. Esta tendencia refleja una adaptación de los hogares a la presión inflacionaria en los alimentos, recurriendo a soluciones de financiamiento a corto plazo para mantener su consumo. El uso de estos préstamos para gastos cotidianos, como la compra de alimentos, indica un cambio en los patrones de gasto y en la forma en que los consumidores gestionan sus finanzas frente a la alta inflación.",
     "porque": "Muestra cómo la inflación alimentaria está impulsando a los consumidores a financiar compras básicas, lo que puede afectar su endeudamiento y la estabilidad financiera de los hogares.",
@@ -368,6 +509,26 @@
    }
   ],
   "fr": [
+   {
+    "titulo": "Opiniones de los franceses sobre la jornada laboral de 35 horas",
+    "explicacion": "En el contexto de la campaña presidencial, el tema del tiempo de trabajo genera fuertes tensiones entre los candidatos. La población se debate entre la posibilidad de trabajar más allá de las 35 horas semanales o reducir la jornada a 32 horas en empleos penosos, sin que ello implique una disminución salarial. Este debate refleja la preocupación por la conciliación entre vida laboral y personal, así como por la competitividad económica del país. Las distintas posturas muestran la complejidad de encontrar un equilibrio que satisfaga tanto a los trabajadores como a los empleadores, mientras se mantiene la productividad y el bienestar social.",
+    "porque": "El acuerdo sobre la jornada laboral afecta directamente la calidad de vida de los trabajadores y la competitividad de la economía francesa.",
+    "claves": [
+     "jornada laboral",
+     "35 horas",
+     "32 horas",
+     "presidencial",
+     "empleo penoso"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-20T21:24:42.641018+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/emploi/c-est-du-temps-qu-on-ne-recupere-jamais-que-pensent-les-francais-des-35-heures_8337882.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
    {
     "titulo": "La crisis de la vivienda y la mediocridad arquitectónica",
     "explicacion": "En una columna del periódico Le Monde, el urbanista François Tirot critica la falta de responsabilidad compartida entre políticos, promotores y arquitectos ante la crisis de la vivienda. Según Tirot, cada uno se escuda en el otro, lo que genera edificios de baja calidad. Propone, sin entrar en detalles, buscar soluciones que mejoren la calidad arquitectónica y respondan a la escasez de viviendas. La denuncia se centra en la relación de dependencia entre los distintos actores del sector inmobiliario y su impacto en la oferta habitacional.",
@@ -968,6 +1129,30 @@
    }
   ],
   "ar": [
+   {
+    "titulo": "Buenos Aires reduce ingresos brutos a cinco sectores industriales",
+    "explicacion": "La Legislatura de la provincia de Buenos Aires aprobó una medida temporal que exime del impuesto a los ingresos brutos a la producción textil, de indumentaria, cuero y calzado. Además, se redujo la carga tributaria para la fabricación de cerveza, papel y cartón. La iniciativa busca aliviar la presión fiscal a estos sectores y estimular la actividad productiva. Las cámaras empresarias, sin embargo, consideran que la medida es insuficiente y piden una reforma impositiva más amplia que beneficie a un mayor número de empresas. La medida entrará en vigor de forma inmediata y tendrá una vigencia limitada.",
+    "porque": "Aliviar la carga tributaria puede mejorar la competitividad de los sectores afectados y preservar empleos. La presión de las cámaras empresarias indica un debate fiscal más amplio en la provincia.",
+    "claves": [
+     "buenos aires",
+     "ingresos brutos",
+     "textil",
+     "cerveza",
+     "reforma impositiva"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-20T21:24:42.641018+00:00",
+    "fuentes": [
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/la-provincia-buenos-aires-redujo-ingresos-brutos-cinco-sectores-industriales-quienes-aplica-n6357896"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/20/mas-alla-de-vaca-muerta-el-futuro-del-petroleo-y-el-gas-no-convencionales-y-el-temor-por-su-impacto-sobre-la-actividad-y-el-empleo/"
+     }
+    ]
+   },
    {
     "titulo": "Caída del consumo y menor participación de productores pese a la mejora en 2026",
     "explicacion": "Un informe indica que, aunque la economía muestra señales de mejora en 2026, varios sectores experimentan una disminución del consumo respecto al año anterior. Este retroceso está asociado al aumento de las importaciones y a una reducción de la participación de los productores en el valor de venta final, lo que dificulta una recuperación plena de la actividad económica.",
@@ -1582,6 +1767,26 @@
   ],
   "mx": [
    {
+    "titulo": "Calendario de pagos de la pensión IMSS 2027",
+    "explicacion": "El Instituto Mexicano del Seguro Social (IMSS) ha publicado el calendario de depósitos de la pensión para el año 2027. Según la información, el primer abono se realizará el 4 de enero y, a lo largo del año, habrá cuatro ajustes en las fechas de pago. Esto significa que los pensionados no recibirán su dinero el mismo día cada mes, sino que deberán estar atentos a los cambios programados. El calendario busca organizar los desembolsos y evitar retrasos, pero también implica que los beneficiarios deben planificar sus finanzas de acuerdo con las distintas fechas establecidas.",
+    "porque": "Es relevante porque afecta directamente el flujo de ingresos de los pensionados del IMSS, quienes deben organizar sus gastos según las fechas de pago.",
+    "claves": [
+     "imss",
+     "pensión",
+     "calendario",
+     "2027",
+     "ajustes"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-20T21:24:42.641018+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/finanzas-personales/2026/12/20/pension-imss-2027-4-enero-calendario-completo-pensionados"
+     }
+    ]
+   },
+   {
     "titulo": "Bloqueos de productores de aguacate reducen exportaciones a EE.UU. en 53%",
     "explicacion": "Los agricultores de aguacate de Michoacán mantuvieron un paro en las carreteras durante diez días de diciembre, lo que detuvo los envíos del fruto a Estados Unidos. El conflicto, centrado en el precio que reciben por el aguacate, finalizó el miércoles 16 tras un acuerdo entre los productores y los gobiernos federal y estatal. Como resultado, el valor de las exportaciones cayó 53.4 por ciento respecto al periodo anterior.",
     "porque": "Muestra cómo disputas locales pueden afectar significativamente los ingresos por exportación de un producto clave para la economía mexicana.",
@@ -1899,7 +2104,7 @@
    }
   ]
  },
- "actualizado": "2026-12-20T18:35:17.366158+00:00",
+ "actualizado": "2026-12-20T21:24:42.641018+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -2300,7 +2505,10 @@
    "https://www.lemonde.fr/idees/article/2026/12/20/crise-du-logement-la-mediocrite-architecturale-est-le-fruit-d-un-systeme-ou-chacun-se-defausse-sur-l-autre_6823760_3232.html",
    "https://www.lemonde.fr/economie/article/2026/12/20/manifestations-du-19-decembre-pour-le-dernier-samedi-avant-noel-les-commercants-ont-perdu-40-de-chiffre-d-affaires-par-rapport-a-2025-selon-cci-france_6823745_3234.html",
    "https://www.franceinfo.fr/replay-jt/france-2/13-heures/on-n-a-pas-le-droit-de-se-rater-a-noel-les-chocolatiers-a-plein-regime_8337606.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-se-rend-pas-a-un-rendez-vous-medical_8337597.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-se-rend-pas-a-un-rendez-vous-medical_8337597.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/que-valent-les-masques-led-censes-ameliorer-la-peau_8335515.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/emploi/c-est-du-temps-qu-on-ne-recupere-jamais-que-pensent-les-francais-des-35-heures_8337882.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/fraude/il-a-commence-a-attaquer-avec-la-visseuse-attention-aux-arnaques-avec-les-serruriers_8337867.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -2539,7 +2747,42 @@
    "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
    "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
    "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
-   "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries"
+   "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
+   "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
+   "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
+   "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+   "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+   "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+   "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+   "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+   "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
+   "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+   "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+   "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+   "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+   "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
+   "https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action",
+   "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
+   "https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video",
+   "https://www.bloomberg.com/news/videos/2026-12-20/bloomberg-this-weekend-12-20-2026-video",
+   "https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video",
+   "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video",
+   "https://www.bloomberg.com/news/articles/2026-12-20/south-east-water-mulls-funding-options-including-new-investors",
+   "https://www.bloomberg.com/news/videos/2026-12-20/what-it-takes-to-rebuild-black-wall-street-video",
+   "https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video"
   ],
   "ar": [
    "https://www.clarin.com/energia-y-mineria/petroleo-baja-nafta-esperar-anticipo-presidente-ypf_0_y8sbKtcNW9.html",
@@ -2718,7 +2961,10 @@
    "https://www.infobae.com/economia/2026/12/20/que-va-a-pasar-con-el-dolar-en-2027-el-superavit-comercial-y-el-swap-con-eeuu-dos-barreras-contra-la-presion-cambiaria/",
    "https://www.infobae.com/economia/2026/12/20/fin-de-la-estacionalidad-de-diciembre-la-inflacion-podria-marcar-su-menor-registro-para-ese-mes-en-una-decada/",
    "https://www.infobae.com/economia/2026/12/20/la-baja-de-la-inflacion-paga-disminuyo-el-porcentaje-de-la-poblacion-que-declara-no-llegar-al-20-del-mes-con-sus-ingresos/",
-   "https://www.infobae.com/economia/2026/12/20/menos-dolares-para-el-gobierno-en-2027-empresas-y-provincias-reducen-la-emision-de-deuda-por-el-riesgo-politico/"
+   "https://www.infobae.com/economia/2026/12/20/menos-dolares-para-el-gobierno-en-2027-empresas-y-provincias-reducen-la-emision-de-deuda-por-el-riesgo-politico/",
+   "https://www.ambito.com/economia/la-provincia-buenos-aires-redujo-ingresos-brutos-cinco-sectores-industriales-quienes-aplica-n6357896",
+   "https://www.ambito.com/economia/bajo-la-carne-noviembre-cuanto-cuesta-hacer-vitel-tone-las-fiestas-n6357468",
+   "https://www.infobae.com/economia/2026/12/20/mas-alla-de-vaca-muerta-el-futuro-del-petroleo-y-el-gas-no-convencionales-y-el-temor-por-su-impacto-sobre-la-actividad-y-el-empleo/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -2924,7 +3170,12 @@
    "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
    "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -3114,7 +3365,14 @@
    "https://www.elfinanciero.com.mx/nacional/2026/12/20/el-negocio-del-chantaje-intimo-asi-operan-las-redes-de-sextorsion-en-mexico/",
    "https://www.elfinanciero.com.mx/ciencia/2026/12/20/los-mayas-predijeron-el-fin-del-mundo-la-historia-de-la-profecia-que-provoco-miedo-en-diciembre-de-2012/",
    "https://www.elfinanciero.com.mx/ciencia/2026/12/20/un-libro-de-600-anos-que-nadie-entiende-el-manuscrito-de-voynich-tiene-plantas-que-no-existen/",
-   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/20/que-fue-de-ricardo-cuenci-voz-del-villancico-mi-burrito-sabanero/"
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/20/que-fue-de-ricardo-cuenci-voz-del-villancico-mi-burrito-sabanero/",
+   "https://expansion.mx/finanzas-personales/2026/12/20/pension-imss-2027-4-enero-calendario-completo-pensionados",
+   "https://expansion.mx/tecnologia/2026/12/20/resena-aspiradora-shark-powerpro-flex-reveal-precio",
+   "https://www.elfinanciero.com.mx/edomex/2026/12/20/ejecutan-orden-de-aprehension-contra-michelle-n-alcaldesa-de-valle-de-bravo/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/20/ari-telch-explica-por-que-fue-detenido-tras-llamada-de-su-vecino-a-la-policia/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/20/desmantelan-laboratorio-de-metanfetaminas-en-durango/",
+   "https://www.elfinanciero.com.mx/nacional/2026/12/20/clima-en-mexico-hoy-domingo-20-de-diciembre-lluvias-fuertes-por-frente-frio-14/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/20/muere-daniel-betancourth-de-masterchef-y-la-voz-ecuador-a-los-46-anos/"
   ]
  },
  "version": 2
