@@ -2,6 +2,46 @@
  "paises": {
   "es": [
    {
+    "titulo": "El Banco de España estudia endurecer sanciones a la banca",
+    "explicacion": "El Banco de España está analizando formas de reforzar su régimen de penalizaciones contra los bancos. Entre las opciones que se barajan están el aumento de las multas y la mayor difusión pública de las sanciones impuestas. El objetivo es que las medidas tengan un mayor efecto disuasorio y eviten conductas indebidas en el sector financiero. El organismo supervisor busca, con estas medidas, mejorar la capacidad de sancionar conductas que consideren contrarias a la normativa. La discusión se enmarca dentro de la necesidad de mantener la estabilidad y la confianza en el sistema bancario español.",
+    "porque": "Una sanción más efectiva puede prevenir prácticas riesgosas y proteger a los consumidores, reforzando la integridad del sistema financiero.",
+    "claves": [
+     "banco de españa",
+     "sanciones",
+     "multas",
+     "banca",
+     "regulación"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/2026-12-21/el-banco-de-espana-debate-como-reforzar-las-sanciones-a-la-banca-subir-las-multas-o-darles-mas-publicidad.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Ganancia de los bancos españoles por depósitos en el BCE estimada en 20.644 millones",
+    "explicacion": "Un informe ha calculado que los bancos españoles obtuvieron una ganancia de 20.644 millones de euros al mantener fondos en el Banco Central Europeo entre 2023 y 2025. A nivel de la eurozona, la cifra total asciende a 313.081 millones de euros, impulsada por el aumento de los tipos de interés tras la guerra en Ucrania. Estas rentas obtenidas del BCE han reducido los ingresos que los tesoros nacionales podrían haber percibido, al desviar recursos financieros hacia el sector bancario. El estudio destaca el impacto de la política monetaria en la distribución de recursos entre bancos y gobiernos.",
+    "porque": "Entender cuánto ganan los bancos por sus depósitos en el BCE ayuda a evaluar la efectividad de la política monetaria y su repercusión en las finanzas públicas.",
+    "claves": [
+     "bancos españoles",
+     "bce",
+     "ganancia",
+     "tipos de interés",
+     "guerra de ucrania"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://cincodias.elpais.com/companias/2026-12-21/un-informe-calcula-en-20644-millones-el-dinero-cobrado-por-los-bancos-espanoles-por-la-facilidad-de-deposito-entre-2023-y-2025.html"
+     }
+    ]
+   },
+   {
     "titulo": "BBVA advierte a clientes que no compartan sus claves con la IA",
     "explicacion": "El banco BBVA ha añadido una cláusula a sus contratos que indica que no se hará responsable por los actos o errores cometidos por agentes de inteligencia artificial. Con esta medida, la entidad busca protegerse ante posibles incidentes vinculados al uso de IA por parte de sus usuarios. La advertencia se dirige a los clientes para que eviten facilitar sus credenciales a sistemas de IA, reduciendo riesgos de fraude o mal uso de la información. La cláusula forma parte de la política de seguridad y cumplimiento del banco en un contexto de creciente adopción de tecnologías de IA en el sector financiero.",
     "porque": "Busca limitar la responsabilidad del banco frente a posibles fraudes o errores derivados del uso de IA por parte de los clientes.",
@@ -154,6 +194,27 @@
    }
   ],
   "us": [
+   {
+    "titulo": "Megaspeed podría enfrentar más acciones en Singapur",
+    "explicacion": "El cliente de Nvidia, Megaspeed, está bajo la mira de las autoridades de Singapur tras la reciente inclusión en la lista negra de EE. UU. de su unidad indonesia, motivada por riesgos de desvío de chips. La medida sugiere que el gobierno singapurés podría iniciar investigaciones o sanciones adicionales contra la empresa local. La situación refleja la creciente presión internacional sobre la cadena de suministro de semiconductores y la vigilancia de actividades que puedan comprometer la seguridad tecnológica. Mientras tanto, Megaspeed deberá responder a las autoridades y demostrar que sus operaciones cumplen con las normativas vigentes para evitar mayores restricciones.",
+    "porque": "Muestra cómo la presión de EE. UU. sobre la cadena de chips afecta a empresas en Asia, lo que puede alterar el comercio regional y la disponibilidad de tecnología.",
+    "claves": [
+     "megasped",
+     "nvidia",
+     "chips",
+     "singapur",
+     "indonesia",
+     "lista negra"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+     }
+    ]
+   },
    {
     "titulo": "Los futuros de EE.UU. suben pese a la nueva ley que limita IA a China",
     "explicacion": "Los contratos de futuros de los índices bursátiles estadounidenses mostraron una ligera alza, aunque la reciente legislación destinada a restringir el acceso de China a tecnologías de inteligencia artificial generó incertidumbre en los mercados asiáticos. La medida busca frenar la transferencia de chips y software avanzado, lo que podría afectar la cadena de suministro de semiconductores. A pesar de ello, los inversores estadounidenses mantuvieron una postura optimista, impulsados por expectativas de crecimiento en sectores tecnológicos internos. La semana comercial será más corta por un feriado, lo que añade cautela a la operativa de los traders.",
@@ -344,6 +405,66 @@
   ],
   "cn": [
    {
+    "titulo": "Las importaciones de crudo de China desde el Golfo alcanzan máximo mensual del año",
+    "explicacion": "En noviembre, China incrementó sus importaciones de petróleo crudo procedente del Golfo Pérsico, alcanzando 25,34 millones de toneladas, el nivel más alto registrado en el año. Este aumento representa un crecimiento del 29% respecto al mes anterior y marca la quinta subida mensual consecutiva. Los datos provienen de la aduana china y excluyen las importaciones de Irán. El repunte se produce mientras el país busca reponer sus reservas internas tras varios meses de precios internacionales elevados, impulsados por el conflicto en Irán.",
+    "porque": "Muestra la dependencia de China del petróleo del Golfo y su estrategia para reforzar reservas ante la volatilidad global.",
+    "claves": [
+     "china",
+     "petróleo",
+     "golfo persico",
+     "importaciones",
+     "reservas"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378804/chinas-oil-imports-gulf-hit-year-high-saudi-shipments-595"
+     }
+    ]
+   },
+   {
+    "titulo": "China planifica sustituir más de 20 aeropuertos en la próxima década para crear hubs regionales",
+    "explicacion": "Según un estudio del South China Morning Post, China tiene previsto ampliar o reemplazar al menos 20 aeropuertos en los próximos diez años. La iniciativa busca liberar terrenos urbanos para usos comerciales y desarrollar una red de hubs regionales que compita con el tren de alta velocidad. Los proyectos incluyen la reubicación de un aeropuerto regional en Yunnan y la expansión de instalaciones cerca de Guangzhou. Los analistas consideran que esta transformación forma parte de una tendencia nacional para modernizar la aviación civil y optimizar la infraestructura aeroportuaria.",
+    "porque": "Impulsará el desarrollo económico regional y liberará valioso suelo urbano para nuevas actividades comerciales.",
+    "claves": [
+     "china",
+     "aeropuertos",
+     "hubs regionales",
+     "infraestructura",
+     "alta velocidad"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378763/china-replace-over-20-airports-next-decade-build-regional-hubs-unlock-urban-land"
+     }
+    ]
+   },
+   {
+    "titulo": "Las ventas minoristas se contraen en los principales centros tecnológicos de China",
+    "explicacion": "Un informe de Nomura indica que el consumo minorista está disminuyendo en ocho de las ciudades chinas con mayor concentración de empresas tecnológicas y de inteligencia artificial. Aunque los trabajadores de alto nivel siguen acumulando riqueza, la mayor parte de los beneficios no se ha traducido en un aumento del gasto de los empleados promedio. El temor a despidos provocados por la automatización y la IA está reduciendo la confianza del consumidor, lo que se refleja en la debilidad de las ventas en estos \"smart cities\".",
+    "porque": "Revela una brecha creciente entre la riqueza de los sectores tecnológicos y el poder adquisitivo de la población general, lo que podría frenar el crecimiento interno.",
+    "claves": [
+     "china",
+     "ventas minoristas",
+     "ciudades tecnológicas",
+     "inteligencia artificial",
+     "confianza del consumidor"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378767/retail-sales-contract-across-tech-hubs-china-economy-diverges-lay-fears-mount"
+     }
+    ]
+   },
+   {
     "titulo": "Los consumidores chinos reducen la compra de gemas como inversión, mientras el oro sigue atrayendo",
     "explicacion": "Los compradores chinos están disminuyendo la adquisición de gemas —esmeraldas, rubíes y zafiros— como activos de reserva de valor. Según los vendedores, la volatilidad de precios, el auge de los diamantes sintéticos y la falta de regulación en el mercado de reventa hacen que la experiencia de vender estas piedras sea arriesgada. Aunque tradicionalmente estas gemas tienden a apreciarse a largo plazo, los consumidores prefieren activos con procesos de venta más seguros, como acciones, inmuebles o el oro. Además, el oro ha ganado atractivo relativo frente a las gemas, consolidándose como una opción más estable para proteger el patrimonio.",
     "porque": "Este cambio indica una reorientación de la inversión de los consumidores chinos hacia activos percibidos como más seguros, lo que puede afectar la demanda global de gemas y reforzar la posición del oro como refugio de valor.",
@@ -529,6 +650,205 @@
    }
   ],
   "fr": [
+   {
+    "titulo": "Francia y Alemania reactivan la salida a bolsa de KNDS pese a una burbuja de defensa menguante",
+    "explicacion": "El 18 de diciembre, Alemania anunció oficialmente la adquisición del 50 % del capital del fabricante de cañones y tanques KNDS, equiparándolo con la participación francesa. Esta decisión ha revitalizado el proyecto de cotizar la empresa en bolsa para 2027. Sin embargo, los analistas señalan que las condiciones del mercado no son favorables, lo que podría dificultar la colocación de acciones. La operación refleja la intención de los gobiernos de reforzar la industria de defensa europea, aunque el entorno financiero sigue siendo incierto.",
+    "porque": "Importa porque muestra la voluntad de los estados europeos de apoyar la defensa nacional, pero también evidencia los retos de financiar grandes proyectos en un mercado poco favorable.",
+    "claves": [
+     "knds",
+     "defensa",
+     "bolsa",
+     "francia",
+     "alemania"
+    ],
+    "relevante": true,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Agrial y Terrena crean Orizera, la mayor cooperativa agrícola de Francia",
+    "explicacion": "El 18 de diciembre, Agrial y Terrena formalizaron su fusión para crear Orizera, la cooperativa agrícola más grande del país. Esta unión busca superar las limitaciones del modelo tradicional de cooperativas, que ha tenido dificultades para mejorar la competitividad, la gobernanza y los ingresos de los agricultores. Con la nueva entidad, se espera una mayor escala y capacidad de negociación en el sector agroalimentario, lo que podría beneficiar a los productores y al mercado interno.",
+    "porque": "Es relevante porque representa una reconfiguración del sector agroalimentario francés, con potencial para mejorar la rentabilidad y la posición de los agricultores frente a los desafíos del mercado.",
+    "claves": [
+     "agrial",
+     "terrena",
+     "orizera",
+     "agroalimentación",
+     "cooperativa"
+    ],
+    "relevante": true,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/21/dans-l-agroalimentaire-la-fusion-entre-agrial-et-terrena-donne-naissance-a-une-cooperative-agricole-geante-qui-bouscule-les-groupements-paysans_6823981_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "La refinación de petróleo en Francia enfrenta una crisis de dependencia externa",
+    "explicacion": "Un informe titulado «La France sous dépendances» destaca que los recientes conflictos geopolíticos han puesto de relieve la alta dependencia de Francia de las importaciones de combustible. La industria de refinación petrolera del país se encuentra en una situación precaria, ya que la escasez de suministro externo amenaza la seguridad energética y la estabilidad de los precios internos. Esta vulnerabilidad subraya la necesidad de diversificar fuentes y fortalecer la capacidad de producción nacional.",
+    "porque": "La situación es crucial porque la dependencia de importaciones de combustible puede afectar la seguridad energética y la economía francesa en un contexto de tensiones internacionales.",
+    "claves": [
+     "refinación",
+     "petróleo",
+     "francia",
+     "dependencia",
+     "energía"
+    ],
+    "relevante": true,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/21/le-raffinage-de-petrole-une-industrie-en-sursis-en-france_6823979_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Nueve personas son puestas en examen por la ciberataque al Crédit Mutuel Arkéa",
+    "explicacion": "Según el parquet de París, el ataque informático al banco Crédit Mutuel Arkéa se llevó a cabo entre el 1 de julio y el 15 de diciembre. Durante ese periodo, los perpetradores accedieron a los sistemas, sustrajeron datos y realizaron operaciones de blanqueo. La investigación ha identificado a nueve sospechosos, de los cuales cinco están bajo detención preventiva. Las autoridades estiman que el perjuicio económico supera la cifra de una centena de millones de euros. El caso pone de relieve la vulnerabilidad de las instituciones financieras ante ciberamenazas cada vez más sofisticadas.",
+    "porque": "El caso muestra la magnitud de los riesgos cibernéticos para el sector bancario y la necesidad de reforzar la seguridad digital.",
+    "claves": [
+     "crédit mutuel",
+     "ciberataque",
+     "blanqueo",
+     "seguridad informática"
+    ],
+    "relevante": true,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html"
+     }
+    ]
+   },
+   {
+    "titulo": "La Poste como último vínculo social para personas aisladas",
+    "explicacion": "En una columna del diario Le Monde, la socióloga Nadège Vezinat argumenta que la misión social de La Poste justifica su presencia en todo el territorio francés. Sin embargo, la expansión de sus actividades comerciales podría comprometer la calidad de los servicios públicos que ofrece. Vezinat advierte que, al multiplicar sus funciones, La Poste corre el riesgo de perder su papel esencial como punto de contacto para ciudadanos vulnerables y aislados, que dependen de sus oficinas para recibir correspondencia y asistencia básica.",
+    "porque": "Resalta el dilema entre la rentabilidad comercial y la responsabilidad social de una empresa pública esencial.",
+    "claves": [
+     "la poste",
+     "servicio público",
+     "cohesión social",
+     "aislamiento"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/21/la-poste-constitue-un-lien-social-parfois-le-dernier-pour-des-personnes-isolees-ou-defavorisees_6823983_3232.html"
+     }
+    ]
+   },
+   {
+    "titulo": "El reto de la IA: mayor eficiencia con menos recursos",
+    "explicacion": "Stéphane Lauer, editorialista del Monde, plantea en su columna que la inteligencia artificial está consumiendo recursos financieros, energéticos y hídricos en cantidades crecientes, mientras la transición ecológica carece de financiación suficiente. Ante la urgencia climática, Lauer sugiere que el sector debe replantearse sus prioridades y buscar soluciones que reduzcan el consumo de energía y agua. Propone que el desarrollo de la IA se enfoque en crear software más eficiente, capaz de lograr más resultados con menos insumos, alineándose con los objetivos de sostenibilidad.",
+    "porque": "Subraya la necesidad de conciliar la innovación tecnológica con la sostenibilidad ambiental para evitar un consumo desmesurado de recursos.",
+    "claves": [
+     "inteligencia artificial",
+     "sostenibilidad",
+     "eficiencia energética",
+     "transición ecológica"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/21/l-un-des-grands-defis-de-l-ia-devrait-etre-d-apprendre-a-faire-mieux-avec-moins_6823909_3232.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Los comercios de alimentación apuestan por la IA para frenar el aumento de hurtos en tienda",
+    "explicacion": "En los últimos años se ha observado un crecimiento notable de los hurtos al por menor en los supermercados y tiendas de alimentos. Ante esta situación, las cadenas comerciales están reforzando sus sistemas de vigilancia, incorporando tecnologías basadas en inteligencia artificial para detectar comportamientos sospechosos y alertar al personal de seguridad. La IA permite analizar en tiempo real los flujos de clientes, identificar patrones de robo y reducir la dependencia de la supervisión humana. Estas medidas buscan proteger los márgenes de beneficio y ofrecer una experiencia de compra más segura para los consumidores.",
+    "porque": "El incremento de los hurtos afecta la rentabilidad de los comercios y la confianza del cliente, por lo que la IA se vuelve una herramienta clave para mejorar la seguridad y controlar pérdidas.",
+    "claves": [
+     "hurtos",
+     "inteligencia artificial",
+     "supermercados",
+     "seguridad",
+     "vigilancia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/commerce/reportage-meme-le-surgele-se-vole-dans-les-magasins-les-commercants-face-a-l-explosion-des-vols-a-l-etalage-se-tournent-vers-l-ia_8337651.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "Los franceses reservan menos alojamientos para Navidad y prefieren los Pirineos",
+    "explicacion": "Según el observatorio PAP, las reservas de alojamientos para las vacaciones de Navidad han caído un 3,7 % respecto al año anterior. La disminución se ha registrado en todo el territorio, pero la tendencia es más marcada en los Alpes, donde la demanda ha disminuido también, en parte por los precios elevados. En contraste, los Pirineos han registrado una mayor afluencia de turistas, que eligen esta zona para sus celebraciones navideñas. El estudio sugiere que los viajeros buscan destinos más asequibles y menos concurridos para sus vacaciones de fin de año.",
+    "porque": "La caída de reservas indica cambios en el poder adquisitivo y en las preferencias de los viajeros, lo que afecta a la industria hotelera y al turismo regional.",
+    "claves": [
+     "navidad",
+     "reservas",
+     "turismo",
+     "pirineos",
+     "alpes",
+     "precios"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/decouverte/vacances/pour-les-vacances-de-noel-les-francais-reservent-moins-mais-vont-davantage-dans-les-pyrenees-selon-une-etude_8338125.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "Cadmio presente en algunos alimentos típicos de la cena de Navidad",
+    "explicacion": "Un estudio de las autoridades sanitarias francesas ha identificado que ciertos alimentos consumidos tradicionalmente durante las fiestas de fin de año, como algunos chocolates, crustáceos, moluscos y vísceras, presentan niveles elevados de cadmio, un metal pesado tóxico. Aunque la presencia de este contaminante es notable, el consumo moderado de estos productos reduce significativamente el riesgo para la salud. Las recomendaciones oficiales aconsejan limitar la ingesta de estos alimentos para evitar una exposición excesiva al cadmio durante la temporada navideña.",
+    "porque": "Informar sobre la presencia de cadmio ayuda a los consumidores a tomar decisiones alimentarias más seguras y a prevenir posibles efectos adversos en la salud.",
+    "claves": [
+     "cadmio",
+     "alimentos",
+     "navidad",
+     "chocolate",
+     "crustáceos",
+     "salud"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/sante/alimentation/cadmium/chocolats-crustaces-mollusques-abats-quand-le-cadmium-s-invite-sur-la-table-du-reveillon-de-noel_8330361.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "El cheque como medio de pago en declive en Francia",
+    "explicacion": "Durante mucho tiempo el cheque fue una herramienta esencial en la vida cotidiana de los franceses. Hoy en día está siendo superado por la tarjeta bancaria, que ofrece mayor comodidad y rapidez. Las entidades bancarias también lo están dejando de lado, citando los altos costos de gestión y el riesgo de fraudes. Además, el uso del cheque ha disminuido notablemente entre los consumidores, lo que sugiere que su desaparición es cada vez más probable. Este cambio refleja una transformación en los hábitos de pago, donde la digitalización y la seguridad son prioritarias.",
+    "porque": "El descenso del uso del cheque afecta a bancos, comercios y consumidores, y señala una tendencia hacia pagos más electrónicos y seguros.",
+    "claves": [
+     "cheque",
+     "francia",
+     "tarjeta bancaria",
+     "fraude",
+     "costos de gestión"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/argent/article/2026/12/21/le-cheque-est-il-un-moyen-de-paiement-en-voie-de-disparition_6823984_1657007.html"
+     }
+    ]
+   },
    {
     "titulo": "Opiniones de los franceses sobre la jornada laboral de 35 horas",
     "explicacion": "En el contexto de la campaña presidencial, el tema del tiempo de trabajo genera fuertes tensiones entre los candidatos. La población se debate entre la posibilidad de trabajar más allá de las 35 horas semanales o reducir la jornada a 32 horas en empleos penosos, sin que ello implique una disminución salarial. Este debate refleja la preocupación por la conciliación entre vida laboral y personal, así como por la competitividad económica del país. Las distintas posturas muestran la complejidad de encontrar un equilibrio que satisfaga tanto a los trabajadores como a los empleadores, mientras se mantiene la productividad y el bienestar social.",
@@ -1150,6 +1470,106 @@
   ],
   "ar": [
    {
+    "titulo": "Caputo confirma recepción de US$1.800 millones de China para cubrir vencimientos de deuda",
+    "explicacion": "El ministro de Economía, Sergio Caputo, anunció que Argentina ya recibió 1.800 millones de dólares provenientes de China, destinados a afrontar los pagos de deuda que vencen en enero, los cuales ascienden a 4.400 millones. Señaló que estas nuevas coberturas fortalecen la posición del país de cara a las elecciones y descartó la posibilidad de un colapso financiero. La medida busca garantizar el cumplimiento de los compromisos externos sin generar incertidumbre en los mercados.",
+    "porque": "Refuerza la capacidad de pago del Estado y reduce el riesgo de una crisis de liquidez.",
+    "claves": [
+     "caputo",
+     "china",
+     "deuda",
+     "vencimientos",
+     "electiones"
+    ],
+    "relevante": true,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/respecto-octubre-2025-hoy-muchisimos-seguros-luis-caputo-destaco-renovacion-swap-eeuu-cara-ano-electoral_0_yK9Qti7kJ8.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Plan Bessent propone emisión de deuda garantizada para recompra de bonos y pago en enero",
+    "explicacion": "El Gobierno, a través del plan liderado por el ministro Bessent, pretende emitir deuda con garantías con el objetivo de financiar la recompra de bonos y cubrir el pago a los bonistas programado para enero. Sin embargo, los bancos se muestran reacios a aportar los fondos necesarios, lo que genera dudas en el mercado sobre la viabilidad de la estrategia. La falta de apoyo bancario complica la ejecución del plan y alimenta la incertidumbre entre los inversores.",
+    "porque": "La reticencia bancaria puede retrasar el cumplimiento de los pagos y afectar la confianza del mercado.",
+    "claves": [
+     "bessent",
+     "recompra",
+     "bonos",
+     "bancos",
+     "incertidumbre"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/plan-bessent-gobierno-tironea-bancos-recompra-deuda-pago-bonistas-enero_0_bcSFVCH37F.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Riesgo país de Argentina baja a zona de 800 puntos en JP Morgan",
+    "explicacion": "El indicador de riesgo país elaborado por JP Morgan descendió de la zona de los 1.000 puntos a alrededor de 800, impulsado por buenas noticias locales y un clima económico más favorable. Este movimiento refleja una percepción mejorada del entorno macroeconómico argentino en la última semana del año, lo que podría facilitar el acceso a financiamiento externo y reducir los costos de endeudamiento. La tendencia será observada de cerca por la City, que evalúa las perspectivas a medio plazo hasta 2027.",
+    "porque": "Una menor calificación de riesgo abre puertas a financiamiento más barato y mejora la imagen internacional del país.",
+    "claves": [
+     "riesgo país",
+     "jp morgan",
+     "clima económico",
+     "city",
+     "2027"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/riesgo-pais-baja-salio-bien-gobierno-espera-city-cara-2027_0_fHmvCIbLCL.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Caputo asegura que existen muchos seguros para las elecciones de 2027",
+    "explicacion": "El ministro de Economía, Luis Caputo, afirmó que la reciente renovación del swap con Estados Unidos brinda herramientas financieras y comerciales que permitirán al país afrontar el año electoral sin caer en una crisis. Según Caputo, estas medidas fortalecerán la capacidad de respuesta del gobierno ante posibles shocks externos y garantizarán la estabilidad macroeconómica durante el proceso electoral.",
+    "porque": "Es relevante porque muestra cómo el gobierno busca prevenir desequilibrios económicos en un contexto electoral, reforzando la confianza de inversores y ciudadanos.",
+    "claves": [
+     "luis caputo",
+     "swap",
+     "elecciones 2027",
+     "estabilidad macroeconómica",
+     "instrumentos financieros"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/luis-caputo-aseguro-que-hay-muchisimos-mas-seguros-las-elecciones-2027-n6357994"
+     }
+    ]
+   },
+   {
+    "titulo": "Caputo advierte que el Banco Central se defenderá y detalla el blindaje financiero para 2027",
+    "explicacion": "En una intervención pública, el ministro de Economía explicó que el Banco Central está preparado para responder a cualquier ataque y que existen fondos suficientes para cubrir los vencimientos de deuda durante el año electoral. Caputo descartó la posibilidad de un fuerte deterioro cambiario, señalando que el país cuenta con un plan de blindaje financiero que incluye reservas y líneas de crédito para mantener la estabilidad cambiaria.",
+    "porque": "Esta información es importante porque indica la disposición del gobierno a proteger la moneda y la confianza del mercado en un periodo electoral sensible.",
+    "claves": [
+     "luis caputo",
+     "banco central",
+     "blindaje financiero",
+     "vencimientos 2027",
+     "cambio"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/21/caputo-advirtio-que-el-banco-central-se-va-a-defender-si-lo-atacan-y-detallo-el-blindaje-financiero-para-2027/"
+     }
+    ]
+   },
+   {
     "titulo": "Industria pide al gobierno que mantenga el Mercosur",
     "explicacion": "Los representantes de la Unión Industrial Argentina (UIA) se reunieron con el ministro Caputo para expresar su preocupación por la competencia desleal del contrabando y de productos importados con precios subsidiados. Reconocieron algunas medidas del gobierno, pero insistieron en que el Mercosur sigue siendo clave, ya que concentra el 62% de las exportaciones fabriles del país. La reunión tuvo lugar este lunes y buscó evitar que se rompan los lazos comerciales regionales.",
     "porque": "El Mercosur es fundamental para la economía exportadora de Argentina; su ruptura afectaría a la industria manufacturera.",
@@ -1695,6 +2115,46 @@
   ],
   "jp": [
    {
+    "titulo": "Los precios de venta de condominios en Tokio caen al nivel más bajo desde la crisis de Lehman",
+    "explicacion": "Según el estudio de la firma de investigación inmobiliaria Tokyo Kantei, el promedio de reducción de los precios de lista en los seis distritos centrales de Tokio se amplió hasta un 8,5% en noviembre. Esta caída refleja una presión a la baja en la demanda de viviendas en la capital japonesa, donde los compradores están esperando mejores ofertas antes de comprometerse. Los vendedores, tanto particulares como promotores, están ajustando sus precios para atraer a los compradores que se han vuelto más cautelosos ante la incertidumbre económica. La tendencia sugiere que el mercado inmobiliario de Tokio podría seguir debilitándose si la confianza del consumidor no mejora.",
+    "porque": "Indica una desaceleración del mercado inmobiliario en una de las ciudades más caras del mundo, lo que puede afectar la inversión y la construcción.",
+    "claves": [
+     "tokio",
+     "precios inmobiliarios",
+     "reducción",
+     "mercado de vivienda",
+     "tokyo kantei"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/21/tokyo-condo-price-cuts-record-margin/"
+     }
+    ]
+   },
+   {
+    "titulo": "La UE contempla abrir el mercado de autopartes a Japón y Corea del Sur bajo condiciones vinculadas a China",
+    "explicacion": "La Comisión Europea está evaluando la posibilidad de permitir que fabricantes de autopartes de Japón y Corea del Sur accedan al mercado europeo, siempre que sus políticas estén alineadas con la estrategia de la UE respecto a China. Esta medida surge en un contexto donde marcas chinas han incrementado rápidamente su cuota de mercado en la Unión Europea en los últimos años, generando preocupación entre los fabricantes tradicionales. La propuesta busca equilibrar la competencia, asegurando que los proveedores externos cumplan con normas de seguridad, medio ambiente y nivelación de competencia antes de entrar al bloque.",
+    "porque": "Puede redefinir la cadena de suministro automotriz europea y limitar la expansión de marcas chinas en el mercado.",
+    "claves": [
+     "eu",
+     "autopartes",
+     "japon",
+     "corea del sur",
+     "china"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/21/economy/eu-japan-car-parts-access/"
+     }
+    ]
+   },
+   {
     "titulo": "China omite enviar representante de nivel ministerial al encuentro trilateral de Japón, China y Corea del Sur",
     "explicacion": "En la reunión anual que reúne a Japón, China y Corea del Sur, China no envió a un funcionario de nivel ministerial por primera vez desde que el encuentro se inició en 1999. El evento, que se celebra cada año, busca fortalecer la cooperación entre los tres países, especialmente en temas climáticos. La ausencia de un alto cargo chino marca una diferencia notable respecto a las ediciones anteriores, donde siempre estuvo presente un representante de alto rango. No se especifican los motivos de esta decisión ni sus posibles repercusiones en la agenda del encuentro.",
     "porque": "La falta de un alto representante chino podría influir en la dinámica y los resultados de la cooperación trilateral, especialmente en áreas como el clima.",
@@ -1827,6 +2287,26 @@
    }
   ],
   "mx": [
+   {
+    "titulo": "Se le complica el viaje a Santa Claus: escasez de gasolina en nueve estados de México",
+    "explicacion": "En varios estados del país se ha registrado una notable escasez de gasolina, lo que ha generado largas filas en las estaciones de servicio y ha limitado la movilidad de los usuarios. Los expertos señalaron que la falta de suministro no es un fenómeno exclusivo de la temporada navideña, sino que refleja problemas estructurales en la cadena de distribución de combustibles. La escasez afecta a nueve estados, aunque no se especifican cuáles, y ha provocado preocupación entre conductores y comerciantes que dependen del combustible para sus actividades diarias. Las autoridades están evaluando medidas para estabilizar el abastecimiento y evitar que la situación se agrave en los próximos meses.",
+    "porque": "Reduce la movilidad y eleva los costos para consumidores y negocios, lo que puede afectar la actividad económica regional.",
+    "claves": [
+     "gasolina",
+     "escasez",
+     "estaciones de servicio",
+     "suministro",
+     "méxico"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-21T05:52:21.066883+00:00",
+    "fuentes": [
+     {
+      "medio": "El Financiero",
+      "url": "https://www.elfinanciero.com.mx/economia/2026/12/20/escasez-de-gasolina-en-mexico-que-estados-tienen-problemas-de-suministro-antes-de-navidad/"
+     }
+    ]
+   },
    {
     "titulo": "Funcionarios de la SICT desiertos concursos para favorecer a constructoras",
     "explicacion": "Según la información disponible, varios empleados de la Secretaría de Industria, Comercio y Turismo (SICT) habrían declarado desiertos al menos diez procesos de licitación. Posteriormente, esos concursos fueron reabiertos con el objetivo de beneficiar a determinadas empresas constructoras. La práctica sugiere una manipulación de los procedimientos de contratación pública, lo que podría distorsionar la competencia y generar ventajas indebidas para ciertos actores del sector. La denuncia plantea la necesidad de investigar si existieron irregularidades y de reforzar los mecanismos de transparencia en la adjudicación de obras y servicios. La situación también pone en relieve la importancia de la vigilancia ciudadana y de los organismos de control interno para prevenir actos de corrupción en la administración pública.",
@@ -2185,7 +2665,7 @@
    }
   ]
  },
- "actualizado": "2026-12-20T23:40:31.249501+00:00",
+ "actualizado": "2026-12-21T05:52:21.066883+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -2291,7 +2771,12 @@
    "https://www.expansion.com/economia/2026/12/21/ceoe-urgira-nuevo-gobierno-derogar-prevalencia-convenio-autonomico.html",
    "https://www.expansion.com/fiscal/2026/12/21/burocracia-fiscal-aprieta-gran-empresa-europa.html",
    "https://www.expansion.com/opinion/2026/12/20/gordo-repartira.html",
-   "https://www.expansion.com/economia/2026/12/20/gobierno-indultara-lunes-ex-fiscal-general-alvaro-garcia-ortiz.html"
+   "https://www.expansion.com/economia/2026/12/20/gobierno-indultara-lunes-ex-fiscal-general-alvaro-garcia-ortiz.html",
+   "https://elpais.com/economia/2026-12-21/el-banco-de-espana-debate-como-reforzar-las-sanciones-a-la-banca-subir-las-multas-o-darles-mas-publicidad.html",
+   "https://cincodias.elpais.com/companias/2026-12-21/un-informe-calcula-en-20644-millones-el-dinero-cobrado-por-los-bancos-espanoles-por-la-facilidad-de-deposito-entre-2023-y-2025.html",
+   "https://elpais.com/economia/2026-12-21/los-europeos-tenemos-mucho-que-perder.html",
+   "https://cincodias.elpais.com/opinion/2026-12-21/patriotas-por-europa-al-servicio-de-elon-musk.html",
+   "https://cincodias.elpais.com/fondos-y-planes/2026-12-21/la-ia-no-se-queda-sin-chips-el-desafio-es-la-electrificacion.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -2348,7 +2833,12 @@
    "https://www.scmp.com/economy/china-economy/article/3378112/gemstones-lose-their-lustre-investment-chinese-consumers-gold-still-shines",
    "https://www.scmp.com/economy/china-economy/article/3378757/world-badminton-champion-shi-yuqi-outlasts-robot-real-world-ai-showdown",
    "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
-   "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html"
+   "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+   "https://www.scmp.com/economy/china-economy/article/3378804/chinas-oil-imports-gulf-hit-year-high-saudi-shipments-595",
+   "https://www.scmp.com/economy/china-economy/article/3378763/china-replace-over-20-airports-next-decade-build-regional-hubs-unlock-urban-land",
+   "https://www.scmp.com/economy/china-economy/article/3378767/retail-sales-contract-across-tech-hubs-china-economy-diverges-lay-fears-mount",
+   "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+   "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -2394,7 +2884,8 @@
    "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
    "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html",
    "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html",
-   "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html"
+   "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html",
+   "https://www.tagesschau.de/wirtschaft/boerse/jahresendrally-100.html"
   ],
   "fr": [
    "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
@@ -2594,7 +3085,17 @@
    "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-se-rend-pas-a-un-rendez-vous-medical_8337597.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/que-valent-les-masques-led-censes-ameliorer-la-peau_8335515.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/emploi/c-est-du-temps-qu-on-ne-recupere-jamais-que-pensent-les-francais-des-35-heures_8337882.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/economie/fraude/il-a-commence-a-attaquer-avec-la-visseuse-attention-aux-arnaques-avec-les-serruriers_8337867.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/economie/fraude/il-a-commence-a-attaquer-avec-la-visseuse-attention-aux-arnaques-avec-les-serruriers_8337867.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html",
+   "https://www.lemonde.fr/argent/article/2026/12/21/le-cheque-est-il-un-moyen-de-paiement-en-voie-de-disparition_6823984_1657007.html",
+   "https://www.lemonde.fr/idees/article/2026/12/21/la-poste-constitue-un-lien-social-parfois-le-dernier-pour-des-personnes-isolees-ou-defavorisees_6823983_3232.html",
+   "https://www.lemonde.fr/economie/article/2026/12/21/dans-l-agroalimentaire-la-fusion-entre-agrial-et-terrena-donne-naissance-a-une-cooperative-agricole-geante-qui-bouscule-les-groupements-paysans_6823981_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/21/le-raffinage-de-petrole-une-industrie-en-sursis-en-france_6823979_3234.html",
+   "https://www.lemonde.fr/idees/article/2026/12/21/l-un-des-grands-defis-de-l-ia-devrait-etre-d-apprendre-a-faire-mieux-avec-moins_6823909_3232.html",
+   "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
+   "https://www.franceinfo.fr/economie/commerce/reportage-meme-le-surgele-se-vole-dans-les-magasins-les-commercants-face-a-l-explosion-des-vols-a-l-etalage-se-tournent-vers-l-ia_8337651.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/decouverte/vacances/pour-les-vacances-de-noel-les-francais-reservent-moins-mais-vont-davantage-dans-les-pyrenees-selon-une-etude_8338125.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/sante/alimentation/cadmium/chocolats-crustaces-mollusques-abats-quand-le-cadmium-s-invite-sur-la-table-du-reveillon-de-noel_8330361.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -2742,7 +3243,8 @@
    "https://www.ansa.it/sito/notizie/economia/2026/12/20/mimit-cala-ancora-prezzo-medio-self-benzina-a-1868-euro-gasolio_ec8dd90b-1766-4396-a729-5ed15f1c0932.html",
    "https://www.ilsole24ore.com/art/ART_oltreichip-AJB6JeqC",
    "https://www.ansa.it/sito/notizie/economia/2026/12/20/leonardo-maria-del-vecchio-sui-conti-di-lmdv-capital-sensazionalismo-spicciolo_5cb00fc0-4505-4c86-859d-81b4d5e90991.html",
-   "https://www.ansa.it/sito/notizie/economia/2026/12/20/dal-parmesan-al-montepulciano-cosa-prevede-la-nuova-legge-agricola-usa_c9be3ca1-2fe5-4d1e-b85d-bd1edc90eec2.html"
+   "https://www.ansa.it/sito/notizie/economia/2026/12/20/dal-parmesan-al-montepulciano-cosa-prevede-la-nuova-legge-agricola-usa_c9be3ca1-2fe5-4d1e-b85d-bd1edc90eec2.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-tokyo-apertura-in-rialzo-108_29a38b68-3250-4e42-a716-c01ad349989c.html"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -2814,7 +3316,11 @@
    "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
    "https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar",
-   "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules"
+   "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
+   "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss"
   ],
   "us": [
    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -2871,7 +3377,20 @@
    "https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video",
    "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
    "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
-   "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates"
+   "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+   "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
+   "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+   "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+   "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-barisan-nasional-pulls-support-for-anwar-government",
+   "https://www.bloomberg.com/news/articles/2026-12-21/huafa-offshore-bonds-jump-as-guangdong-authorities-calm-fears",
+   "https://www.bloomberg.com/news/videos/2026-12-21/imax-on-dunesday-opening-in-apac-video",
+   "https://www.bloomberg.com/news/articles/2026-12-21/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war",
+   "https://www.bloomberg.com/news/videos/2026-12-21/wall-street-s-china-stock-bets-go-awry-in-2026-video",
+   "https://www.bloomberg.com/news/articles/2026-12-21/india-eyes-banking-reforms-in-unusually-short-parliament-session",
+   "https://www.bloomberg.com/news/articles/2026-12-21/hkma-orders-banks-to-review-cybersecurity-defenses-says-report",
+   "https://www.bloomberg.com/news/videos/2026-12-21/indian-pharma-stocks-outshine-market-in-2026-video"
   ],
   "ar": [
    "https://www.clarin.com/energia-y-mineria/petroleo-baja-nafta-esperar-anticipo-presidente-ypf_0_y8sbKtcNW9.html",
@@ -3058,7 +3577,12 @@
    "https://www.clarin.com/economia/foro-davos-puso-salud-cerebro-humano-agenda-expositor-argentino-perdidas-sienten-economia_0_ZY0azJHJFW.html",
    "https://www.ambito.com/economia/wall-street-le-cedio-el-paso-los-toros-la-mano-la-recuperacion-las-tecnologicas-n6357936",
    "https://www.infobae.com/economia/2026/12/20/segun-un-nobel-de-economia-y-un-execonomista-jefe-del-fmi-la-ia-aun-no-se-ve-en-la-productividad-y-puede-provocar-una-recesion-global/",
-   "https://www.infobae.com/economia/2026/12/20/el-boom-de-la-mineria-las-exportaciones-podrian-alcanzar-un-nuevo-record-este-ano-y-quintuplicarse-en-la-proxima-decada/"
+   "https://www.infobae.com/economia/2026/12/20/el-boom-de-la-mineria-las-exportaciones-podrian-alcanzar-un-nuevo-record-este-ano-y-quintuplicarse-en-la-proxima-decada/",
+   "https://www.clarin.com/economia/respecto-octubre-2025-hoy-muchisimos-seguros-luis-caputo-destaco-renovacion-swap-eeuu-cara-ano-electoral_0_yK9Qti7kJ8.html",
+   "https://www.clarin.com/economia/plan-bessent-gobierno-tironea-bancos-recompra-deuda-pago-bonistas-enero_0_bcSFVCH37F.html",
+   "https://www.clarin.com/economia/riesgo-pais-baja-salio-bien-gobierno-espera-city-cara-2027_0_fHmvCIbLCL.html",
+   "https://www.ambito.com/economia/luis-caputo-aseguro-que-hay-muchisimos-mas-seguros-las-elecciones-2027-n6357994",
+   "https://www.infobae.com/economia/2026/12/21/caputo-advirtio-que-el-banco-central-se-va-a-defender-si-lo-atacan-y-detallo-el-blindaje-financiero-para-2027/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -3125,7 +3649,17 @@
    "https://www.japantimes.co.jp/commentary/2026/12/20/world/japan-needs-stronger-voice/",
    "https://www.japantimes.co.jp/commentary/2026/12/20/world/japans-drones-cant-wait/",
    "https://www.japantimes.co.jp/culture/2026/12/21/music/lisa-anime-singer-anison/",
-   "https://www.japantimes.co.jp/culture/2026/12/21/film/christmas-film-japan-taniguchi-oshima-mifune-sakamoto-bowie/"
+   "https://www.japantimes.co.jp/culture/2026/12/21/film/christmas-film-japan-taniguchi-oshima-mifune-sakamoto-bowie/",
+   "https://www.japantimes.co.jp/commentary/2026/12/21/world/james-bond-plot-twist/",
+   "https://www.japantimes.co.jp/news/2026/12/21/japan/society/mounjaro-weight-loss-health-risks/",
+   "https://www.japantimes.co.jp/environment/2026/12/21/sustainability/mexican-water-waste-tequila-industry/",
+   "https://www.japantimes.co.jp/news/2026/12/21/asia-pacific/politics/philippine-graft-scandal-politics/",
+   "https://www.japantimes.co.jp/news/2026/12/21/japan/tokyo-first-snow/",
+   "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/gsdf-officer-assault-penalty/",
+   "https://www.japantimes.co.jp/news/2026/12/21/japan/society/doctors-cosmetic-medicine/",
+   "https://www.japantimes.co.jp/business/2026/12/21/tokyo-condo-price-cuts-record-margin/",
+   "https://www.japantimes.co.jp/business/2026/12/21/economy/eu-japan-car-parts-access/",
+   "https://www.japantimes.co.jp/sports/2026/12/21/soccer/bruno-fernandes-manchester-united-confidence/"
   ],
   "sa": [
    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
@@ -3273,7 +3807,17 @@
    "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-   "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss"
+   "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+   "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -3476,7 +4020,15 @@
    "https://www.elfinanciero.com.mx/entretenimiento/2026/12/20/quien-es-el-ganador-de-la-granja-vip-2026/",
    "https://www.elfinanciero.com.mx/entretenimiento/2026/12/20/quien-es-el-eliminado-17-de-exatlon-mexico/",
    "https://www.elfinanciero.com.mx/food-and-drink/2026/12/20/asi-es-hisaki-el-restaurante-mas-personal-del-chef-marcelo-hisaki/",
-   "https://www.elfinanciero.com.mx/edomex/2026/12/20/edomex-abre-clinica-en-jiquipilco-dara-atencion-ginecologica-a-mujeres-sin-seguro-social/"
+   "https://www.elfinanciero.com.mx/edomex/2026/12/20/edomex-abre-clinica-en-jiquipilco-dara-atencion-ginecologica-a-mujeres-sin-seguro-social/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/20/lance-henriksen-actor-de-terminator-y-alien-muere-a-los-86-anos/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/20/abre-temporada-de-fin-de-ano-oportunidades-en-tulum-para-proveedores-locales/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/20/elvis-guerra-disenadora-del-vestido-de-sheinbaum-se-registra-a-candidatura-de-juchitan-oaxaca/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/20/avengers-doomsday-es-la-pelicula-mas-taquillera-del-ano-y-supera-a-spider-man-brand-new-day/",
+   "https://www.elfinanciero.com.mx/deportes/2026/12/20/scarlett-camberos-jugadora-del-america-se-queja-de-cuenta-de-x-por-sexualizar-su-imagen/",
+   "https://www.elfinanciero.com.mx/economia/2026/12/20/escasez-de-gasolina-en-mexico-que-estados-tienen-problemas-de-suministro-antes-de-navidad/",
+   "https://www.elfinanciero.com.mx/deportes/2026/12/20/arthur-sales-futbolista-brasileno-sufre-lesion-en-la-cabeza-fue-hospitalizado-en-estado-critico/",
+   "https://www.elfinanciero.com.mx/nacional/2026/12/20/pri-pan-y-mc-chocan-por-caso-samuel-garcia-hay-una-lucha-fratricida-advierte-monreal/"
   ]
  },
  "version": 2
