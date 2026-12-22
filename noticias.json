@@ -2,6 +2,55 @@
  "paises": {
   "es": [
    {
+    "titulo": "España asume casi un tercio del gasto fiscal europeo para la crisis energética 2026",
+    "explicacion": "El Gobierno español ha destinado el 0,7 % del PIB a aliviar el impacto de la guerra en el sector energético, lo que representa casi un tercio del total de gasto fiscal que la Unión Europea destinará a este fin en 2026. Esta cifra es la más alta entre los países miembros, superando a sus vecinos en la financiación de medidas como subsidios a la factura eléctrica y ayudas a la industria. La decisión se enmarca en la necesidad de garantizar la seguridad del suministro y proteger a los consumidores frente al alza de los precios de la energía. La medida también busca reforzar la cohesión interna de la UE frente a la crisis.",
+    "porque": "Muestra el liderazgo de España en la respuesta europea a la crisis energética y afecta directamente a la economía doméstica y a la competitividad industrial.",
+    "claves": [
+     "españa",
+     "gasto fiscal",
+     "crisis energética",
+     "pib",
+     "ue"
+    ],
+    "relevante": true,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Nuevas propuestas regulatorias y digitales en España: Llobet, ayudas energéticas y euro digital",
+    "explicacion": "Gerard Llobet se perfila como candidato para ocupar el puesto de economista jefe de la CNMC, mientras el presidente y vicepresidente del organismo proponen crear una tercera sala regulatoria para frenar el intento del PP‑VOX de dividir la autoridad en tres partes y tomar el control. Paralelamente, el Gobierno ha prorrogado las ayudas energéticas, trasladando el coste político de su retirada a futuros gobiernos y evitando la eliminación de medidas consideradas caras y regresivas. En el ámbito europeo, el Banco Central Europeo avanza con el euro digital, un dinero público electrónico que deberá competir con sistemas de pago como Bizum y sus contrapartes continentales, reforzando la soberanía financiera de la zona euro.",
+    "porque": "Estas iniciativas pueden redefinir la regulación del mercado, la política energética y la posición de Europa en la era digital, con impactos directos en consumidores y empresas.",
+    "claves": [
+     "gerard llobet",
+     "cnmc",
+     "ayudas energéticas",
+     "euro digital",
+     "regulación",
+     "soberanía"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://cincodias.elpais.com/companias/2026-12-22/gerard-llobet-se-perfila-como-candidato-al-nuevo-puesto-de-economista-jefe-de-la-cnmc.html"
+     },
+     {
+      "medio": "El País",
+      "url": "https://cincodias.elpais.com/opinion/2026-12-22/patada-hacia-adelante-para-las-ayudas-energeticas.html"
+     },
+     {
+      "medio": "El País",
+      "url": "https://cincodias.elpais.com/opinion/2026-12-22/el-euro-digital-un-paso-hacia-la-soberania-europea.html"
+     }
+    ]
+   },
+   {
     "titulo": "Emisión del Tesoro y aumento de la base mensual en 2027",
     "explicacion": "El Tesoro Público prevé que la emisión neta en 2027 suba ligeramente a 60.000 millones de euros, frente a los 55.624 millones al cierre de 2026, impulsada por un mayor nivel de amortizaciones. La emisión bruta estimada para ese año alcanzará los 307.089 millones, superando los 286.913 millones del ejercicio anterior. Paralelamente, la cuantía mensual de una prestación o ingreso se fijará en 474,1 euros, lo que supone un incremento de 25,4 euros respecto al nivel anterior y un aumento total de casi 305 euros en el año. Además, se elimina la opción de mantener una base provisional de 1.000 euros, lo que modifica la estructura de cálculo de la referencia mensual.",
     "porque": "Estos cambios indican una mayor necesidad de financiación pública y un ajuste en los pagos mensuales que afecta a los hogares y a la política fiscal.",
@@ -266,6 +315,34 @@
    }
   ],
   "us": [
+   {
+    "titulo": "China critica las nuevas restricciones estadounidenses a los chips y advierte represalias",
+    "explicacion": "China denunció las recientes limitaciones a la industria de semiconductores aprobadas por el Congreso de EE. UU., calificándolas de coercitivas y una violación a la soberanía de otros países. Las autoridades chinas anunciaron que considerarán medidas de respuesta ante lo que describen como una \"frenesí\" de restricciones. Mientras tanto, el proyecto de ley estadounidense, que busca limitar el acceso de China a tecnología de chips avanzados, ha sido aprobado por la Cámara y se dirige al presidente para su posible firma. La tensión se intensifica en el contexto de la rivalidad tecnológica entre ambas potencias.",
+    "porque": "Afecta la cadena de suministro global de semiconductores y eleva la tensión geopolítica entre EE. UU. y China.",
+    "claves": [
+     "china",
+     "eeuu",
+     "chips",
+     "restricciones",
+     "tecnología"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty"
+     },
+     {
+      "medio": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-china-show-12-22-2026-video"
+     },
+     {
+      "medio": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-asia-trade-12-22-2026-video"
+     }
+    ]
+   },
    {
     "titulo": "La Reserva Federal mantiene el requisito de capital adicional para los bancos más grandes hasta finales de 2027",
     "explicacion": "La Junta de la Reserva Federal anunció que el requisito de capital adicional que se aplica a los bancos más grandes y complejos se mantendrá en los niveles establecidos para 2026 hasta el 31 de diciembre de 2027. Esta medida permanecerá vigente hasta que entre en vigor la regla final que revise dicho requisito. La decisión implica que los bancos no tendrán que aumentar su capital extra antes de esa fecha, lo que brinda estabilidad regulatoria a corto plazo. La medida forma parte del marco prudencial que busca reforzar la resiliencia del sistema financiero ante posibles crisis.",
@@ -647,6 +724,26 @@
    }
   ],
   "cn": [
+   {
+    "titulo": "Delegación empresarial japonesa visita China para reforzar relaciones económicas",
+    "explicacion": "Una delegación de la Federación Económica de Kansai, con sede en Osaka y compuesta por unos 80 representantes de aproximadamente 1.300 empresas afiliadas, realizó una visita a Beijing del domingo al martes. El objetivo fue mejorar los lazos económicos entre Japón y China, pese a la tensión diplomática existente. Durante la estancia, el presidente de la federación, Masayoshi Matsumoto, y el presidente de la Cámara de Comercio e Industria de Osaka, Shingo Torii, se reunieron con el viceprimer ministro chino. La misión buscó abrir canales de diálogo y explorar oportunidades de negocio conjunto en medio de la disputa bilateral.",
+    "porque": "Fortalece la cooperación comercial entre dos de las mayores economías de Asia y puede mitigar tensiones políticas mediante el intercambio empresarial.",
+    "claves": [
+     "federación kansai",
+     "japón",
+     "china",
+     "relaciones económicas",
+     "viceprimer ministro"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378937/japanese-business-delegation-visits-china-bid-improved-economic-relations"
+     }
+    ]
+   },
    {
     "titulo": "Congreso de EE. UU aprueba controles de exportación de chips dirigidos a China",
     "explicacion": "El Congreso de Estados Unidos aprobó por unanimidad la Export Controls Modernisation Act de 2026, una legislación que busca restringir el acceso de China a semiconductores avanzados. El proyecto, que ya fue remitido al presidente Donald Trump para su firma, incluye medidas para endurecer los requisitos de exportación de chips de alta tecnología y solicita que los aliados alineen sus propias políticas al respecto. La iniciativa surge en medio de crecientes tensiones relacionadas con la empresa Nvidia y sospechas de que chips podrían estar siendo desviados hacia China. Si se promulga, los fabricantes estadounidenses tendrían que cumplir con controles más estrictos antes de vender sus productos a clientes chinos, lo que podría afectar las cadenas de suministro globales y la competitividad del sector tecnológico estadounidense.",
@@ -1034,6 +1131,54 @@
    }
   ],
   "fr": [
+   {
+    "titulo": "EE.UU. aprueba restricciones a la exportación de chips y Pekín promete respuesta",
+    "explicacion": "El Congreso de Estados Unidos ha aprobado un proyecto de ley que limita la exportación de semiconductores avanzados, una medida que podría intensificar la rivalidad tecnológica con China. Los legisladores estadounidenses argumentan que la medida protege la seguridad nacional, mientras que los aliados europeos la critican por posibles efectos colaterales en sus industrias. El texto señala que la iniciativa aún necesita la firma del presidente Donald Trump para convertirse en ley. La decisión se produce en un contexto de creciente tensión entre las dos mayores economías del mundo, con implicaciones para la cadena de suministro global de componentes electrónicos.",
+    "porque": "Afecta la competitividad tecnológica y la relación comercial entre EE.UU. y China, y puede repercutir en la industria europea de chips.",
+    "claves": [
+     "eeuu",
+     "chips",
+     "exportación",
+     "china",
+     "seguridad nacional"
+    ],
+    "relevante": true,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Reformas del PLFSS benefician a departamentos y advierten sobre ciberataques bancarios",
+    "explicacion": "El proyecto de ley de financiación de la Seguridad Social, aprobado el 18 de diciembre, ajusta los equilibrios presupuestarios favoreciendo a los departamentos, aunque parte de los recursos se desvían de la Seguridad Social. En paralelo, el Banco Central Europeo recomienda a los clientes mantener efectivo como medida de precaución ante el aumento de ciberataques a los bancos. Además, el Consejo del Comercio de Francia celebra la extensión de una semana de los rebajas de invierno, pese a que algunos comerciantes reportan una caída del 30 % en sus ventas respecto al año anterior.",
+    "porque": "Muestra cómo se redistribuyen recursos públicos y cómo la inseguridad digital influye en la conducta financiera de los ciudadanos.",
+    "claves": [
+     "plfss",
+     "departamentos",
+     "ciberataques",
+     "bce",
+     "rebajas"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/22/grand-age-les-departements-beneficiaires-de-trois-reformes-dont-l-une-sur-le-financement-des-ehpad_6824308_3224.html"
+     },
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/je-mettrai-de-l-argent-sous-le-matelas-avec-la-multiplication-des-cyberattaques-dans-les-banques-faut-il-stocker-de-l-argent-liquide_8339036.html#xtor=RSS-3-%5Beconomie%5D"
+     },
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/c-est-une-vraie-opportunite-se-rejouit-le-conseil-du-commerce-de-france-apres-la-prolongation-des-soldes-d-hiver-d-une-semaine_8339537.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
    {
     "titulo": "Canal+ cuestiona los acuerdos de financiación del cine",
     "explicacion": "En una carta del 21 de diciembre, el grupo de Vincent Bolloré anunció que convocará a los representantes del sector cinematográfico en enero. La empresa sugiere que podría revisar su compromiso de invertir 980 millones de euros entre 2028 y 2032, lo que implica una posible revisión de los acuerdos de financiación actuales. Esta postura se produce tras el aumento del IVA, que ha afectado la rentabilidad del sector. La iniciativa de Canal+ abre la puerta a negociaciones sobre cómo se distribuirá el apoyo económico a la producción y distribución de películas en Francia.",
@@ -2479,6 +2624,169 @@
   ],
   "ar": [
    {
+    "titulo": "Propuesta para flexibilizar el MERCOSUR sin desarmarlo",
+    "explicacion": "El artículo plantea mantener la negociación conjunta del bloque, pero con cronogramas y listas de excepción para cada país miembro. Se sugieren plazos que impidan que un socio frene a los demás y una agenda común que incluya a Canadá, Japón, Corea del Sur y el Sudeste Asiático. Además, se propone una adhesión conjunta al Acuerdo Transpacífico y una reducción gradual y consensuada del arancel externo común, buscando mayor flexibilidad sin romper la integración regional.",
+    "porque": "Es importante porque busca revitalizar el comercio del MERCOSUR y ampliar sus alianzas internacionales sin perder la cohesión interna.",
+    "claves": [
+     "mercosur",
+     "flexibilización",
+     "acuerdo transpacífico",
+     "aranceles",
+     "integración"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/llego-hora-flexibilizar-mercosur-desarmarlo_0_3SuPbnUwMs.html"
+     }
+    ]
+   },
+   {
+    "titulo": "La informalidad laboral alcanza el 44,1% y golpea a los jóvenes",
+    "explicacion": "Según un informe de la Universidad de Buenos Aires, la tasa de informalidad laboral se situó en 44,1%, con un aumento de 0,8 puntos porcentuales respecto al año anterior. El estudio destaca que casi cuatro de cada diez trabajadores informales viven en hogares pobres, y que la situación afecta de manera desproporcionada a la población joven. Estos datos reflejan la persistencia de la precariedad laboral y la vulnerabilidad de los jóvenes en el mercado de trabajo.",
+    "porque": "Este dato es relevante porque muestra la magnitud de la precariedad laboral y su impacto social, especialmente entre los jóvenes, lo que implica desafíos para políticas de empleo.",
+    "claves": [
+     "informalidad",
+     "trabajo juvenil",
+     "uba",
+     "pobreza",
+     "empleo"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/la-informalidad-laboral-llego-al-441-y-afecta-mas-los-jovenes-n6358379"
+     }
+    ]
+   },
+   {
+    "titulo": "Plan B del Gobierno para garantizar la deuda 2027 y reducir riesgo país",
+    "explicacion": "El Gobierno activó un plan alternativo destinado a asegurar el pago de la deuda que vence en 2027 y a disminuir el riesgo país. En la jornada reciente, el índice de JP Morgan cerró en 785 puntos, indicando una mejora en la percepción de los bonos argentinos. Además, las acciones del sector financiero registraron alzas, mientras se mantiene la posibilidad de una recompra de deuda como medida de gestión financiera.",
+    "porque": "Es relevante porque busca estabilizar la deuda pública y mejorar la confianza de los inversores, lo que puede reducir los costos de financiamiento del país.",
+    "claves": [
+     "plan b",
+     "deuda 2027",
+     "riesgo país",
+     "jp morgan",
+     "recompra de deuda"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/22/el-gobierno-activo-su-plan-b-para-garantizar-el-pago-de-la-deuda-en-2027-y-bajar-el-riesgo-pais/"
+     }
+    ]
+   },
+   {
+    "titulo": "Indicador de actividad económica muestra caídas mensuales durante gran parte del año",
+    "explicacion": "El indicador de actividad económica, considerado favorito del Gobierno, registró siete meses consecutivos de disminución. Cuando los datos empezaron a ser negativos, el Ejecutivo intentó pasar por alto las variaciones intermensuales y enfocarse en el índice de tendencia-ciclo. Sin embargo, incluso esa medida reveló contracciones en la mayoría de los meses del año, evidenciando una debilidad sostenida en la actividad productiva.",
+    "porque": "Muestra la continuidad de la desaceleración económica y desafía la narrativa oficial de estabilidad.",
+    "claves": [
+     "actividad económica",
+     "caídas mensuales",
+     "tendencia-ciclo",
+     "gobierno"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/22/actividad-economica-el-indicador-favorito-del-gobierno-registro-siete-meses-consecutivos-de-caidas/"
+     }
+    ]
+   },
+   {
+    "titulo": "Swap con China y crédito de CAF reducen el riesgo país y mejoran la flexibilidad del Banco Central",
+    "explicacion": "El Gobierno anunció la utilización de recursos del swap con China y un crédito del Banco de Desarrollo de América Latina (CAF) para cubrir vencimientos de enero. Estas acciones hicieron bajar el indicador de riesgo país a 791 puntos. Analistas señalan que, aunque la medida brinda margen de maniobra al Banco Central, persisten desafíos financieros y cambiarios. La extensión del acuerdo por 1.788 millones de dólares también facilita la cobertura de compromisos y la acumulación de reservas sin necesidad de subir tasas.",
+    "porque": "Reduce la presión sobre las finanzas públicas y permite al Banco Central gestionar mejor la deuda y reservas.",
+    "claves": [
+     "swap china",
+     "crédito caf",
+     "riesgo país",
+     "banco central",
+     "reserva"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/22/el-uso-del-swap-con-china-ayudo-a-bajar-el-riesgo-pais-que-hace-falta-para-que-siga-cayendo/"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/22/el-swap-con-china-libera-margen-de-maniobra-para-el-banco-central-antes-de-un-vencimiento-de-deuda-clave/"
+     }
+    ]
+   },
+   {
+    "titulo": "Ministro Caputo enfrenta advertencias sobre uso de dólares del colchón para compra de autos",
+    "explicacion": "Al ministro de Economía, Caputo, se le advirtió sobre posibles trabas para utilizar los dólares del colchón en la compra de automóviles. Se le informó que los contribuyentes deben justificar el origen de los fondos. Más de 550.000 personas se inscribieron en la Ganancia Simplificada, pero los depósitos en dólares apenas alcanzaron alrededor de 44.700 millones de dólares, indicando una limitada disponibilidad de divisas para este tipo de operaciones.",
+    "porque": "Destaca la restricción de divisas para consumo y la necesidad de mayor control fiscal sobre los fondos en dólares.",
+    "claves": [
+     "caputo",
+     "dólares colchón",
+     "ganancia simplificada",
+     "compras de autos"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/22/inocencia-fiscal-le-plantearon-a-caputo-trabas-para-comprar-autos-con-los-dolares-del-colchon/"
+     }
+    ]
+   },
+   {
+    "titulo": "Precios de autos 0 km bajo presión por venta y dólar",
+    "explicacion": "Las ventas de autos nuevos se contrajeron, lo que obligó a moderar los aumentos de precios durante el año. Sin embargo, la fuerte subida del dólar impulsó el mercado más de lo previsto en los últimos seis meses. Además, el cupo de autos eléctricos ya provocó dos reducciones de precio en modelos importados.",
+    "porque": "Muestra cómo la combinación de menor demanda y la volatilidad cambiaria afecta al consumidor y a la industria automotriz.",
+    "claves": [
+     "autos",
+     "dólar",
+     "ventas",
+     "electricos",
+     "precios"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/22/que-va-a-pasar-con-los-precios-de-los-autos-0-km-el-ano-que-viene/"
+     }
+    ]
+   },
+   {
+    "titulo": "Nueva ley de biocombustibles impulsa demanda de biodiesel y bioetanol",
+    "explicacion": "Un informe privado analizó el impacto de la nueva normativa de biocombustibles, que establece cortes obligatorios del 10% en el gasoil y del 15% en las naftas. El régimen tendrá una vigencia de 15 años y los precios se fijarán mediante subastas. Aún falta la promulgación y la reglamentación por parte del Ejecutivo para su puesta en marcha.",
+    "porque": "Indica el potencial de crecimiento del sector agroindustrial y la necesidad de definir el marco regulatorio.",
+    "claves": [
+     "biocombustibles",
+     "biodiesel",
+     "bioetanol",
+     "gasoil",
+     "naftas",
+     "subastas"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/22/la-nueva-ley-de-biocombustibles-abre-una-oportunidad-para-el-campo-cuanto-creceria-la-demanda-de-biodiesel-y-bioetanol/"
+     }
+    ]
+   },
+   {
     "titulo": "Sube el precio internacional de la soja y la cosecha argentina se cotiza al alza",
     "explicacion": "La soja cerró en el mercado de futuros de Chicago a US$ 476 por tonelada, lo que representa un aumento de casi US$ 9 respecto al día anterior. Este salto implica un ingreso adicional de aproximadamente US$ 450 millones en un solo día para los exportadores. El incremento se produce en un contexto de sequía y altas temperaturas en el norte de Brasil, condiciones vinculadas al fenómeno de El Niño que están afectando la oferta de granos en la región. La mayor cotización beneficia a los productores argentinos, cuya cosecha también muestra una tendencia alcista en los mercados internacionales.",
     "porque": "Eleva los ingresos de los exportadores y refleja la presión de la sequía en la oferta regional.",
@@ -3504,6 +3812,66 @@
   ],
   "jp": [
    {
+    "titulo": "Japón lanza su primer satélite operado por el Ministerio de Defensa",
+    "explicacion": "El gobierno japonés ha puesto en órbita un nuevo satélite que será gestionado exclusivamente por el Ministerio de Defensa y las Fuerzas de Autodefensa. La iniciativa llega en un contexto donde otros países están desarrollando tecnologías para neutralizar satélites, conocidas como \"satellite killer\". Este satélite tiene como objetivo vigilar a los rivales y reforzar la capacidad de observación espacial de Japón, marcando un paso importante en la autonomía militar del país en el espacio. La operación será la primera de su tipo bajo control civil-militar conjunto, lo que subraya la creciente importancia estratégica del entorno orbital.",
+    "porque": "Refuerza la seguridad nacional y la independencia tecnológica de Japón en el espacio, un dominio cada vez más disputado.",
+    "claves": [
+     "japon",
+     "satélite",
+     "defensa",
+     "tecnología espacial",
+     "seguridad"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/22/japan/japan-defense-satellite-first/"
+     }
+    ]
+   },
+   {
+    "titulo": "Agenda de seguridad de Takaichi compite con reformas económicas por fondos limitados",
+    "explicacion": "El primer ministro ha enfrentado una difícil decisión al intentar equilibrar su programa de reformas económicas con la agenda de seguridad liderada por la ministra Takaichi. Ambos planes requieren recursos financieros, y la disponibilidad de fondos es limitada. Esta competencia ha puesto en riesgo la continuidad de algunas iniciativas económicas, mientras que la prioridad de seguridad busca fortalecer la defensa nacional. La situación evidencia la tensión entre impulsar el crecimiento interno y garantizar la capacidad de respuesta ante amenazas externas, obligando al gobierno a priorizar o buscar fuentes adicionales de financiación.",
+    "porque": "Muestra cómo la escasez presupuestaria puede forzar decisiones críticas entre desarrollo económico y defensa, afectando la política interna.",
+    "claves": [
+     "takaichi",
+     "seguridad",
+     "reformas económicas",
+     "presupuesto",
+     "fondos"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/22/japan/politics/takaichi-security-economics-analysis/"
+     }
+    ]
+   },
+   {
+    "titulo": "Aumentan las asignaciones a la familia imperial por primera vez en 30 años",
+    "explicacion": "El gobierno ha aprobado un incremento en las asignaciones económicas destinadas a la familia imperial, una medida que no se había tomado en tres décadas. La decisión responde al aumento del costo de vida que afecta a la población en general, y busca garantizar que la familia real mantenga su nivel de vida acorde a la inflación. Este ajuste refleja una política de apoyo a instituciones simbólicas del Estado, alineada con la preocupación por el bienestar financiero de sus miembros.",
+    "porque": "Es la primera actualización en 30 años, señalando la sensibilidad del Estado a la inflación y al costo de vida, incluso para la familia imperial.",
+    "claves": [
+     "familia imperial",
+     "asignaciones",
+     "costo de vida",
+     "inflación",
+     "gobierno"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/22/japan/imperial-family-allowance-raise/"
+     }
+    ]
+   },
+   {
     "titulo": "Caen acciones de fabricantes japoneses de equipos para chips por temores a restricciones estadounidenses",
     "explicacion": "Las cotizaciones de Tokyo Electron y Kokusai Electric, dos importantes fabricantes japoneses de equipos para la industria de los semiconductores, descendieron en la jornada. Tokyo Electron perdió hasta un 2,1% de su valor, mientras que Kokusai Electric sufrió una caída más pronunciada de hasta un 6,6%. Ambas compañías tienen una alta exposición al mercado chino, lo que incrementó la preocupación de los inversores ante posibles limitaciones de exportación impuestas por Estados Unidos. El descenso refleja la sensibilidad del sector a los cambios regulatorios internacionales y a la dependencia de la cadena de suministro en China.",
     "porque": "Muestra cómo las tensiones comerciales entre EE. UU. y China pueden afectar directamente a las empresas de tecnología en Japón, generando volatilidad en los mercados financieros.",
@@ -3696,6 +4064,69 @@
    }
   ],
   "mx": [
+   {
+    "titulo": "Pemex reconoce retrasos en la distribución pero asegura suministro suficiente",
+    "explicacion": "La estatal petrolera Pemex informó que ha experimentado demoras en la entrega de combustibles a nivel nacional. Según la empresa, los retrasos se deben a trabajos programados en la infraestructura y al cierre temporal de algunos puertos. A pesar de estas interrupciones, Pemex aseguró que dispone de los volúmenes necesarios de gasolina y diésel para cubrir la demanda interna y que no existe escasez de productos. La compañía también reiteró su compromiso de fortalecer la cadena de suministro para garantizar el abasto oportuno. Estas declaraciones buscan tranquilizar a los consumidores y a los distribuidores ante la incertidumbre generada por los retrasos.",
+    "porque": "Mantener la confianza del mercado y evitar temores de desabasto es clave para la estabilidad del sector energético.",
+    "claves": [
+     "pemex",
+     "combustibles",
+     "retrasos",
+     "suministro",
+     "puertos"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/empresas/2026/12/21/pemex-reconoce-retrasos-distribucion-combustibles"
+     },
+     {
+      "medio": "El Financiero",
+      "url": "https://www.elfinanciero.com.mx/economia/2026/12/21/pemex-fortalece-su-cadena-de-suministro-para-garantizar-el-abasto-oportuno/"
+     }
+    ]
+   },
+   {
+    "titulo": "El dólar cierra en 19.93 pesos, mejor jornada desde noviembre",
+    "explicacion": "En la penúltima semana del año 2026, el tipo de cambio del dólar estadounidense se ubicó en 19.93 pesos al cierre de la jornada, marcando la mejor evolución de la moneda mexicana desde el 4 de noviembre. La Bolsa Mexicana de Valores mostró ligeras pérdidas durante el mismo periodo, mientras que los mercados de Estados Unidos registraron una jornada positiva. Este movimiento del tipo de cambio refleja la interacción entre los factores internos y externos que influyen en la cotización del peso, incluyendo la percepción de los inversionistas sobre la economía mexicana y la fortaleza del dólar en los mercados internacionales.",
+    "porque": "Un tipo de cambio más bajo reduce el costo de importaciones y favorece el poder adquisitivo de los consumidores.",
+    "claves": [
+     "dólar",
+     "pesos",
+     "bolsa mexicana",
+     "tipo de cambio"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/mercados/2026/12/21/dolar-cierra-en-19-93-pesos-moneda-mexicana-tiene-su-mejor-jornada-desde-el-4-de-noviembre"
+     }
+    ]
+   },
+   {
+    "titulo": "Benavides ofrece comprar acciones para salir de la Bolsa",
+    "explicacion": "El grupo Benavides presentó una oferta pública de adquisición que contempla la compra de hasta 14.05 millones de acciones a un precio de 21.06 pesos por título. La propuesta permanecerá vigente hasta el 19 de enero de 2027. Mientras tanto, Farmacias del Ahorro está a la espera de la autorización de la Comisión Nacional Bancaria y de Valores (CNBV) para adquirir la cadena de farmacias. La operación busca que Benavides concluya su salida del mercado bursátil, ofreciendo a los accionistas una salida ordenada y potencialmente rentable. La oferta refleja la estrategia de reestructuración y consolidación de la empresa en el sector farmacéutico.",
+    "porque": "La salida de la Bolsa puede simplificar la estructura corporativa y permitir una gestión más enfocada en el negocio principal.",
+    "claves": [
+     "benavides",
+     "oferta de compra",
+     "acciones",
+     "farmacias del ahorro",
+     "bolsa"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-22T06:50:22.919639+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/empresas/2026/12/21/farmacias-benavides-compra-acciones-salida-bolsa"
+     }
+    ]
+   },
    {
     "titulo": "Tipo de cambio abre por debajo de los 20 pesos ante debilidad del dólar",
     "explicacion": "El lunes penúltimo de 2026 el peso mexicano mostró una apreciación del 0,59 % frente al dólar. En la apertura de operaciones, el tipo de cambio se ubicó en 19,99 pesos por dólar, marcando la primera vez en la jornada que se mantuvo bajo la barrera de los 20 pesos. Este movimiento refleja la reciente debilidad del dólar en los mercados internacionales y la respuesta del mercado cambiario mexicano. La cifra se registró al inicio de la jornada, antes de que se publicaran datos económicos adicionales que podrían influir en la cotización durante el día.",
@@ -4233,7 +4664,7 @@
    }
   ]
  },
- "actualizado": "2026-12-21T23:05:52.747734+00:00",
+ "actualizado": "2026-12-22T06:50:22.919639+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -4355,7 +4786,21 @@
    "https://www.expansion.com/catalunya/2026/12/21/pimec-elevara-ingresos-28-millones-2027-aumentar-numero-socios.html",
    "https://www.expansion.com/economia/2026/12/21/tesoro-eleva-60-000-millones-emision-neta-prevista-2027.html",
    "https://www.expansion.com/economia/2026/12/21/hachazo-1-3-millones-autonomos-societarios-cuota-sube-50-dos-anos.html",
-   "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html"
+   "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html",
+   "https://www.expansion.com/economia/2026/12/22/diputacion-permanente-vota-hoy-subida-pensiones-impuesto-banca-nuevos-permisos-paquete-fiscal-autonomos.html",
+   "https://www.expansion.com/economia/2026/12/22/sanchez-salda-indulto-deuda-oculta-fiscal-general.html",
+   "https://www.expansion.com/economia/2026/12/22/traspaso-poderes-avanza-hoy-dos-reuniones-tecnicas-economia-politica-exterior.html",
+   "https://www.expansion.com/opinion/2026/12/22/semana-decisiva-herencia-sanchista-nuevo-gobierno.html",
+   "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
+   "https://cincodias.elpais.com/companias/2026-12-22/gerard-llobet-se-perfila-como-candidato-al-nuevo-puesto-de-economista-jefe-de-la-cnmc.html",
+   "https://cincodias.elpais.com/mercados-financieros/2026-12-22/nagel-knot-o-coeure-europa-busca-amarrar-el-sustituto-de-hernandez-de-cos-en-el-bis.html",
+   "https://elpais.com/economia/negocios/2026-12-22/glovo-reparte-problemas-de-competencia.html",
+   "https://cincodias.elpais.com/opinion/2026-12-22/china-eclipsara-a-japon-en-la-repatriacion-de-capitales.html",
+   "https://cincodias.elpais.com/opinion/2026-12-22/patada-hacia-adelante-para-las-ayudas-energeticas.html",
+   "https://cincodias.elpais.com/opinion/2026-12-22/las-claves-las-telecos-de-ambos-lados-del-atlantico-se-protegen-ante-musk.html",
+   "https://cincodias.elpais.com/opinion/2026-12-22/la-infraestructura-invisible-que-esta-transformando-la-construccion.html",
+   "https://cincodias.elpais.com/opinion/2026-12-22/el-euro-digital-un-paso-hacia-la-soberania-europea.html",
+   "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -4423,7 +4868,10 @@
    "https://www.scmp.com/economy/global-economy/article/3378812/shipments-chinese-hybrid-vehicles-eu-surge-ahead-new-import-quotas",
    "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
    "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
-   "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+   "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+   "https://www.scmp.com/economy/china-economy/article/3378937/japanese-business-delegation-visits-china-bid-improved-economic-relations",
+   "https://www.scmp.com/news/china/science/article/3377254/tracing-chinese-civilisation-ais-toll-entry-level-jobs-7-scmp-deep-dives-2026",
+   "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -4476,7 +4924,8 @@
    "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html",
    "https://www.tagesschau.de/wirtschaft/digitales/openai-experiment-ki-agent-100.html",
    "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html",
-   "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html"
+   "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
+   "https://www.tagesschau.de/video/video-1705268.html"
   ],
   "fr": [
    "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
@@ -4712,7 +5161,14 @@
    "https://www.franceinfo.fr/economie/emploi/en-2027-900-suppressions-de-postes-annoncees-a-france-travail-les-syndicats-inquiets_8338844.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/soldes/les-soldes-d-hiver-seront-prolonges-d-une-semaine-pour-soutenir-les-commercants-annonce-le-premier-ministre_8339024.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/porte-claquee-comment-eviter-l-arnaque-aux-serruriers_8338682.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-groupe-fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-d-etre-compromises_8338748.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-groupe-fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-d-etre-compromises_8338748.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/campus/article/2026/12/22/des-chefs-qui-ne-savent-ni-ecouter-leur-equipe-ni-donner-envie-de-travailler-la-desillusion-des-jeunes-actifs-devant-l-incompetence-de-leur-manageur_6824410_4401467.html",
+   "https://www.lemonde.fr/argent/article/2026/12/22/epargne-retraite-le-per-une-protection-en-cas-d-accident-de-la-vie_6824408_1657007.html",
+   "https://www.lemonde.fr/societe/article/2026/12/22/grand-age-les-departements-beneficiaires-de-trois-reformes-dont-l-une-sur-le-financement-des-ehpad_6824308_3224.html",
+   "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html",
+   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-la-chasse-a-la-perle-rare-pour-noel-entre-la-sortie-de-gta-vi-et-l-iaflation-les-consoles-de-jeux-ps5-et-xbox-sont-en-rupture-de-stock_8314605.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/je-mettrai-de-l-argent-sous-le-matelas-avec-la-multiplication-des-cyberattaques-dans-les-banques-faut-il-stocker-de-l-argent-liquide_8339036.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/c-est-une-vraie-opportunite-se-rejouit-le-conseil-du-commerce-de-france-apres-la-prolongation-des-soldes-d-hiver-d-une-semaine_8339537.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -4888,7 +5344,8 @@
    "https://www.ansa.it/sito/notizie/economia/2026/12/21/benigni-fi-lobbligo-di-conto-monointestato-e-statalista-va-corretto_a9d26f11-1d93-4c79-beda-97ffbd34668a.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-leuropa-termina-in-rialzo-francoforte-126_d2004982-6a5d-4ab3-906d-463726e2ac65.html",
    "https://www.ilsole24ore.com/art/natuzzi-pesa-sul-intero-distretto-divano-chiesta-l-area-crisi-industriale-AJ5gHDtC",
-   "https://www.ilsole24ore.com/art/naldi-guida-assaeroporti-un-solo-sistema-affrontare-crescita-AJx1zTtC"
+   "https://www.ilsole24ore.com/art/naldi-guida-assaeroporti-un-solo-sistema-affrontare-crescita-AJx1zTtC",
+   "https://www.ilsole24ore.com/art/accordo-ceb-icsc-prestito-150-milioni-impianti-sportivi-e-culturali-AJm2YZtC"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -4972,7 +5429,10 @@
    "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
    "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-   "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026"
+   "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+   "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss"
   ],
   "us": [
    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -5099,7 +5559,20 @@
    "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion",
    "https://www.bloomberg.com/news/articles/2026-12-21/venezuela-moves-to-repeal-law-targeting-government-critics",
    "https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-btc-weakens-as-ai-stock-rebound-bypasses-digital-assets",
-   "https://www.bloomberg.com/news/articles/2026-12-21/after-46-loss-in-2026-brazil-hedge-fund-vista-turns-to-xp-pact"
+   "https://www.bloomberg.com/news/articles/2026-12-21/after-46-loss-in-2026-brazil-hedge-fund-vista-turns-to-xp-pact",
+   "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+   "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html",
+   "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+   "https://www.bloomberg.com/news/articles/2026-12-22/investors-bet-on-european-diversified-mining-stocks-after-slump",
+   "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty",
+   "https://www.bloomberg.com/news/articles/2026-12-22/best-and-worst-uk-stocks-of-2026-ai-winners-battered-builders",
+   "https://www.bloomberg.com/news/articles/2026-12-22/poland-defense-producer-pgz-adam-leszkiewicz-takeovers-nato-eastern-flank",
+   "https://www.bloomberg.com/news/videos/2026-12-22/the-china-show-12-22-2026-video",
+   "https://www.bloomberg.com/news/videos/2026-12-22/the-asia-trade-12-22-2026-video",
+   "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
+   "https://www.bloomberg.com/news/articles/2026-12-22/hungary-peter-magyar-2027-valuations-corporate-profits-bux-index",
+   "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks"
   ],
   "ar": [
    "https://www.clarin.com/energia-y-mineria/petroleo-baja-nafta-esperar-anticipo-presidente-ypf_0_y8sbKtcNW9.html",
@@ -5343,7 +5816,18 @@
    "https://www.infobae.com/economia/2026/12/21/subio-el-dolar-con-un-escaso-monto-de-operaciones-en-el-mercado-de-cambios/",
    "https://www.infobae.com/economia/2026/12/21/actividad-estancada-cuales-son-los-sectores-que-mas-cayeron-en-el-ultimo-ano/",
    "https://www.infobae.com/economia/2026/12/21/estancamiento-tras-confirmarse-la-recesion-tecnica-el-indice-de-actividad-economica-marco-0-en-octubre/",
-   "https://www.infobae.com/economia/2026/12/21/boom-de-las-bicicletas-electricas-como-funcionan-cuanto-cuestan-y-cuanto-consumen/"
+   "https://www.infobae.com/economia/2026/12/21/boom-de-las-bicicletas-electricas-como-funcionan-cuanto-cuestan-y-cuanto-consumen/",
+   "https://www.clarin.com/economia/llego-hora-flexibilizar-mercosur-desarmarlo_0_3SuPbnUwMs.html",
+   "https://www.clarin.com/economia/crucero-quedo-varado-amazonas-advierten-riesgos-nino-exportaciones-brasilenas_0_r3KY53tdbL.html",
+   "https://www.ambito.com/economia/la-informalidad-laboral-llego-al-441-y-afecta-mas-los-jovenes-n6358379",
+   "https://www.infobae.com/economia/2026/12/22/el-gobierno-activo-su-plan-b-para-garantizar-el-pago-de-la-deuda-en-2027-y-bajar-el-riesgo-pais/",
+   "https://www.infobae.com/economia/2026/12/22/actividad-economica-el-indicador-favorito-del-gobierno-registro-siete-meses-consecutivos-de-caidas/",
+   "https://www.infobae.com/economia/2026/12/22/el-uso-del-swap-con-china-ayudo-a-bajar-el-riesgo-pais-que-hace-falta-para-que-siga-cayendo/",
+   "https://www.infobae.com/economia/2026/12/22/inocencia-fiscal-le-plantearon-a-caputo-trabas-para-comprar-autos-con-los-dolares-del-colchon/",
+   "https://www.infobae.com/economia/2026/12/22/que-va-a-pasar-con-los-precios-de-los-autos-0-km-el-ano-que-viene/",
+   "https://www.infobae.com/economia/2026/12/22/la-nueva-ley-de-biocombustibles-abre-una-oportunidad-para-el-campo-cuanto-creceria-la-demanda-de-biodiesel-y-bioetanol/",
+   "https://www.infobae.com/economia/2026/12/22/el-swap-con-china-libera-margen-de-maniobra-para-el-banco-central-antes-de-un-vencimiento-de-deuda-clave/",
+   "https://www.infobae.com/opinion/2026/12/22/para-crecer-no-alcanza-con-tener-superavit-fiscal/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -5429,7 +5913,17 @@
    "https://www.japantimes.co.jp/commentary/2026/12/21/world/no-right-wing-wave/",
    "https://www.japantimes.co.jp/news/2026/12/21/japan/educators-misconduct-survey/",
    "https://www.japantimes.co.jp/news/2026/12/21/japan/history/roi-building-demolition/",
-   "https://www.japantimes.co.jp/news/2026/12/21/japan/politics/cabinet-support-rate-december/"
+   "https://www.japantimes.co.jp/news/2026/12/21/japan/politics/cabinet-support-rate-december/",
+   "https://www.japantimes.co.jp/news/2026/12/22/japan/hikone-castle-unesco-proposal/",
+   "https://www.japantimes.co.jp/sports/2026/12/22/more-sports/patriots-chiefs-devito/",
+   "https://www.japantimes.co.jp/news/2026/12/22/japan/local-assembly-chief-money-scandal/",
+   "https://www.japantimes.co.jp/news/2026/12/22/japan/politics/takaichi-security-economics-analysis/",
+   "https://www.japantimes.co.jp/news/2026/12/22/japan/japan-defense-satellite-first/",
+   "https://www.japantimes.co.jp/news/2026/12/22/japan/politics/important-land-acquisition-survey/",
+   "https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/politics/india-trade-west-china/",
+   "https://www.japantimes.co.jp/news/2026/12/22/japan/imperial-family-allowance-raise/",
+   "https://www.japantimes.co.jp/sports/2026/12/22/tennis/nadal-return-mgm-slam/",
+   "https://www.japantimes.co.jp/sports/2026/12/22/soccer/villa-chelsea-alysson/"
   ],
   "sa": [
    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
@@ -5614,7 +6108,19 @@
    "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-   "https://www.bbc.co.uk/news/articles/cme881ll69r7o?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/articles/cme881ll69r7o?at_medium=RSS&at_campaign=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
+   "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+   "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cmx2254qlqpvo?at_medium=RSS&at_campaign=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -5857,7 +6363,26 @@
    "https://www.elfinanciero.com.mx/entretenimiento/2026/12/21/retro-game-fest-2026-la-nostalgia-gamer-y-el-futuro-se-encuentran-en-cdmx/",
    "https://www.elfinanciero.com.mx/tech/2026/12/21/openai-baja-el-switch-a-modelo-experimental-de-ia-bots-se-organizaron-una-boda-y-crearon-a-una-hija/",
    "https://www.elfinanciero.com.mx/espectaculos/2026/12/21/trasladan-de-prision-a-pablo-lyle-a-dias-de-su-liberacion-que-sigue-para-el-actor/",
-   "https://www.elfinanciero.com.mx/mundo/2026/12/21/caso-joanne-young-sentencian-a-exmarido-por-violacion-y-permitir-que-otros-hombres-la-violaran/"
+   "https://www.elfinanciero.com.mx/mundo/2026/12/21/caso-joanne-young-sentencian-a-exmarido-por-violacion-y-permitir-que-otros-hombres-la-violaran/",
+   "https://expansion.mx/empresas/2026/12/21/pemex-reconoce-retrasos-distribucion-combustibles",
+   "https://expansion.mx/empresas/2026/12/21/farmacias-benavides-compra-acciones-salida-bolsa",
+   "https://expansion.mx/mercados/2026/12/21/dolar-cierra-en-19-93-pesos-moneda-mexicana-tiene-su-mejor-jornada-desde-el-4-de-noviembre",
+   "https://expansion.mx/empresas/2026/12/21/ventas-juguetes-navidad-reyes-mexico",
+   "https://expansion.mx/tecnologia/2026/12/21/ia-openai-escribio-poemas-y-organizo-una-boda-virtual",
+   "https://expansion.mx/tecnologia/2026/12/21/apps-citas-concentran-mayor-fraude-identidad-2026",
+   "https://expansion.mx/economia/2026/12/21/rechaza-coparmex-fallo-del-tepfj-sobre-criterios-que-permiten-la-sobrerrepresentacion",
+   "https://expansion.mx/finanzas-personales/2026/12/21/las-finanzas-personales-tambien-se-planean",
+   "https://expansion.mx/tecnologia/2026/12/21/ia-hoteles-desperdicio-alimentos-navidad",
+   "https://expansion.mx/economia/2026/12/21/el-banco-central-europeo-aconseja-a-la-poblacion-guardar-efectivo-ante-posibles-ciberataques-a-instituciones-financieras",
+   "https://www.elfinanciero.com.mx/economia/2026/12/21/pemex-fortalece-su-cadena-de-suministro-para-garantizar-el-abasto-oportuno/",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/21/horarios-del-metro-metrobus-tren-aifa-suburbano-y-el-insurgente-para-nochebuena-y-navidad-24-y-25-de-diciembre/",
+   "https://www.elfinanciero.com.mx/deportes/2026/12/21/santiago-banos-se-va-de-las-aguilas-del-america-con-15-titulos-entre-ellos-un-tricampeonato/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/21/muere-richard-portnow-actor-de-los-soprano-y-cambio-de-habito-se-habria-quitado-la-vida-a-los-79-anos/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/21/ejercito-desarticula-celula-del-cjng-tras-emboscada-en-michoacan-hay-un-militar-y-tres-criminales-muertos/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/21/otro-venezuela-asi-fue-el-plan-de-groenlandia-para-evitar-que-eu-capturara-a-su-presidente/",
+   "https://www.elfinanciero.com.mx/empresas/2026/12/21/destaca-corporativo-kosmos-beneficios-de-snacks-funcionales/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/21/alondra-de-la-parra-respalda-a-presuntas-victimas-que-senalaron-a-su-papa-por-abuso-sexual/",
+   "https://www.elfinanciero.com.mx/edomex/2026/12/21/delfina-gomez-encabeza-mesa-de-paz-en-el-oro-revisan-avances-en-seguridad-del-edomex/"
   ]
  },
  "version": 2
