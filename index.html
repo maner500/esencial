@@ -7,8 +7,8 @@
 <link rel="apple-touch-icon" href="icono.png"><link rel="icon" href="icono.png">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f7f9;--card:#fff;--ink:#101828;--mut:#5d6678;--line:#e3e6ec;--ac:#2547d0;--hot:#c2410c;color-scheme:light dark}
-@media(prefers-color-scheme:dark){:root{--bg:#0e1320;--card:#171d2d;--ink:#eef1f7;--mut:#9aa4b8;--line:#2a3247;--ac:#8ea2ff;--hot:#ff9a62}}
+:root{--bg:#f6f7f9;--card:#fff;--ink:#101828;--mut:#5d6678;--line:#e3e6ec;--ac:#2547d0;--hot:#c2410c;--ot:#0f766e;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1320;--card:#171d2d;--ink:#eef1f7;--mut:#9aa4b8;--line:#2a3247;--ac:#8ea2ff;--hot:#ff9a62;--ot:#5eead4}}
 *{box-sizing:border-box;margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.65 'Schibsted Grotesk',system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
 .w{max-width:680px;margin:auto;padding:0 18px}
@@ -26,7 +26,9 @@ select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(-
 #fecha{color:var(--mut);font-size:14px;margin:6px 2px 14px}
 article{background:var(--card);border-radius:18px;padding:22px 20px;margin-bottom:14px;border:1px solid var(--line)}
 article.hot{border-top:4px solid var(--hot)}
-.tag.pais{color:var(--ac);margin-right:6px}
+.tag.pais,.tag.otro,.tag.tema{margin-right:6px}
+.tag.pais{color:var(--ac)}
+.tag.otro,.tag.tema{color:var(--ot)}
 .tag{display:inline-block;color:var(--hot);border:1.5px solid;border-radius:99px;font-size:13px;font-weight:700;padding:0 10px;margin-bottom:10px}
 .hora{display:block;color:var(--mut);font-size:13px;margin-bottom:8px}
 .barra{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:3}
@@ -48,7 +50,7 @@ footer{color:var(--mut);font-size:13px;padding:16px 0 30px}
 <nav><div class="w">
 <select id="pais" aria-label="País"></select>
 <input id="q" type="search" placeholder="Buscar: Nvidia, inflación…" aria-label="Buscar" hidden>
-<select id="tema" aria-label="Tema"><option>Economía</option><option disabled>Deportes (pronto)</option><option disabled>Política (pronto)</option><option disabled>Inteligencia Artificial (pronto)</option></select>
+<select id="tema" aria-label="Tema"><option value="economia">Economía</option><option value="ia">Inteligencia Artificial</option><option disabled>Deportes (pronto)</option><option disabled>Política (pronto)</option></select>
 </div></nav>
 <main class="w"><p id="fecha"></p><div id="lista"></div>
 <footer>Resúmenes escritos por una IA. Pueden contener errores: comprueba las fuentes antes de tomar decisiones.</footer></main>
@@ -60,12 +62,18 @@ footer{color:var(--mut);font-size:13px;padding:16px 0 30px}
 <script>
 const P={todos:'Últimas noticias (todos)',es:'España',us:'Estados Unidos',cn:'China',de:'Alemania',fr:'Francia',it:'Italia',gb:'Reino Unido',ar:'Argentina',jp:'Japón',sa:'Arabia Saudita',mx:'México'};
 const sel=document.getElementById('pais'),lista=document.getElementById('lista'),fecha=document.getElementById('fecha');
-for(const[k,v]of Object.entries(P))sel.add(new Option(v,k));
-sel.value='todos';
-try{const g=localStorage.getItem('pais');if(P[g])sel.value=g}catch(e){}
+const PIA=['us','cn'];
+
 let datos=null,modo='inicio',pag=1;const POR=50;
 const q=document.getElementById('q'),tema=document.getElementById('tema');
 const norm=t=>(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const TEMAS={economia:'Economía',ia:'Inteligencia Artificial'};
+function llenar(){
+ let g=sel.value;if(!g)try{g=localStorage.getItem('pais')}catch(e){}
+ sel.textContent='';
+ for(const[k,v]of Object.entries(P))if(k==='todos'||tema.value==='economia'||PIA.includes(k))sel.add(new Option(v,k));
+ sel.value=[...sel.options].some(o=>o.value===g)?g:'todos';
+}
 function el(t,txt,c,padre){const e=document.createElement(t);if(txt)e.textContent=txt;if(c)e.className=c;padre&&padre.append(e);return e}
 const f=d=>new Date(d).toLocaleString('es-ES',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
 function modoSet(m){
@@ -77,19 +85,20 @@ function modoSet(m){
 function pintar(){
  lista.textContent='';if(!datos)return;
  fecha.textContent=datos.actualizado?'Actualizado el '+f(datos.actualizado):'';
- const ps=datos.paises||{},B=modo==='buscar',T=B||sel.value==='todos';
- const todas=Object.entries(ps).flatMap(([k,l])=>l.map(x=>({...x,_p:P[k]}))).sort((a,b)=>b.fecha.localeCompare(a.fecha));
+ const ps=datos.paises||{},B=modo==='buscar',T=B||sel.value==='todos',tm=tema.value,otro=tm==='ia'?'economia':'ia';
+ const todas=Object.entries(ps).flatMap(([k,l])=>l.map(x=>({...x,_p:P[k],_k:k,temas:x.temas||['economia']}))).sort((a,b)=>b.fecha.localeCompare(a.fecha));
  let n;
  if(B){
   const w=norm(q.value).split(/\s+/).filter(Boolean);
   if(!w.length){el('p','Escribe una palabra para buscar, por ejemplo Nvidia o inflación.','vacio',lista);return}
   n=todas.filter(x=>{const h=norm([x.titulo,x.explicacion,(x.claves||[]).join(' ')].join(' '));return w.every(k=>h.includes(k))});
- }else n=sel.value==='todos'?todas:ps[sel.value]||[];
+ }else n=todas.filter(x=>x.temas.includes(tm)&&(sel.value==='todos'||x._k===sel.value));
  if(!n.length){el('p',B?'No hay noticias con esas palabras.':datos.actualizado?'No hay noticias esenciales ahora mismo. Vuelve más tarde.':'Todavía no hay noticias. Ejecuta la primera actualización en GitHub.','vacio',lista);return}
  const pags=Math.ceil(n.length/POR);pag=Math.min(pag,pags);
  for(const x of n.slice((pag-1)*POR,pag*POR)){
   const a=el('article',0,x.relevante?'hot':'',lista);
   if(T)el('span',x._p,'tag pais',a);
+  if(B)for(const t of x.temas)el('span',TEMAS[t],'tag tema',a);else if(x.temas.includes(otro))el('span','También afecta a '+TEMAS[otro],'tag otro',a);
   if(x.relevante)el('span','Relevante','tag',a);
   if(x.fecha)el('span','Publicada el '+f(x.fecha),'hora',a);
   el('h2',x.titulo,'',a);el('p',x.explicacion,'',a);
@@ -108,8 +117,9 @@ function pintar(){
 }
 function cargar(){fetch('noticias.json?'+Date.now()).then(r=>r.json()).then(d=>{datos=d;pintar()}).catch(()=>{lista.textContent='';el('p','No se han podido cargar las noticias. Revisa tu conexión y recarga.','vacio',lista)})}
 sel.onchange=()=>{try{localStorage.setItem('pais',sel.value)}catch(e){}pag=1;pintar();scrollTo(0,0)};
+tema.onchange=()=>{llenar();pag=1;pintar();scrollTo(0,0)};
 q.oninput=()=>{pag=1;pintar()};document.getElementById('lupa').onclick=()=>modoSet('buscar');
 document.addEventListener('visibilitychange',()=>{document.hidden||cargar()});
 document.getElementById('inicio').onclick=()=>{modo==='buscar'?modoSet('inicio'):scrollTo({top:0,behavior:'smooth'});cargar()};
-cargar();
+llenar();cargar();
 </script></body></html>
