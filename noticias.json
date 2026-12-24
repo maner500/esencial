@@ -665,6 +665,78 @@
   ],
   "us": [
    {
+    "titulo": "Los precios del diésel bajan por debajo de los 5 dólares",
+    "explicacion": "Los precios del diésel han descendido por debajo de los 5 dólares, una caída que no se veía desde hace varios meses. Esta reducción alivia la presión sobre los costos de transporte, que había sido una de las causas principales del aumento de la inflación. Las empresas de transporte, los fabricantes y los agricultores, que habían trasladado el alto costo del combustible a sus clientes, podrían ver una disminución de sus precios finales. La bajada del diésel también puede mejorar la competitividad de los productos exportados y reducir el gasto de los consumidores en movilidad. Sin embargo, la tendencia dependerá de la evolución del mercado energético y de la política de precios del crudo.",
+    "porque": "Importa porque el diésel afecta directamente a la inflación y a los costos de varios sectores productivos.",
+    "claves": [
+     "diésel",
+     "inflación",
+     "transporte",
+     "manufactura",
+     "agricultura"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-24T23:03:23.151897+00:00",
+    "fuentes": [
+     {
+      "medio": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Acciones y monedas de mercados emergentes suben tras prórroga del alto el fuego comercial EE.UU.-China",
+    "explicacion": "Los mercados emergentes registraron ganancias en sus bolsas y sus monedas se apreciaron después de que Estados Unidos y China acordaran extender su alto el fuego comercial por seis meses más. La extensión del acuerdo reduce la incertidumbre sobre posibles restricciones comerciales y abre la puerta a un entorno más estable para el intercambio internacional. Los inversores, al percibir menor riesgo, aumentaron su apetito por activos considerados más riesgosos, impulsando tanto acciones como divisas de economías en desarrollo. Esta dinámica favorece la entrada de capitales y puede estimular el crecimiento económico en esas regiones, siempre que se mantenga la estabilidad del acuerdo.",
+    "porque": "La noticia es relevante porque la estabilidad comercial entre EE.UU. y China influye en la confianza de los inversores y en la financiación de los mercados emergentes.",
+    "claves": [
+     "mercados emergentes",
+     "acciones",
+     "monedas",
+     "ee.uu.",
+     "china",
+     "alto fuego comercial"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-24T23:03:23.151897+00:00",
+    "fuentes": [
+     {
+      "medio": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended"
+     }
+    ]
+   },
+   {
+    "titulo": "Acciones de minerales de tierras raras se recuperan tras anuncio de Trump sobre restricciones a chips",
+    "explicacion": "Las acciones vinculadas a minerales de tierras raras experimentaron una recuperación después de que el presidente Donald Trump anunciara su intención de firmar una ley que impondrá nuevas restricciones a la exportación de chips avanzados. El anuncio reavivó la preocupación de posibles represalias de China, lo que provocó una reacción inicial negativa en el sector. Sin embargo, la expectativa de una mayor demanda interna de estos minerales para cumplir con la normativa ha impulsado el repunte de las acciones. Los inversores están evaluando el impacto de la medida en la cadena de suministro de semiconductores y en la competitividad de la industria nacional.",
+    "porque": "Es importante porque las restricciones a la exportación de chips pueden alterar la cadena de suministro global y afectar a industrias que dependen de tierras raras.",
+    "claves": [
+     "tierras raras",
+     "acciones",
+     "chips",
+     "restricciones",
+     "trump",
+     "china"
+    ],
+    "temas": [
+     "economia",
+     "ia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-24T23:03:23.151897+00:00",
+    "fuentes": [
+     {
+      "medio": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension"
+     }
+    ]
+   },
+   {
     "titulo": "SpaceX propone colocar centros de datos en órbita",
     "explicacion": "Se plantea la idea de ubicar centros de datos en el espacio para evitar la oposición local y satisfacer la creciente demanda de capacidad de cómputo. La propuesta sugiere lanzar servidores al espacio, aprovechando la ausencia de población y la posibilidad de enfriamiento natural. La iniciativa aún está en fase de planificación y no se han detallado los costos ni la viabilidad técnica completa. La idea refleja la búsqueda de soluciones innovadoras para la expansión de la infraestructura digital.",
     "porque": "Podría cambiar la forma en que se construyen y operan los centros de datos, reduciendo conflictos locales y abriendo nuevos mercados espaciales.",
@@ -7344,6 +7416,120 @@
   ],
   "ar": [
    {
+    "titulo": "Gobierno usa 10% de reservas para pagar al FMI y bonos",
+    "explicacion": "El Tesoro informó que el día de hoy se abonaron 330 millones de dólares al Fondo Monetario Internacional y que el 9 de enero se deberán pagar bonos por 4.400 millones de dólares. Para cubrir parte de esos compromisos, el Estado comprará 1.800 millones de dólares al Banco Central de la República Argentina, lo que representa alrededor del diez por ciento de las reservas brutas del país. Esta operación reduce la disponibilidad de divisas para otras necesidades y muestra la presión fiscal que enfrenta el gobierno para honrar sus deudas externas.",
+    "porque": "Reduce las reservas internacionales y evidencia la tensión fiscal del gobierno.",
+    "claves": [
+     "fmi",
+     "bonos",
+     "reservas",
+     "tesoro",
+     "bcr"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": true,
+    "fecha": "2026-12-24T23:03:23.151897+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/pagos-fmi-bonistas-gobierno-usara-equivalente-10-reservas-brutas_0_ZDPy09SudU.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Gobiernos provinciales aumentan impuesto inmobiliario por caída de ingresos",
+    "explicacion": "Las provincias registraron una disminución en la recaudación del impuesto a los ingresos brutos, un tributo estrechamente ligado al nivel de actividad económica. Para compensar la pérdida, se incrementaron los gravámenes sobre el patrimonio inmobiliario, elevando la carga tributaria sobre los bienes raíces. Además, la contribución de la Nación a las arcas provinciales se redujo, lo que obliga a los gobiernos locales a buscar fuentes alternativas de ingresos para equilibrar sus finanzas.",
+    "porque": "Compensa la caída de ingresos y la menor transferencia federal, afectando la capacidad de gasto provincial.",
+    "claves": [
+     "provincias",
+     "impuesto inmobiliario",
+     "ingresos brutos",
+     "finanzas públicas"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-24T23:03:23.151897+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/caida-actividad-gobernadores-reforzaron-ingresos-impuesto-inmobiliario-mantener-cuentas_0_3NL21Tgfty.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Solo una rama industrial creció bajo Milei; desafío para 2027",
+    "explicacion": "Un estudio privado analizó la evolución de los distintos sectores de la economía durante los tres años de gestión del presidente Milei. Los resultados mostraron que únicamente una rama de la industria logró registrar crecimiento, mientras que los demás sectores se mantuvieron estancados o retrocedieron. El informe subraya la necesidad de diversificar el impulso económico más allá de los rubros que dependen de las exportaciones, con miras a lograr un crecimiento sostenido de cara a 2027.",
+    "porque": "Destaca la dependencia de sectores exportadores y la urgencia de ampliar el crecimiento industrial.",
+    "claves": [
+     "industria",
+     "crecimiento",
+     "exportaciones",
+     "milei",
+     "sector"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-24T23:03:23.151897+00:00",
+    "fuentes": [
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/industria-solo-una-rama-logro-crecer-los-tres-anos-la-gestion-milei-cual-es-el-desafio-cara-2027-n6359592"
+     }
+    ]
+   },
+   {
+    "titulo": "La Bolsa de Buenos Aires sube y las reservas del BCRA superan los USD 53.000 millones",
+    "explicacion": "El índice MSCI Merval avanzó un 0,4% en una jornada con menor participación, mientras que los principales indicadores de Wall Street registraron ganancias de hasta el 0,9%. El riesgo país se mantuvo en 791 puntos. En paralelo, los activos del Banco Central de la República Argentina crecieron más de USD 300 millones gracias a nuevos desembolsos de organismos internacionales, lo que llevó a que las reservas internacionales alcanzaran los USD 53.000 millones, nivel no visto desde 2019.",
+    "porque": "Indica una mejora en la posición de liquidez del país y refuerza la confianza de los inversores locales e internacionales.",
+    "claves": [
+     "bolsa porteña",
+     "msci merval",
+     "reservas",
+     "bcr",
+     "riesgo país"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-24T23:03:23.151897+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/24/la-bolsa-portena-subio-en-una-rueda-reducida-y-las-reservas-rozaron-los-usd-53000-millones-por-primera-vez-desde-2019/"
+     }
+    ]
+   },
+   {
+    "titulo": "Depósitos privados en dólares rompen récord histórico desde la convertibilidad",
+    "explicacion": "Los depósitos privados en dólares alcanzaron los USD 45.000 millones, estableciendo un nuevo máximo desde la época de la convertibilidad. En el último mes, estas colocaciones en efectivo aumentaron en USD 2.236 millones, reflejando la preferencia de los ahorristas por proteger su capital ante la incertidumbre, a pesar de la reciente estabilización del tipo de cambio. Este comportamiento sugiere una mayor demanda de activos en moneda fuerte como refugio ante posibles riesgos macroeconómicos.",
+    "porque": "Muestra la tendencia de los ahorristas a buscar refugio en dólares, lo que puede presionar la oferta de divisas y afectar la política cambiaria.",
+    "claves": [
+     "depósitos dólares",
+     "récord histórico",
+     "convertibilidad",
+     "cobertura",
+     "tipo de cambio"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-24T23:03:23.151897+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/24/los-depositos-privados-en-dolares-superaron-los-usd-45000-millones-y-marcaron-un-nuevo-record-desde-la-convertibilidad/"
+     }
+    ]
+   },
+   {
     "titulo": "EE.UU. aumenta récord de exportaciones de harina de soja, presiona a Argentina",
     "explicacion": "Estados Unidos alcanzó un récord de 18,4 millones de toneladas de harina de soja exportadas y proyecta elevar los embarques a 20,6 millones en el próximo ciclo. La expansión de su capacidad industrial y logística le permite consolidar su presencia en mercados clave, incrementando la oferta internacional. Este aumento intensifica la competencia para los productores argentinos, que deben enfrentar precios más competitivos y buscar mejoras en productividad para mantener su cuota de mercado. La mayor disponibilidad del producto estadounidense también puede influir en los precios internacionales y en la balanza comercial del sector agroexportador argentino.",
     "porque": "Afecta la competitividad de la agroindustria argentina y la balanza comercial del país.",
@@ -9780,6 +9966,37 @@
   ],
   "mx": [
    {
+    "titulo": "Inflación moderada y jitomate sin margen en supermercados",
+    "explicacion": "La Secretaría de Hacienda informó que la inflación en México se mantiene moderada y anunció un acuerdo con productores y cadenas comerciales para que los supermercados vendan jitomate al precio de productor durante tres semanas, sin añadir margen de ganancia. Esta medida busca aliviar la presión de precios en la canasta básica y demostrar la coordinación entre gobierno y sector privado para contener la inflación alimentaria.",
+    "porque": "Reduce el costo de un alimento básico y muestra una acción directa contra la inflación.",
+    "claves": [
+     "inflación",
+     "méxico",
+     "jitomate",
+     "supermercados",
+     "hacienda"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": true,
+    "fecha": "2026-12-24T23:03:23.151897+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/economia/2026/12/24/inflacion-en-mexico-es-moderada-dice-hacienda-acuerda-con-supermercados-vender-jitomate-a-precio-de-productor"
+     },
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/empresas/2026/12/24/crt-5g-llegue-mexico-nueva-licitacion"
+     },
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/economia/2026/12/24/informalidad-laboral-sube-a-55-4-y-se-anticipa-mayor-presion-en-2027-por-salario-minimo-y-jornada-laboral"
+     }
+    ]
+   },
+   {
     "titulo": "México supera 113 millones de líneas móviles vinculadas",
     "explicacion": "El 22 de diciembre, la Comisión Reguladora de Telecomunicaciones informó que el país alcanzó 113 millones 73 mil 978 líneas móviles vinculadas. Este número representa un 94,2 % por encima de la proyección de líneas activas que se había establecido para la fecha. El crecimiento refleja la expansión de la cobertura de telefonía móvil y la mayor adopción de dispositivos inteligentes en la población. También indica que los operadores están ampliando sus redes para atender la demanda creciente de servicios de datos y voz. La cifra sitúa a México entre los mercados con mayor penetración móvil en América Latina.",
     "porque": "Muestra la fortaleza del sector telecom y la conectividad de la población.",
@@ -11071,7 +11288,7 @@
    }
   ]
  },
- "actualizado": "2026-12-24T17:20:15.375915+00:00",
+ "actualizado": "2026-12-24T23:03:23.151897+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -11260,7 +11477,8 @@
    "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
    "https://www.expansion.com/economia/2026/12/24/boe-publica-reales-decretos-subir-pensiones-prorrogar-impuesto-banca.html",
    "https://elpais.com/economia/2026-12-24/el-boe-activa-los-ultimos-decretos-de-proteccion-social.html",
-   "https://elpais.com/economia/negocios/2026-12-24/toneladas-de-hortalizas-con-una-segunda-vida-la-start-up-que-aprovecha-la-verdura-que-iba-para-compost.html"
+   "https://elpais.com/economia/negocios/2026-12-24/toneladas-de-hortalizas-con-una-segunda-vida-la-start-up-que-aprovecha-la-verdura-que-iba-para-compost.html",
+   "https://www.expansion.com/economia/2026/12/24/rey-alerta-perdida-adquisitivo-crisis-vivienda.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -11792,7 +12010,12 @@
    "https://www.franceinfo.fr/economie/greve/a-cause-d-une-greve-a-l-opera-de-paris-les-representations-des-24-et-25-decembre-annulees_8342819.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/certains-vont-croire-que-le-loup-est-vegan-des-eleveurs-ovins-d-auvergne-rhone-alpes-denoncent-la-nouvelle-publicite-d-intermarche-avec-le-loup-mal-aime_8342732.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/culture/cinema/records-de-frequentation-dans-les-cinemas-en-2026_8342735.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/il-n-y-a-plus-aucun-foyer-de-grippe-aviaire-en-france-mais-le-risque-reste-eleve-selon-la-ministre-de-l-agriculture_8342711.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/il-n-y-a-plus-aucun-foyer-de-grippe-aviaire-en-france-mais-le-risque-reste-eleve-selon-la-ministre-de-l-agriculture_8342711.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html",
+   "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html",
+   "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html",
+   "https://www.franceinfo.fr/economie/immobilier/haute-garonne-une-bataille-judiciaire-longue-de-dix-ans-pour-des-coproprietaires_8343440.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -12058,7 +12281,8 @@
    "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-resta-in-leggero-rialzo-stellantis-positiva-a-parigi_b237e94c-659c-408d-953c-247532250ec0.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/24/il-gas-inverte-la-rotta-e-scende-24-sotto-i-65-euro-al-megawattora_1d48136b-8548-45e6-b700-a1cd8ce3cb2b.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/24/adusbef-su-cenone-vigilia-e-pranzo-di-natale-stangata-da-100-milioni-di-euro_4a62bcf7-e283-4834-a85e-d2531b04c786.html",
-   "https://www.ansa.it/sito/notizie/economia/2026/12/24/a-natale-1-italiano-su-5-dona-cibo-per-le-persone-in-difficolta_7098457c-262a-47c5-9a76-4bde3d63fe72.html"
+   "https://www.ansa.it/sito/notizie/economia/2026/12/24/a-natale-1-italiano-su-5-dona-cibo-per-le-persone-in-difficolta_7098457c-262a-47c5-9a76-4bde3d63fe72.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -12178,7 +12402,9 @@
    "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
-   "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss"
   ],
   "us": [
    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -12497,7 +12723,21 @@
    "https://www.bloomberg.com/news/newsletters/2026-12-24/national-sovereignty-for-sale",
    "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
    "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
-   "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season"
+   "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
+   "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+   "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+   "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+   "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+   "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+   "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+   "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+   "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
+   "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+   "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
+   "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
+   "https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video"
   ],
   "ar": [
    "https://www.clarin.com/energia-y-mineria/petroleo-baja-nafta-esperar-anticipo-presidente-ypf_0_y8sbKtcNW9.html",
@@ -12892,7 +13132,18 @@
    "https://www.infobae.com/economia/2026/12/24/un-ex-participante-de-bake-off-mostro-su-vida-trabajando-en-un-hotel-en-dinamarca-cuanto-ganaba-y-por-que-se-viralizo/",
    "https://www.infobae.com/economia/2026/12/24/mas-cara-o-mas-barata-cuanto-cuesta-la-mesa-navidena-en-2026-y-como-se-movio-el-precio-de-cada-producto-en-el-ultimo-ano/",
    "https://www.infobae.com/economia/2026/12/24/se-podra-solicitar-la-devolucion-del-30-de-impuestos-por-gastos-en-el-exterior-quienes-estan-habilitados-y-como-hacer-el-tramite/",
-   "https://www.infobae.com/opinion/2026/12/24/wanda-icardi-y-los-papeles-que-se-firman-tarde/"
+   "https://www.infobae.com/opinion/2026/12/24/wanda-icardi-y-los-papeles-que-se-firman-tarde/",
+   "https://www.clarin.com/economia/pagos-fmi-bonistas-gobierno-usara-equivalente-10-reservas-brutas_0_ZDPy09SudU.html",
+   "https://www.clarin.com/economia/caida-actividad-gobernadores-reforzaron-ingresos-impuesto-inmobiliario-mantener-cuentas_0_3NL21Tgfty.html",
+   "https://www.clarin.com/economia/despues-reclamo-gremio-bcra-dio-asueto-31-diciembre-abriran-bancos_0_ReGzWcFSDB.html",
+   "https://www.clarin.com/economia/banco-central-lanzo-moneda-especial-cataratas-iguazu-cuesta-comprarla_0_ptcy2MtDNO.html",
+   "https://www.ambito.com/economia/industria-solo-una-rama-logro-crecer-los-tres-anos-la-gestion-milei-cual-es-el-desafio-cara-2027-n6359592",
+   "https://www.ambito.com/economia/plazo-fijo-diciembre-que-banco-paga-2415-tna-y-como-quedan-los-grandes-n6359171",
+   "https://www.ambito.com/economia/devolucion-del-30-del-dolar-tarjeta-como-deducirla-del-impuesto-las-ganancias-y-pedirla-traves-arca-n6359555",
+   "https://www.infobae.com/economia/2026/12/24/la-bolsa-portena-subio-en-una-rueda-reducida-y-las-reservas-rozaron-los-usd-53000-millones-por-primera-vez-desde-2019/",
+   "https://www.infobae.com/economia/2026/12/24/los-depositos-privados-en-dolares-superaron-los-usd-45000-millones-y-marcaron-un-nuevo-record-desde-la-convertibilidad/",
+   "https://www.infobae.com/economia/2026/12/24/cerro-una-fabrica-en-pilar-una-textil-que-abastecia-a-las-marcas-mas-grandes-del-pais-despidio-a-sus-empleados/",
+   "https://www.infobae.com/economia/2026/12/24/pedir-caipirina-y-queijo-na-brasa-a-los-vendedores-ambulantes-en-las-playas-brasil-desde-el-celular-como-funciona-el-sistema/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -13031,7 +13282,8 @@
    "https://www.japantimes.co.jp/news/2026/12/24/japan/society/japan-police-improper-drivers-license-use/",
    "https://www.japantimes.co.jp/business/2026/12/24/japan-shareholder-rights-curb/",
    "https://www.japantimes.co.jp/business/2026/12/24/toyota-sales-fall-tenth-month/",
-   "https://www.japantimes.co.jp/news/2026/12/24/japan/recovery-work-train-derailment-tokyo/"
+   "https://www.japantimes.co.jp/news/2026/12/24/japan/recovery-work-train-derailment-tokyo/",
+   "https://www.japantimes.co.jp/news/2026/12/25/japan/history/taisho-era-end-christmas-1926/"
   ],
   "sa": [
    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
@@ -13326,7 +13578,17 @@
    "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
    "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss"
+   "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+   "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+   "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -13739,7 +14001,27 @@
    "https://www.elfinanciero.com.mx/nacional/2026/12/24/denuncias-de-abuso-infantil-contra-manelick-de-la-parra-fiscalia-cdmx-abre-investigacion-de-oficio/",
    "https://www.elfinanciero.com.mx/estados/2026/12/24/accidentes-carreteros-previo-a-navidad-explosion-de-pipa-en-nayarit-deja-2-personas-muertas/",
    "https://www.elfinanciero.com.mx/transporte-y-movilidad/2026/12/24/pago-electronico-mejoraria-la-operacion-del-transporte-publico-en-hermosillo-durante-2027-mih/",
-   "https://www.elfinanciero.com.mx/food-and-drink/2026/12/24/que-tan-saludable-es-comer-pavo/"
+   "https://www.elfinanciero.com.mx/food-and-drink/2026/12/24/que-tan-saludable-es-comer-pavo/",
+   "https://expansion.mx/economia/2026/12/24/inflacion-en-mexico-es-moderada-dice-hacienda-acuerda-con-supermercados-vender-jitomate-a-precio-de-productor",
+   "https://expansion.mx/bespoke-ad/2026/12/24/como-activar-tarjeta-tengo-y-donde-usarla",
+   "https://expansion.mx/tecnologia/2026/12/24/realme-16-pro-edicion-harry-potter-caracteristicas-serie-hbo",
+   "https://expansion.mx/finanzas-personales/2026/12/24/bancos-cierre-2027-fechas-sin-servicio",
+   "https://expansion.mx/empresas/2026/12/24/crt-5g-llegue-mexico-nueva-licitacion",
+   "https://expansion.mx/economia/2026/12/24/informalidad-laboral-sube-a-55-4-y-se-anticipa-mayor-presion-en-2027-por-salario-minimo-y-jornada-laboral",
+   "https://expansion.mx/tecnologia/2026/12/24/prohiben-venta-lentes-meta-paises-bajos-privacidad-multas",
+   "https://expansion.mx/empresas/2026/12/24/ultima-oportunidad-registrar-linea-telefonica-fecha-limite",
+   "https://expansion.mx/finanzas-personales/2026/12/24/abren-bancos-31-de-diciembre-1-enero-semana-ano-nuevo-mexico",
+   "https://expansion.mx/empresas/2026/12/24/carlos-slim-compras-empresas-mexico-2026",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/24/muere-dereck-joven-de-21-anos-tras-explosion-de-pirotecnia-en-san-juan-de-aragon-estado-de-salud-de-las-victimas/",
+   "https://www.elfinanciero.com.mx/nacional/2026/12/24/sheinbaum-lanza-un-mensaje-de-navidad-a-los-mexicanos-recuerden-que-lo-mas-importante-es-el-amor-al-projimo/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/24/no-se-puede-censurar-sergio-rodriguez-habla-tras-acusacion-por-apologia-del-delito/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/24/poncho-de-nigris-recibe-aviso-legal-de-bellakath-tras-entrevista-con-yetus/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/24/que-paso-con-pablo-lyle-la-cronologia-del-caso-del-actor/",
+   "https://www.elfinanciero.com.mx/salud/2026/12/24/imss-da-recomendaciones-para-tomar-ponche-de-manera-saludable-y-prepararlo-con-o-sin-azucar/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/24/migrantes-dejan-el-sueno-americano-y-celebran-navidad-en-tapachula/",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/24/candidatos-de-morena-para-elecciones-2027-por-alcaldia-en-cdmx/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/24/trump-no-descarta-una-intervencion-militar-en-cuba-en-2027-en-dos-semanas-lo-averiguaremos/",
+   "https://www.elfinanciero.com.mx/deportes/2026/12/24/israel-reyes-juega-como-capitan-del-america-en-amistoso-tras-polemica-por-supuesto-dopaje/"
   ],
   "us:ia": [
    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -13843,7 +14125,11 @@
    "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
    "https://www.wired.com/story/expired-tired-wired-ai-religion/",
    "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
-   "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
+   "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+   "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+   "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
   ],
   "cn:ia": [
    "https://www.scmp.com/tech/tech-trends/article/3379019/jdcom-throws-lifeline-dreame-protect-suppliers-jobs-and-robot-vacuum-tech",
