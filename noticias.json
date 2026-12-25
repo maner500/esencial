@@ -2959,6 +2959,101 @@
   ],
   "cn": [
    {
+    "titulo": "Tencent integra el laboratorio Youtu a sus unidades de negocio",
+    "explicacion": "Tencent anunció que reestructura Youtu Lab, uno de sus primeros centros de investigación en inteligencia artificial, y que sus equipos pasarán a formar parte de las divisiones existentes, como la de Cloud. La medida busca acercar la investigación a los productos y servicios comerciales, eliminando la estructura independiente del laboratorio. Con esta integración, los avances en IA podrán incorporarse más rápidamente a la oferta de la compañía, potenciando su plataforma en la nube y otras áreas de negocio. La decisión también responde a informes internos que indicaban la disolución del laboratorio como unidad autónoma.",
+    "porque": "Acelera la aplicación comercial de la IA y refuerza la estrategia de nube de Tencent.",
+    "claves": [
+     "tencent",
+     "youtu lab",
+     "ia",
+     "cloud",
+     "reestructuración"
+    ],
+    "temas": [
+     "ia",
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T21:22:21.626701+00:00",
+    "fuentes": [
+     {
+      "medio": "TechNode",
+      "url": "https://technode.com/2026/12/26/tencent-restructures-pioneering-ai-research-lab-youtu-to-bring-research-closer-to-products/"
+     }
+    ]
+   },
+   {
+    "titulo": "Alibaba lanza HappyShrimp 2.0, modelo de IA para crear música de hasta 10 minutos",
+    "explicacion": "Alibaba presentó HappyShrimp 2.0, una versión mejorada de su modelo de generación musical con IA. El nuevo sistema puede producir canciones de hasta diez minutos y reproducir estilos vocales, acentos regionales y pronunciaciones específicas. Además, permite crear duetos con dos voces distintas, asignando a cada una partes de la canción mediante instrucciones en lenguaje natural. Esta capacidad abre posibilidades para creadores de contenido, publicidad y entretenimiento, ofreciendo una herramienta flexible para producir música personalizada sin necesidad de cantantes humanos.",
+    "porque": "Amplía las oportunidades de negocio en contenidos digitales y reduce costos de producción musical.",
+    "claves": [
+     "alibaba",
+     "happyshrimp",
+     "ia",
+     "música",
+     "generación"
+    ],
+    "temas": [
+     "ia",
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T21:22:21.626701+00:00",
+    "fuentes": [
+     {
+      "medio": "TechNode",
+      "url": "https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks/"
+     }
+    ]
+   },
+   {
+    "titulo": "DeepSeek ofrece API de búsqueda de imágenes al mismo precio que la de texto",
+    "explicacion": "DeepSeek ha incorporado la búsqueda de imágenes a su Search API, permitiendo a los desarrolladores recuperar imágenes mediante descripciones de texto, imágenes de referencia o áreas seleccionadas dentro de una imagen. El motor propietario de DeepSeek combina la imagen con instrucciones textuales adicionales para refinar los resultados, y cada consulta puede devolver varios resultados. La novedad se ofrece al mismo costo que la búsqueda de texto, facilitando la creación de aplicaciones que integren visión e IA sin incrementar los gastos.",
+    "porque": "Facilita la integración de capacidades visuales en aplicaciones, impulsando la adopción de servicios de IA.",
+    "claves": [
+     "deepseek",
+     "api",
+     "búsqueda de imágenes",
+     "ia",
+     "desarrolladores"
+    ],
+    "temas": [
+     "ia",
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T21:22:21.626701+00:00",
+    "fuentes": [
+     {
+      "medio": "TechNode",
+      "url": "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/"
+     }
+    ]
+   },
+   {
+    "titulo": "Wu Yonghui, exjefe de IA de ByteDance, se prepara para abandonar la empresa",
+    "explicacion": "Wu Yonghui, quien dirigió la división de inteligencia artificial de ByteDance y anteriormente trabajó en Google DeepMind, está a punto de dejar la compañía matriz de TikTok. La salida se produce apenas dos semanas después de haber renunciado a su cargo de liderazgo. Según fuentes cercanas, Wu regresará a Silicon Valley por motivos personales y familiares. Su partida marca el fin de una etapa en la que lideró proyectos de IA dentro de la empresa china, y abre la posibilidad de que busque nuevas oportunidades en el sector tecnológico de EE. UU. La noticia se basa en información de personas familiarizadas con la situación.",
+    "porque": "Su salida puede influir en la dirección de los proyectos de IA de ByteDance y refleja la movilidad de talento entre China y EE. UU.",
+    "claves": [
+     "wu yonghui",
+     "bytedance",
+     "inteligencia artificial",
+     "silicon valley",
+     "tiktok"
+    ],
+    "temas": [
+     "ia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T21:22:21.626701+00:00",
+    "fuentes": [
+     {
+      "medio": "TechNode",
+      "url": "https://technode.com/2026/12/26/former-bytedance-ai-chief-wu-yonghui-reportedly-set-to-leave-company/"
+     }
+    ]
+   },
+   {
     "titulo": "Proveedores estadounidenses de datos de IA abandonan China",
     "explicacion": "Varios proveedores estadounidenses de datos para entrenar inteligencia artificial están dejando el mercado chino debido a la presión política creciente. La startup SourceX, entre otras, ha cesado sus relaciones comerciales con compañías chinas, señalando que el entorno regulatorio dificulta continuar. Esta salida forma parte de una rivalidad tecnológica más amplia entre EE. UU. y China, que ya afecta a los chips avanzados y ahora se extiende al conocimiento humano necesario para entrenar modelos de IA.",
     "porque": "Muestra cómo la tensión geopolítica está alterando la cadena de suministro de datos de IA, un recurso clave para el desarrollo de modelos avanzados.",
@@ -4573,6 +4668,29 @@
    }
   ],
   "fr": [
+   {
+    "titulo": "Bercy encarga a cuatro economistas propuestas para reducir el déficit antes de la presidencial 2027",
+    "explicacion": "El Ministerio de Finanzas y el de Economía de Francia han pedido a cuatro expertos que elaboren medidas concretas para disminuir el déficit público. La iniciativa busca colocar la cuestión de las finanzas públicas en el centro del debate electoral, ya que según el gobierno, la mayoría de los candidatos la ha dejado de lado. Los economistas presentarán sus ideas en los próximos meses, intentando influir en el programa de los aspirantes a la presidencia de 2027.",
+    "porque": "El déficit afecta la estabilidad fiscal y la credibilidad internacional de Francia, y puede influir en la agenda de los candidatos presidenciales.",
+    "claves": [
+     "bercy",
+     "déficit",
+     "finanzas públicas",
+     "elecciones presidenciales",
+     "economía"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T21:22:21.626701+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html"
+     }
+    ]
+   },
    {
     "titulo": "TF1 compra M6 y obliga a la TV lineal a reinventarse",
     "explicacion": "A principios de diciembre se confirmó la adquisición de M6 por parte de TF1, lo que subraya la presión que la video bajo demanda y las redes sociales ejercen sobre la televisión tradicional. Este movimiento obliga a los canales lineales a revisar sus modelos de negocio y a buscar nuevas fuentes de ingresos para seguir siendo relevantes. La operación también plantea retos regulatorios, ya que las autoridades deberán adaptar las normas del sector a una estructura más concentrada y digitalizada. En este contexto, la industria televisiva francesa se enfrenta a una transformación profunda para evitar la pérdida de audiencia y de ingresos.",
@@ -7924,6 +8042,32 @@
    }
   ],
   "ar": [
+   {
+    "titulo": "Fábrica de maquinaria agrícola vende tractores para pagar sueldos atrasados",
+    "explicacion": "Los 417 operarios de la planta de Las Varillas llevan más de tres meses sin recibir su salario completo. Para cubrir parte de la deuda, la empresa decidió vender dos tractores que habían sido fabricados por sus propios trabajadores. Además, los empleados recibieron créditos provinciales en la misma semana, lo que indica una combinación de medidas de liquidez para aliviar la presión financiera interna.",
+    "porque": "Muestra cómo una empresa recurre a la venta de activos productivos para cumplir obligaciones salariales, reflejando tensiones laborales y financieras.",
+    "claves": [
+     "las varillas",
+     "maquinaria agrícola",
+     "sueldos atrasados",
+     "créditos provinciales"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T21:22:21.626701+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/25/una-fabrica-de-maquinaria-agricola-vendio-2-tractores-que-fabricaron-sus-trabajadores-para-pagarles-parte-de-los-sueldos-atrasados/"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/25/las-acciones-y-los-bonos-consolidaron-el-rebote-de-diciembre-y-anotaron-sus-precios-mas-altos-en-dos-meses/"
+     }
+    ]
+   },
    {
     "titulo": "BCRA intensifica venta de dólares futuros y cobertura cambiaria alcanza récord de tres años",
     "explicacion": "El Banco Central de la República Argentina incrementó sus ventas en el mercado de dólares futuros durante el mes pasado, en respuesta al aumento del riesgo país y a un repunte del tipo de cambio del 5 %. Esta medida buscó contener la volatilidad cambiada y ofrecer mayor liquidez a los participantes. En conjunto, los contratos de dólar futuro y los bonos vinculados al tipo de cambio suman más de 17.000 millones de dólares en manos del mercado, marcando el nivel más alto en casi tres años. La intervención del BCRA refleja la presión inflacionaria y la incertidumbre macroeconómica que atraviesa el país.",
@@ -12097,7 +12241,7 @@
    }
   ]
  },
- "actualizado": "2026-12-25T15:49:02.751454+00:00",
+ "actualizado": "2026-12-25T21:22:21.626701+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -12416,7 +12560,8 @@
    "https://www.scmp.com/economy/global-economy/article/3379274/going-distance-chinese-tourists-embrace-long-haul-trips-during-festive-season",
    "https://www.scmp.com/economy/china-economy/article/3379350/china-rebuts-economic-winter-narrative-defends-full-year-growth-performance",
    "https://www.scmp.com/economy/policy/article/3378257/chinas-tech-reliance-will-not-fix-pandemic-wounds-households-seek-options-economist",
-   "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html"
+   "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+   "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -12858,7 +13003,12 @@
    "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/lyon-instaure-une-taxe-jusqu-a-60-pour-remettre-les-logements-vacants-sur-le-marche_8343986.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-radio/le-brief-eco/disney-asterix-le-puy-du-fou-les-parcs-d-attractions-attirent-toujours-autant_8314416.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/decouverte/noel/revente-de-cadeaux-de-noel-sur-leboncoin-plus-d-un-million-de-nouvelles-annonces-chaque-annee-au-moment-des-fetes-selon-une-etude_8343977.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/decouverte/noel/revente-de-cadeaux-de-noel-sur-leboncoin-plus-d-un-million-de-nouvelles-annonces-chaque-annee-au-moment-des-fetes-selon-une-etude_8343977.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
+   "https://www.lemonde.fr/idees/article/2026/12/25/ladislas-vergne-maire-de-chartres-seule-une-action-publique-forte-peut-faire-contrepoids-a-la-loi-du-marche_6825297_3232.html",
+   "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-loup-d-intermarche-agace-les-eleveurs_8344439.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/environnement/biodiversite/animaux/c-est-tellement-eloigne-de-la-verite-le-loup-d-intermarche-agace-les-eleveurs_8344388.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/monde/chine/la-chine-predit-un-chaos-provoque-par-les-restrictions-americaines-sur-les-puces-et-promet-de-fermes-contre-mesures_8344451.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -13126,7 +13276,8 @@
    "https://www.ansa.it/sito/notizie/economia/2026/12/24/adusbef-su-cenone-vigilia-e-pranzo-di-natale-stangata-da-100-milioni-di-euro_4a62bcf7-e283-4834-a85e-d2531b04c786.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/24/a-natale-1-italiano-su-5-dona-cibo-per-le-persone-in-difficolta_7098457c-262a-47c5-9a76-4bde3d63fe72.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html",
-   "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_1a816e3d-e3df-40e4-a952-1f9d54288784.html"
+   "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_1a816e3d-e3df-40e4-a952-1f9d54288784.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_797472c8-1a9d-4844-9305-7cc389a38bea.html"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -13249,7 +13400,8 @@
    "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-   "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
   ],
   "us": [
    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -14031,7 +14183,18 @@
    "https://www.infobae.com/opinion/2026/12/25/el-mejor-aporte-para-el-retiro-es-el-tiempo/",
    "https://www.infobae.com/economia/2026/12/25/el-precio-del-oro-toco-fondo-en-2026-las-predicciones-de-los-estrategas-sobre-su-evolucion-para-el-proximo-ano/",
    "https://www.infobae.com/economia/2026/12/25/el-gobierno-giro-casi-20000-millones-a-cinco-provincias-para-enfrentar-las-inundaciones/",
-   "https://www.infobae.com/economia/2026/12/25/como-retirar-efectivo-durante-las-fiestas-y-con-los-bancos-cerrados-que-comercios-entregan-dinero/"
+   "https://www.infobae.com/economia/2026/12/25/como-retirar-efectivo-durante-las-fiestas-y-con-los-bancos-cerrados-que-comercios-entregan-dinero/",
+   "https://www.clarin.com/economia/latam-lanzara-nuevos-vuelos-aeroparque-brasil-paraguay-rutas-sumara-2027_0_ciRhWwpyjR.html",
+   "https://www.clarin.com/economia/regalos-navidad-gastaron-argentinos-rubros-concentraron-compras_0_bW5f7GatyF.html",
+   "https://www.ambito.com/economia/credito-caro-eeuu-la-hipoteca-30-anos-trepo-721-y-profundiza-el-estancamiento-inmobiliario-n6359724",
+   "https://www.ambito.com/economia/nacion-giro-19500-millones-cinco-provincias-reforzar-las-respuestas-las-inundaciones-n6359741",
+   "https://www.ambito.com/economia/donald-trump-confirmo-que-firmara-proyecto-ley-restringir-chips-china-y-beijing-amenazo-represalias-n6359711",
+   "https://www.ambito.com/economia/plazo-fijo-dolares-cuanto-tengo-que-invertir-antes-fin-ano-ganar-us-100-enero-2027-n6358586",
+   "https://www.ambito.com/economia/navidad-2026-las-ventas-minoristas-pymes-subieron-apenas-01-real-frente-al-ano-pasado-n6359685",
+   "https://www.ambito.com/economia/bienes-personales-que-pasa-los-dolares-y-las-inversiones-al-31-diciembre-y-que-mirar-antes-del-cierre-n6359691",
+   "https://www.infobae.com/economia/2026/12/25/una-fabrica-de-maquinaria-agricola-vendio-2-tractores-que-fabricaron-sus-trabajadores-para-pagarles-parte-de-los-sueldos-atrasados/",
+   "https://www.infobae.com/economia/2026/12/25/las-acciones-y-los-bonos-consolidaron-el-rebote-de-diciembre-y-anotaron-sus-precios-mas-altos-en-dos-meses/",
+   "https://www.infobae.com/economia/2026/12/25/con-consumidores-cautelosos-que-usaron-mucho-la-tarjeta-las-ventas-de-navidad-subieron-solo-01-cual-fue-el-ticket-promedio/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -14513,7 +14676,17 @@
    "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
-   "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss"
+   "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+   "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -14965,7 +15138,16 @@
    "https://www.elfinanciero.com.mx/cdmx/2026/12/25/no-tan-blanca-navidad-calidad-del-aire-en-cdmx-y-edomex-para-el-25-de-diciembre-en-vivo/",
    "https://www.elfinanciero.com.mx/mundo/2026/12/25/leon-xiv-en-mensaje-de-su-segunda-navidad-llama-a-la-paz-y-la-conciencia-por-guerras-en-ucrania-y-gaza/",
    "https://www.elfinanciero.com.mx/entretenimiento/2026/12/25/quien-es-luli-pampin-del-ejercito-a-cantar-la-vaca-lola-y-ser-una-estrella-infantil/",
-   "https://www.elfinanciero.com.mx/espectaculos/2026/12/25/tuvieron-su-last-christmas-famosos-que-murieron-en-navidad/"
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/25/tuvieron-su-last-christmas-famosos-que-murieron-en-navidad/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/25/detienen-a-4-miembros-del-cartel-de-sinaloa-que-trabajaban-para-el-ministro/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/24/asi-nacio-el-padoru-padoru-el-meme-japones-que-se-convirtio-en-una-tradicion-navidena/",
+   "https://www.elfinanciero.com.mx/food-and-drink/2026/12/25/cual-es-el-platillo-navideno-favorito-de-claudia-sheinbaum/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/25/gobierno-de-chile-demanda-a-empresa-britanica-anglo-american-por-contaminacion-del-rio-mapocho/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/25/por-que-horacio-beamonte-actor-de-como-dice-el-dicho-solicito-la-ortotanasia-antes-de-morir/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/25/aislan-mas-a-cuba-trinidad-y-tobago-retira-a-sus-diplomaticos-de-la-habana/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/25/asesinan-a-santos-nava-padre-del-presidente-municipal-de-cerro-de-san-pedro-san-luis-potosi/",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/25/navidad-movida-cdmx-tiene-microsismo-magnitud-21-en-miguel-hidalgo/",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/25/explosion-de-pirotecnia-en-cortejo-funebre-en-cdmx-dan-de-alta-a-axel-uno-de-los-heridos/"
   ],
   "us:ia": [
    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -15138,7 +15320,16 @@
    "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
    "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
    "https://technode.com/2026/12/25/obsbot-wants-to-turn-you-into-a-one-person-film-crew-can-it/",
-   "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/"
+   "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/",
+   "https://technode.com/2026/12/26/dreame-drops-standalone-ces-2027-booth-amid-financial-troubles/",
+   "https://technode.com/2026/12/26/dji-teases-new-wearable-osmo-device-for-january-7-launch/",
+   "https://technode.com/2026/12/26/geely-to-showcase-robotic-ev-charging-and-ai-agents-at-ces-2027/",
+   "https://technode.com/2026/12/26/boe-reportedly-begins-mass-production-of-oled-displays-for-apples-next-ipad-air/",
+   "https://technode.com/2026/12/26/ai-recorder-maker-plaud-denies-china-exit-amid-reports-of-sweeping-layoffs/",
+   "https://technode.com/2026/12/26/tencent-restructures-pioneering-ai-research-lab-youtu-to-bring-research-closer-to-products/",
+   "https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks/",
+   "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/",
+   "https://technode.com/2026/12/26/former-bytedance-ai-chief-wu-yonghui-reportedly-set-to-leave-company/"
   ]
  },
  "version": 2
