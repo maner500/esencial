@@ -2,6 +2,51 @@
  "paises": {
   "es": [
    {
+    "titulo": "Ikea se suma a la oleada de ciberataques que golpea a grandes empresas españolas",
+    "explicacion": "Ikea ha sido víctima reciente de un ciberataque, sumándose a una lista de organizaciones que han sufrido intrusiones informáticas en las últimas semanas. Entre las afectadas se encuentran compañías y entidades como Endesa, Renfe, Aena, la Agencia Tributaria, Red.es, Redsys, la DGT, HM Hospitales, Sanitas, Seur, Indra, LaLiga, Nestlé y Booking. Estos incidentes ponen de relieve la vulnerabilidad de los sistemas digitales de grandes corporaciones y organismos públicos ante amenazas cibernéticas cada vez más sofisticadas.",
+    "porque": "Los ciberataques pueden comprometer datos sensibles y afectar la operatividad de empresas clave, generando costes y pérdida de confianza.",
+    "claves": [
+     "ikea",
+     "ciberataques",
+     "seguridad informática",
+     "empresas españolas"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Fundador de Konecta recupera control tras eliminar deuda de 1.150 millones",
+    "explicacion": "José María Pacheco, fundador de la empresa de servicios de atención al cliente Konecta, ha vuelto a tomar la mayoría del capital de la compañía ocho años después de haberla vendido al fondo británico ICG. La operación se ha realizado tras una quita total de la deuda, que ascendía a 1.150 millones de euros, permitiendo al fundador recuperar el control mayoritario de la firma de \"call center\".",
+    "porque": "Recuperar el control de una empresa tras eliminar una deuda significativa puede cambiar su estrategia y posición en el mercado de servicios de atención al cliente.",
+    "claves": [
+     "konecta",
+     "jose maría pacheco",
+     "deuda",
+     "call center",
+     "control empresarial"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html"
+     }
+    ]
+   },
+   {
     "titulo": "Comunidades buscan blindar los topes al alquiler ante posibles derogaciones",
     "explicacion": "En Navarra se confía en la capacidad de autogobierno para mantener los límites al precio del alquiler, mientras que en Cataluña y el País Vasco se están estudiando medidas alternativas. Estas regiones temen que el Gobierno central, influenciado por PP y Vox, pueda eliminar la normativa que protege a los inquilinos. Las autoridades locales buscan mecanismos que garanticen la continuidad de los topes, como leyes autonómicas o acuerdos con propietarios. La iniciativa refleja la preocupación por la escalada de los precios de la vivienda y la necesidad de proteger a los arrendatarios en un contexto de alta demanda y escasez de oferta.",
     "porque": "Mantener los topes al alquiler protege a los inquilinos de aumentos descontrolados y estabiliza el mercado de vivienda.",
@@ -735,6 +780,95 @@
    }
   ],
   "us": [
+   {
+    "titulo": "QatarEnergy compra gas natural licuado de EE.UU.",
+    "explicacion": "QatarEnergy, la empresa estatal de petróleo y gas de Qatar, ha anunciado la compra de gas natural licuado (GNL) proveniente de Estados Unidos, incluyendo suministros del productor houstoniano Cheniere. A pesar de contar con una de las mayores reservas de gas del mundo, Qatar busca diversificar sus fuentes y asegurar el suministro para su mercado interno y la reventa internacional. Esta operación refleja una estrategia de cobertura ante la volatilidad del mercado energético y la creciente demanda global de GNL. La compra también subraya la interdependencia entre los productores de energía de América del Norte y los grandes consumidores del Golfo.",
+    "porque": "Muestra cómo los grandes consumidores de energía buscan diversificar sus fuentes y afecta los flujos comerciales de GNL.",
+    "claves": [
+     "qatarenergy",
+     "gas natural licuado",
+     "cheniere",
+     "energía"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html"
+     }
+    ]
+   },
+   {
+    "titulo": "La IA acelera los ciberataques, pero los hackers siguen usando tácticas conocidas",
+    "explicacion": "Los expertos en ciberseguridad advierten que la inteligencia artificial está transformando la forma en que se planifican y ejecutan los ciberataques, permitiendo a los hackers automatizar y perfeccionar sus métodos. Sin embargo, a pesar de esta sofisticación, los atacantes continúan empleando técnicas tradicionales de intrusión, como phishing y explotación de vulnerabilidades conocidas. La combinación de IA con tácticas familiares aumenta la velocidad y el alcance de los ataques, obligando a las organizaciones a reforzar sus defensas y adoptar herramientas basadas en IA para detectar y responder a las amenazas en tiempo real.",
+    "porque": "Implica un riesgo creciente para la seguridad digital y obliga a actualizar las defensas corporativas.",
+    "claves": [
+     "inteligencia artificial",
+     "ciberataques",
+     "seguridad informática"
+    ],
+    "temas": [
+     "economia",
+     "ia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Los precios del petróleo se mantienen bajos pese a la guerra en Irán, gracias a reservas estratégicas",
+    "explicacion": "Aunque se anticipó que el conflicto prolongado en Irán impulsaría los precios del crudo por encima de los 150 dólares por barril, la realidad ha sido diferente. Según el análisis de Javier Blas en el podcast \"Everybody’s Business\", las reservas estratégicas de petróleo han jugado un papel crucial al absorber la presión sobre el mercado y evitar subidas drásticas. Esta estabilidad ha sido clave para mitigar el impacto de la inflación en la economía global, manteniendo los costos de energía más manejables para consumidores y empresas.",
+    "porque": "Demuestra la importancia de las reservas estratégicas para controlar la inflación y la estabilidad económica.",
+    "claves": [
+     "precios del petróleo",
+     "reservas estratégicas",
+     "inflación",
+     "irán"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video"
+     }
+    ]
+   },
+   {
+    "titulo": "El banco central de China advierte riesgos en el mercado de bonos tras la caída de los rendimientos",
+    "explicacion": "El banco central chino ha señalado que vigilará de cerca el comportamiento irracional de los grandes inversores en el mercado de bonos, tras una fuerte subida que llevó los rendimientos a niveles históricamente bajos. La autoridad financiera advierte que esta situación podría generar inestabilidad y afectar la liquidez del sector. Se trata de una señal de creciente preocupación entre los reguladores, que buscan evitar burbujas y garantizar la salud del mercado de deuda. La medida subraya la importancia de una supervisión activa en un entorno de tipos de interés extremadamente bajos.",
+    "porque": "Indica posibles tensiones en la financiación de empresas y el riesgo de volatilidad en los mercados financieros chinos.",
+    "claves": [
+     "banco central",
+     "china",
+     "bonos",
+     "rendimientos",
+     "riesgos financieros"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide"
+     }
+    ]
+   },
    {
     "titulo": "Los precios del diésel bajan por debajo de los 5 dólares",
     "explicacion": "Los precios del diésel han descendido por debajo de los 5 dólares, una caída que no se veía desde hace varios meses. Esta reducción alivia la presión sobre los costos de transporte, que había sido una de las causas principales del aumento de la inflación. Las empresas de transporte, los fabricantes y los agricultores, que habían trasladado el alto costo del combustible a sus clientes, podrían ver una disminución de sus precios finales. La bajada del diésel también puede mejorar la competitividad de los productos exportados y reducir el gasto de los consumidores en movilidad. Sin embargo, la tendencia dependerá de la evolución del mercado energético y de la política de precios del crudo.",
@@ -2825,6 +2959,171 @@
   ],
   "cn": [
    {
+    "titulo": "Proveedores estadounidenses de datos de IA abandonan China",
+    "explicacion": "Varios proveedores estadounidenses de datos para entrenar inteligencia artificial están dejando el mercado chino debido a la presión política creciente. La startup SourceX, entre otras, ha cesado sus relaciones comerciales con compañías chinas, señalando que el entorno regulatorio dificulta continuar. Esta salida forma parte de una rivalidad tecnológica más amplia entre EE. UU. y China, que ya afecta a los chips avanzados y ahora se extiende al conocimiento humano necesario para entrenar modelos de IA.",
+    "porque": "Muestra cómo la tensión geopolítica está alterando la cadena de suministro de datos de IA, un recurso clave para el desarrollo de modelos avanzados.",
+    "claves": [
+     "sourcex",
+     "china",
+     "ia",
+     "datos",
+     "rivalidad"
+    ],
+    "temas": [
+     "ia",
+     "economia"
+    ],
+    "relevante": true,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market"
+     }
+    ]
+   },
+   {
+    "titulo": "El exjefe de IA de ByteDance, Wu Yonghui, se traslada a EE. UU.",
+    "explicacion": "Wu Yonghui, quien dirigía la unidad de inteligencia artificial de ByteDance, ha abandonado la empresa y se encuentra ahora en Estados Unidos, según fuentes cercanas. Su salida se produce después de que se le redujera la autoridad de decisión en una reestructuración interna de la compañía. Además, la alta dirección parece cada vez más insatisfecha con el avance de los modelos fundacionales de la empresa.",
+    "porque": "Indica posibles desafíos internos en una de las mayores empresas tecnológicas chinas y su impacto en la competitividad de IA a nivel global.",
+    "claves": [
+     "byte dance",
+     "wu yonghui",
+     "ia",
+     "cambio de liderazgo",
+     "modelos fundacionales"
+    ],
+    "temas": [
+     "ia",
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source"
+     }
+    ]
+   },
+   {
+    "titulo": "Baidu lanza asistente de IA proactivo y supera los 7.000 clientes empresariales",
+    "explicacion": "Baidu presentó Xiaoda, un asistente de inteligencia artificial capaz de gestionar y avanzar tareas laborales de forma autónoma, durante su conferencia de agentes de IA en Shanghái. La plataforma de agentes empresariales de la compañía, Baidu Dazi, ya está siendo utilizada por más de 7.000 empresas en más de 70 casos de uso sectoriales, demostrando una amplia adopción de soluciones de IA en el entorno corporativo.",
+    "porque": "Refleja la rápida expansión de aplicaciones de IA en el sector empresarial, lo que puede impulsar la productividad y crear nuevas oportunidades de mercado.",
+    "claves": [
+     "baidu",
+     "xiaoda",
+     "asistente ia",
+     "empresas",
+     "plataforma agentes"
+    ],
+    "temas": [
+     "ia",
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "TechNode",
+      "url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/"
+     }
+    ]
+   },
+   {
+    "titulo": "China advierte caos en la cadena de suministro global por control de exportación de chips de IA en EE.UU.",
+    "explicacion": "El Ministerio de Comercio de China emitió una alerta indicando que la legislación estadounidense que endurece el control de exportación de chips avanzados para inteligencia artificial provocará graves interrupciones en la producción y el comercio internacional. Según el comunicado, la medida generará desorden y caos en las cadenas de suministro globales, y responsabiliza a EE.UU. de esas consecuencias. La advertencia se produce tras la declaración del presidente Donald Trump de que firmará la normativa, lo que podría limitar el acceso a tecnologías críticas para la industria tecnológica mundial.",
+    "porque": "Afecta la disponibilidad de componentes esenciales para la IA y puede alterar los flujos comerciales internacionales.",
+    "claves": [
+     "china",
+     "eeuu",
+     "chips",
+     "inteligencia artificial",
+     "exportaciones"
+    ],
+    "temas": [
+     "economia",
+     "ia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379365/china-warns-global-supply-chain-chaos-if-trump-implements-chip-export-control-bill"
+     }
+    ]
+   },
+   {
+    "titulo": "Turistas chinos prefieren viajes de larga distancia en temporada festiva",
+    "explicacion": "Durante la temporada de vacaciones, los viajeros chinos están reservando cada vez más destinos lejanos como Europa, Sudamérica y Oceanía, en busca de experiencias más extensas y enriquecedoras. Esta tendencia se observa a pesar de que los destinos asiáticos cercanos siguen siendo los más populares. El cambio refleja la disposición de los consumidores a gastar en viajes internacionales, mientras las aerolíneas chinas enfrentan una demanda débil, competencia del tren de alta velocidad y costos de combustible elevados por tensiones geopolíticas.",
+    "porque": "Muestra la evolución del gasto de los consumidores chinos y su impacto en la industria aérea.",
+    "claves": [
+     "turismo",
+     "china",
+     "viajes internacionales",
+     "aerolíneas",
+     "consumo"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/global-economy/article/3379274/going-distance-chinese-tourists-embrace-long-haul-trips-during-festive-season"
+     }
+    ]
+   },
+   {
+    "titulo": "China rechaza la narrativa del \"invierno económico\" y defiende su crecimiento anual",
+    "explicacion": "El diario oficial del Partido Comunista, People’s Daily, respondió a los informes que describen a la economía china como en \"invierno económico\", calificándolos de una campaña de desinformación comparable a un virus creado para minar la confianza pública. El artículo argumenta que los medios occidentales y algunos comentaristas en redes sociales exageran los problemas y generan ansiedad innecesaria, mientras que el país cierra un año con desafíos pero manteniendo su desempeño de crecimiento total.",
+    "porque": "Intenta preservar la confianza interna y la percepción externa de la estabilidad económica china.",
+    "claves": [
+     "china",
+     "economía",
+     "crecimiento",
+     "narrativa",
+     "confianza"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379350/china-rebuts-economic-winter-narrative-defends-full-year-growth-performance"
+     }
+    ]
+   },
+   {
+    "titulo": "Economista advierte que la dependencia excesiva de China en el sector tecnológico no solucionará los problemas post‑pandemia",
+    "explicacion": "El economista sueco Erik Berglof señaló que la estrategia de Beijing de apostar fuertemente por el sector tecnológico no es suficiente para reparar los daños que la pandemia de Covid‑19 ha causado en la economía china. Según Berglof, el país pasó de ser uno de los menos afectados a uno de los más impactados, y esa transformación ha dejado secuelas que aún requieren tiempo para resolverse. Propone que los hogares chinos dispongan de más opciones de inversión, más allá de la tecnología, para diversificar riesgos y estimular la recuperación. El mensaje subraya la necesidad de políticas que fomenten una economía más equilibrada y resiliente.",
+    "porque": "Muestra que la recuperación económica de China necesita más que impulsar un solo sector, lo que afecta decisiones de inversión y políticas macroeconómicas.",
+    "claves": [
+     "china",
+     "tecnología",
+     "pandemia",
+     "economía",
+     "inversión"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/policy/article/3378257/chinas-tech-reliance-will-not-fix-pandemic-wounds-households-seek-options-economist"
+     }
+    ]
+   },
+   {
     "titulo": "Tencent reorganiza su equipo de IA Hunyuan para reforzar la competencia global",
     "explicacion": "Tencent Holdings ha llevado a cabo una reestructuración interna del equipo Hunyuan, dedicado a la inteligencia artificial, con el objetivo de mejorar su posición en la cada vez más intensa carrera tecnológica tanto a nivel mundial como dentro de China. Según una fuente citada por el South China Morning Post, la empresa no ha realizado despidos masivos, aunque circulan rumores en redes sociales chinas sobre una posible reducción del 40% del personal del proyecto. La reorganización incluye cambios estructurales y de liderazgo, pero no se han divulgado detalles específicos sobre el número de empleados afectados ni sobre nuevas áreas de enfoque. Esta medida refleja la presión que enfrentan las grandes tecnológicas para acelerar sus desarrollos de IA y mantenerse competitivas frente a rivales internacionales.",
     "porque": "La IA es un sector clave para el crecimiento económico y la competitividad tecnológica; cualquier ajuste organizativo en una empresa tan grande como Tencent puede influir en la inversión y el desarrollo del sector en China y a nivel global.",
@@ -4275,6 +4574,75 @@
   ],
   "fr": [
    {
+    "titulo": "TF1 compra M6 y obliga a la TV lineal a reinventarse",
+    "explicacion": "A principios de diciembre se confirmó la adquisición de M6 por parte de TF1, lo que subraya la presión que la video bajo demanda y las redes sociales ejercen sobre la televisión tradicional. Este movimiento obliga a los canales lineales a revisar sus modelos de negocio y a buscar nuevas fuentes de ingresos para seguir siendo relevantes. La operación también plantea retos regulatorios, ya que las autoridades deberán adaptar las normas del sector a una estructura más concentrada y digitalizada. En este contexto, la industria televisiva francesa se enfrenta a una transformación profunda para evitar la pérdida de audiencia y de ingresos.",
+    "porque": "Muestra cómo la convergencia digital está redefiniendo los medios tradicionales y plantea desafíos regulatorios.",
+    "claves": [
+     "tf1",
+     "m6",
+     "televisión lineal",
+     "video bajo demanda",
+     "regulación"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Federación de productores de leche pide aranceles contra EE.UU.",
+    "explicacion": "Yohann Barbe, presidente de la Federación francesa de productores de leche y vicepresidente de la FNSEA, ha solicitado a la Comisión Europea que imponga un recargo a los productos lácteos estadounidenses. Según Barbe, Estados Unidos pretende desplazar la gastronomía francesa, lo que justifica una medida de represalia comercial. La petición busca proteger a los agricultores franceses de una supuesta competencia desleal y preservar la identidad culinaria del país. La solicitud, aunque todavía no tiene respuesta, refleja la tensión entre productores locales y la política comercial internacional.",
+    "porque": "Ilustra la presión sobre la política agrícola europea y la defensa de la producción local frente a importaciones.",
+    "claves": [
+     "leche",
+     "federación francesa",
+     "eeuu",
+     "aranceles",
+     "agricultura"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "Lyon impone una nueva tasa del 60 % a viviendas vacías",
+    "explicacion": "A partir del 1 de enero, la ciudad de Lyon aplicará una tasa única de hasta el 60 % sobre los inmuebles desocupados, con el objetivo de incentivar su puesta en alquiler o venta. La medida, que entrará en vigor en pocos días, busca reducir la escasez de viviendas y combatir la especulación inmobiliaria. Los propietarios deberán pagar la tasa si sus propiedades permanecen vacías durante un período determinado, lo que podría generar un flujo de oferta habitacional adicional en el mercado local. Esta política se enmarca en una tendencia más amplia de ciudades francesas que buscan activar el parque inmobiliario.",
+    "porque": "Busca aliviar la escasez de vivienda y frenar la especulación inmobiliaria en la región.",
+    "claves": [
+     "lyon",
+     "viviendas vacías",
+     "impuesto",
+     "alquiler",
+     "vivienda"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/lyon-instaure-une-taxe-jusqu-a-60-pour-remettre-les-logements-vacants-sur-le-marche_8343986.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
     "titulo": "La deuda pública francesa supera el 60 % en manos de inversores extranjeros",
     "explicacion": "En el último trimestre, la proporción de la deuda pública de Francia que poseen inversores no residentes volvió a los niveles de 2016 y se acerca al pico alcanzado en 2010, según datos de la Agencia France Trésor. Este aumento sostenido durante los últimos cinco años muestra una creciente dependencia del financiamiento externo para el Estado francés. La tendencia indica que una parte importante del endeudamiento del país está en manos de capitales extranjeros, lo que puede influir en la percepción de riesgo y en la política fiscal.",
     "porque": "Importa porque refleja la vulnerabilidad del financiamiento público a cambios en los mercados internacionales y puede afectar la política económica francesa.",
@@ -5698,6 +6066,29 @@
    }
   ],
   "it": [
+   {
+    "titulo": "Nexi detecta acceso no autorizado a su sistema",
+    "explicacion": "La empresa italiana de servicios de pago Nexi ha confirmado que ha sufrido un acceso no autorizado a uno de sus sistemas internos. Según la información disponible, el incidente provocó la sustracción de algunos datos vinculados a transacciones de pago. La compañía está investigando el alcance del robo y ha activado sus protocolos de seguridad para mitigar posibles consecuencias. Hasta el momento no se ha especificado el número de usuarios afectados ni el tipo exacto de información comprometida. Nexi ha comunicado que trabajará con autoridades y expertos en ciberseguridad para esclarecer los hechos y reforzar sus defensas.",
+    "porque": "El robo de datos de pagos puede comprometer la confianza de los usuarios y generar riesgos de fraude financiero.",
+    "claves": [
+     "nexi",
+     "pagos",
+     "ciberseguridad",
+     "datos",
+     "fraude"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_1a816e3d-e3df-40e4-a952-1f9d54288784.html"
+     }
+    ]
+   },
    {
     "titulo": "Urso se reúne con Cappellano para reubicar a los precarios de Mirafiori",
     "explicacion": "El presidente de la empresa automotriz Stellantis, Urso, sostuvo un encuentro con el dirigente Cappellano con el objetivo de buscar soluciones para los trabajadores temporales de la planta de Mirafiori. En la reunión se acordó un nuevo encuentro antes del 22 de enero para avanzar en el llamado \"Piano Italia\", que pretende mejorar la estabilidad laboral y la reubicación de estos empleados. La iniciativa busca responder a la presión social y sindical sobre la situación de los precarios en la industria automotriz italiana.",
@@ -7533,6 +7924,52 @@
    }
   ],
   "ar": [
+   {
+    "titulo": "BCRA intensifica venta de dólares futuros y cobertura cambiaria alcanza récord de tres años",
+    "explicacion": "El Banco Central de la República Argentina incrementó sus ventas en el mercado de dólares futuros durante el mes pasado, en respuesta al aumento del riesgo país y a un repunte del tipo de cambio del 5 %. Esta medida buscó contener la volatilidad cambiada y ofrecer mayor liquidez a los participantes. En conjunto, los contratos de dólar futuro y los bonos vinculados al tipo de cambio suman más de 17.000 millones de dólares en manos del mercado, marcando el nivel más alto en casi tres años. La intervención del BCRA refleja la presión inflacionaria y la incertidumbre macroeconómica que atraviesa el país.",
+    "porque": "Importa porque muestra la magnitud de la intervención oficial para estabilizar la moneda y la exposición del mercado a riesgos cambiarios.",
+    "claves": [
+     "bcra",
+     "dólar futuro",
+     "cobertura cambiaria",
+     "riesgo país",
+     "inflación"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/fin-ano-bcra-reforzo-intervencion-dolar-futuro-cobertura-cambiaria-alcanzo-record-anos_0_H0XSIV6pdC.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Gobierno destina casi 20.000 millones de pesos a cinco provincias para atender inundaciones",
+    "explicacion": "El Tesoro Nacional aprobó la transferencia de cerca de 20.000 millones de pesos a las provincias de Córdoba, Formosa, Misiones, Chaco y Corrientes, con el objetivo de financiar acciones de emergencia frente a las crecientes inundaciones que afectan al Litoral argentino. Los recursos se emplearán en obras de mitigación, asistencia a poblaciones afectadas y reparación de infraestructuras dañadas por las crecidas y anegaciones. Esta ayuda busca reducir el impacto social y económico de la catástrofe natural, reforzando la capacidad de respuesta de las autoridades locales.",
+    "porque": "Es relevante porque muestra la respuesta fiscal del Estado ante una emergencia climática que pone en riesgo a miles de habitantes y a la actividad productiva regional.",
+    "claves": [
+     "gobierno",
+     "inundaciones",
+     "provincias",
+     "litoral",
+     "ayuda fiscal"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/25/el-gobierno-giro-casi-20000-millones-a-cinco-provincias-para-enfrentar-las-inundaciones/"
+     }
+    ]
+   },
    {
     "titulo": "Depósitos privados en dólares alcanzan su nivel más alto desde la convertibilidad",
     "explicacion": "El Banco Central informó que los depósitos privados en dólares superaron los US$45.000 millones, el mayor saldo desde la época de la convertibilidad. En el último mes se sumaron US$2.236 millones, lo que indica una creciente preferencia por la moneda extranjera entre los ahorristas. Este aumento refleja incertidumbre económica y la búsqueda de refugio ante la inflación y la devaluación del peso.",
@@ -9714,6 +10151,50 @@
   ],
   "jp": [
    {
+    "titulo": "Posible filtración de datos de 300.000 cuentas de My Number tras ciberataque",
+    "explicacion": "El gobierno ha suspendido los servicios de Mynaportal después de detectar una posible filtración de datos de 300.000 cuentas del sistema My Number. La medida busca contener el incidente y evitar mayores riesgos para los usuarios. Se ha anunciado que la restauración de los servicios digitales se realizará en el nuevo año, una vez se haya garantizado la seguridad de la plataforma. La filtración, aunque no confirmada en detalle, ha generado preocupación sobre la protección de la información personal y la capacidad de respuesta de las autoridades ante ciberamenazas. Las autoridades están investigando el alcance del daño y las causas del ataque.",
+    "porque": "Afecta la confianza en los servicios digitales del gobierno y la seguridad de datos personales.",
+    "claves": [
+     "my number",
+     "ciberataque",
+     "gobierno",
+     "seguridad de datos"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/"
+     }
+    ]
+   },
+   {
+    "titulo": "GMO abandona el servicio en la nube Onamae.com tras ciberataque",
+    "explicacion": "GMO ha decidido cerrar definitivamente el servicio de escritorio en la nube Onamae.com, que estaba orientado a usuarios que realizaban operaciones de cambio de divisas. El servicio había sido suspendado desde octubre después de un ciberataque de gran magnitud que comprometió su funcionamiento. La empresa comunicó que, tras evaluar la situación, no era viable restablecer la plataforma, por lo que optó por abandonarla. Esta decisión afecta a los clientes que dependían de la herramienta para sus transacciones financieras y subraya los riesgos que los ciberataques representan para los servicios financieros en línea.",
+    "porque": "Muestra la vulnerabilidad de los servicios financieros digitales ante ataques cibernéticos.",
+    "claves": [
+     "gmo",
+     "onamae.com",
+     "ciberataque",
+     "servicio financiero"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/gmo-cloud-service-shutdown/"
+     }
+    ]
+   },
+   {
     "titulo": "Japón aprueba presupuesto récord de 151,7 billones de yenes",
     "explicacion": "El gabinete aprobó un presupuesto para el ejercicio fiscal 2027 de 151,7 billones de yenes, un aumento del 24 % respecto al año anterior. El incremento se debe a la inflación y a cambios en el proceso presupuestario que elevaron la cifra total. Este presupuesto récord marca la mayor asignación de recursos del gobierno japonés hasta la fecha y refleja la intención de afrontar mayores gastos públicos. La medida indica una política fiscal más expansiva en un contexto de precios al alza.",
     "porque": "Impacta la política fiscal y el gasto público de Japón.",
@@ -10243,6 +10724,33 @@
    }
   ],
   "mx": [
+   {
+    "titulo": "Altos niveles de morosidad en bancos mexicanos por tarjetas de crédito y préstamos de autos",
+    "explicacion": "En México, cuatro de cada diez bancos presentan índices de morosidad que superan el promedio del sistema financiero. Este deterioro se atribuye al aumento de créditos en tarjetas de consumo y a los préstamos para la compra de vehículos. Entre las entidades con los peores resultados se encuentran Ualá, Openbank y Nu, que destacan por sus mayores tasas de impago. La situación refleja una presión creciente sobre la cartera crediticia y plantea riesgos para la estabilidad del sector bancario, que podría requerir ajustes en sus políticas de riesgo y provisiones.",
+    "porque": "Indica vulnerabilidad del sistema bancario y posibles repercusiones en la disponibilidad de crédito.",
+    "claves": [
+     "bancos",
+     "méxico",
+     "morosidad",
+     "tarjetas de crédito",
+     "préstamos auto"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/economia/2026/12/25/tarjetas-de-credito-y-prestamos-para-autos-presionan-la-morosidad-de-los-bancos"
+     },
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/empresas/2026/12/25/registro-telefonico-redujo-portabilidad-telcel-bait"
+     }
+    ]
+   },
    {
     "titulo": "Magna supera los 24 pesos por litro en varios estados en Nochebuena",
     "explicacion": "En la víspera de Navidad, el precio de la gasolina Magna ha superado los 24 pesos por litro en varios estados de México. Los aumentos más notorios se concentran en regiones del norte y del sureste del país, donde los consumidores enfrentan costos más altos al cargar sus vehículos. Este encarecimiento afecta tanto a conductores particulares como a transportistas que dependen del combustible para sus actividades diarias. Las variaciones de precio reflejan diferencias en la oferta, la demanda y los costos de distribución regionales, lo que genera disparidades en el gasto de los hogares durante la temporada festiva.",
@@ -11589,7 +12097,7 @@
    }
   ]
  },
- "actualizado": "2026-12-25T06:23:59.745502+00:00",
+ "actualizado": "2026-12-25T15:49:02.751454+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -11786,7 +12294,11 @@
    "https://cincodias.elpais.com/companias/2026-12-25/las-telecos-se-convierten-en-bazares-de-dispositivos-para-buscar-ingresos-extra.html",
    "https://cincodias.elpais.com/opinion/2026-12-25/ee-uu-quiere-saber-quien-se-sienta-a-su-mesa-y-a-ti-te-urge-prepararte.html",
    "https://cincodias.elpais.com/opinion/2026-12-25/carl-icahn-las-horas-bajas-de-un-tiburon-entre-tiburones.html",
-   "https://elpais.com/economia/negocios/2026-12-25/el-mundo-no-cierra-en-navidad-y-eso-tiene-consecuencias-en-las-empresas.html"
+   "https://elpais.com/economia/negocios/2026-12-25/el-mundo-no-cierra-en-navidad-y-eso-tiene-consecuencias-en-las-empresas.html",
+   "https://www.expansion.com/economia/2026/12/25/negocio-tarjetas-regalo-navidad-tiendas-les-interesa-vender-saldo.html",
+   "https://www.expansion.com/economia/2026/12/25/david-jimenez-abogado-experto-herencias-seguridad-social-reparte-pension-viudedad-viuda-exmujer.html",
+   "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
+   "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -11899,7 +12411,12 @@
    "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
    "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
    "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-   "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html"
+   "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html",
+   "https://www.scmp.com/economy/china-economy/article/3379365/china-warns-global-supply-chain-chaos-if-trump-implements-chip-export-control-bill",
+   "https://www.scmp.com/economy/global-economy/article/3379274/going-distance-chinese-tourists-embrace-long-haul-trips-during-festive-season",
+   "https://www.scmp.com/economy/china-economy/article/3379350/china-rebuts-economic-winter-narrative-defends-full-year-growth-performance",
+   "https://www.scmp.com/economy/policy/article/3378257/chinas-tech-reliance-will-not-fix-pandemic-wounds-households-seek-options-economist",
+   "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -11975,7 +12492,8 @@
    "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-bus-2091-rdf",
    "https://www.tagesschau.de/video/video-1706374.html",
    "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html",
-   "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html"
+   "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html",
+   "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html"
   ],
   "fr": [
    "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
@@ -12330,7 +12848,17 @@
    "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html",
    "https://www.franceinfo.fr/economie/immobilier/haute-garonne-une-bataille-judiciaire-longue-de-dix-ans-pour-des-coproprietaires_8343440.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/decouverte/noel/achat-en-ligne-ou-en-magasin-produits-specifiques-pouvez-vous-toujours-faire-rembourser-un-cadeau_8343395.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/decouverte/noel/achat-en-ligne-ou-en-magasin-produits-specifiques-pouvez-vous-toujours-faire-rembourser-un-cadeau_8343395.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
+   "https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html",
+   "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
+   "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
+   "https://www.franceinfo.fr/france/auvergne-rhone-alpes/cantal/dans-le-cantal-le-village-de-murat-decroche-un-prestigieux-label-touristique-de-l-onu_8344412.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/decouverte/noel/le-pere-noel-ne-connait-pas-la-crise-assure-franck-mathais-porte-parole-de-joueclub_8344274.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/lyon-instaure-une-taxe-jusqu-a-60-pour-remettre-les-logements-vacants-sur-le-marche_8343986.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/le-brief-eco/disney-asterix-le-puy-du-fou-les-parcs-d-attractions-attirent-toujours-autant_8314416.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/decouverte/noel/revente-de-cadeaux-de-noel-sur-leboncoin-plus-d-un-million-de-nouvelles-annonces-chaque-annee-au-moment-des-fetes-selon-une-etude_8343977.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -12597,7 +13125,8 @@
    "https://www.ansa.it/sito/notizie/economia/2026/12/24/il-gas-inverte-la-rotta-e-scende-24-sotto-i-65-euro-al-megawattora_1d48136b-8548-45e6-b700-a1cd8ce3cb2b.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/24/adusbef-su-cenone-vigilia-e-pranzo-di-natale-stangata-da-100-milioni-di-euro_4a62bcf7-e283-4834-a85e-d2531b04c786.html",
    "https://www.ansa.it/sito/notizie/economia/2026/12/24/a-natale-1-italiano-su-5-dona-cibo-per-le-persone-in-difficolta_7098457c-262a-47c5-9a76-4bde3d63fe72.html",
-   "https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html"
+   "https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_1a816e3d-e3df-40e4-a952-1f9d54288784.html"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -12719,7 +13248,8 @@
    "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-   "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss"
   ],
   "us": [
    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -13057,7 +13587,27 @@
    "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
    "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
    "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
-   "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026"
+   "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+   "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+   "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+   "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+   "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+   "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+   "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
+   "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+   "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
+   "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+   "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+   "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+   "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+   "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+   "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
+   "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1",
+   "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park",
+   "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
+   "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
+   "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share"
   ],
   "ar": [
    "https://www.clarin.com/energia-y-mineria/petroleo-baja-nafta-esperar-anticipo-presidente-ypf_0_y8sbKtcNW9.html",
@@ -13471,7 +14021,17 @@
    "https://www.infobae.com/economia/2026/12/25/produce-casi-el-doble-en-tres-anos-la-argentina-volvio-a-romper-un-record-mensual-de-produccion-de-petroleo-en-noviembre/",
    "https://www.infobae.com/economia/2026/12/25/el-buffer-de-ypf-como-sigue-el-amortiguador-que-mantiene-fijo-el-precio-de-la-nafta/",
    "https://www.infobae.com/economia/2026/12/25/cuenta-regresiva-para-bienes-personales-que-movimientos-hay-que-definir-entre-el-lunes-y-el-cierre-del-ano/",
-   "https://www.infobae.com/economia/2026/12/25/de-la-pulseada-por-navidad-al-asueto-de-ano-nuevo-como-quedo-el-esquema-de-atencion-en-los-bancos-en-las-fiestas/"
+   "https://www.infobae.com/economia/2026/12/25/de-la-pulseada-por-navidad-al-asueto-de-ano-nuevo-como-quedo-el-esquema-de-atencion-en-los-bancos-en-las-fiestas/",
+   "https://www.clarin.com/economia/consumo-masivo-sintonia-fina-preparan-empresas-recuperar-rentabilidad-2027-boom-ventas_0_DRzPvyY3go.html",
+   "https://www.clarin.com/economia/fin-ano-bcra-reforzo-intervencion-dolar-futuro-cobertura-cambiaria-alcanzo-record-anos_0_H0XSIV6pdC.html",
+   "https://www.ambito.com/economia/china-acelera-el-estimulo-2027-promete-mas-gasto-fiscal-liquidez-y-vigilancia-bonos-n6359656",
+   "https://www.ambito.com/economia/50-frases-historicas-la-argentina-que-marcaron-epoca-el-que-apuesta-al-dolar-pierde-no-hay-plata-n6356132",
+   "https://www.infobae.com/economia/2026/12/25/los-argentinos-que-vayan-de-vacaciones-a-rio-de-janeiro-deberan-pagar-un-nuevo-impuesto-al-turismo-cuanto-costara-por-dia/",
+   "https://www.infobae.com/economia/2026/12/25/las-4-decisiones-de-negocios-mas-despiadadas-de-warren-buffett-de-las-que-nadie-habla-y-que-ayudaron-a-forjar-su-leyenda/",
+   "https://www.infobae.com/opinion/2026/12/25/el-mejor-aporte-para-el-retiro-es-el-tiempo/",
+   "https://www.infobae.com/economia/2026/12/25/el-precio-del-oro-toco-fondo-en-2026-las-predicciones-de-los-estrategas-sobre-su-evolucion-para-el-proximo-ano/",
+   "https://www.infobae.com/economia/2026/12/25/el-gobierno-giro-casi-20000-millones-a-cinco-provincias-para-enfrentar-las-inundaciones/",
+   "https://www.infobae.com/economia/2026/12/25/como-retirar-efectivo-durante-las-fiestas-y-con-los-bancos-cerrados-que-comercios-entregan-dinero/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -13621,7 +14181,14 @@
    "https://www.japantimes.co.jp/news/2026/12/25/japan/politics/futenma-base-return-talks-start/",
    "https://www.japantimes.co.jp/business/2026/12/25/companies/tokyo-office-wellness/",
    "https://www.japantimes.co.jp/news/2026/12/25/japan/politics/hiroshima-mayor-matsui-forgo-fifth-term/",
-   "https://www.japantimes.co.jp/life/2026/12/25/language/japanese-ai-vocabulary-buzzwords/"
+   "https://www.japantimes.co.jp/life/2026/12/25/language/japanese-ai-vocabulary-buzzwords/",
+   "https://www.japantimes.co.jp/news/2026/12/25/japan/crime-legal/shinjiro-koizumi-defense-investigation/",
+   "https://www.japantimes.co.jp/sports/2026/12/25/soccer/go-oiwa-samurai-blue-manager/",
+   "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/",
+   "https://www.japantimes.co.jp/news/2026/12/25/japan/politics/liberal-party-launch/",
+   "https://www.japantimes.co.jp/culture/2026/12/25/books/japanese-books-2026/",
+   "https://www.japantimes.co.jp/business/2026/12/25/companies/gmo-cloud-service-shutdown/",
+   "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/"
   ],
   "sa": [
    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
@@ -13936,7 +14503,17 @@
    "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss"
+   "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+   "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+   "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
+   "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -14379,7 +14956,16 @@
    "https://www.elfinanciero.com.mx/nacional/2026/12/24/antes-de-sacar-el-trineo-en-que-estados-la-magna-supera-los-24-pesos-por-litro-esta-nochebuena/",
    "https://www.elfinanciero.com.mx/nacional/2026/12/24/detras-del-mensaje-navideno-de-claudia-sheinbaum-como-es-la-decoracion-de-palacio-nacional/",
    "https://www.elfinanciero.com.mx/nacional/2026/12/24/espana-extradita-a-mexico-a-francisco-n-religioso-acusado-de-abuso-sexual-infantil-en-jalisco/",
-   "https://www.elfinanciero.com.mx/estados/2026/12/24/hasta-27-halcones-de-la-familia-michoacana-quedan-tras-las-rejas-por-extorsion-en-coatepec-harina/"
+   "https://www.elfinanciero.com.mx/estados/2026/12/24/hasta-27-halcones-de-la-familia-michoacana-quedan-tras-las-rejas-por-extorsion-en-coatepec-harina/",
+   "https://expansion.mx/tecnologia/2026/12/25/gadgets-para-autorregalarte-2027",
+   "https://expansion.mx/economia/2026/12/25/tarjetas-de-credito-y-prestamos-para-autos-presionan-la-morosidad-de-los-bancos",
+   "https://expansion.mx/empresas/2026/12/25/registro-telefonico-redujo-portabilidad-telcel-bait",
+   "https://expansion.mx/tecnologia/2026/12/24/recorrido-santa-claus-2026",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/25/rusia-alerto-a-finlandia-de-que-un-misil-atravesaria-su-espacio-aereo/",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/25/no-tan-blanca-navidad-calidad-del-aire-en-cdmx-y-edomex-para-el-25-de-diciembre-en-vivo/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/25/leon-xiv-en-mensaje-de-su-segunda-navidad-llama-a-la-paz-y-la-conciencia-por-guerras-en-ucrania-y-gaza/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/25/quien-es-luli-pampin-del-ejercito-a-cantar-la-vaca-lola-y-ser-una-estrella-infantil/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/25/tuvieron-su-last-christmas-famosos-que-murieron-en-navidad/"
   ],
   "us:ia": [
    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -14488,7 +15074,11 @@
    "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
    "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
    "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-   "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html"
+   "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+   "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+   "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
+   "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html"
   ],
   "cn:ia": [
    "https://www.scmp.com/tech/tech-trends/article/3379019/jdcom-throws-lifeline-dreame-protect-suppliers-jobs-and-robot-vacuum-tech",
@@ -14544,7 +15134,11 @@
    "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
    "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
    "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
-   "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source"
+   "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+   "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
+   "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
+   "https://technode.com/2026/12/25/obsbot-wants-to-turn-you-into-a-one-person-film-crew-can-it/",
+   "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/"
   ]
  },
  "version": 2
