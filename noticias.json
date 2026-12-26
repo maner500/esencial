@@ -822,6 +822,34 @@
   ],
   "us": [
    {
+    "titulo": "Hackers norcoreanos usan IA y ingeniería social para atacar criptomonedas",
+    "explicacion": "Según informes, hackers vinculados al régimen norcoreano comprometieron los equipos de al menos cinco empleados de un intercambio de criptomonedas. El ataque se basó en técnicas de ingeniería social y en herramientas de inteligencia artificial para sortear las defensas. Este tipo de vulnerabilidad se detectó antes de un hackeo de 6.3 mil millones de dólares que obligó a Binance a suspender los retiros durante varios días en otoño. La noticia muestra cómo la IA puede potenciar actividades delictivas en el sector cripto, aumentando el riesgo para usuarios y plataformas.",
+    "porque": "El uso de IA en ciberataques eleva la amenaza para la seguridad de los mercados de criptomonedas y puede generar volatilidad.",
+    "claves": [
+     "hackers",
+     "norcorea",
+     "ia",
+     "criptomonedas",
+     "seguridad"
+    ],
+    "temas": [
+     "ia",
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-26T22:00:40.905952+00:00",
+    "fuentes": [
+     {
+      "medio": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+     },
+     {
+      "medio": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+     }
+    ]
+   },
+   {
     "titulo": "Nvidia y Micron impulsan el crecimiento de ganancias del S&P 500",
     "explicacion": "Según el análisis, los resultados de Nvidia y Micron serán los principales motores que mantendrán el crecimiento de los beneficios del índice S&P 500 durante al menos un año más. Estas dos compañías, líderes en semiconductores, están beneficiándose de la alta demanda de chips para centros de datos y aplicaciones de inteligencia artificial, lo que se traduce en mayores márgenes y utilidades. Sin embargo, el informe advierte que, una vez que el impulso de estos dos gigantes disminuya, el índice enfrentará preguntas más difíciles sobre la sostenibilidad del crecimiento. La dependencia del S&P 500 en pocos actores tecnológicos subraya la vulnerabilidad del mercado ante cambios en la demanda de hardware avanzado.",
     "porque": "Muestra cuán dependiente es el principal índice bursátil de unas cuantas empresas de alta tecnología y alerta sobre posibles riesgos futuros.",
@@ -4694,22 +4722,36 @@
       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html"
      }
     ]
-   },
-   {
-    "titulo": "¿Vale la pena cambiar los autobuses diésel por hidrógeno en un distrito de Brandeburgo?",
-    "explicacion": "Los precios elevados de los combustibles están encareciendo el transporte público local. En un distrito de Brandeburgo, las autoridades están considerando la adquisición de autobuses alimentados con hidrógeno, una alternativa más respetuosa con el clima. El objetivo es reducir la dependencia del diésel y disminuir las emisiones de gases de efecto invernadero. Sin embargo, la cuestión central es si la inversión en esta tecnología resulta rentable frente a los costos actuales y futuros del combustible. El artículo, escrito por Tom Garus y Phillip Manske, analiza los factores económicos y medioambientales que influyen en la decisión.",
-    "porque": "Importa porque afecta el presupuesto del transporte público y la estrategia de descarbonización regional.",
-    "relevante": false,
-    "fecha": "2026-12-19T19:52:50.415653+00:00",
-    "fuentes": [
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html"
-     }
-    ]
    }
   ],
   "fr": [
+   {
+    "titulo": "Reapertura indefinida del tráfico del RER B en el sur de París",
+    "explicacion": "La RATP informó que la reanudación del servicio del RER B, que quedó interrumpido tras un incendio, se ha pospuesto sin una fecha concreta. La zona afectada incluye siete estaciones en los departamentos de Hauts-de-Seine y Essonne, que actualmente no reciben trenes. La compañía había mencionado previamente la posibilidad de reanudar el servicio a partir del 28 de diciembre, pero esa fecha ya no es viable. Los usuarios deberán seguir sin acceso a esas estaciones hasta que se defina una nueva fecha. La situación mantiene a miles de viajeros sin una alternativa de transporte público en la zona sur de la capital francesa.",
+    "porque": "El transporte público es esencial para la movilidad diaria de los residentes y trabajadores de la región, y la falta de servicio afecta a la economía local y la calidad de vida.",
+    "claves": [
+     "ratrp",
+     "rér b",
+     "parís",
+     "transporte público",
+     "incendio"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-26T22:00:40.905952+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html"
+     },
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/commerce/ils-n-auront-jamais-le-gout-qu-on-a-ici-les-fromages-americains-porteront-ils-bientot-les-appellations-francaises_8345459.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
    {
     "titulo": "Renault detiene más de 1.100 vehículos Alpine A390 por riesgo de incendio",
     "explicacion": "Renault ha ordenado la inmovilización de más de milcientos veintiocho coches eléctricos Alpine A390, equipados con tracción a las cuatro ruedas, tras detectar un defecto que podría provocar un incendio en el motor. Los propietarios fueron avisados entre el jueves y el viernes, y la compañía ha reconocido el inconveniente, especialmente en la época festiva, y está trabajando para ofrecer soluciones a los afectados. La medida preventiva busca evitar incidentes y garantizar la seguridad de los usuarios mientras se investiga la causa del problema.",
@@ -6160,27 +6202,6 @@
       "url": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html"
      }
     ]
-   },
-   {
-    "titulo": "Les librairies Gibert obtienen seis meses para buscar inversores o un plan de cesión",
-    "explicacion": "El tribunal de actividades económicas de París concedió al grupo de venta de libros Gibert un plazo adicional de seis meses. La medida busca dar al negocio la oportunidad de encontrar una solución viable, ya sea mediante la incorporación de nuevos inversores o la elaboración de un plan de cesión. La decisión se tomó el martes, según informó la dirección de la empresa el sábado. Este tiempo extra pretende evitar la liquidación inmediata y permitir una reestructuración que pueda salvar la cadena de librerías, que se encuentra en proceso de redressement judiciaire (procedimiento concursal).",
-    "porque": "El aplazamiento puede ser crucial para preservar empleos y mantener la oferta cultural de las librerías en París.",
-    "relevante": false,
-    "fecha": "2026-12-19T19:52:50.415653+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/economie/les-librairies-gibert-en-redressement-judiciaire-obtiennent-six-mois-supplementaires-pour-trouver-de-nouveaux-investisseurs-ou-un-plan-de-cession_8336643.html#xtor=RSS-3-%5Beconomie%5D"
-     },
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/vrai-ou-fake/grande-distribution-les-supermarches-gagnent-ils-vraiment-si-peu-d-argent-sur-nos-achats_8336628.html#xtor=RSS-3-%5Beconomie%5D"
-     },
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-c-est-une-journee-de-commerce-completement-gachee-a-paris-deplore-l-umih_8336781.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
    }
   ],
   "it": [
@@ -7623,27 +7644,6 @@
       "url": "https://www.ilsole24ore.com/art/ART_oltreichip-AJB6JeqC"
      }
     ]
-   },
-   {
-    "titulo": "Recursos para investigadores precarios y 1 millón para \"Culle della vita\"",
-    "explicacion": "El gobierno ha anunciado nuevas partidas destinadas a los investigadores con contratos temporales, con el objetivo de mejorar su situación laboral y financiar proyectos de investigación. Además, se ha asignado un millón de euros a la iniciativa \"Culle della vita\", destinada a apoyar programas específicos en el ámbito de la salud y el bienestar. Estas medidas forman parte de la última maniobra económica del país, que busca reforzar la investigación y la protección social. La financiación se destina a cubrir gastos operativos y a crear oportunidades de empleo estable para los investigadores. La iniciativa \"Culle della vita\" se enfocará en proyectos que promuevan la calidad de vida de la población.",
-    "porque": "Refuerza la investigación y la salud pública, sectores clave para el desarrollo económico y social.",
-    "relevante": false,
-    "fecha": "2026-12-19T19:52:50.415653+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/dal-fondo-per-crans-allindipendenza-economica-delle-donne-le-novita-della_0539bc14-3c69-4056-9747-187054ea5f5f.html"
-     },
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_8f0d840e-f595-42f0-a534-46f7ed917510.html"
-     },
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/salvini-sono-convinto-che-la-norma-sullidroelettrico-si-possa-cambiare_fbdee8da-a37d-4179-89d0-b2bd7d50f9a9.html"
-     }
-    ]
    }
   ],
   "gb": [
@@ -7913,6 +7913,75 @@
    }
   ],
   "ar": [
+   {
+    "titulo": "Plan de Milei: ajuste, dólar y tarifas de cara a 2027",
+    "explicacion": "El gobierno de Argentina pondrá a prueba su modelo económico con un menú electoral que incluye ajustes fiscales, la política del dólar y cambios en las tarifas. Los analistas anticipan un año con mucha actividad y movimientos en la economía, mientras el presidente busca llegar a las urnas sin sobresaltos. Se espera que estas medidas influyan en la inflación, el consumo y la confianza de los inversores, y que definan la estrategia del gobierno para los próximos años.",
+    "porque": "Define la dirección de la política macroeconómica y afecta la estabilidad financiera del país.",
+    "claves": [
+     "milei",
+     "ajuste fiscal",
+     "dólar",
+     "tarifas",
+     "elecciones"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-26T22:00:40.905952+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/menu-electoral-sigue-plan-milei-ajuste-dolar-tarifas-2027_0_BiXmshdxsR.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Nuevos compradores de crudo argentino en 2026",
+    "explicacion": "Argentina amplió su mercado de exportación de petróleo al vender crudo a Tailandia, Corea del Sur, Taiwán, Vietnam y Japón, países que no compraban su petróleo en al menos una década. El auge de Vaca Muerta y el aumento del precio del Brent permitieron abrir mercados en Asia, Oceanía, Europa y América, reconfigurando el mapa exportador del país. Estas ventas marcan una diversificación de destinos y una mayor presencia del crudo argentino en el comercio internacional.",
+    "porque": "Amplía la base de compradores y fortalece la balanza comercial del sector energético.",
+    "claves": [
+     "petróleo",
+     "vaca muerta",
+     "brent",
+     "exportaciones",
+     "asia"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": true,
+    "fecha": "2026-12-26T22:00:40.905952+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/26/el-petroleo-argentino-tiene-nuevos-clientes-y-ya-llega-a-cuatro-continentes-cuales-son-los-cinco-paises-que-se-sumaron-en-2026/"
+     }
+    ]
+   },
+   {
+    "titulo": "Transformación de la industria argentina: de exportadora a importadora",
+    "explicacion": "El panorama productivo de Argentina está cambiando: mientras las actividades exportadoras siguen creciendo, los sectores que compiten con productos importados están en retroceso. Se observan cierres de plantas, pérdida de empleo industrial y fábricas que pasan a importar productos terminados en lugar de producirlos localmente. Este proceso está redefiniendo el mapa productivo del país, con implicaciones para el empleo y la competitividad interna.",
+    "porque": "Indica una reorientación estructural que afecta empleo y competitividad industrial.",
+    "claves": [
+     "industria",
+     "exportaciones",
+     "importaciones",
+     "cierre de plantas",
+     "empleo"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-26T22:00:40.905952+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/26/ganadores-y-perdedores-de-la-apertura-comercial-que-industrias-estan-mutando-de-fabricantes-a-importadores/"
+     }
+    ]
+   },
    {
     "titulo": "Fiat no suspende producción en 2026 pese a alta demanda de pick‑ups en Brasil",
     "explicacion": "Stellantis había pactado con Smata Córdoba una pausa de siete semanas en la fabricación de los modelos RAM Dakota y Fiat Titano, pero decidió no aplicar esa medida. En su lugar, adelantó las vacaciones y mantuvo las suspensiones en la planta de Peugeot ubicada en El Palomar. La decisión se tomó en un contexto de creciente demanda de pick‑ups provenientes de Brasil, lo que llevó a la empresa a priorizar la continuidad de la producción para aprovechar el mercado. La medida muestra la flexibilidad operativa de la compañía ante cambios de demanda y la importancia de la región suramericana para sus ventas.",
@@ -10132,58 +10201,6 @@
       "url": "https://www.infobae.com/economia/2026/12/19/el-gobierno-negocia-una-recompra-de-deuda-con-estados-unidos-como-funciona-y-para-que-sirve/"
      }
     ]
-   },
-   {
-    "titulo": "Caputo acumula cerca de 2.000 millones de dólares para el vencimiento de 2027",
-    "explicacion": "El ministro de Economía ha reunido aproximadamente dos mil millones de dólares destinados al primer vencimiento de la deuda que vence en 2027. Con esa suma ya disponible, el próximo paso es decidir cómo obtener el resto de la divisa que aún falta para cubrir el total requerido. La operación forma parte de la estrategia del gobierno para cumplir con sus compromisos financieros internacionales y evitar retrasos en los pagos.",
-    "porque": "Es clave para garantizar la solvencia del Estado y mantener la confianza de los mercados internacionales.",
-    "relevante": false,
-    "fecha": "2026-12-19T19:52:50.415653+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/19/caputo-empezo-sumar-dolares-para-enero-expectativa-sobre-cuantos-le-comprara-el-tesoro-al-banco-central/"
-     }
-    ]
-   },
-   {
-    "titulo": "Nucleoeléctrica Argentina lanza licitación para un nuevo reactor de 200-400 MW en Zárate",
-    "explicacion": "La empresa Nucleoeléctrica Argentina ha anunciado una licitación, que será publicada en el Boletín Oficial, para la construcción de una planta nuclear de entre 200 y 400 megavatios en la zona de Lima, Zárate. La convocatoria exige que la inversión provenga de capital privado y que la operadora proporcione apoyo técnico remunerado durante el proyecto. El objetivo es ampliar la capacidad de generación eléctrica del país mediante energía nuclear.",
-    "porque": "Amplía la oferta energética y diversifica la matriz de generación, reduciendo la dependencia de fuentes tradicionales.",
-    "relevante": false,
-    "fecha": "2026-12-19T19:52:50.415653+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/"
-     }
-    ]
-   },
-   {
-    "titulo": "El FMI insta a los beneficiarios del modelo económico a generar más empleo",
-    "explicacion": "El Fondo Monetario Internacional subrayó que los sectores que se han favorecido con el modelo económico actual deben traducir ese impulso en una mayor creación de puestos de trabajo. Señaló que el crecimiento de la energía y la minería está cambiando la estructura productiva y mejorando la sostenibilidad externa de la economía, pero pidió que los beneficios se extiendan a los sectores que aún están rezagados.",
-    "porque": "Una mayor generación de empleo es esencial para que el crecimiento económico sea inclusivo y sostenible.",
-    "relevante": false,
-    "fecha": "2026-12-19T19:52:50.415653+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/19/el-fmi-enfatizo-la-necesidad-de-que-los-ganadores-del-modelo-economico-generen-mas-empleo/"
-     }
-    ]
-   },
-   {
-    "titulo": "Banco Masventas bajo medida restrictiva mientras otro banco absorbe sus depósitos",
-    "explicacion": "El Banco Masventas fue objeto de una medida que limita sus operaciones durante 30 días, según informó el BCRA. La restricción forma parte de una reestructuración en curso, cuyo objetivo es proteger a los clientes y al sistema financiero. En paralelo, una entidad bancaria de mayor tamaño asumirá los depósitos que tenía Masventas, garantizando la continuidad del acceso a los fondos para los usuarios. La medida busca evitar riesgos de contagio y asegurar la estabilidad del sector bancario mientras se lleva a cabo la reestructuración. No se detallan más acciones específicas ni plazos adicionales más allá de los 30 días de suspensión.",
-    "porque": "Es importante porque afecta directamente a los depositantes de Masventas y muestra cómo el regulador actúa para mantener la confianza en el sistema bancario.",
-    "relevante": false,
-    "fecha": "2026-12-19T19:52:50.415653+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/19/por-que-el-bcra-suspendio-un-banco-por-30-dias-y-que-pasara-con-sus-clientes/"
-     }
-    ]
    }
   ],
   "jp": [
@@ -12093,23 +12110,10 @@
       "url": "https://expansion.mx/economia/2026/12/19/bancos-advierten-mayores-costos-para-empresas-ante-aumento-de-salario-y-depreciacion-del-peso-en-2027"
      }
     ]
-   },
-   {
-    "titulo": "Barclays advierte que la Ley de rentas en CDMX podría frenar la inversión y agravar la escasez de vivienda",
-    "explicacion": "El banco de inversión Barclays ha señalado que la reciente Ley de rentas en la Ciudad de México podría complicar el acceso a la vivienda, especialmente para los jóvenes. Según el análisis de la entidad, la normativa podría encarecer los costos de los proyectos inmobiliarios y desalentar la inversión privada en el sector. Además, Barclays advierte que estos efectos podrían repercutir en la política económica nacional, generando riesgos para los objetivos de desarrollo previstos hasta 2030. La preocupación se centra en que la medida, aunque busca regular los alquileres, podría tener consecuencias no deseadas en la oferta de viviendas y en la dinámica del mercado inmobiliario.",
-    "porque": "Importa porque una menor inversión en vivienda puede profundizar la escasez de hogares asequibles y afectar el crecimiento económico a largo plazo.",
-    "relevante": false,
-    "fecha": "2026-12-19T19:52:50.415653+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/economia/2026/12/19/ley-de-rentas-en-cdmx-amenaza-la-inversion-y-puede-agravar-la-escasez-de-vivienda-advierte-barclays"
-     }
-    ]
    }
   ]
  },
- "actualizado": "2026-12-26T17:44:09.334695+00:00",
+ "actualizado": "2026-12-26T22:00:40.905952+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -12448,7 +12452,8 @@
    "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
    "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
    "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-   "https://www.nytimes.com/2026/12/26/theater/hamilton-china-miranda-seller.html"
+   "https://www.nytimes.com/2026/12/26/theater/hamilton-china-miranda-seller.html",
+   "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -12911,7 +12916,10 @@
    "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/est-ce-que-l-intelligence-artificielle-va-remplacer-les-metiers-du-numerique_8343191.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-quel-bilan-pour-l-annee-2026-et-quelles-perspectives_8340188.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/medias/france-televisions/c-est-la-plus-belle-recompense-avant-d-animer-la-soiree-du-31-decembre-stephane-bern-devoile-son-reveillon-du-nouvel-an-ideal_8345258.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/decouverte/noel/quand-le-pere-noel-se-trompe-les-decus-rapportent-leurs-cadeaux-en-magasin_8345219.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/decouverte/noel/quand-le-pere-noel-se-trompe-les-decus-rapportent-leurs-cadeaux-en-magasin_8345219.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html",
+   "https://www.franceinfo.fr/replay-jt/france-2/20-heures/champagne-foie-gras-chocolat-les-commercants-renforcent-la-surveillance-face-aux-vols-durant-les-fetes_8345468.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/commerce/ils-n-auront-jamais-le-gout-qu-on-a-ici-les-fromages-americains-porteront-ils-bientot-les-appellations-francaises_8345459.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -13694,7 +13702,9 @@
    "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
    "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
    "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
-   "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods"
+   "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+   "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video"
   ],
   "ar": [
    "https://www.clarin.com/energia-y-mineria/petroleo-baja-nafta-esperar-anticipo-presidente-ypf_0_y8sbKtcNW9.html",
@@ -14152,7 +14162,11 @@
    "https://www.ambito.com/economia/plazo-fijo-pesos-cuanto-tengo-que-invertir-antes-fin-ano-ganar-100000-enero-2027-n6358596",
    "https://www.infobae.com/economia/2026/12/26/ingresos-formales-quienes-ganaron-y-quienes-perdieron-en-tres-anos-de-gobierno-de-milei/",
    "https://www.infobae.com/economia/2026/12/26/cambio-de-modelo-en-2026-estados-unidos-supero-a-china-como-destino-de-las-exportaciones-argentinas/",
-   "https://www.infobae.com/economia/2026/12/26/un-medio-especializado-de-wall-street-eligio-12-acciones-que-podrian-dar-buenos-resultados-en-2027/"
+   "https://www.infobae.com/economia/2026/12/26/un-medio-especializado-de-wall-street-eligio-12-acciones-que-podrian-dar-buenos-resultados-en-2027/",
+   "https://www.clarin.com/economia/menu-electoral-sigue-plan-milei-ajuste-dolar-tarifas-2027_0_BiXmshdxsR.html",
+   "https://www.infobae.com/economia/2026/12/26/el-petroleo-argentino-tiene-nuevos-clientes-y-ya-llega-a-cuatro-continentes-cuales-son-los-cinco-paises-que-se-sumaron-en-2026/",
+   "https://www.infobae.com/economia/2026/12/26/ganadores-y-perdedores-de-la-apertura-comercial-que-industrias-estan-mutando-de-fabricantes-a-importadores/",
+   "https://www.infobae.com/economia/2026/12/26/la-justicia-freno-al-gobierno-y-las-bodegas-locales-deberan-seguir-pagando-un-aporte-obligatorio-que-querian-eliminar/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -14323,7 +14337,8 @@
    "https://www.japantimes.co.jp/business/2026/12/26/companies/winter-bonus-major-japanese-firms-record/",
    "https://www.japantimes.co.jp/news/2026/12/26/japan/japan-developers-protect-rare-species/",
    "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
-   "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/"
+   "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/",
+   "https://www.japantimes.co.jp/sports/2026/12/27/soccer/brighton-premier-league-second/"
   ],
   "sa": [
    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
@@ -14688,7 +14703,18 @@
    "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
    "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss"
+   "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+   "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -15178,7 +15204,15 @@
    "https://www.elfinanciero.com.mx/mundo/2026/12/26/el-papa-se-puso-la-del-tri-que-pasa-con-los-regalos-que-reciben-leon-xiv-y-otros-pontifices/",
    "https://www.elfinanciero.com.mx/mundo/2026/12/26/la-prision-de-eu-que-parece-sacada-de-batman-que-mexicanos-estan-o-estuvieron-en-mdc-brooklyn/",
    "https://www.elfinanciero.com.mx/el-preguntario/2026/12/26/el-enemigo-silencioso-de-tu-michi-cuales-son-los-sintomas-de-la-insuficiencia-renal-cronica-en-gatos/",
-   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/26/la-historia-de-sumiko-arai-autora-de-the-guy-she-was-interested-in-wasnt-a-guy-at-all/"
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/26/la-historia-de-sumiko-arai-autora-de-the-guy-she-was-interested-in-wasnt-a-guy-at-all/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/26/samuel-garcia-aclara-investigacion-de-la-asf-en-su-contra-no-hay-nada-que-escorder-soy-incorruptible/",
+   "https://www.elfinanciero.com.mx/nacional/2026/12/26/del-relevo-en-el-ine-al-regreso-del-ascenso-en-la-liga-mx-la-agenda-pendiente-del-congreso-para-2027/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/26/quien-gobierna-cuba-estos-son-los-personajes-clave-en-medio-de-la-creciente-tension-con-eu/",
+   "https://www.elfinanciero.com.mx/food-and-drink/2026/12/26/donde-comprar-la-rosca-de-reyes-de-cruz-azul/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/26/se-acaba-la-noche-de-paz-rusia-confirma-que-volvio-a-atacar-ucrania-tras-el-fin-de-la-primera-tregua/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/25/trump-reparte-criticas-en-navidad-arremete-contra-inmigrantes-y-estados-democratas-en-su-mensaje/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/26/concierto-de-ano-nuevo-en-el-angel-fecha-artistas-horarios-como-llegar-y-todos-los-detalles/",
+   "https://www.elfinanciero.com.mx/deportes/2026/12/26/enrique-perro-bermudez-y-su-familia-pasaron-la-navidad-en-urgencias/"
   ],
   "us:ia": [
    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -15294,7 +15328,9 @@
    "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
    "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-   "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+   "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
   ],
   "cn:ia": [
    "https://www.scmp.com/tech/tech-trends/article/3379019/jdcom-throws-lifeline-dreame-protect-suppliers-jobs-and-robot-vacuum-tech",
