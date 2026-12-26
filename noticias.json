@@ -2,6 +2,29 @@
  "paises": {
   "es": [
    {
+    "titulo": "Caída de compraventas frena subida de precios de la vivienda",
+    "explicacion": "El descenso en el número de compraventas de inmuebles reducirá el ritmo de aumento de los precios de la vivienda. Aun así, los precios seguirán subiendo porque la oferta de viviendas nuevas es insuficiente. Las autoridades consideran que es necesario dar mayor certidumbre a los inversores y simplificar los trámites burocráticos para estimular la construcción y equilibrar el mercado. Sin estas medidas, la escasez de obra nueva mantendrá la presión alcista sobre los precios, pese a la menor actividad comercial.",
+    "porque": "Importa porque afecta la accesibilidad a la vivienda y la estabilidad del mercado inmobiliario.",
+    "claves": [
+     "vivienda",
+     "precios",
+     "compraventas",
+     "inversores",
+     "burocracia"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-26T02:25:18.971523+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/economia/2026/12/26/vivienda-2027-bajara-ritmo-freno-credito-incertidumbre-regulatoria.html"
+     }
+    ]
+   },
+   {
     "titulo": "Ikea se suma a la oleada de ciberataques que golpea a grandes empresas españolas",
     "explicacion": "Ikea ha sido víctima reciente de un ciberataque, sumándose a una lista de organizaciones que han sufrido intrusiones informáticas en las últimas semanas. Entre las afectadas se encuentran compañías y entidades como Endesa, Renfe, Aena, la Agencia Tributaria, Red.es, Redsys, la DGT, HM Hospitales, Sanitas, Seur, Indra, LaLiga, Nestlé y Booking. Estos incidentes ponen de relieve la vulnerabilidad de los sistemas digitales de grandes corporaciones y organismos públicos ante amenazas cibernéticas cada vez más sofisticadas.",
     "porque": "Los ciberataques pueden comprometer datos sensibles y afectar la operatividad de empresas clave, generando costes y pérdida de confianza.",
@@ -2942,19 +2965,6 @@
       "url": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries"
      }
     ]
-   },
-   {
-    "titulo": "EE.UU. incorpora decenas de empresas a la lista negra comercial",
-    "explicacion": "Estados Unidos amplió su lista de entidades restringidas, añadiendo decenas de compañías y organizaciones de varios países, entre ellos China. Entre los nuevos incluidos se encuentra el puerto de Yangluo, situado en el río Yangtsé, que forma parte de la infraestructura portuaria china. La medida forma parte de la lista conocida como \"entity list\", que impide a las empresas estadounidenses realizar transacciones con los sujetos enlistados sin una autorización específica. La ampliación de la lista se anunció el viernes y afecta a entidades de diferentes naciones, reflejando una política más estricta en el control de exportaciones y tecnología.",
-    "porque": "Esta acción puede limitar el acceso de las empresas incluidas a tecnología y financiamiento estadounidense, afectando sus operaciones internacionales y la dinámica del comercio global.",
-    "relevante": false,
-    "fecha": "2026-12-19T01:24:24.251655+00:00",
-    "fuentes": [
-     {
-      "medio": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
-     }
-    ]
    }
   ],
   "cn": [
@@ -4191,32 +4201,6 @@
       "url": "https://www.scmp.com/economy/china-economy/article/3378664/china-start-issuing-zero-carbon-certificates-nuclear-power-2027"
      }
     ]
-   },
-   {
-    "titulo": "El C919 de China Eastern inicia vuelos diarios a Macao",
-    "explicacion": "China Eastern Airlines comenzará a operar vuelos diarios con el avión de fabricación nacional C919 entre el Aeropuerto Internacional de Shanghai Pudong y Macao. El primer vuelo está programado para el sábado, con una salida a las 12:50 p.m. desde Shanghai. Este itinerario cubre una distancia de aproximadamente 1.290 km (802 millas) y representa el primer uso del C919 en una ruta que sale del territorio continental hacia una región administrativa especial. La incorporación del C919 a esta ruta forma parte de la estrategia del fabricante para ampliar la presencia del avión fuera de la China continental y demostrar su competitividad en el mercado regional.",
-    "porque": "Amplía la red de operaciones del C919, mostrando su viabilidad fuera del mercado interno y reforzando la autonomía aeroespacial de China.",
-    "relevante": false,
-    "fecha": "2026-12-19T01:24:24.251655+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/china-economy/article/3378646/chinas-c919-jet-expands-network-outside-mainland-china-macau-flights"
-     }
-    ]
-   },
-   {
-    "titulo": "China mantiene su ritmo de inversión a pesar de la caída de los acuerdos internacionales",
-    "explicacion": "Entre enero y finales de agosto de 2024, el valor total de los acuerdos de inversión a nivel mundial aumentó un 33%, superando los 4 billones de dólares. Aunque la inversión en Asia disminuyó un 18,1% y los acuerdos dirigidos a China cayeron más de un 20%, el análisis de los datos sugiere que China sigue atrayendo capital de forma distinta, enfocándose en sectores y socios diferentes a los tradicionales estadounidenses y transatlánticos. Este patrón indica que el país está participando en una carrera de inversión alternativa, no necesariamente reflejada en los números globales de acuerdos.",
-    "porque": "Muestra que la percepción de una desaceleración en la inversión china puede ser engañosa y que el país sigue siendo un actor clave en la dinámica global de capital.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/opinion/china-opinion/article/3378297/china-isnt-losing-investment-race-its-running-different-one"
-     }
-    ]
    }
   ],
   "de": [
@@ -4650,19 +4634,6 @@
      {
       "medio": "Tagesschau",
       "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Alemania y Francia duplican su participación en el fabricante de tanques KNDS",
-    "explicacion": "El gobierno alemán ha completado una inversión de gran envergadura en la empresa conjunta de defensa KNDS, alcanzando una participación del 50 por ciento. Con este movimiento, Alemania y Francia pasarán a poseer la misma proporción de acciones en la compañía. KNDS es conocida por producir el famoso tanque de combate Leopard 2, entre otros sistemas militares. La operación se ha formalizado y está lista para entrar en vigor, consolidando la colaboración franco‑alemana en el sector de la defensa. Esta ampliación de la participación estatal refuerza la capacidad productiva y la autonomía estratégica de ambos países en materia de armamento.",
-    "porque": "Refuerza la cooperación europea en defensa y garantiza el control nacional sobre una pieza clave del equipamiento militar.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html"
      }
     ]
    }
@@ -6114,71 +6085,6 @@
      {
       "medio": "France Info",
       "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-y-a-t-il-vraiment-eu-2-5-millions-d-emplois-crees-depuis-l-arrivee-au-pouvoir-d-emmanuel-macron-comme-l-affirme-le-porte-parole-du-gouvernement_8333412.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
-   },
-   {
-    "titulo": "El gran almacén parisino BHV será liquidado en enero de 2027",
-    "explicacion": "El tribunal de actividades económicas de París celebró una audiencia a puerta cerrada y decidió no aceptar ninguna de las propuestas de compra para el BHV. Por ello, la liquidación judicial del establecimiento se anunciará oficialmente el 11 de enero de 2027, según el abogado de los trabajadores. La medida implica el despido de cerca de 660 empleados del histórico gran almacén.",
-    "porque": "El cierre del BHV afecta a cientos de puestos de trabajo y a la oferta comercial del centro de París.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Descarrilamiento de una prueba de tren Oxygène retrasa la renovación de los Corail",
-    "explicacion": "El 10 de diciembre, un tren de pruebas del fabricante español CAF se descarriló, dañando unos 200 kilómetros de vía y provocando la interrupción del tráfico ferroviario entre París, Orléans, Limoges y Toulouse hasta el 29 de diciembre. Este incidente pone en riesgo la puesta en marcha de los nuevos trenes que deben sustituir a los antiguos Corail a partir del verano de 2027.",
-    "porque": "El retraso compromete la modernización de la flota ferroviaria y afecta la movilidad en varias regiones.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/18/sncf-le-deraillement-d-une-rame-d-essai-oxygene-perturbe-la-ligne-paris-orleans-limoges-toulouse-et-menace-le-calendrier-du-renouvellement-des-vieux-trains-corail_6822872_3234.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Cierra el paso a nivel más peligroso de Francia tras 70 accidentes en 15 años",
-    "explicacion": "El paso a nivel situado en el Val-d'Oise, catalogado como el más peligroso del país, fue clausurado el viernes 18 de diciembre después de registrar 70 incidentes, incluidos cuatro mortales, en los últimos 15 años. Las autoridades anunciaron que se iniciarán obras y que otros pasos a nivel con riesgos similares podrían cerrarse próximamente.",
-    "porque": "La medida busca prevenir nuevos accidentes y mejorar la seguridad ferroviaria en la zona.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/societe/securite-routiere/le-passage-a-niveau-le-plus-dangereux-de-france-a-ferme-des-travaux-sont-prevus-pour-d-autres-juges-prioritaires_8335809.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
-   },
-   {
-    "titulo": "155 000 propietarios de paneles solares afectados por la rescisión de contratos con el Estado",
-    "explicacion": "Según ha señalado Floriane de Brabandère, presidenta de la Federación Nacional de la Energía Solar, más de ciento cincuenta y cinco mil particulares que poseen instalaciones fotovoltaicas verán modificada su relación contractual con el gobierno. La medida consiste en la terminación de los acuerdos que mantenían con el Estado, lo que implica que estos propietarios deberán buscar nuevas condiciones para la venta o el autoconsumo de la energía que generan. La alerta se dio en una entrevista en franceinfo, donde se subrayó la magnitud del grupo afectado y la posible repercusión en el sector de la energía solar doméstica.",
-    "porque": "Afecta directamente a cientos de miles de ciudadanos y puede influir en la confianza del mercado de energía renovable.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/economie/budget/budget-2027-155-000-proprietaires-de-panneaux-solaires-affectes-par-la-resiliation-des-contrats-avec-l-etat_8335749.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
-   },
-   {
-    "titulo": "Presupuesto 2027 ejecutable reduce déficit según Banco de Francia",
-    "explicacion": "Emmanuel Moulin, en una intervención en franceinfo, informó que por primera vez desde 2024 el proyecto de presupuesto será aprobado antes de que finalice el año, lo que permite considerarlo \"ejecutable\". La autoridad monetaria asegura que este marco presupuestario facilitará la consecución de una reducción del déficit público. La novedad radica en la anticipación del proceso legislativo, que brinda mayor certidumbre a la planificación económica y financiera del país.",
-    "porque": "Demuestra un avance en la disciplina fiscal y brinda estabilidad a la política económica.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/replay-radio/l-interview-eco/c-est-un-budget-executable-qui-permettra-d-atteindre-une-reduction-du-deficit-assure-la-banque-de-france_8313498.html#xtor=RSS-3-%5Beconomie%5D"
      }
     ]
    }
@@ -7678,88 +7584,6 @@
       "url": "https://www.ilsole24ore.com/art/fonderie-frenano-produzione-e-ricavi-terzo-trimestre-AJ1HjkqC"
      }
     ]
-   },
-   {
-    "titulo": "Trabajo intermitente en la comisión de la maniobra y suspensión de la sesión tras voto hidroeléctrico",
-    "explicacion": "En la comisión encargada de examinar la maniobra presupuestaria se ha registrado un avance irregular, con interrupciones frecuentes que retrasan la discusión de los artículos. Los legisladores están a la espera de nuevas reformulaciones antes de poder avanzar de manera continua. Además, la sesión parlamentaria fue suspendida durante una hora y media después de que se emitiera el último voto relacionado con el proyecto hidroeléctrico, lo que indica tensiones y la necesidad de tiempo adicional para evaluar el impacto de esa medida. Estos hechos reflejan la complejidad del proceso legislativo y la falta de consenso en torno a la política energética y fiscal.",
-    "porque": "El retraso en la maniobra presupuestaria y la pausa tras el voto hidroeléctrico pueden afectar la aprobación de fondos y la planificación energética del país.",
-    "relevante": false,
-    "fecha": "2026-12-19T01:24:24.251655+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/lavori-a-singhiozzo-in-commissione-sulla-manovra-attese-riformulazioni_dddaa4ff-e3a4-4bbe-94d7-73a59470c517.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Permira y CDP Equity se suman a Rina como nuevos socios estratégicos",
-    "explicacion": "El fondo italiano de inversión ha decidido vender su participación minoritaria en la compañía Rina, permitiendo que los grupos de inversión Permira y CDP Equity ingresen como nuevos socios estratégicos. Esta operación implica un cambio en la estructura accionarial de Rina, aunque no se especifican los montos ni los porcentajes involucrados. La entrada de estos inversores busca reforzar la posición de la empresa en su sector y aportar capital para futuros proyectos. La noticia se centra en la cesión de la participación minoritaria y la incorporación de los nuevos socios.",
-    "porque": "Modifica la composición accionarial de Rina y puede influir en su estrategia de crecimiento.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/permira-e-cdp-equity-entrano-in-rina-come-nuovi-partner-strategici_769c2f76-f457-4ffb-80a4-c316534ab7fc.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Stellantis cierra en alza tras tocar su mínimo histórico en bolsa",
-    "explicacion": "El valor de las acciones de Stellantis alcanzó su nivel más bajo en la jornada, con caídas de hasta el 5 % durante la sesión. Posteriormente, el precio se recuperó progresivamente, logrando cerrar con un aumento del 2 % respecto al cierre anterior. Analistas mostraron cautela ante la posibilidad de que la compañía vuelva a registrar caja positiva solo en 2027, mientras sindicatos pidieron la intervención del gobierno liderado por Meloni. La volatilidad refleja incertidumbres sobre la rentabilidad futura y la presión de los grupos laborales.",
-    "porque": "Indica la volatilidad del mercado y la preocupación de inversores y sindicatos sobre la recuperación financiera de Stellantis.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-dopo-il-minimo-storico-chiude-in-rialzo-in-borsa-analisti-cauti_b4c7fb13-eca7-4928-8bf9-b155eae34056.html"
-     },
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-tocca-il-minimo-storico-in-borsa-poi-chiude-in-rialzo-del-2_6eb5082f-3973-48f3-a407-b8d1c9af57c6.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Bankitalia confirma crecimiento del PIB pero advierte alta inflación e incertidumbre",
-    "explicacion": "El Banco Central de Italia ha confirmado que el Producto Interno Bruto crecerá un 0,9 % en 2026, manteniendo los niveles de consumo. Sin embargo, advierte que la inflación sigue en aumento y que el entorno económico está marcado por una elevada incertidumbre, influida por conflictos bélicos y la evolución de la inteligencia artificial. Estas observaciones subrayan la dualidad entre crecimiento moderado y presiones inflacionarias en la economía italiana.",
-    "porque": "Resalta la tensión entre crecimiento económico y riesgos inflacionarios, importante para políticas monetarias y decisiones de inversión.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/bankitalia-conferma-la-crescita-ma-cresce-linflazione-incertezza-elevata_24b90e06-6715-4793-8baa-48169785bf18.html"
-     }
-    ]
-   },
-   {
-    "titulo": "El spread entre BTP y Bund se mantiene en 100 puntos básicos",
-    "explicacion": "El diferencial de rentabilidad entre los bonos italianos (BTP) y los alemanes (Bund) se ha estabilizado en 100 puntos básicos. Este nivel indica que los inversores siguen percibiendo un riesgo adicional al comprar deuda italiana en comparación con la alemana. La estabilidad del spread sugiere que, al menos en el corto plazo, no hay movimientos bruscos en la percepción de riesgo de Italia. El dato se complementa con la información de que el rendimiento del bono del Tesoro italiano se sitúa en el 4,18%, lo que refleja la rentabilidad que exigen los mercados por prestar a Italia.",
-    "porque": "Muestra la percepción de riesgo de la deuda italiana frente a la alemana y ayuda a los inversores a valorar la estabilidad del mercado de bonos.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/lo-spread-tra-btp-e-bund-chiude-stabile-a-100-punti-base_0f270323-05af-47c5-a5a7-f158e73ed405.html"
-     }
-    ]
-   },
-   {
-    "titulo": "El gas sube ligeramente en el mercado de Amsterdam",
-    "explicacion": "El precio del gas natural experimentó un aumento del 0,8%, alcanzando los 70,3 euros por megavatio hora en el mercado de referencia de Amsterdam, que sirve como referencia para gran parte de Europa. Este leve alza indica una ligera presión alcista en los precios del gas, aunque el movimiento es moderado. El mercado de Amsterdam es seguido de cerca por los participantes del sector energético europeo, ya que sus precios influyen en los costos de suministro y en la planificación de la producción de energía.",
-    "porque": "El incremento del precio del gas afecta los costos energéticos en Europa y puede influir en la inflación y en la política energética.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/il-gas-in-lieve-rialzo-08-a-703-euro-al-megawattora_3c98e008-233f-4d64-87c2-ab26bb96ccbb.html"
-     }
-    ]
    }
   ],
   "gb": [
@@ -8042,6 +7866,29 @@
    }
   ],
   "ar": [
+   {
+    "titulo": "Cortes de energía masiva en el Norte de Argentina afectan a diez provincias",
+    "explicacion": "En menos de una semana, las provincias de Salta, Jujuy, Tucumán y Catamarca sufrieron dos apagones de gran magnitud, sumándose a los cortes que ya habían impactado a al menos diez provincias del norte del país. El Gobierno nacional ha identificado cinco obras urgentes que se deberían ejecutar en la región a partir de 2025 para mejorar la infraestructura eléctrica, pero ninguna de ellas está incluida en los primeros procesos de licitación previstos. La falta de avances en estas obras genera preocupación entre los gobernadores, que intensifican sus reclamos al gobierno central para acelerar la solución del problema energético.",
+    "porque": "Los apagones comprometen la actividad productiva y la calidad de vida de millones de habitantes, y la demora en la inversión de infraestructura eléctrica puede agravar la vulnerabilidad del sector energético del país.",
+    "claves": [
+     "apagones",
+     "norte",
+     "argentina",
+     "infraestructura eléctrica",
+     "gobierno"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-26T02:25:18.971523+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/energia-y-mineria/apagones-masivos-norte-afectaron-10-provincias-crece-reclamo-gobernadores-gobierno_0_ERSgQQt74Z.html"
+     }
+    ]
+   },
    {
     "titulo": "Fábrica de maquinaria agrícola vende tractores para pagar sueldos atrasados",
     "explicacion": "Los 417 operarios de la planta de Las Varillas llevan más de tres meses sin recibir su salario completo. Para cubrir parte de la deuda, la empresa decidió vender dos tractores que habían sido fabricados por sus propios trabajadores. Además, los empleados recibieron créditos provinciales en la misma semana, lo que indica una combinación de medidas de liquidez para aliviar la presión financiera interna.",
@@ -10154,146 +10001,55 @@
       "url": "https://www.infobae.com/opinion/2026/12/19/el-super-rigi-podria-impulsar-la-inversion-en-centros-de-datos-en-argentina/"
      }
     ]
-   },
-   {
-    "titulo": "Mindlin refuerza su presencia en Argentina con nuevas inversiones y compra de acciones",
-    "explicacion": "El ministro de Economía, Sergio Mindlin, confirmó que mantendrá y ampliará sus inversiones en el país a pesar de la inestabilidad de los mercados financieros. En el marco de un acuerdo con el Banco Interamericano de Desarrollo y el Banco Mundial, se estructuró un préstamo de 1.600 millones de dólares para financiar proyectos locales. Las negociaciones de este crédito comenzaron en marzo y ya están en fase avanzada. Además, Mindlin adquirió una mayor participación en la empresa energética Pampa Energía y anunció que sus compañías invertirán más de 11.000 millones de dólares en distintas áreas de la economía argentina. Estas decisiones buscan impulsar el crecimiento y la generación de empleo en un contexto de volatilidad.",
-    "porque": "Refuerza la confianza del sector privado en la economía argentina y muestra la disposición de organismos internacionales a apoyar proyectos locales pese a la incertidumbre financiera.",
-    "relevante": false,
-    "fecha": "2026-12-19T01:24:24.251655+00:00",
-    "fuentes": [
-     {
-      "medio": "Clarín",
-      "url": "https://www.clarin.com/energia-y-mineria/mindlin-ratifica-inversiones-argentina-pese-volatilidad-financiera_0_zha0oo1f5F.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Riesgo país cerca de 800 puntos y el dólar a $1.650 impulsan al Merval",
-    "explicacion": "El indicador de riesgo país de JP Morgan, que mide el sobrecosto de la deuda, cayó más de 2% en la jornada, situándose alrededor de los 800 puntos básicos, su nivel más bajo desde octubre. En paralelo, el dólar minorista avanzó a $1.650. Los mercados locales reaccionaron: el MSCI Merval subió 2,2% y el ADR de Edenor lideró la mejora de acciones argentinas con un 9% de ganancia. El Banco Central de la República Argentina compró USD 36 millones en el mercado, mientras que el dólar oficial también se ubicó en $1.650.",
-    "porque": "Una reducción del riesgo país y la estabilidad del tipo de cambio favorecen la confianza de inversionistas y pueden impulsar la inversión en la bolsa local.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "Clarín",
-      "url": "https://www.clarin.com/economia/empuje-buenas-noticias-gobierno-riesgo-pais-perfora-800-puntos-basicos-primera-vez-octubre_0_cfhARvQsgZ.html"
-     },
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/18/el-riesgo-pais-cayo-por-cuarto-dia-consecutivo-y-las-acciones-argentinas-repuntaron-con-el-impulso-de-wall-street/"
-     },
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/18/los-bonos-argentinos-suben-por-quinta-rueda-seguida-y-el-riesgo-pais-rompe-el-piso-de-los-800-puntos-basicos/"
-     }
-    ]
-   },
-   {
-    "titulo": "Desempleo alcanza 8,3% en el tercer trimestre, con tasas superiores al 13% en varias ciudades",
-    "explicacion": "Según datos del INDEC, la tasa de desempleo nacional subió a 8,3% en el tercer trimestre de 2026, lo que equivale a 1,9 millones de personas sin trabajo. Las regiones con mayor incidencia fueron Santa Rosa-Toay, Gran Córdoba, el conurbano bonaerense y Gran Rosario, donde la desocupación llegó a 13,1%. Además, la informalidad laboral aumentó a 44,1%, reflejando la precariedad del mercado laboral en el país.",
-    "porque": "El aumento del desempleo y la informalidad limitan el consumo interno y pueden presionar la política económica para generar empleo formal.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "Ámbito",
-      "url": "https://www.ambito.com/economia/desempleo-maximos-la-pandemia-los-5-centros-urbanos-mas-afectados-y-donde-ya-supera-el-13-n6357582"
-     },
-     {
-      "medio": "Ámbito",
-      "url": "https://www.ambito.com/economia/el-desempleo-salto-83-el-tercer-trimestre-y-toco-un-nuevo-maximo-la-pandemia-n6357526"
-     },
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/18/el-nuevo-mapa-de-la-desocupacion-cuales-son-las-ciudades-con-mas-y-menos-personas-sin-empleo/"
-     }
-    ]
-   },
-   {
-    "titulo": "Superávit comercial supera los USD 3.000 millones en noviembre y se proyecta cerca de USD 30.000 millones en 2026",
-    "explicacion": "En noviembre, el superávit comercial de Argentina alcanzó USD 3.259 millones, impulsado por un aumento del 13,1% interanual en las exportaciones y un crecimiento del 6,2% en las importaciones. Las ventas externas superaron los USD 100.000 millones, beneficiadas por el auge de los precios internacionales. Con este ritmo, el saldo acumulado del año podría acercarse a los USD 30.000 millones, consolidando un fuerte desempeño de la balanza comercial.",
-    "porque": "Un superávit comercial amplio refuerza la posición externa del país y brinda espacio para políticas cambiarias y fiscales más flexibles.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "Ámbito",
-      "url": "https://www.ambito.com/economia/el-superavit-comercial-volvio-superar-los-us3000-millones-noviembre-pese-caida-mensual-las-exportaciones-n6357530"
-     },
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/18/tras-un-nuevo-record-exportador-noviembre-cerro-con-un-superavit-comercial-de-3259-millones-de-dolares/"
-     }
-    ]
-   },
-   {
-    "titulo": "El Banco Central supera su meta de compra de dólares y aumenta reservas internacionales",
-    "explicacion": "El Banco Central realizó una compra de dólares de 36 millones de dólares el viernes, lo que llevó a que las reservas internacionales del país se acercaran a los 52.000 millones de dólares. Esta operación supera la meta máxima establecida para la adquisición de divisas en el año 2026. La suma total de compras de dólares durante el año ya supera los 17.000 millones de dólares, según los datos publicados por la autoridad monetaria. La medida refleja la intención del Banco Central de reforzar la posición cambiaria del país y mantener la estabilidad del tipo de cambio ante la volatilidad del mercado.",
-    "porque": "Incrementar las reservas brinda mayor capacidad de intervención en el mercado cambiario y ayuda a estabilizar la moneda.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/18/el-banco-central-supero-su-meta-maxima-de-compra-de-dolares-tras-sumar-mas-de-usd-17000-millones-en-2026/"
-     }
-    ]
-   },
-   {
-    "titulo": "Financiamiento histórico de USD 1.585 millones para conectar Vaca Muerta con el gasoducto",
-    "explicacion": "BID Invest e IFC anunciaron un crédito inédito de aproximadamente 1.585 millones de dólares destinado a Pampa Energía para avanzar en el mega proyecto que enlaza el gas de Vaca Muerta con el campo. El financiamiento se estructuró en dos tramos y cuenta también con la participación de bancos privados. Además del crédito, el proyecto incluye la exportación de fertilizantes a través de la iniciativa RIGI y contempla un desembolso total estimado en 2.700 millones de dólares. Esta inversión busca potenciar la infraestructura energética y diversificar la oferta de gas en el país.",
-    "porque": "El proyecto fortalecerá la cadena de valor del gas y generará oportunidades de exportación, impulsando el desarrollo económico regional.",
-    "relevante": true,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/18/el-mega-proyecto-que-une-el-gas-de-vaca-muerta-con-el-campo-argentino-bid-y-cfi-dieron-detalles-del-credito-inedito-a-pampa-energia/"
-     }
-    ]
-   },
-   {
-    "titulo": "Vía Navegable Argentina moderniza la señalización fluvial con tecnología AIS y satélite",
-    "explicacion": "Vía Navegable Argentina (VNA) inició el recambio de la señalización en el Canal Brown, incorporando nuevas boyas, estaciones AIS (identificación automática) y conectividad satelital. Además, se estableció un centro de ciberseguridad para reforzar el monitoreo del tránsito fluvial. Estas mejoras forman parte de un plan tecnológico que busca modernizar la infraestructura de navegación interior, garantizando mayor seguridad y eficiencia en el transporte de mercancías por vía acuática. La iniciativa también permite un seguimiento más preciso de los buques y una respuesta rápida ante incidentes.",
-    "porque": "Una mejor señalización y vigilancia reducen riesgos de accidentes y mejoran la competitividad del transporte fluvial.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/18/nuevas-boyas-sistemas-de-identificacion-automatico-y-conectividad-satelital-el-plan-tecnologico-de-la-via-navegable-troncal/"
-     }
-    ]
-   },
-   {
-    "titulo": "Comercialización de trigo avanza con salto del 13% en precios",
-    "explicacion": "En las últimas dos semanas la cotización del trigo disponible subió US$24, lo que representa un aumento del 13% en medio de la cosecha. Este movimiento se produce mientras se anticipa la segunda cosecha más grande de la historia del cereal. Los retrasos en la trilla y la presencia de un número récord de barcos para cargar el grano son los factores que están impulsando este incremento de precios.",
-    "porque": "El alza de precios afecta a productores, exportadores y consumidores, influyendo en la balanza comercial y la inflación alimentaria.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "Clarín",
-      "url": "https://www.clarin.com/rural/primera-vez-7-anos-avanza-toda-marcha-comercializacion-trigo-salto-precios-13-plena-cosecha_0_ccaJJfOBmB.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Anulan la resolución que cerraba el Plan Estratégico Vitivinícola",
-    "explicacion": "Un tribunal revocó la medida que había cerrado el Plan Estratégico Vitivinícola y desfinanciado a la Coviar, entidad que coordina la cadena del vino, jugo concentrado, pasas y uva de mesa. La sentencia determinó que las contribuciones obligatorias establecidas por la Ley 25.849 son de carácter tributario y solo el Congreso puede modificarlas. Además, el Estado Nacional deberá asumir los costos del proceso por considerar la medida ministerial ilegítima.",
-    "porque": "La decisión mantiene el financiamiento del sector vitivinícola, crucial para la industria agroalimentaria y la generación de empleo.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "Clarín",
-      "url": "https://www.clarin.com/economia/reves-judicial-gobierno-anulan-resolucion-cerraba-plan-estrategico-vitivinicola-desfinanciaba-coviar_0_VfvkuB4vy4.html"
-     }
-    ]
    }
   ],
   "jp": [
+   {
+    "titulo": "Japón impulsa la criptografía postcuántica para proteger información clasificada",
+    "explicacion": "El gobierno japonés ha ordenado a sus agencias cambiar a sistemas de criptografía postcuántica, una tecnología diseñada para resistir ataques de futuros ordenadores cuánticos. La medida busca reforzar la seguridad de datos sensibles ante la creciente amenaza de que códigos actuales puedan ser descifrados con tecnologías emergentes. La iniciativa forma parte de un plan más amplio para actualizar la infraestructura de ciberseguridad del país y garantizar la confidencialidad de la información gubernamental. Se espera que la transición implique la revisión de protocolos y la capacitación de personal especializado en nuevas técnicas criptográficas.",
+    "porque": "Es crucial para mantener la confidencialidad de la información estratégica del Estado frente a avances tecnológicos que podrían vulnerar los sistemas actuales.",
+    "claves": [
+     "criptografía",
+     "postcuántica",
+     "seguridad",
+     "gobierno",
+     "ciberseguridad"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-26T02:25:18.971523+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/takaichi-government-postquantum-cryptography/"
+     }
+    ]
+   },
+   {
+    "titulo": "Japón aprueba aumento del 57 % del gasto para albergar tropas estadounidenses",
+    "explicacion": "Ante la presión de la Casa Blanca, Tokio ha aceptado incrementar su presupuesto destinado a la presencia militar de Estados Unidos, alcanzando un récord de 1,66 billones de yenes durante los próximos cinco años a partir del ejercicio fiscal 2027. Este aumento del 57 % cubre costos de infraestructura, mantenimiento y apoyo logístico a las bases estadounidenses en territorio japonés. La decisión refleja el compromiso de Japón con la alianza de seguridad bilateral y su intención de reforzar la capacidad de defensa conjunta en la región, en medio de tensiones geopolíticas en Asia Oriental.",
+    "porque": "El mayor gasto refuerza la alianza Japón‑EEUU y fortalece la postura defensiva del país en un entorno regional cada vez más volátil.",
+    "claves": [
+     "gasto militar",
+     "eeuu",
+     "alianza",
+     "seguridad",
+     "japón"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-26T02:25:18.971523+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/"
+     }
+    ]
+   },
    {
     "titulo": "Posible filtración de datos de 300.000 cuentas de My Number tras ciberataque",
     "explicacion": "El gobierno ha suspendido los servicios de Mynaportal después de detectar una posible filtración de datos de 300.000 cuentas del sistema My Number. La medida busca contener el incidente y evitar mayores riesgos para los usuarios. Se ha anunciado que la restauración de los servicios digitales se realizará en el nuevo año, una vez se haya garantizado la seguridad de la plataforma. La filtración, aunque no confirmada en detalle, ha generado preocupación sobre la protección de la información personal y la capacidad de respuesta de las autoridades ante ciberamenazas. Las autoridades están investigando el alcance del daño y las causas del ataque.",
@@ -10759,36 +10515,6 @@
      {
       "medio": "The Japan Times",
       "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/us-views-japan-security-documents-positively/"
-     }
-    ]
-   },
-   {
-    "titulo": "El yen cae mientras el gobernador del BOJ busca contrarrestar la política de la Fed",
-    "explicacion": "El yen japonés se depreció a 161,67 yenes por dólar en la sesión matutina de Nueva York, tras haber subido hasta un 0,5% en momentos anteriores. El gobernador del Banco de Japón, Kazuo Ueda, enfrenta el desafío de decidir cuándo frenar el ritmo de aumentos de los tipos de interés, que se han realizado cada tres meses. La presión proviene de una Reserva Federal estadounidense con una postura más agresiva, lo que complica la política monetaria japonesa.",
-    "porque": "El tipo de cambio del yen afecta al comercio exterior y a la inflación en Japón, mientras que la política del BOJ influye en la estabilidad financiera del país.",
-    "relevante": false,
-    "fecha": "2026-12-19T01:24:24.251655+00:00",
-    "fuentes": [
-     {
-      "medio": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/"
-     },
-     {
-      "medio": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/"
-     }
-    ]
-   },
-   {
-    "titulo": "Japón evalúa cuatro opciones de umbral de ingresos para costos médicos de ancianos",
-    "explicacion": "El Ministerio de Salud de Japón está analizando cuatro posibles niveles de ingresos que determinarían la participación de los mayores en el pago de sus gastos médicos. Si se reduce el umbral, más personas mayores tendrían que cubrir el 30 % de sus costos sanitarios de su propio bolsillo, aumentando la carga financiera sobre este segmento de la población.",
-    "porque": "Cambiar el umbral de ingresos impactará directamente la capacidad de los ancianos para acceder a la atención médica y la sostenibilidad del sistema de salud.",
-    "relevante": false,
-    "fecha": "2026-12-19T01:24:24.251655+00:00",
-    "fuentes": [
-     {
-      "medio": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/science-health/income-threshold-elderly-medical-costs/"
      }
     ]
    }
@@ -12130,118 +11856,10 @@
       "url": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/18/iva-en-servicios-de-logistica/"
      }
     ]
-   },
-   {
-    "titulo": "Flō Networks eleva su oferta por Axtel a 4.65 pesos por CPO",
-    "explicacion": "Transtelco Holding, el vehículo financiero de Flō Networks, incrementó el precio que ofrece por cada CPO de Axtel a 4.65 pesos. Con este ajuste, la propuesta de Flō supera en 9.4% a la oferta presentada por 4 TechPlus, la empresa de Tomás Milmo. El aumento representa una mejora de 1,100 millones de pesos respecto a la oferta anterior. La diferencia de precio busca hacer la propuesta más atractiva para los accionistas de Axtel y reforzar la posición de Flō en la negociación.",
-    "porque": "Este movimiento intensifica la competencia por Axtel y puede influir en el valor de la empresa objetivo.",
-    "relevante": false,
-    "fecha": "2026-12-19T01:24:24.251655+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/empresas/2026/12/18/flo-networks-mejora-oferta-tomas-milmo-axtel"
-     }
-    ]
-   },
-   {
-    "titulo": "Plan Anual de Financiamiento 2025 proyecta deuda pública entre 54% y 55% del PIB",
-    "explicacion": "El próximo Plan Anual de Financiamiento, presentado por Hacienda, indica que la deuda pública de México se mantendrá entre el 54% y el 55% del Producto Interno Bruto. La estrategia del gobierno es financiarse principalmente en el mercado interno, lo que reduciría la necesidad de recurrir a fuentes externas de endeudamiento para el año 2027. Este enfoque busca contener el nivel de endeudamiento y mejorar la sostenibilidad fiscal a mediano plazo.",
-    "porque": "Una deuda contenida favorece la estabilidad macroeconómica y la confianza de los inversionistas.",
-    "relevante": false,
-    "fecha": "2026-12-19T01:24:24.251655+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/economia/2026/12/18/hacienda-deuda-publica-mexico-financiamiento-2027"
-     }
-    ]
-   },
-   {
-    "titulo": "Pemex queda en último lugar en ranking de transición energética",
-    "explicacion": "Según el estudio de México Evalúa, Pemex se posicionó en el último puesto entre ocho compañías petroleras estatales evaluadas por sus avances en transición energética. El análisis muestra que las emisiones de gases de efecto invernadero de Pemex crecieron un 22.4% entre 2013 y 2024, mientras que otras empresas como PetroChina y Saudi Aramco obtuvieron mejores resultados. El bajo desempeño coloca a la empresa mexicana por detrás de sus pares internacionales en la reducción de su huella de carbono.",
-    "porque": "El rezago en la transición energética puede afectar la competitividad de Pemex y su alineación con políticas climáticas globales.",
-    "relevante": false,
-    "fecha": "2026-12-19T01:24:24.251655+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/empresas/2026/12/18/pemex-ultimo-lugar-transicion-energetica-ocho-petroleras"
-     }
-    ]
-   },
-   {
-    "titulo": "Palacio de Hierro consigue 3,500 millones de pesos en la BMV",
-    "explicacion": "La cadena de tiendas departamentales Palacio de Hierro realizó una colocación de valores en la Bolsa Mexicana de Valores que le generó 3,500 millones de pesos. El objetivo de esos recursos es refinanciar pasivos, entre ellos certificados bursátiles por 2,500 millones que vencen en septiembre de 2027. Con esta operación la empresa busca aliviar la presión sobre su plan de inversión y mejorar su estructura de deuda.",
-    "porque": "Al refinanciar deuda, Palacio de Hierro puede liberar recursos para sus proyectos de expansión y reducir el costo financiero.",
-    "relevante": false,
-    "fecha": "2026-12-19T01:24:24.251655+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/mercados/2026/12/18/palacio-hierro-emite-deuda-bmv-presiones-plan-inversiones"
-     }
-    ]
-   },
-   {
-    "titulo": "México lidera el valor del e‑commerce con tarjetas",
-    "explicacion": "Según el Global Payments Report 2026, el 57 % del valor de las compras en línea en México se paga con tarjetas de crédito, débito o prepago. Este dato muestra que la mayor parte del comercio electrónico del país se realiza mediante medios de pago digitales, lo que indica una rápida adopción de estas herramientas por parte de consumidores y comercios.",
-    "porque": "El predominio de pagos con tarjeta impulsa la digitalización del sector financiero y abre oportunidades para nuevos servicios de pago.",
-    "relevante": false,
-    "fecha": "2026-12-19T01:24:24.251655+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/economia/2026/12/18/el-mercado-mexicano-acelera-la-transicion-hacia-los-pagos-digitales"
-     }
-    ]
-   },
-   {
-    "titulo": "HPE y AMD presentan infraestructura para la IA empresarial",
-    "explicacion": "Hewlett Packard Enterprise y AMD anunciaron el lanzamiento de una nueva generación de soluciones de infraestructura dirigidas a empresas que buscan soportar cargas de trabajo de inteligencia artificial. Los productos combinan la capacidad de procesamiento de AMD con la experiencia de HPE en sistemas empresariales, reforzando su oferta para la evolución tecnológica actual.",
-    "porque": "Esta alianza permite a las empresas contar con plataformas más potentes para IA, acelerando la adopción de tecnologías avanzadas en el entorno corporativo.",
-    "relevante": false,
-    "fecha": "2026-12-19T01:24:24.251655+00:00",
-    "fuentes": [
-     {
-      "medio": "El Financiero",
-      "url": "https://www.elfinanciero.com.mx/mundo-empresa/2026/12/18/hpe-y-amd-impulsan-una-nueva-generacion-de-infraestructura-empresarial-para-la-era-de-la-ia/"
-     }
-    ]
-   },
-   {
-    "titulo": "La Bolsa Mexicana de Valores avanza 2.4% en la jornada",
-    "explicacion": "En la jornada más reciente, la Bolsa Mexicana de Valores (BMV) registró un incremento del 2.4 por ciento en su cotización. Este movimiento positivo se tradujo en una ganancia acumulada del 1.02 por ciento durante la semana. Los datos reflejan un desempeño favorable del mercado mexicano, impulsado por la confianza de los inversionistas locales. La variación diaria indica que los precios de las acciones cotizadas en la BMV subieron de manera sostenida, contribuyendo al avance semanal. Este comportamiento sugiere un entorno de mayor optimismo en el sector financiero del país.",
-    "porque": "El avance de la BMV muestra un entorno de mayor confianza entre los inversionistas mexicanos, lo que puede traducirse en mayor liquidez y actividad económica.",
-    "relevante": false,
-    "fecha": "2026-12-19T01:24:24.251655+00:00",
-    "fuentes": [
-     {
-      "medio": "El Financiero",
-      "url": "https://www.elfinanciero.com.mx/mercados/2026/12/18/wall-street-abre-con-ganancias-encabezadas-por-el-dow-jones-como-opera-hoy/"
-     }
-    ]
-   },
-   {
-    "titulo": "El dólar supera los 20 pesos y la moneda mexicana encabeza las pérdidas en mercados emergentes",
-    "explicacion": "El tipo de cambio inició el viernes en 20.04 pesos por dólar, marcando la ruptura de la barrera de los 20 pesos. Este movimiento se produce en un contexto de endurecimiento de las condiciones financieras internacionales y de incertidumbre relacionada con la inteligencia artificial, lo que ha generado cautela entre los inversores. Como resultado, la moneda mexicana lidera las pérdidas entre las divisas de economías emergentes, reflejando la presión sobre los mercados de la región.",
-    "porque": "Indica una mayor vulnerabilidad del peso y posibles repercusiones en la inflación y la política monetaria de México.",
-    "relevante": false,
-    "fecha": "2026-12-18T22:09:13.197605+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/mercados/2026/12/18/peso-pierde-atractivo-dolar-amenaza-consolidarse-20-pesos"
-     },
-     {
-      "medio": "El Financiero",
-      "url": "https://www.elfinanciero.com.mx/edomex/2026/12/18/gobierno-del-edomex-aprueba-presupuesto-record-de-433-mil-802-mdp-para-2027/"
-     }
-    ]
    }
   ]
  },
- "actualizado": "2026-12-25T21:22:21.626701+00:00",
+ "actualizado": "2026-12-26T02:25:18.971523+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -12442,7 +12060,8 @@
    "https://www.expansion.com/economia/2026/12/25/negocio-tarjetas-regalo-navidad-tiendas-les-interesa-vender-saldo.html",
    "https://www.expansion.com/economia/2026/12/25/david-jimenez-abogado-experto-herencias-seguridad-social-reparte-pension-viudedad-viuda-exmujer.html",
    "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
-   "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html"
+   "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
+   "https://www.expansion.com/economia/2026/12/26/vivienda-2027-bajara-ritmo-freno-credito-incertidumbre-regulatoria.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -13759,7 +13378,11 @@
    "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park",
    "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
    "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
-   "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share"
+   "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+   "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+   "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
+   "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+   "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video"
   ],
   "ar": [
    "https://www.clarin.com/energia-y-mineria/petroleo-baja-nafta-esperar-anticipo-presidente-ypf_0_y8sbKtcNW9.html",
@@ -14194,7 +13817,8 @@
    "https://www.ambito.com/economia/bienes-personales-que-pasa-los-dolares-y-las-inversiones-al-31-diciembre-y-que-mirar-antes-del-cierre-n6359691",
    "https://www.infobae.com/economia/2026/12/25/una-fabrica-de-maquinaria-agricola-vendio-2-tractores-que-fabricaron-sus-trabajadores-para-pagarles-parte-de-los-sueldos-atrasados/",
    "https://www.infobae.com/economia/2026/12/25/las-acciones-y-los-bonos-consolidaron-el-rebote-de-diciembre-y-anotaron-sus-precios-mas-altos-en-dos-meses/",
-   "https://www.infobae.com/economia/2026/12/25/con-consumidores-cautelosos-que-usaron-mucho-la-tarjeta-las-ventas-de-navidad-subieron-solo-01-cual-fue-el-ticket-promedio/"
+   "https://www.infobae.com/economia/2026/12/25/con-consumidores-cautelosos-que-usaron-mucho-la-tarjeta-las-ventas-de-navidad-subieron-solo-01-cual-fue-el-ticket-promedio/",
+   "https://www.clarin.com/energia-y-mineria/apagones-masivos-norte-afectaron-10-provincias-crece-reclamo-gobernadores-gobierno_0_ERSgQQt74Z.html"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -14351,7 +13975,17 @@
    "https://www.japantimes.co.jp/news/2026/12/25/japan/politics/liberal-party-launch/",
    "https://www.japantimes.co.jp/culture/2026/12/25/books/japanese-books-2026/",
    "https://www.japantimes.co.jp/business/2026/12/25/companies/gmo-cloud-service-shutdown/",
-   "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/"
+   "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+   "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+   "https://www.japantimes.co.jp/commentary/2026/12/26/world/affordability-age-shocks/",
+   "https://www.japantimes.co.jp/commentary/2026/12/26/world/africa-rising-myth/",
+   "https://www.japantimes.co.jp/news/2026/12/26/world/politics/states-protect-icc-us-sanctions/",
+   "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/",
+   "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
+   "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/takaichi-government-postquantum-cryptography/",
+   "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/",
+   "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/takaichi-possible-removal-education-minister/",
+   "https://www.japantimes.co.jp/news/2026/12/26/japan/society/experts-number-foreign-residents/"
   ],
   "sa": [
    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
@@ -14686,7 +14320,17 @@
    "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss"
+   "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+   "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss"
   ],
   "mx": [
    "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
@@ -15147,7 +14791,15 @@
    "https://www.elfinanciero.com.mx/mundo/2026/12/25/aislan-mas-a-cuba-trinidad-y-tobago-retira-a-sus-diplomaticos-de-la-habana/",
    "https://www.elfinanciero.com.mx/estados/2026/12/25/asesinan-a-santos-nava-padre-del-presidente-municipal-de-cerro-de-san-pedro-san-luis-potosi/",
    "https://www.elfinanciero.com.mx/cdmx/2026/12/25/navidad-movida-cdmx-tiene-microsismo-magnitud-21-en-miguel-hidalgo/",
-   "https://www.elfinanciero.com.mx/cdmx/2026/12/25/explosion-de-pirotecnia-en-cortejo-funebre-en-cdmx-dan-de-alta-a-axel-uno-de-los-heridos/"
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/25/explosion-de-pirotecnia-en-cortejo-funebre-en-cdmx-dan-de-alta-a-axel-uno-de-los-heridos/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/25/tragedia-en-peru-alud-sepulta-autobuses-y-deja-73-muertos-continua-busqueda-de-desaparecidos/",
+   "https://www.elfinanciero.com.mx/ciencia/2026/12/25/feliz-navidad-desde-el-universo-nasa-comparte-foto-de-un-arbol-cosmico-a-2-mil-500-anos-luz/",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/25/un-accidente-mas-por-pirotecnia-reportan-menor-con-quemaduras-de-segundo-grado-en-gustavo-a-madero/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/25/la-ultima-caja-valia-2-millones-de-pesos-quien-gano-secreto-millonario-en-netflix/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/25/ni-el-espiritu-navideno-lo-salvo-recapturan-en-nochebuena-a-uno-de-los-reos-fugados-del-penal-de-acapulco/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/25/calendario-de-anime-invierno-2027-fechas-de-estreno-de-las-nuevas-series/",
+   "https://www.elfinanciero.com.mx/tech/2026/12/25/heart-of-the-lake-el-videojuego-que-creo-la-ia-de-openai-para-hacer-una-boda-lesbica-grupal/",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/25/noche-de-paz-bomberos-cdmx-atendieron-132-emergencias-en-nochebuena-entre-incendios-y-fugas-de-gas/"
   ],
   "us:ia": [
    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -15260,7 +14912,8 @@
    "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
    "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
    "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
-   "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html"
+   "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+   "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
   ],
   "cn:ia": [
    "https://www.scmp.com/tech/tech-trends/article/3379019/jdcom-throws-lifeline-dreame-protect-suppliers-jobs-and-robot-vacuum-tech",
