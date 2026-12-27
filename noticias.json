@@ -860,43 +860,103 @@
       "url": "https://cincodias.elpais.com/companias/2026-12-21/un-informe-calcula-en-20644-millones-el-dinero-cobrado-por-los-bancos-espanoles-por-la-facilidad-de-deposito-entre-2023-y-2025.html"
      }
     ]
-   },
-   {
-    "titulo": "BBVA advierte a clientes que no compartan sus claves con la IA",
-    "explicacion": "El banco BBVA ha añadido una cláusula a sus contratos que indica que no se hará responsable por los actos o errores cometidos por agentes de inteligencia artificial. Con esta medida, la entidad busca protegerse ante posibles incidentes vinculados al uso de IA por parte de sus usuarios. La advertencia se dirige a los clientes para que eviten facilitar sus credenciales a sistemas de IA, reduciendo riesgos de fraude o mal uso de la información. La cláusula forma parte de la política de seguridad y cumplimiento del banco en un contexto de creciente adopción de tecnologías de IA en el sector financiero.",
-    "porque": "Busca limitar la responsabilidad del banco frente a posibles fraudes o errores derivados del uso de IA por parte de los clientes.",
-    "relevante": false,
-    "fecha": "2026-12-20T18:35:17.366158+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html"
-     },
-     {
-      "medio": "El País",
-      "url": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Ciberataque a Crédit Mutuel Arkéa provoca pérdidas de 220 millones de euros",
-    "explicacion": "Un ciberataque contra el banco francés Crédit Mutuel Arkéa ha generado pérdidas estimadas en 220 millones de euros. La Fiscalía de París ha identificado a nueve personas como sospechosas y ha abierto una investigación que incluye delitos de ciberataque, robo en banda organizada y blanqueo de capitales. Las autoridades están investigando la magnitud del ataque y los mecanismos empleados por los imputados para sustraer fondos y lavar el dinero obtenido. El caso destaca la vulnerabilidad de las instituciones financieras ante amenazas cibernéticas sofisticadas.",
-    "porque": "Ilustra el impacto económico de los ciberataques en el sector bancario y la necesidad de reforzar la ciberseguridad.",
-    "relevante": false,
-    "fecha": "2026-12-20T18:35:17.366158+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html"
-     },
-     {
-      "medio": "El País",
-      "url": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html"
-     }
-    ]
    }
   ],
   "us": [
+   {
+    "titulo": "Trump advierte que control de exportación de chips podría provocar WWIII",
+    "explicacion": "El ex presidente Donald Trump, a través de un mensaje enviado en su nombre, alertó a los republicanos del Congreso de que las nuevas restricciones a la exportación de chips podrían desencadenar un conflicto global, llegando a describirlo como una posible causa de la Tercera Guerra Mundial. La advertencia se centra en la preocupación de que limitar el acceso a semiconductores críticos aumente las tensiones con China y otras potencias. Este mensaje subraya la percepción de que la política tecnológica puede tener repercusiones geopolíticas graves, especialmente en un contexto de rivalidad tecnológica entre EE. UU. y Asia. La declaración refleja la sensibilidad de la industria de los chips ante decisiones regulatorias.",
+    "porque": "Porque vincula la política de exportación de semiconductores con riesgos geopolíticos mayores, lo que puede influir en la estabilidad internacional y en los mercados de tecnología.",
+    "claves": [
+     "trump",
+     "chips",
+     "exportaciones",
+     "geopolítica",
+     "eeuu"
+    ],
+    "temas": [
+     "ia",
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T22:26:37.770905+00:00",
+    "fuentes": [
+     {
+      "medio": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+     }
+    ]
+   },
+   {
+    "titulo": "Google implementa salvaguardas en Gemini para proteger la criptografía",
+    "explicacion": "Google anunció que está añadiendo restricciones a su modelo de IA Gemini con el objetivo de evitar que sus capacidades debiliten la criptografía. La medida forma parte de un enfoque más amplio de seguridad, donde las empresas tecnológicas evalúan los riesgos de permitir que sus sistemas generen información que pueda comprometer algoritmos de cifrado. La compañía reconoce la dificultad de equilibrar la innovación con la protección contra usos potencialmente peligrosos, y busca establecer límites que mantengan la integridad de los sistemas de seguridad digital mientras sigue desarrollando la IA.",
+    "porque": "Porque muestra cómo las grandes tecnológicas están gestionando los riesgos de seguridad asociados a la IA, un tema clave para la confianza en la tecnología.",
+    "claves": [
+     "google",
+     "gemini",
+     "criptografía",
+     "ia",
+     "seguridad"
+    ],
+    "temas": [
+     "ia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T22:26:37.770905+00:00",
+    "fuentes": [
+     {
+      "medio": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+     }
+    ]
+   },
+   {
+    "titulo": "Asia‑Pacífico mantiene alta alerta cibernética tras ataque asistido por IA en sector de pagos de China",
+    "explicacion": "A finales de 2026, la región de Asia‑Pacífico sigue bajo una intensa vigilancia cibernética después de que un ataque sospechoso, presuntamente asistido por inteligencia artificial, afectara al sector de pagos de China. El incidente provocó interrupciones y vulneró datos sensibles, mientras que una serie de brechas de seguridad en varios países expuso información personal de millones de usuarios. Las autoridades y empresas de la zona están reforzando sus defensas y evaluando el papel de la IA en la evolución de las amenazas digitales, subrayando la creciente complejidad de los riesgos cibernéticos en la economía digital.",
+    "porque": "Porque los ataques cibernéticos en sectores críticos como los pagos pueden desestabilizar la confianza financiera y afectar a la economía regional.",
+    "claves": [
+     "asia‑pacífico",
+     "ciberseguridad",
+     "ia",
+     "pagos",
+     "china"
+    ],
+    "temas": [
+     "ia",
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T22:26:37.770905+00:00",
+    "fuentes": [
+     {
+      "medio": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+     }
+    ]
+   },
+   {
+    "titulo": "El mercado de bonos de EE.UU. se centra en las actas de la Fed en la última semana del año",
+    "explicacion": "En los últimos días del año, la atención de los inversores en el mercado de bonos del Tesoro de EE.UU. se dirige a las actas de la última reunión de política monetaria de la Reserva Federal. Con la semana reducida por las festividades, el volumen de operaciones disminuye, lo que intensifica la expectativa de que las actas revelen pistas sobre la postura futura de la Fed respecto a tipos de interés y liquidez. Los participantes del mercado buscan señales que puedan influir en la dirección de los rendimientos de los bonos y en la valoración de activos financieros. Esta observación es típica en periodos de baja actividad, cuando la información macroeconómica se vuelve más relevante para la toma de decisiones de inversión.",
+    "porque": "Las actas de la Fed pueden mover los rendimientos de los bonos y afectar la política monetaria global, influyendo en la economía y los mercados financieros.",
+    "claves": [
+     "fed",
+     "actas",
+     "bonos",
+     "mercado financiero",
+     "política monetaria"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T22:26:37.770905+00:00",
+    "fuentes": [
+     {
+      "medio": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year"
+     }
+    ]
+   },
    {
     "titulo": "¿Podrá el rally de Santa Claus impulsar a Wall Street este año?",
     "explicacion": "El rally de Santa Claus, una tendencia que se ha observado al final del año en los mercados estadounidenses, vuelve a ser tema de debate. Inversores se preguntan si esta tradición seguirá generando alzas en los precios de las acciones durante las últimas semanas del año. La expectativa se centra en si el optimismo festivo y el flujo de capitales de fin de año serán suficientes para impulsar el mercado. La respuesta dependerá de la evolución de los indicadores económicos y la confianza de los participantes. El fenómeno ha sido históricamente recurrente, pero no está garantizado.",
@@ -3048,147 +3108,6 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates"
      }
     ]
-   },
-   {
-    "titulo": "Micron se posiciona como uno de los mayores generadores de beneficios en EE.UU.",
-    "explicacion": "Dentro del índice S&P 500, Micron destaca como uno de los pocos componentes que pueden superar a Nvidia en beneficios operativos el próximo año. Este dato subraya la capacidad de la empresa de semiconductores para crecer en un entorno competitivo y aprovechar la demanda de memoria y almacenamiento. La comparación con Nvidia, líder en chips de IA, muestra que Micron está consolidando su papel como motor financiero dentro del sector tecnológico estadounidense.",
-    "porque": "Indica que Micron puede generar importantes ganancias, lo que atrae a inversores y refuerza su relevancia en el mercado de semiconductores.",
-    "claves": [
-     "micron",
-     "s&p 500",
-     "beneficio operativo",
-     "nvidia",
-     "semiconductores"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-20T21:24:42.641018+00:00",
-    "fuentes": [
-     {
-      "medio": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories"
-     }
-    ]
-   },
-   {
-    "titulo": "Las acciones de ciberseguridad son una apuesta contra la IA, según BofA",
-    "explicacion": "Un analista de Bank of America afirma que la demanda de soluciones de ciberseguridad se mantiene robusta sin importar el ritmo de inversión en inteligencia artificial. Los modelos avanzados siguen siendo vulnerables y atractivos para los atacantes, lo que garantiza un flujo constante de clientes para las empresas del sector. Esta resistencia hace que las acciones de ciberseguridad sean consideradas una inversión defensiva en distintos escenarios económicos.",
-    "porque": "Resalta la estabilidad de la demanda en ciberseguridad, ofreciendo a los inversores una opción menos volátil frente a la incertidumbre del gasto en IA.",
-    "claves": [
-     "ciberseguridad",
-     "bofa",
-     "demanda",
-     "inteligencia artificial",
-     "acciones"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-20T21:24:42.641018+00:00",
-    "fuentes": [
-     {
-      "medio": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
-     }
-    ]
-   },
-   {
-    "titulo": "SpaceX aborta el vuelo de prueba del Starship por una fuga de combustible",
-    "explicacion": "Durante el intento de lanzamiento del Starship, el cohete más grande jamás volado, SpaceX detuvo la operación al detectar una fuga en el sistema de propulsión en tierra. La empresa informó que la seguridad del vehículo y del personal era la prioridad, por lo que se tomó la decisión de abortar el vuelo. Este incidente retrasa temporalmente el cronograma de pruebas, pero permite corregir el problema antes de futuros intentos.",
-    "porque": "Demuestra el compromiso de SpaceX con la seguridad y la importancia de resolver fallas técnicas antes de avanzar con misiones críticas.",
-    "claves": [
-     "spacex",
-     "starship",
-     "fuga",
-     "propulsión",
-     "prueba"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-20T21:24:42.641018+00:00",
-    "fuentes": [
-     {
-      "medio": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Senado aprueba proyectos de ley de control de exportación de chips de IA",
-    "explicacion": "El Senado aprobó varios proyectos de ley que incluyen disposiciones del AI Overwatch Act, el Chip Security Act y el MATCH Act, enfocándose en reforzar el control de exportaciones de chips de inteligencia artificial. Estas iniciativas buscan limitar la transferencia de tecnología avanzada a países considerados riesgosos, en medio de la controversia alrededor de Nvidia. La medida refleja una creciente preocupación por la seguridad tecnológica y la competencia global en el sector de semiconductores.",
-    "porque": "Fortalece la seguridad nacional al restringir la difusión de tecnología de IA crítica.",
-    "claves": [
-     "senado",
-     "chips",
-     "ia",
-     "exportaciones",
-     "nvidia"
-    ],
-    "relevante": true,
-    "fecha": "2026-12-20T21:24:42.641018+00:00",
-    "fuentes": [
-     {
-      "medio": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Operadores de bonos vigilan datos de inflación y empleo de enero",
-    "explicacion": "Los mercados de bonos del Tesoro de EE. UU. miran más allá de las fiestas de fin de año, esperando los datos de inflación y empleo de enero para decidir si los rendimientos de los bonos a 10 años se mantendrán cerca del 5%. Este nivel está apenas por debajo de los máximos de varias décadas, lo que indica una alta sensibilidad a los indicadores macroeconómicos. Los operadores buscan señales que confirmen la trayectoria de la política monetaria de la Reserva Federal.",
-    "porque": "Los rendimientos de los bonos influyen en los costos de financiación y la política monetaria.",
-    "claves": [
-     "bonos",
-     "tesoro",
-     "inflación",
-     "empleo",
-     "rendimientos"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-20T21:24:42.641018+00:00",
-    "fuentes": [
-     {
-      "medio": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake"
-     }
-    ]
-   },
-   {
-    "titulo": "Rep. Ivey exige salida de Howard Lutnick y mayor control de chips de IA",
-    "explicacion": "El representante Glenn Ivey, demócrata de Maryland, pidió la destitución del secretario de Comercio Howard Lutnick, argumentando la necesidad de un liderazgo más fuerte en el Tesoro y de controles más estrictos sobre la exportación de chips de IA. Ivey también demandó mayor responsabilidad corporativa en el contexto de la polémica de Nvidia y propuso supervisión del Congreso sobre ataques militares estadounidenses en el Caribe, además de destacar la cooperación bipartidista tras la aprobación de la Ley de Acceso Seguro al Efectivo.",
-    "porque": "Busca reforzar la supervisión gubernamental y la responsabilidad empresarial en tecnología crítica.",
-    "claves": [
-     "glenn ivey",
-     "exportaciones",
-     "chips",
-     "ia",
-     "nvidia",
-     "seguridad"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-20T21:24:42.641018+00:00",
-    "fuentes": [
-     {
-      "medio": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video"
-     }
-    ]
-   },
-   {
-    "titulo": "Grandes empleadores estadounidenses limitan beneficios de salud para cónyuges",
-    "explicacion": "Según Bloomberg, el aumento de los costos de la atención médica está llevando a casi un tercio de los grandes empleadores de EE. UU. a aplicar recargos o a restringir la cobertura de salud para los cónyuges que ya disponen de seguro a través de su propio trabajo. En el programa Bloomberg This Weekend, la analista Taylor Nicole Rogers explicó que compañías como Disney y Albertsons están reduciendo estos beneficios, lo que obliga a las familias a enfrentar gastos mayores y decisiones más complejas sobre su atención médica. La medida refleja una tendencia a trasladar parte del costo de la salud al empleado y su familia, generando incertidumbre en la planificación financiera doméstica.",
-    "porque": "Este cambio afecta directamente a millones de trabajadores y sus familias, aumentando el gasto de bolsillo y complicando el acceso a la atención médica. Además, muestra cómo la presión de los costos de salud está remodelando los paquetes de beneficios laborales en EE. UU.",
-    "claves": [
-     "empleadores",
-     "beneficios de salud",
-     "cónyuges",
-     "disney",
-     "albertsons"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-20T21:24:42.641018+00:00",
-    "fuentes": [
-     {
-      "medio": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video"
-     }
-    ]
    }
   ],
   "cn": [
@@ -4883,22 +4802,36 @@
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html"
      }
     ]
-   },
-   {
-    "titulo": "Más de 850 operadores de redes podrían reducir la factura eléctrica mediante alianzas",
-    "explicacion": "En Alemania existen más de 850 operadores de redes eléctricas que suministran energía a cada hogar. Estas empresas surgieron de forma histórica y, según el análisis de Steffen Clement, muchas funcionan de manera ineficiente. El artículo plantea que la cooperación entre ellas, así como posibles fusiones, podrían traducirse en una disminución de los precios que pagan los consumidores. Sin embargo, también se señalan dudas y reservas respecto a estos procesos de integración, sin especificar cuáles son. La información se centra en la relación entre la estructura actual del sector y el potencial impacto económico de una mayor colaboración entre los operadores.",
-    "porque": "Porque una reducción de costes en la electricidad afecta directamente al bolsillo de los hogares y a la competitividad de la economía.",
-    "relevante": false,
-    "fecha": "2026-12-20T18:35:17.366158+00:00",
-    "fuentes": [
-     {
-      "medio": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html"
-     }
-    ]
    }
   ],
   "fr": [
+   {
+    "titulo": "Cierre definitivo del emblemático gran almacén parisino BHV tras 170 años",
+    "explicacion": "El BHV, heredero del Bazar de l’Hôtel de Ville fundado en 1856 y ubicado en el 52 de la rue de Rivoli, cerró sus puertas de forma definitiva el domingo a las 19:00, junto con su sucursal BHV Parly 2 en los Yvelines. La clausura marca el fin de una institución que había sido parte de la vida cotidiana de París durante 170 años. Según los informes, el cierre se produce después de varios años de dificultades financieras y operativas, lo que ha generado una gran sensación de pérdida entre los parisinos. El anuncio se hizo público el 27 de diciembre, y la noticia ha sido descrita como un \"inmenso gâchis\" por la prensa local.",
+    "porque": "El cierre de un referente comercial histórico afecta al empleo y al tejido urbano de París, y simboliza los retos que enfrentan los grandes almacenes tradicionales en la era digital.",
+    "claves": [
+     "bhv",
+     "parís",
+     "gran almacén",
+     "cierre",
+     "historia"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T22:26:37.770905+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html"
+     },
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/france/ile-de-france/comment-on-a-pu-laisser-faire-une-chose-pareille-a-paris-les-adieux-amers-au-bhv-qui-ferme-definitivement-ses-portes_8346311.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
    {
     "titulo": "Los padres de un niño con discapacidad podrán retirar su Plan de Ahorro para la Jubilación",
     "explicacion": "Una nueva normativa permite que los padres de menores con discapacidad accedan anticipadamente a los fondos de su Plan de Ahorro para la Jubilación (PER). Hasta ahora, el PER solo podía liquidarse al alcanzar la edad de jubilación o por otras causas limitadas. La medida, aprobada en junio, entrará en vigor el próximo lunes, ampliando los supuestos de rescate anticipado. Esta opción brinda mayor flexibilidad financiera a familias que enfrentan gastos adicionales por la discapacidad del hijo.",
@@ -6305,52 +6238,6 @@
       "url": "https://www.lemonde.fr/argent/article/2026/12/21/le-cheque-est-il-un-moyen-de-paiement-en-voie-de-disparition_6823984_1657007.html"
      }
     ]
-   },
-   {
-    "titulo": "Opiniones de los franceses sobre la jornada laboral de 35 horas",
-    "explicacion": "En el contexto de la campaña presidencial, el tema del tiempo de trabajo genera fuertes tensiones entre los candidatos. La población se debate entre la posibilidad de trabajar más allá de las 35 horas semanales o reducir la jornada a 32 horas en empleos penosos, sin que ello implique una disminución salarial. Este debate refleja la preocupación por la conciliación entre vida laboral y personal, así como por la competitividad económica del país. Las distintas posturas muestran la complejidad de encontrar un equilibrio que satisfaga tanto a los trabajadores como a los empleadores, mientras se mantiene la productividad y el bienestar social.",
-    "porque": "El acuerdo sobre la jornada laboral afecta directamente la calidad de vida de los trabajadores y la competitividad de la economía francesa.",
-    "claves": [
-     "jornada laboral",
-     "35 horas",
-     "32 horas",
-     "presidencial",
-     "empleo penoso"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-20T21:24:42.641018+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/economie/emploi/c-est-du-temps-qu-on-ne-recupere-jamais-que-pensent-les-francais-des-35-heures_8337882.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
-   },
-   {
-    "titulo": "La crisis de la vivienda y la mediocridad arquitectónica",
-    "explicacion": "En una columna del periódico Le Monde, el urbanista François Tirot critica la falta de responsabilidad compartida entre políticos, promotores y arquitectos ante la crisis de la vivienda. Según Tirot, cada uno se escuda en el otro, lo que genera edificios de baja calidad. Propone, sin entrar en detalles, buscar soluciones que mejoren la calidad arquitectónica y respondan a la escasez de viviendas. La denuncia se centra en la relación de dependencia entre los distintos actores del sector inmobiliario y su impacto en la oferta habitacional.",
-    "porque": "Muestra cómo la falta de coordinación entre autoridades y profesionales agrava la escasez de viviendas y la calidad de los edificios.",
-    "relevante": false,
-    "fecha": "2026-12-20T18:35:17.366158+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/20/crise-du-logement-la-mediocrite-architecturale-est-le-fruit-d-un-systeme-ou-chacun-se-defausse-sur-l-autre_6823760_3232.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Manifestaciones del 19 de diciembre y caída del comercio",
-    "explicacion": "El sábado 19 de diciembre, último sábado antes de Navidad, se realizó una movilización contra la vida cara en varias ciudades de Francia. La protesta se desarrolló con una asistencia reducida y en general de forma pacífica, aunque se registraron incidentes aislados. Según la Cámara de Comercio e Industria (CCI) de Francia, los comercios experimentaron una caída del 40 % en su facturación respecto al mismo día de 2025. La jornada se distinguió de los disturbios y saqueos ocurridos el 17 de octubre, que fueron mucho más violentos.",
-    "porque": "Ilustra el impacto económico de las protestas y la diferencia entre manifestaciones pacíficas y episodios de violencia.",
-    "relevante": false,
-    "fecha": "2026-12-20T18:35:17.366158+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/20/manifestations-du-19-decembre-pour-le-dernier-samedi-avant-noel-les-commercants-ont-perdu-40-de-chiffre-d-affaires-par-rapport-a-2025-selon-cci-france_6823745_3234.html"
-     }
-    ]
    }
   ],
   "it": [
@@ -7744,19 +7631,6 @@
       "url": "https://www.ilsole24ore.com/art/sicilia-finanziaria-prova-crescita-AJorYxsC"
      }
     ]
-   },
-   {
-    "titulo": "EE.UU. protege nombres genéricos y amenaza denominaciones de origen europeas",
-    "explicacion": "Una nueva legislación agrícola en Estados Unidos busca reforzar la protección de los nombres genéricos de alimentos, como \"Parmesan\" o \"Montepulciano\", frente a las indicaciones de origen protegidas (DOP e IGP) de la Unión Europea. La medida pretende evitar que productores europeos impongan restricciones sobre el uso de estos términos en el mercado estadounidense, lo que podría limitar la exportación de productos con denominación de origen. La iniciativa ha generado preocupación en Europa, donde los agricultores temen que la normativa debilite la reputación y el valor comercial de sus productos tradicionales. El debate se centra en la compatibilidad de los sistemas de protección de marcas y denominaciones entre ambos continentes.",
-    "porque": "Importa porque afecta la capacidad de los productores europeos para defender sus denominaciones de origen y podría reducir sus ingresos por exportaciones.",
-    "relevante": false,
-    "fecha": "2026-12-20T18:35:17.366158+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/20/dal-parmesan-al-montepulciano-cosa-prevede-la-nuova-legge-agricola-usa_c9be3ca1-2fe5-4d1e-b85d-bd1edc90eec2.html"
-     }
-    ]
    }
   ],
   "gb": [
@@ -8010,22 +7884,40 @@
       "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss"
      }
     ]
-   },
-   {
-    "titulo": "Labour advierte que los cambios en normas de asentamiento podrían afectar el crecimiento económico del Reino Unido",
-    "explicacion": "El Partido Laborista, a través de su líder Andy Burnham, ha señalado que la población extranjera ha aportado significativamente al país tanto en lo económico como en lo cultural. En su plan a diez años, publicado recientemente, el gobierno descarta la idea de alcanzar una migración neta cero o negativa, aunque sí propone un control más estricto de los flujos migratorios. Según el documento, una migración más regulada permitiría a las comunidades británicas acoger a los recién llegados sin sentir que los cambios son demasiado rápidos, lo que, según Labor, ayudaría a mantener la cohesión social mientras se protege el crecimiento económico.",
-    "porque": "El debate sobre la migración influye directamente en la política fiscal y el potencial de crecimiento del Reino Unido, afectando tanto a la economía como a la percepción pública.",
-    "relevante": false,
-    "fecha": "2026-12-20T18:35:17.366158+00:00",
-    "fuentes": [
-     {
-      "medio": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules"
-     }
-    ]
    }
   ],
   "ar": [
+   {
+    "titulo": "Crédito al campo alcanza récord de $8,3 billones",
+    "explicacion": "Los préstamos bancarios al sector agropecuario crecieron un 10,9% real interanual en septiembre, superando tres veces el ritmo de crecimiento del financiamiento total de la economía. Este aumento lleva el crédito al campo a un nivel histórico de $8,3 billones, mientras que la dolarización del financiamiento alcanza su nivel más alto en 25 años.",
+    "porque": "Impulsa la inversión agrícola y refleja la dependencia del sector en dólares, lo que afecta la balanza comercial y la estabilidad financiera.",
+    "claves": [
+     "crédito",
+     "campo",
+     "dolarización",
+     "agropecuario",
+     "banca"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T22:26:37.770905+00:00",
+    "fuentes": [
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/campo/el-credito-al-alcanzo-un-record-83-billones-y-la-dolarizacion-del-financiamiento-es-la-mas-alta-25-anos-n6360026"
+     },
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/el-indec-publicara-tres-informes-clave-medir-la-evolucion-del-consumo-argentina-n6360025"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/27/dolar-vs-actividad-la-estabilidad-cambiaria-le-pondra-limites-al-crecimiento-economico-en-el-ano-electoral/"
+     }
+    ]
+   },
    {
     "titulo": "Aumento de ahorros en dólares en los bancos argentinos",
     "explicacion": "Los depósitos en moneda extranjera alcanzaron su nivel más alto desde la eliminación de la convertibilidad. Los argentinos compraron dólares en el mercado oficial y los bancos observan cambios en el comportamiento de sus clientes, aunque el impacto global de la Ley de Inocencia Fiscal sigue siendo limitado. Este incremento refleja una mayor búsqueda de refugio ante la incertidumbre económica y la inflación.",
@@ -10165,134 +10057,6 @@
       "url": "https://www.infobae.com/economia/2026/12/20/el-boom-de-la-mineria-las-exportaciones-podrian-alcanzar-un-nuevo-record-este-ano-y-quintuplicarse-en-la-proxima-decada/"
      }
     ]
-   },
-   {
-    "titulo": "Buenos Aires reduce ingresos brutos a cinco sectores industriales",
-    "explicacion": "La Legislatura de la provincia de Buenos Aires aprobó una medida temporal que exime del impuesto a los ingresos brutos a la producción textil, de indumentaria, cuero y calzado. Además, se redujo la carga tributaria para la fabricación de cerveza, papel y cartón. La iniciativa busca aliviar la presión fiscal a estos sectores y estimular la actividad productiva. Las cámaras empresarias, sin embargo, consideran que la medida es insuficiente y piden una reforma impositiva más amplia que beneficie a un mayor número de empresas. La medida entrará en vigor de forma inmediata y tendrá una vigencia limitada.",
-    "porque": "Aliviar la carga tributaria puede mejorar la competitividad de los sectores afectados y preservar empleos. La presión de las cámaras empresarias indica un debate fiscal más amplio en la provincia.",
-    "claves": [
-     "buenos aires",
-     "ingresos brutos",
-     "textil",
-     "cerveza",
-     "reforma impositiva"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-20T21:24:42.641018+00:00",
-    "fuentes": [
-     {
-      "medio": "Ámbito",
-      "url": "https://www.ambito.com/economia/la-provincia-buenos-aires-redujo-ingresos-brutos-cinco-sectores-industriales-quienes-aplica-n6357896"
-     },
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/20/mas-alla-de-vaca-muerta-el-futuro-del-petroleo-y-el-gas-no-convencionales-y-el-temor-por-su-impacto-sobre-la-actividad-y-el-empleo/"
-     }
-    ]
-   },
-   {
-    "titulo": "Caída del consumo y menor participación de productores pese a la mejora en 2026",
-    "explicacion": "Un informe indica que, aunque la economía muestra señales de mejora en 2026, varios sectores experimentan una disminución del consumo respecto al año anterior. Este retroceso está asociado al aumento de las importaciones y a una reducción de la participación de los productores en el valor de venta final, lo que dificulta una recuperación plena de la actividad económica.",
-    "porque": "Muestra que el crecimiento no se traduce en mayor demanda interna y que la competitividad externa está presionando a los productores locales.",
-    "relevante": false,
-    "fecha": "2026-12-20T18:35:17.366158+00:00",
-    "fuentes": [
-     {
-      "medio": "Ámbito",
-      "url": "https://www.ambito.com/economia/s-regionales-pese-la-mejora-2026-cae-el-consumo-y-los-productores-pierden-participacion-el-precio-final-n6357862"
-     }
-    ]
-   },
-   {
-    "titulo": "Inflación bajo 2% en diciembre, pero riesgos en 2027 por servicios y contexto electoral",
-    "explicacion": "Los precios mayoristas se mantienen estables y la inflación de alimentos se modera, lo que abre la posibilidad de cerrar el año con una tasa inflacionaria inferior al 2%. Sin embargo, los analistas advierten que la recomposición de tarifas, la inercia de los contratos y posibles presiones cambiarias podrían frenar la desinflación, especialmente en el sector de servicios y en el contexto del próximo año electoral.",
-    "porque": "Estos factores podrían impedir que la inflación se mantenga baja, afectando el poder adquisitivo y la política monetaria.",
-    "relevante": false,
-    "fecha": "2026-12-20T18:35:17.366158+00:00",
-    "fuentes": [
-     {
-      "medio": "Ámbito",
-      "url": "https://www.ambito.com/economia/la-inflacion-desacelera-pero-los-servicios-y-el-ano-electoral-amenazan-ponerle-un-piso-2027-n6357849"
-     }
-    ]
-   },
-   {
-    "titulo": "Paro bancario: interrupción de la atención presencial por medida de fuerza de la CGT",
-    "explicacion": "La Asociación Bancaria ha confirmado su adhesión a la medida de fuerza convocada por la CGT, lo que implica la suspensión de la atención presencial en las sucursales. Esta acción afecta la disponibilidad de servicios bancarios tradicionales, aunque no se especifica la duración ni los trámites que seguirán operando.",
-    "porque": "La interrupción de la atención presencial puede generar dificultades para los usuarios que dependen de servicios presenciales, impactando la operatividad del sistema financiero.",
-    "relevante": false,
-    "fecha": "2026-12-20T18:35:17.366158+00:00",
-    "fuentes": [
-     {
-      "medio": "Ámbito",
-      "url": "https://www.ambito.com/economia/paro-bancos-que-servicios-estaran-afectados-cuanto-tiempo-y-que-tramites-se-podran-realizar-n6356508"
-     }
-    ]
-   },
-   {
-    "titulo": "Calendario electoral como factor clave para la economía en 2027",
-    "explicacion": "Los analistas coinciden en que el calendario electoral influirá en la inversión, el consumo y el financiamiento durante 2027. Sin embargo, no hay consenso sobre la magnitud del impacto en el tipo de cambio ni sobre la dificultad de cumplir con los vencimientos de deuda. Algunos consideran que la presión sobre el dólar será limitada, mientras que otros advierten posibles complicaciones para el pago de la deuda pública. Esta divergencia muestra la incertidumbre que rodea a la política electoral y su efecto en la economía del país.",
-    "porque": "El resultado electoral puede cambiar las políticas macroeconómicas, afectando la confianza de inversores y la capacidad del Estado para financiarse.",
-    "relevante": false,
-    "fecha": "2026-12-20T18:35:17.366158+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/20/de-las-urnas-a-la-gondola-los-seis-factores-clave-que-pondran-a-prueba-la-economia-en-2027/"
-     }
-    ]
-   },
-   {
-    "titulo": "Perspectiva del dólar en 2027: bandas del BCRA y factores de apoyo",
-    "explicacion": "Ante la expectativa de mayor demanda de divisas en el año electoral, los analistas anticipan que el dólar se mantendrá dentro de las bandas establecidas por el Banco Central de la República Argentina (BCRA). Señalan que el superávit comercial y el swap con Estados Unidos actúan como barreras que limitan la presión cambiaria. Estas herramientas podrían ayudar a estabilizar el tipo de cambio pese al aumento de la necesidad de dólares para la actividad económica y la campaña electoral.",
-    "porque": "Mantener el dólar dentro de un rango controlado es crucial para evitar volatilidad que pueda afectar la inflación y la confianza del mercado.",
-    "relevante": false,
-    "fecha": "2026-12-20T18:35:17.366158+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/20/que-va-a-pasar-con-el-dolar-en-2027-el-superavit-comercial-y-el-swap-con-eeuu-dos-barreras-contra-la-presion-cambiaria/"
-     }
-    ]
-   },
-   {
-    "titulo": "Inflación de diciembre podría registrar su nivel más bajo en una década",
-    "explicacion": "Las consultoras prevén que, a pesar de los factores estacionales que suelen impulsar los precios en diciembre, la inflación general podría presentar su menor registro en diez años. Este escenario se basa en una expectativa de precios moderados, lo que sugiere que la presión inflacionaria estacional será contenida. La proyección indica una posible desaceleración del aumento de precios en el último mes del año.",
-    "porque": "Una inflación más baja en diciembre aliviaría la presión sobre los hogares y podría facilitar la política monetaria al final del año.",
-    "relevante": false,
-    "fecha": "2026-12-20T18:35:17.366158+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/20/fin-de-la-estacionalidad-de-diciembre-la-inflacion-podria-marcar-su-menor-registro-para-ese-mes-en-una-decada/"
-     }
-    ]
-   },
-   {
-    "titulo": "Disminuye la proporción de hogares que agotan sus ingresos antes del día 20",
-    "explicacion": "El relevamiento de Zentrix muestra que en noviembre la cantidad de personas que afirma quedarse sin dinero antes del día 20 del mes bajó más de cinco puntos respecto a octubre. Este descenso se produce en un contexto donde la aprobación al presidente Milei aumentó, aunque los principales problemas que siguen preocupando a la población son la incertidumbre económica, los bajos ingresos, la corrupción y el desempleo.",
-    "porque": "Indica una mejora en la capacidad de consumo de la población, aunque persisten retos estructurales.",
-    "relevante": false,
-    "fecha": "2026-12-20T18:35:17.366158+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/20/la-baja-de-la-inflacion-paga-disminuyo-el-porcentaje-de-la-poblacion-que-declara-no-llegar-al-20-del-mes-con-sus-ingresos/"
-     }
-    ]
-   },
-   {
-    "titulo": "Empresas y provincias reducirán la emisión de deuda en 2027 por mayor riesgo político",
-    "explicacion": "Según el informe, el nivel elevado del riesgo país, la volatilidad externa y la proximidad de un calendario electoral hacen que los mercados sean más selectivos. Como consecuencia, se espera que tanto las compañías como los gobiernos provinciales disminuyan la colocación de bonos corporativos y provinciales, reduciendo la cantidad de dólares que el Estado recibirá en 2027.",
-    "porque": "Una menor captación de fondos externos puede limitar la capacidad de gasto público y de inversión privada en los próximos años.",
-    "relevante": false,
-    "fecha": "2026-12-20T18:35:17.366158+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/20/menos-dolares-para-el-gobierno-en-2027-empresas-y-provincias-reducen-la-emision-de-deuda-por-el-riesgo-politico/"
-     }
-    ]
    }
   ],
   "jp": [
@@ -10973,6 +10737,30 @@
    }
   ],
   "mx": [
+   {
+    "titulo": "CFE impulsa 46 proyectos de energía renovable en México",
+    "explicacion": "La Comisión Federal de Electricidad (CFE) anunció que apoyará 46 nuevos proyectos de generación solar y eólica con participación del sector privado. Estos desarrollos podrían aportar hasta 9,2 gigavatios de capacidad adicional al sistema eléctrico nacional. La construcción de las plantas está prevista para iniciar en 2027, lo que ampliará la oferta de energía limpia y reducirá la dependencia de combustibles fósiles. El programa busca diversificar la matriz energética, mejorar la seguridad del suministro y contribuir a los compromisos climáticos del país. Se espera que la iniciativa genere empleos y fomente la inversión en tecnologías renovables.",
+    "porque": "Incrementa la capacidad de energía limpia del país y apoya los objetivos de descarbonización.",
+    "claves": [
+     "cfe",
+     "energía renovable",
+     "solar",
+     "eólico",
+     "méxico",
+     "inversión"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T22:26:37.770905+00:00",
+    "fuentes": [
+     {
+      "medio": "El Financiero",
+      "url": "https://www.elfinanciero.com.mx/economia/2026/12/27/cfe-sube-el-switch-a-46-proyectos-de-energia-renovable-podrian-aportar-hasta-92-gigawatts/"
+     }
+    ]
+   },
    {
     "titulo": "Reducción de la jornada laboral pone en aprietos a industrias mexicanas",
     "explicacion": "Representantes empresariales advierten que la reducción gradual de la jornada laboral será difícil de aplicar en varios sectores industriales de México. Señalan que la escasez de mano de obra disponible en las zonas más industrializadas impide cubrir todos los turnos necesarios. Esta falta de personal podría limitar la productividad y obligar a las empresas a buscar alternativas como automatización o reprogramación de horarios. La medida, aunque busca mejorar la calidad de vida de los trabajadores, enfrenta retos operativos importantes en un contexto de escasez de empleo calificado.",
@@ -12244,30 +12032,10 @@
       "url": "https://www.elfinanciero.com.mx/nacional/2026/12/20/bajo-sospecha-de-corrupcion-licitaciones-de-la-sict/"
      }
     ]
-   },
-   {
-    "titulo": "Calendario de pagos de la pensión IMSS 2027",
-    "explicacion": "El Instituto Mexicano del Seguro Social (IMSS) ha publicado el calendario de depósitos de la pensión para el año 2027. Según la información, el primer abono se realizará el 4 de enero y, a lo largo del año, habrá cuatro ajustes en las fechas de pago. Esto significa que los pensionados no recibirán su dinero el mismo día cada mes, sino que deberán estar atentos a los cambios programados. El calendario busca organizar los desembolsos y evitar retrasos, pero también implica que los beneficiarios deben planificar sus finanzas de acuerdo con las distintas fechas establecidas.",
-    "porque": "Es relevante porque afecta directamente el flujo de ingresos de los pensionados del IMSS, quienes deben organizar sus gastos según las fechas de pago.",
-    "claves": [
-     "imss",
-     "pensión",
-     "calendario",
-     "2027",
-     "ajustes"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-20T21:24:42.641018+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/finanzas-personales/2026/12/20/pension-imss-2027-4-enero-calendario-completo-pensionados"
-     }
-    ]
    }
   ]
  },
- "actualizado": "2026-12-27T16:59:43.644514+00:00",
+ "actualizado": "2026-12-27T22:26:37.770905+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -12488,7 +12256,8 @@
    "https://elpais.com/economia/negocios/2026-12-27/un-trilema-para-el-nuevo-gobierno.html",
    "https://elpais.com/economia/negocios/2026-12-27/un-curso-de-altibajos-para-el-petroleo-y-el-gas.html",
    "https://elpais.com/economia/negocios/2026-12-27/cuanto-vale-el-sufrimiento.html",
-   "https://cincodias.elpais.com/companias/2026-12-27/scope-vaticina-mas-fusiones-en-las-telecomunicaciones-en-europa-pero-ve-menor-margen-dentro-de-espana.html"
+   "https://cincodias.elpais.com/companias/2026-12-27/scope-vaticina-mas-fusiones-en-las-telecomunicaciones-en-europa-pero-ve-menor-margen-dentro-de-espana.html",
+   "https://www.expansion.com/economia/2026/12/27/trump-cambia-opinion-firmara-ley-control-chips-rechaza-china.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -13100,7 +12869,10 @@
    "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
    "https://www.franceinfo.fr/replay-radio/nouveau-monde/dario-amodei-personnalite-de-l-annee-du-magazine-time_8305218.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-jt/france-2/13-heures/clap-de-fin-pour-le-bhv-de-paris-apres-170-ans-d-existence_8346026.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/economie/les-parents-d-un-enfant-handicape-vont-pouvoir-debloquer-leur-plan-d-epargne-retraite_8345867.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/economie/les-parents-d-un-enfant-handicape-vont-pouvoir-debloquer-leur-plan-d-epargne-retraite_8345867.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
+   "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html",
+   "https://www.franceinfo.fr/france/ile-de-france/comment-on-a-pu-laisser-faire-une-chose-pareille-a-paris-les-adieux-amers-au-bhv-qui-ferme-definitivement-ses-portes_8346311.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -13517,7 +13289,10 @@
    "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-   "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists"
+   "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+   "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss"
   ],
   "us": [
    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -13911,7 +13686,16 @@
    "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
    "https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video",
    "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
-   "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026"
+   "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
+   "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
+   "https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html",
+   "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+   "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+   "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
+   "https://www.bloomberg.com/news/articles/2026-12-27/japan-life-insurers-revamp-products-in-battle-for-savings",
+   "https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year",
+   "https://www.bloomberg.com/news/articles/2026-12-27/guyana-to-decide-whether-to-downgrade-cuba-ties-after-summit",
+   "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video"
   ],
   "ar": [
    "https://www.clarin.com/energia-y-mineria/petroleo-baja-nafta-esperar-anticipo-presidente-ypf_0_y8sbKtcNW9.html",
@@ -14398,7 +14182,12 @@
    "https://www.infobae.com/economia/2026/12/27/radiografia-del-cuentapropismo-como-se-trabaja-y-cuanto-se-gana-en-una-de-las-modalidades-laborales-que-mas-crecio-en-la-argentina/",
    "https://www.infobae.com/economia/2026/12/27/empleados-de-una-fabrica-cordobesa-de-tractores-pasaron-navidad-en-la-empresa-y-enviados-chinos-visitaron-un-parque-industrial-cercano/",
    "https://www.infobae.com/economia/2026/12/27/buffettologia-el-credo-del-legendario-inversor-que-preferia-comprar-para-siempre-empresas-protegidas-como-un-castillo-medieval/",
-   "https://www.infobae.com/economia/2026/12/27/la-paradoja-del-consumo-argentino-crece-el-de-los-productos-mas-caros-en-un-mercado-estancado-y-con-bajas-expectativas-para-2027/"
+   "https://www.infobae.com/economia/2026/12/27/la-paradoja-del-consumo-argentino-crece-el-de-los-productos-mas-caros-en-un-mercado-estancado-y-con-bajas-expectativas-para-2027/",
+   "https://www.ambito.com/campo/el-credito-al-alcanzo-un-record-83-billones-y-la-dolarizacion-del-financiamiento-es-la-mas-alta-25-anos-n6360026",
+   "https://www.ambito.com/economia/el-indec-publicara-tres-informes-clave-medir-la-evolucion-del-consumo-argentina-n6360025",
+   "https://www.infobae.com/economia/2026/12/27/cuales-fueron-las-cuatro-etapas-por-las-que-paso-la-economia-en-tres-anos-de-gobierno-de-milei/",
+   "https://www.infobae.com/economia/2026/12/27/dolar-vs-actividad-la-estabilidad-cambiaria-le-pondra-limites-al-crecimiento-economico-en-el-ano-electoral/",
+   "https://www.infobae.com/economia/2026/12/27/elon-musk-vs-jeff-bezos-carrera-de-satelites-en-la-nueva-economia-espacial/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -15003,18 +14792,19 @@
    "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
    "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
-   "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+   "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+   "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+   "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss"
   ],
   "mx": [
-   "https://www.elfinanciero.com.mx/espectaculos/2026/12/17/dulce-maria-madre-de-ana-de-la-reguera-anununcia-la-muerte-de-su-pareja-el-empresario-carlos-marono-acosta/",
-   "https://www.elfinanciero.com.mx/mundo/2026/12/17/nicolas-maduro-vuelve-a-la-corte-en-eu-insiste-en-que-tiene-inmunidad-por-ser-presidente-de-venezuela/",
-   "https://www.elfinanciero.com.mx/empresas/2026/12/17/que-pasara-con-tu-numero-y-servicio-luego-de-que-movistar-fue-comprada-por-oxio/",
-   "https://www.elfinanciero.com.mx/nacional/2026/12/17/llego-al-fallo-piden-expulsar-a-miguel-angel-yunes-de-gym-en-polanco-por-voto-a-la-reforma-judicial/",
-   "https://www.elfinanciero.com.mx/economia/2026/12/17/el-ultimo-vuelo-del-halcon-jonathan-heath-se-despide-de-banxico-con-tasa-de-625/",
-   "https://expansion.mx/finanzas-personales/2026/12/17/documentos-oficiales-estafadores-datos-tarjetas-bancarias",
-   "https://www.elfinanciero.com.mx/mundo/2026/12/17/ordenan-quitarle-tobillera-electronica-a-cristina-fernandez-planea-diagrama-electoral-para-2027/",
-   "https://expansion.mx/empresas/2026/12/17/volaris-amplia-vuelos-aicm-seis-ciudad-estadounidenses",
-   "https://expansion.mx/finanzas-personales/2026/12/17/invertir-aguinaldo-cetes-nu-mercado-pago-klar",
    "https://expansion.mx/mercados/2026/12/17/nvidia-salta-11-75-y-lidera-el-rebote-de-wall-street",
    "https://expansion.mx/empresas/2026/12/17/dr-simi-inversion-planta-chalco",
    "https://expansion.mx/tecnologia/2026/12/17/camaras-llegada-a-la-luna-se-venden-en-mexico",
@@ -15505,7 +15295,16 @@
    "https://www.elfinanciero.com.mx/mundo/2026/12/27/por-que-un-vuelo-puede-despegar-en-2027-y-aterrizar-en-2026/",
    "https://www.elfinanciero.com.mx/mundo/2026/12/27/misterio-en-el-aire-que-son-los-vuelos-con-destino-desconocido-que-se-hacen-virales-en-redes/",
    "https://www.elfinanciero.com.mx/nacional/2026/12/27/al-relevo-de-hugo-aguilar-como-y-cuando-se-elige-al-nuevo-presidente-de-la-suprema-corte-de-justicia/",
-   "https://www.elfinanciero.com.mx/food-and-drink/2026/12/27/asi-nacio-la-michoacana-paleteria-sin-dueno-unico/"
+   "https://www.elfinanciero.com.mx/food-and-drink/2026/12/27/asi-nacio-la-michoacana-paleteria-sin-dueno-unico/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/27/trump-acusa-a-cuba-de-desarrollar-drones-y-misiles/",
+   "https://www.elfinanciero.com.mx/economia/2026/12/27/cfe-sube-el-switch-a-46-proyectos-de-energia-renovable-podrian-aportar-hasta-92-gigawatts/",
+   "https://www.elfinanciero.com.mx/nacional/2026/12/27/frente-frio-15-que-estados-tendran-lluvias-y-vientos-fuertes-hasta-ano-nuevo/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/27/las-principales-diferencias-de-la-serie-de-harry-potter-y-las-peliculas/",
+   "https://www.elfinanciero.com.mx/deportes/2026/12/27/yan-diomande-futbolista-del-real-madrid-sufre-jaloneos-e-intento-de-robo-durante-concierto/",
+   "https://www.elfinanciero.com.mx/nacional/2026/12/27/condena-de-roberto-n-por-que-eu-incluyo-exgobernador-de-nayarit-ligado-al-cjng-en-su-lista-negra/",
+   "https://www.elfinanciero.com.mx/deportes/2026/12/27/roban-automovil-a-exluchador-fray-tormenta-lo-vendia-para-pagarse-tratamientos-medicos/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/27/no-queremos-la-guerra-pero-no-la-tememos-diaz-canel-agradece-apoyo-a-cuba-y-ofrece-dialogo-a-eu/",
+   "https://www.elfinanciero.com.mx/cdmx/2026/12/27/muere-mujer-de-50-anos-tras-caida-desde-el-tercer-piso-de-forum-buenavista/"
   ],
   "us:ia": [
    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -15625,7 +15424,10 @@
    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
    "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
    "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-   "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/"
+   "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+   "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
   ],
   "cn:ia": [
    "https://www.scmp.com/tech/tech-trends/article/3379019/jdcom-throws-lifeline-dreame-protect-suppliers-jobs-and-robot-vacuum-tech",
