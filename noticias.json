@@ -3022,19 +3022,6 @@
       "url": "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video"
      }
     ]
-   },
-   {
-    "titulo": "Los préstamos 'compra ahora, paga después' se usan cada vez más para la compra de alimentos",
-    "explicacion": "En Estados Unidos, el aumento de los precios de los alimentos ha coincidido con una mayor utilización de los préstamos de tipo \"compra ahora, paga después\" para cubrir la compra de comestibles. Cada vez más consumidores eligen pagar sus facturas de supermercado en cuotas, aprovechando la disponibilidad de este tipo de crédito. Esta tendencia refleja una adaptación de los hogares a la presión inflacionaria en los alimentos, recurriendo a soluciones de financiamiento a corto plazo para mantener su consumo. El uso de estos préstamos para gastos cotidianos, como la compra de alimentos, indica un cambio en los patrones de gasto y en la forma en que los consumidores gestionan sus finanzas frente a la alta inflación.",
-    "porque": "Muestra cómo la inflación alimentaria está impulsando a los consumidores a financiar compras básicas, lo que puede afectar su endeudamiento y la estabilidad financiera de los hogares.",
-    "relevante": false,
-    "fecha": "2026-12-19T23:10:23.257307+00:00",
-    "fuentes": [
-     {
-      "medio": "NPR",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries"
-     }
-    ]
    }
   ],
   "cn": [
@@ -4324,19 +4311,6 @@
      {
       "medio": "South China Morning Post",
       "url": "https://www.scmp.com/economy/china-economy/article/3378112/gemstones-lose-their-lustre-investment-chinese-consumers-gold-still-shines"
-     }
-    ]
-   },
-   {
-    "titulo": "Cadena de suministro mina‑puerto de China en Perú abre un canal directo para minerales clave",
-    "explicacion": "En noviembre de 2024, el presidente chino Xi Jinping y la entonces presidenta peruana Dina Boluarte ordenaron, mediante videollamada, la apertura del puerto de Chancay. Tras la señal, grúas comenzaron a mover carga en la terminal y un buque de la naviera estatal Cosco emitió su bocina antes de zarpar al Pacífico. Perú, que se sitúa como el segundo mayor productor mundial de plata y zinc, cuenta con una base de recursos que le permite co‑financiar parcialmente el puerto de 1.300 millones de dólares, parte del proyecto Belt and Road de China. La infraestructura busca crear una ruta directa para exportar estos minerales desde las minas peruanas hasta los mercados internacionales bajo control logístico chino.",
-    "porque": "Este enlace fortalece la exportación de minerales estratégicos de Perú y profundiza la cooperación económica entre China y América Latina.",
-    "relevante": false,
-    "fecha": "2026-12-19T23:10:23.257307+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/global-economy/article/3378635/chinas-mine-port-supply-chain-peru-opens-direct-channel-major-minerals"
      }
     ]
    }
@@ -7914,6 +7888,29 @@
   ],
   "ar": [
    {
+    "titulo": "Neuquén mejora su rating crediticio para deuda a corto y largo plazo",
+    "explicacion": "La provincia de Neuquén, ubicada en la zona de Vaca Muerta, recibió una quinta mejora en su calificación crediticia en los últimos tres años. La agencia Fix SCR elevó la nota de los bonos emitidos tanto a corto como a largo plazo, reconociendo la mejora en la gestión de la deuda provincial. Esta actualización refleja la percepción de mayor solvencia y estabilidad financiera de la región, que es clave para la producción de petróleo y gas no convencionales. La mejora del rating puede facilitar el acceso a financiamiento a mejores condiciones y reducir los costos de endeudamiento para la provincia.",
+    "porque": "Un mejor rating reduce el costo del crédito y atrae inversión, lo que es crucial para la continuidad de la producción en Vaca Muerta.",
+    "claves": [
+     "neuquén",
+     "rating crediticio",
+     "bonos",
+     "vaca muerta",
+     "petróleo"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T01:39:55.117699+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/26/a-lomo-de-vaca-muerta-neuquen-mejoro-su-rating-crediticio-para-deuda-a-corto-y-largo-plazo/"
+     }
+    ]
+   },
+   {
     "titulo": "Plan de Milei: ajuste, dólar y tarifas de cara a 2027",
     "explicacion": "El gobierno de Argentina pondrá a prueba su modelo económico con un menú electoral que incluye ajustes fiscales, la política del dólar y cambios en las tarifas. Los analistas anticipan un año con mucha actividad y movimientos en la economía, mientras el presidente busca llegar a las urnas sin sobresaltos. Se espera que estas medidas influyan en la inflación, el consumo y la confianza de los inversores, y que definan la estrategia del gobierno para los próximos años.",
     "porque": "Define la dirección de la política macroeconómica y afecta la estabilidad financiera del país.",
@@ -10158,52 +10155,55 @@
       "url": "https://www.ambito.com/economia/la-canasta-servicios-publicos-subio-64-diciembre-y-rozo-los-310000-acumula-un-alza-del-1016-milei-n6357769"
      }
     ]
-   },
-   {
-    "titulo": "El Gobierno abre licitación para un nuevo reactor nuclear privado cerca de Atucha",
-    "explicacion": "El Estado anunció que la empresa Nucleoeléctrica Argentina ha lanzado una licitación para la construcción de un cuarto reactor nuclear de potencia eléctrica. La obra se ubicará en el predio contiguo a la central de Atucha y podrá ser ejecutada por capital privado. La iniciativa surgió tras la propuesta de la compañía estadounidense Meitner Energy, que ahora abre la convocatoria a otros interesados. El nuevo reactor tendría una capacidad de hasta 400 megavatios, ampliando la infraestructura nuclear del país. La medida busca diversificar la financiación y acelerar la puesta en marcha del proyecto.",
-    "porque": "Impulsa la generación de energía limpia y reduce la dependencia del financiamiento público.",
-    "relevante": false,
-    "fecha": "2026-12-19T23:10:23.257307+00:00",
-    "fuentes": [
-     {
-      "medio": "Clarín",
-      "url": "https://www.clarin.com/economia/gobierno-milei-abre-juego-privados-construir-nuevo-reactor-nuclear_0_oY6afCcBqb.html"
-     },
-     {
-      "medio": "Clarín",
-      "url": "https://www.clarin.com/energia-y-mineria/gobierno-convoca-licitacion-construir-atucha-iii-fondos-privados-podria-ganar-empresa-eeuu_0_8xTXUhE3Tz.html"
-     }
-    ]
-   },
-   {
-    "titulo": "YPF proyecta inversiones de 189.000 millones de dólares en Vaca Muerta y otros desarrollos",
-    "explicacion": "La petrolera estatal YPF presentó un plan de inversión que incluye nueve proyectos aprobados por un total de 138.000 millones de dólares ante el Registro de Inversiones del Gobierno de Inversión (RIGI). El CEO Horacio Marín indicó que se esperan entre tres y cuatro proyectos adicionales antes de que el actual régimen de inversión finalice en julio de 2027. Estas inversiones están orientadas a la expansión de la producción de gas natural licuado (LNG) y al desarrollo de nuevos campos en la cuenca de Vaca Muerta, una de las mayores reservas de hidrocarburos del país.",
-    "porque": "Aumentará la producción energética y atraerá capitales al sector de hidrocarburos.",
-    "relevante": false,
-    "fecha": "2026-12-19T23:10:23.257307+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/19/los-planes-de-ypf-de-argentina-lng-a-nuevos-desarrollos-en-vaca-muerta-apunta-a-inversiones-por-usd-189000-millones/"
-     }
-    ]
-   },
-   {
-    "titulo": "Gobierno negocia recompra de deuda estadounidense con aval multilateral",
-    "explicacion": "Las autoridades argentinas están estudiando una operación para recomprar bonos estadounidenses que cotizan con descuento. La estrategia consiste en utilizar fondos respaldados por organismos multilaterales para adquirir esos bonos a precios reducidos. Los analistas señalan que, aunque la medida podría generar un ahorro limitado, no eliminará la incertidumbre política que se avecina con las elecciones de 2027. La operación busca mejorar la gestión de la deuda externa y aprovechar oportunidades de mercado favorables.",
-    "porque": "Busca reducir el costo de la deuda y mejorar la sostenibilidad financiera del país.",
-    "relevante": false,
-    "fecha": "2026-12-19T23:10:23.257307+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/19/el-gobierno-negocia-una-recompra-de-deuda-con-estados-unidos-como-funciona-y-para-que-sirve/"
-     }
-    ]
    }
   ],
   "jp": [
+   {
+    "titulo": "Takaichi mantiene política fiscal proactiva antes de la carrera presidencial del LDP",
+    "explicacion": "El ministro de Finanzas, Takaichi, reafirmó su compromiso con una política fiscal proactiva pese a las críticas que recibió por presentar un proyecto de presupuesto de 151,7 billones de yenes. Señaló que, a pesar del elevado gasto, se mantendrá la disciplina fiscal para asegurar la estabilidad macroeconómica del país. La medida busca tranquilizar a los mercados y a los votantes del Partido Liberal Democrático (LDP) antes de la próxima contienda interna para la presidencia del partido. Takaichi pretende equilibrar la necesidad de inversión pública con la prudencia en el manejo de la deuda pública.",
+    "porque": "Importa porque la política fiscal influye en la confianza de inversores y en la dirección económica de Japón durante un periodo electoral clave.",
+    "claves": [
+     "takaichi",
+     "presupuesto",
+     "japon",
+     "fiscalidad",
+     "ldp"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T01:39:55.117699+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/27/economy/japan-pm-takaichi-fiscal-policy/"
+     }
+    ]
+   },
+   {
+    "titulo": "Japón designa 35 aeropuertos y puertos adicionales para uso de las Fuerzas de Autodefensa",
+    "explicacion": "El gobierno japonés aprobó la designación de 35 nuevos aeropuertos y puertos marítimos para que las Fuerzas de Autodefensa (SDF) los utilicen, elevando el total a 42 aeropuertos y 50 puertos. Estas designaciones amplían la capacidad operativa de la SDF, facilitando el despliegue rápido de recursos en caso de emergencias o amenazas. La medida forma parte de una estrategia más amplia para reforzar la seguridad nacional y la respuesta ante desastres naturales, un tema sensible en un país propenso a terremotos y tifones.",
+    "porque": "Es relevante porque aumenta la capacidad logística y de respuesta de la defensa japonesa, afectando la seguridad regional y la gestión de crisis.",
+    "claves": [
+     "japon",
+     "fuerzas de autodefensa",
+     "aeropuertos",
+     "puertos",
+     "seguridad"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T01:39:55.117699+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-airports-ports-defense-use/"
+     }
+    ]
+   },
    {
     "titulo": "Bono de invierno promedio en grandes empresas japonesas alcanza récord de 1,04 millones de yenes",
     "explicacion": "Según una encuesta, el bono de invierno promedio en las principales compañías de Japón subió por quinta vez consecutiva, situándose en 1,04 millones de yenes, el nivel más alto registrado desde que se dispone de datos comparables en 1981. Este incremento refleja una tendencia de mejora en la remuneración variable de los empleados, impulsada por resultados financieros sólidos y una mayor competitividad en el mercado laboral. La cifra histórica indica que las empresas están compartiendo más beneficios con sus trabajadores, lo que puede influir en la motivación y retención del talento. Sin embargo, el aumento también plantea preguntas sobre la sostenibilidad de estos pagos en un entorno económico global incierto.",
@@ -10799,19 +10799,6 @@
      {
       "medio": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "Los hutíes acusan a Arabia Saudí de ataques a estaciones eléctricas y piden evacuaciones portuarias",
-    "explicacion": "Según los medios controlados por los hutíes, Arabia Saudí habría llevado a cabo ataques contra estaciones de energía en Yemen, lo que habría provocado muertes en la capital, Saná, y un aumento de la intensidad del conflicto. Los hutíes han utilizado estas supuestas agresiones para solicitar la evacuación de los puertos y advertir sobre los riesgos para la población civil. La denuncia se produce en un contexto de escalada de los combates entre las fuerzas saudíes y los rebeldes hutíes, que controlan gran parte del norte del país. Los reclamos de los hutíes buscan movilizar la opinión internacional y presionar a los actores involucrados en la guerra.",
-    "porque": "El anuncio afecta la seguridad energética de Yemen y la operatividad de sus puertos, elementos críticos para la ayuda humanitaria y la economía del país.",
-    "relevante": false,
-    "fecha": "2026-12-19T23:10:23.257307+00:00",
-    "fuentes": [
-     {
-      "medio": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
      }
     ]
    }
@@ -12113,7 +12100,7 @@
    }
   ]
  },
- "actualizado": "2026-12-26T22:00:40.905952+00:00",
+ "actualizado": "2026-12-27T01:39:55.117699+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -12324,7 +12311,8 @@
    "https://cincodias.elpais.com/opinion/2026-12-26/la-falta-de-electricidad-amenaza-con-desenchufar-la-fiebre-de-la-ia.html",
    "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
    "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html",
-   "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html"
+   "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
+   "https://elpais.com/economia/negocios/2026-12-26/la-batalla-por-un-ascensor-para-poder-salir-de-casa.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -12453,7 +12441,8 @@
    "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
    "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
    "https://www.nytimes.com/2026/12/26/theater/hamilton-china-miranda-seller.html",
-   "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences"
+   "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
+   "https://www.scmp.com/opinion/china-opinion/article/3379055/escaping-chinese-countryside-feel-we-have-arrived"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -12919,7 +12908,8 @@
    "https://www.franceinfo.fr/decouverte/noel/quand-le-pere-noel-se-trompe-les-decus-rapportent-leurs-cadeaux-en-magasin_8345219.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html",
    "https://www.franceinfo.fr/replay-jt/france-2/20-heures/champagne-foie-gras-chocolat-les-commercants-renforcent-la-surveillance-face-aux-vols-durant-les-fetes_8345468.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/economie/commerce/ils-n-auront-jamais-le-gout-qu-on-a-ici-les-fromages-americains-porteront-ils-bientot-les-appellations-francaises_8345459.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/economie/commerce/ils-n-auront-jamais-le-gout-qu-on-a-ici-les-fromages-americains-porteront-ils-bientot-les-appellations-francaises_8345459.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/monde/chine/125-hectares-de-batiments-en-glace-en-chine-le-festival-de-harbin-dresse-un-village-enchante-aux-airs-de-conte-de-fees_8345522.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -13704,7 +13694,9 @@
    "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
    "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
    "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-   "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video"
+   "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
+   "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+   "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut"
   ],
   "ar": [
    "https://www.clarin.com/energia-y-mineria/petroleo-baja-nafta-esperar-anticipo-presidente-ypf_0_y8sbKtcNW9.html",
@@ -14166,7 +14158,10 @@
    "https://www.clarin.com/economia/menu-electoral-sigue-plan-milei-ajuste-dolar-tarifas-2027_0_BiXmshdxsR.html",
    "https://www.infobae.com/economia/2026/12/26/el-petroleo-argentino-tiene-nuevos-clientes-y-ya-llega-a-cuatro-continentes-cuales-son-los-cinco-paises-que-se-sumaron-en-2026/",
    "https://www.infobae.com/economia/2026/12/26/ganadores-y-perdedores-de-la-apertura-comercial-que-industrias-estan-mutando-de-fabricantes-a-importadores/",
-   "https://www.infobae.com/economia/2026/12/26/la-justicia-freno-al-gobierno-y-las-bodegas-locales-deberan-seguir-pagando-un-aporte-obligatorio-que-querian-eliminar/"
+   "https://www.infobae.com/economia/2026/12/26/la-justicia-freno-al-gobierno-y-las-bodegas-locales-deberan-seguir-pagando-un-aporte-obligatorio-que-querian-eliminar/",
+   "https://www.ambito.com/economia/pirotecnia-ano-nuevo-los-precios-subieron-un-25-y-el-sector-espera-igualar-las-ventas-2025-n6359900",
+   "https://www.infobae.com/economia/2026/12/26/el-precio-del-bitcoin-y-el-miedo-cuantico-que-va-a-pasar-con-la-principal-cripto-luego-de-la-remontada-de-los-ultimos-dias/",
+   "https://www.infobae.com/economia/2026/12/26/a-lomo-de-vaca-muerta-neuquen-mejoro-su-rating-crediticio-para-deuda-a-corto-y-largo-plazo/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -14338,7 +14333,17 @@
    "https://www.japantimes.co.jp/news/2026/12/26/japan/japan-developers-protect-rare-species/",
    "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
    "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/",
-   "https://www.japantimes.co.jp/sports/2026/12/27/soccer/brighton-premier-league-second/"
+   "https://www.japantimes.co.jp/sports/2026/12/27/soccer/brighton-premier-league-second/",
+   "https://www.japantimes.co.jp/business/2026/12/27/economy/japan-pm-takaichi-fiscal-policy/",
+   "https://www.japantimes.co.jp/sports/2026/12/27/more-sports/dukes-mayo-bowl-illinois/",
+   "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-airports-ports-defense-use/",
+   "https://www.japantimes.co.jp/commentary/2026/12/27/world/year-in-populism/",
+   "https://www.japantimes.co.jp/community/2026/12/27/zakuro-shiba-inu-adoption/",
+   "https://www.japantimes.co.jp/sports/2026/12/27/soccer/manchester-city-newcastle-win/",
+   "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-discount-store-reward-fraud-arrests/",
+   "https://www.japantimes.co.jp/life/2026/12/27/food-drink/tokyo-dining-wrap-up-2026/",
+   "https://www.japantimes.co.jp/life/2026/12/27/food-drink/sparkling-wine-new-year-party/",
+   "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/"
   ],
   "sa": [
    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
@@ -14714,13 +14719,19 @@
    "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-   "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+   "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+   "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+   "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss"
   ],
   "mx": [
-   "https://www.jornada.com.mx/2026/12/17/economia/019n2eco?partner=rss",
-   "https://www.jornada.com.mx/2026/12/17/economia/016a1eco?partner=rss",
-   "https://www.jornada.com.mx/2026/12/17/economia/016n1eco?partner=rss",
-   "https://www.jornada.com.mx/2026/12/17/opinion/006o1eco?partner=rss",
    "https://www.jornada.com.mx/2026/12/17/economia/015n2eco?partner=rss",
    "https://www.jornada.com.mx/2026/12/17/economia/017n2eco?partner=rss",
    "https://www.jornada.com.mx/2026/12/17/economia/019n3eco?partner=rss",
@@ -15212,7 +15223,15 @@
    "https://www.elfinanciero.com.mx/mundo/2026/12/26/se-acaba-la-noche-de-paz-rusia-confirma-que-volvio-a-atacar-ucrania-tras-el-fin-de-la-primera-tregua/",
    "https://www.elfinanciero.com.mx/mundo/2026/12/25/trump-reparte-criticas-en-navidad-arremete-contra-inmigrantes-y-estados-democratas-en-su-mensaje/",
    "https://www.elfinanciero.com.mx/entretenimiento/2026/12/26/concierto-de-ano-nuevo-en-el-angel-fecha-artistas-horarios-como-llegar-y-todos-los-detalles/",
-   "https://www.elfinanciero.com.mx/deportes/2026/12/26/enrique-perro-bermudez-y-su-familia-pasaron-la-navidad-en-urgencias/"
+   "https://www.elfinanciero.com.mx/deportes/2026/12/26/enrique-perro-bermudez-y-su-familia-pasaron-la-navidad-en-urgencias/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/26/lo-que-sabemos-de-osvaldo-ponce-casillas-el-mexicano-que-se-unio-al-ejercito-ruso-y-fue-capturado-por-ucrania/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/26/christian-nodal-confirma-muerte-de-su-abuelo/",
+   "https://www.elfinanciero.com.mx/mundo/2026/12/26/cuba-se-tambalea-y-esta-mas-aislada-que-nunca-asegura-embajador-de-eu-ante-la-onu/",
+   "https://www.elfinanciero.com.mx/deportes/2026/12/26/que-enfermedad-tiene-enrique-el-perro-bermudez-por-este-motivo-paso-navidad-en-urgencias/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/26/andy-lopez-beltran-podra-seguir-con-recorridos-en-tabasco-tribunal-electoral-rechaza-suspender-sus-giras/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/26/jorge-ortiz-de-pinedo-y-su-esposa-gabriela-sanchez-salen-del-hospital-tras-neumonia-esto-sabemos/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/26/roberto-n-exgobernador-de-nayarit-escondenado-a-7-anos-y-6-meses-de-prision-por-lavado-de-dinero/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/26/como-ocurrio-el-altercado-por-el-que-pablo-lyle-fue-condenado-por-homicidio-involuntario/"
   ],
   "us:ia": [
    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
