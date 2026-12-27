@@ -2,6 +2,123 @@
  "paises": {
   "es": [
    {
+    "titulo": "Compradores extranjeros diversifican la demanda de vivienda en España",
+    "explicacion": "El mercado inmobiliario español está experimentando un cambio en el perfil de los compradores extranjeros. Mientras que antes predominaban los jubilados británicos y alemanes, ahora la mayor parte de la demanda proviene de ciudadanos de Marruecos, Holanda, Rumanía, Italia y Polonia. Estos nuevos compradores están adquiriendo viviendas en mayor número que nunca, lo que indica una ampliación del interés internacional por el sector residencial español. La diversificación del origen de los compradores puede influir en la oferta de tipos de vivienda y en la ubicación de los proyectos inmobiliarios, adaptándose a distintas preferencias y necesidades. Además, este fenómeno refleja la atracción de España como destino de inversión y residencia para una gama más amplia de nacionalidades.",
+    "porque": "Muestra cómo evoluciona la demanda internacional y afecta a precios y oferta de vivienda.",
+    "claves": [
+     "vivienda",
+     "extranjeros",
+     "españa",
+     "inversión",
+     "mercado inmobiliario"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T08:58:25.107720+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Naturgy se prepara para liderar el nuevo mapa energético europeo",
+    "explicacion": "Naturgy ha anunciado su intención de protagonizar la transformación del sector energético en Europa, anticipándose a una posible reordenación del mercado. La compañía está trabajando en una gran adquisición que le permitiría ampliar su presencia y reforzar su posición estratégica. Este movimiento se produce en un contexto de cambios regulatorios y de transición hacia fuentes más sostenibles, donde las empresas buscan consolidarse para afrontar la competencia y los retos de la descarbonización. La operación, aún en fase de preparación, podría marcar un punto de inflexión para Naturgy, posicionándola como una de las principales actores en la nueva configuración del sector energético europeo.",
+    "porque": "Indica una posible consolidación que redefinirá la competencia y la oferta energética en Europa.",
+    "claves": [
+     "naturgy",
+     "energía",
+     "adquisición",
+     "europa",
+     "reordenación sector"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T08:58:25.107720+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://cincodias.elpais.com/opinion/2026-12-27/las-claves-naturgy-quiere-ser-protagonista-del-nuevo-mapa-energetico.html"
+     }
+    ]
+   },
+   {
+    "titulo": "El nuevo Gobierno enfrenta un trilema de productividad",
+    "explicacion": "Un reciente diagnóstico sobre la productividad en España revela que la evolución reciente es ligeramente más positiva de lo que se percibe habitualmente. El informe señala que, aunque la productividad ha mejorado, persisten desafíos estructurales que el nuevo Gobierno debe abordar. Este trilema implica equilibrar la necesidad de impulsar la competitividad, mantener la cohesión social y gestionar la sostenibilidad fiscal. La mejora percibida ofrece una base para diseñar políticas que fomenten la innovación y la eficiencia, pero también exige decisiones delicadas para no comprometer otros objetivos macroeconómicos. El Gobierno deberá elegir entre distintas prioridades para lograr un crecimiento sostenible.",
+    "porque": "Resalta la complejidad de las decisiones de política económica para mejorar la productividad nacional.",
+    "claves": [
+     "productividad",
+     "gobierno",
+     "españa",
+     "crecimiento",
+     "política económica"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T08:58:25.107720+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/negocios/2026-12-27/un-trilema-para-el-nuevo-gobierno.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Exceso de oferta y precios moderados en petróleo y gas para 2027",
+    "explicacion": "Según el informe, el mercado del petróleo y el gas experimentará un ciclo de altibajos que culminará en 2027 con una clara situación de exceso de oferta. Esta sobreabundancia de producción provocará una moderación de los precios, reduciendo la presión sobre los consumidores y los países importadores. Los analistas anticipan que la combinación de nuevas fuentes de energía y la expansión de la capacidad de extracción contribuirá a este desequilibrio. La tendencia sugiere que los ingresos de los productores tradicionales podrían verse afectados, mientras que los costos energéticos para la industria y los hogares podrían estabilizarse.",
+    "porque": "Importa porque afecta la balanza comercial de los países exportadores y el costo de la energía para la economía global.",
+    "claves": [
+     "petróleo",
+     "gas",
+     "exceso de oferta",
+     "precios moderados",
+     "2027"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T08:58:25.107720+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/negocios/2026-12-27/un-curso-de-altibajos-para-el-petroleo-y-el-gas.html"
+     }
+    ]
+   },
+   {
+    "titulo": "EE.UU. refuerza control sobre principales fabricantes de chips",
+    "explicacion": "El gobierno de Estados Unidos ha intensificado su supervisión sobre un grupo reducido de fabricantes de semiconductores que dominan más de la mitad del mercado mundial. Entre ellos se encuentran Nvidia, Broadcom, Micron, Intel y AMD, cuyas ventas combinadas superan el 50% a nivel global. Las políticas implementadas durante la administración de Trump, que incluyeron restricciones y presiones sobre empresas estadounidenses, continúan influyendo en la cadena de suministro de chips. Este mayor control busca proteger la seguridad nacional y mantener la competitividad tecnológica, pero también genera incertidumbre para los fabricantes y sus socios internacionales.",
+    "porque": "Es relevante porque los chips son esenciales para la infraestructura digital y la competitividad tecnológica, especialmente en áreas como la inteligencia artificial.",
+    "claves": [
+     "nvidia",
+     "broadcom",
+     "micron",
+     "intel",
+     "amd",
+     "chips"
+    ],
+    "temas": [
+     "economia",
+     "ia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T08:58:25.107720+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html"
+     }
+    ]
+   },
+   {
     "titulo": "Inflación moderada y vivienda más cara en 2027",
     "explicacion": "Para el próximo año se prevé que la inflación se mantenga bajo control, pero los precios de la vivienda seguirán subiendo. Al mismo tiempo, se esperan aumentos en pensiones, salario mínimo y sueldos del sector público. Otros costes que subirán son los peajes, la energía, las cuotas sociales y las tarifas de telefonía. Estos cambios repercutirán en el bolsillo de los hogares, especialmente en los sectores más vulnerables, y podrían afectar al consumo interno. La combinación de precios de vivienda en alza y mayor presión fiscal marcará la agenda económica del año.",
     "porque": "Impacta directamente en el poder adquisitivo de la población y en la demanda de bienes y servicios.",
@@ -777,45 +894,6 @@
      {
       "medio": "Expansión",
       "url": "https://www.expansion.com/expansion-empleo/2026/12/20/victor-arpa-abogado-laboralista-sobre-cuanto-cobra-accidente-laboral-2026-operacion-valora-500-2-000-euros.html"
-     }
-    ]
-   },
-   {
-    "titulo": "El mercado inmobiliario se desacelera en octubre",
-    "explicacion": "En octubre, el ritmo del mercado inmobiliario muestra una desaceleración notable. Tanto propietarios como potenciales compradores están obligados a reconsiderar sus estrategias y opciones ante este nuevo escenario. La caída de la actividad sugiere que la demanda está disminuyendo o que los precios están ajustándose, lo que obliga a los agentes del sector a replantear sus planes de venta y compra. Esta tendencia puede reflejar cambios en la confianza de los consumidores o en las condiciones de financiación, aunque el texto no especifica causas concretas.",
-    "porque": "Indica un cambio en la dinámica de un sector clave para la economía y afecta a compradores, vendedores y al sector financiero.",
-    "relevante": false,
-    "fecha": "2026-12-20T05:16:12.677990+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://cincodias.elpais.com/opinion/2026-12-20/las-claves-el-freno-del-mercado-inmobiliario-en-octubre-es-otra-senal-del-cambio-de-ritmo.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Crecimiento de la IA impulsa inversión, pero plantea riesgos de seguridad",
-    "explicacion": "La inteligencia artificial está experimentando un fuerte impulso de inversión, lo que está acelerando su desarrollo y expansión en distintos sectores. Sin embargo, este rápido crecimiento trae consigo incertidumbres sobre su sostenibilidad a largo plazo y la seguridad frente a posibles ciberataques. La falta de claridad sobre cómo gestionar estos riesgos podría afectar la confianza de inversores y usuarios, mientras que la presión por mantener el ritmo de innovación sigue siendo alta.",
-    "porque": "Resalta la dualidad entre oportunidades de crecimiento y vulnerabilidades de seguridad que pueden influir en políticas y decisiones de inversión.",
-    "relevante": false,
-    "fecha": "2026-12-20T05:16:12.677990+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://elpais.com/economia/negocios/2026-12-20/la-inteligencia-artificial-del-despegue-a-los-ciberataques.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Productividad alta, pero su reparto futuro es incierto",
-    "explicacion": "Se destaca que la productividad ha alcanzado niveles elevados, una condición rara en la historia reciente. A pesar de este aumento, persiste la incertidumbre sobre cómo se distribuirán los beneficios de esa mayor productividad entre la sociedad. La falta de claridad en la distribución de los frutos productivos plantea dudas sobre el impacto real en el bienestar económico y social a largo plazo.",
-    "porque": "La forma en que se repartan los beneficios de la productividad influirá en la equidad y el crecimiento económico futuro.",
-    "relevante": false,
-    "fecha": "2026-12-20T05:16:12.677990+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://elpais.com/economia/negocios/2026-12-20/con-este-crecimiento-no-pagamos-el-futuro.html"
      }
     ]
    }
@@ -3026,6 +3104,53 @@
   ],
   "cn": [
    {
+    "titulo": "Gestores de activos chinos crean microdramas de IA sobre inversión",
+    "explicacion": "Un grupo de gestores de activos en China ha producido una serie de 30 microepisodios generados por inteligencia artificial que retratan a inversores minoristas como arquetipos de la cultura popular, como un espadachín errante o un gurú adivino. La iniciativa busca captar la atención del público y reflejar los comportamientos típicos de los inversores chinos mediante narrativas visuales. El proyecto está respaldado por China Asset y utiliza IA para crear contenido audiovisual de forma automatizada, mostrando una nueva forma de marketing financiero en el país.",
+    "porque": "Muestra cómo la IA se está incorporando al marketing financiero y a la educación de inversores en China.",
+    "claves": [
+     "gestores de activos",
+     "microdramas",
+     "inteligencia artificial",
+     "inversores minoristas",
+     "marketing financiero"
+    ],
+    "temas": [
+     "economia",
+     "ia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T08:58:25.107720+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379360/chinas-asset-managers-are-making-investment-themed-ai-microdramas-are-they-any-good"
+     }
+    ]
+   },
+   {
+    "titulo": "El mercado de electrónica de Huaqiangbei, símbolo del sueño chino y la preocupación estadounidense",
+    "explicacion": "El mercado de electrónica de Huaqiangbei en Shenzhen se presenta como un ejemplo del esfuerzo y la ambición de los trabajadores chinos, al tiempo que es percibido por críticos como un centro de comercio de tecnología sensible. Este bazar, conocido por su gran variedad de componentes y dispositivos, simboliza tanto el dinamismo del sector tecnológico chino como los temores de Estados Unidos respecto a la proliferación de productos que podrían tener aplicaciones estratégicas. La descripción subraya la dualidad entre el desarrollo económico interno y la vigilancia externa.",
+    "porque": "Ilustra la tensión entre el crecimiento tecnológico de China y la preocupación de EE. UU. por la seguridad de la cadena de suministro.",
+    "claves": [
+     "huaqiangbei",
+     "electrónica",
+     "sueño chino",
+     "eeuu",
+     "tecnología sensible"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T08:58:25.107720+00:00",
+    "fuentes": [
+     {
+      "medio": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html"
+     }
+    ]
+   },
+   {
     "titulo": "Huawei y Seres impulsan IA en la fabricación de coches en China",
     "explicacion": "En Chongqing, la fábrica conjunta de Seres Group y Huawei Technologies está incorporando inteligencia artificial y robótica para modernizar la producción y el uso de los vehículos. La inversión supera los 12,5 mil millones de yuanes, lo que refleja el compromiso de ambas compañías con la transformación digital del sector automotriz. La iniciativa busca mejorar la eficiencia de la línea de montaje y ofrecer funciones avanzadas en los coches, como asistencia al conductor y personalización basada en datos. Este proyecto forma parte de la estrategia china de aprovechar \"nuevas fuerzas productivas\" para actualizar su base industrial y posicionarse en el mercado global de vehículos inteligentes.",
     "porque": "Demuestra cómo la IA está cambiando la industria automotriz y muestra la capacidad de inversión de China en tecnología avanzada.",
@@ -4700,6 +4825,33 @@
   ],
   "fr": [
    {
+    "titulo": "El auge de la industria del esquí china preocupa a Europa",
+    "explicacion": "En la última década China ha pasado de ser un consumidor a convertirse en un importante exportador de equipamiento de esquí, como cañones de nieve, telesillas y esquís. La capacidad de producir a precios muy bajos está generando competencia para los fabricantes europeos, que temen perder cuota de mercado. Este crecimiento rápido plantea desafíos para la industria europea, que deberá buscar diferenciarse o reducir costos para seguir siendo competitiva.",
+    "porque": "Afecta la competitividad de los fabricantes europeos y la balanza comercial del sector turístico de montaña.",
+    "claves": [
+     "china",
+     "esquí",
+     "equipamiento",
+     "exportaciones",
+     "europa"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T08:58:25.107720+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html"
+     },
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/quelles-sont-les-opportunites-pour-les-cadres-du-prive-dans-le-secteur-de-la-defense_8305245.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
     "titulo": "Reapertura indefinida del tráfico del RER B en el sur de París",
     "explicacion": "La RATP informó que la reanudación del servicio del RER B, que quedó interrumpido tras un incendio, se ha pospuesto sin una fecha concreta. La zona afectada incluye siete estaciones en los departamentos de Hauts-de-Seine y Essonne, que actualmente no reciben trenes. La compañía había mencionado previamente la posibilidad de reanudar el servicio a partir del 28 de diciembre, pero esa fecha ya no es viable. Los usuarios deberán seguir sin acceso a esas estaciones hasta que se defina una nueva fecha. La situación mantiene a miles de viajeros sin una alternativa de transporte público en la zona sur de la capital francesa.",
     "porque": "El transporte público es esencial para la movilidad diaria de los residentes y trabajadores de la región, y la falta de servicio afecta a la economía local y la calidad de vida.",
@@ -6161,19 +6313,6 @@
      {
       "medio": "France Info",
       "url": "https://www.franceinfo.fr/economie/budget/le-gouvernement-pourrait-geler-de-nouveaux-credits-debut-2027-si-la-situation-economique-se-degrade-affirme-le-ministre-des-comptes-publics_8337216.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
-   },
-   {
-    "titulo": "La soberanía farmacéutica prometida por Macron sigue pendiente",
-    "explicacion": "El artículo titulado \"Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre\" forma parte de la serie \"La France sous dépendances\" (parte 4 de 8). Señala que, pese a algunas mejoras, el balance de los planes de acción lanzados tras la crisis del Covid‑19 es mixto. Esa crisis había puesto de relieve la pérdida de control de Francia sobre el suministro de medicamentos y productos críticos. Los planes implementados buscan revertir esa dependencia, pero los resultados hasta ahora son contrastados y no se ha alcanzado la autonomía esperada.",
-    "porque": "Es importante porque la falta de control sobre suministros médicos críticos puede afectar la salud pública y la capacidad de respuesta ante futuras emergencias.",
-    "relevante": false,
-    "fecha": "2026-12-20T05:16:12.677990+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html"
      }
     ]
    }
@@ -7887,6 +8026,60 @@
    }
   ],
   "ar": [
+   {
+    "titulo": "Fin de la recesión técnica y retos para consolidar el impulso",
+    "explicacion": "El cuarto trimestre de 2026 marcó el final de la recesión técnica en Argentina, con una inflación que sigue descendiendo, una recuperación del consumo todavía tenue, y una reducción del riesgo país. Además, la imagen del presidente Milei ha mejorado, lo que favorece al oficialismo en el contexto preelectoral. Sin embargo, persisten riesgos que podrían complicar este escenario favorable, como la incertidumbre política y posibles tensiones macroeconómicas. Estos factores serán clave para determinar si el impulso actual se mantiene en los próximos meses.",
+    "porque": "Importa porque define el entorno económico y político de cara a las próximas elecciones y a la estabilidad macroeconómica del país.",
+    "claves": [
+     "inflación",
+     "consumo",
+     "riesgo país",
+     "milei",
+     "elecciones"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": true,
+    "fecha": "2026-12-27T08:58:25.107720+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/27/la-recesion-tecnica-llego-a-su-fin-en-el-cuarto-trimestre-y-el-desafio-del-gobierno-es-consolidar-el-envion/"
+     }
+    ]
+   },
+   {
+    "titulo": "Récord histórico de fusiones y ventas de empresas en 2026",
+    "explicacion": "En 2026 se registraron más de 135 operaciones de fusiones y ventas de empresas, con un valor total de al menos 9.600 millones de dólares, según PwC. El segundo semestre fue especialmente activo, impulsado por la estabilidad macroeconómica y cambios regulatorios que aceleraron el cierre de negocios. Este auge refleja una mayor confianza de los inversores y una dinámica de consolidación empresarial sin precedentes en la última década.",
+    "porque": "Este movimiento indica una mayor confianza del sector privado y puede generar sinergias y eficiencias en la economía.",
+    "claves": [
+     "fusiones",
+     "ventas",
+     "empresas",
+     "pwc",
+     "estabilidad macro"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T08:58:25.107720+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/27/clima-de-negocios-el-mercado-de-fusiones-y-ventas-de-empresas-tuvo-un-ano-record-con-cifras-que-no-se-veian-desde-2010/"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/27/mal-en-pesos-bien-en-dolares-con-la-mora-en-alza-que-paso-con-el-credito-bancario-durante-2026/"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/27/la-mayoria-de-las-monedas-emergentes-perdio-contra-el-dolar-en-2026-como-le-fue-al-peso-argentino/"
+     }
+    ]
+   },
    {
     "titulo": "Neuquén mejora su rating crediticio para deuda a corto y largo plazo",
     "explicacion": "La provincia de Neuquén, ubicada en la zona de Vaca Muerta, recibió una quinta mejora en su calificación crediticia en los últimos tres años. La agencia Fix SCR elevó la nota de los bonos emitidos tanto a corto como a largo plazo, reconociendo la mejora en la gestión de la deuda provincial. Esta actualización refleja la percepción de mayor solvencia y estabilidad financiera de la región, que es clave para la producción de petróleo y gas no convencionales. La mejora del rating puede facilitar el acceso a financiamiento a mejores condiciones y reducir los costos de endeudamiento para la provincia.",
@@ -10134,30 +10327,126 @@
       "url": "https://www.clarin.com/economia/economia-real-llega-trabada-decisivo-2027_0_Hix2riTkab.html"
      }
     ]
-   },
-   {
-    "titulo": "Propuesta de la Fundación Mediterránea para reducir impuestos al crédito",
-    "explicacion": "La Fundación Mediterránea plantea una coordinación entre el gobierno nacional, las provincias y los municipios para asumir todas las pérdidas generadas por el crédito. A cambio, se buscaría incrementar la recaudación mediante la formalización de la actividad económica. La medida pretende aliviar la carga tributaria sobre los créditos, facilitando el acceso al financiamiento para los sectores productivos. La propuesta retoma una idea previamente presentada por la organización Ahora 12, aunque no se detallan los mecanismos específicos de financiación ni los plazos para su implementación.",
-    "porque": "Importa porque busca mejorar la disponibilidad de crédito y potenciar la formalización, lo que podría estimular la actividad económica y la recaudación fiscal.",
-    "relevante": false,
-    "fecha": "2026-12-20T05:16:12.677990+00:00",
-    "fuentes": [
-     {
-      "medio": "Clarín",
-      "url": "https://www.clarin.com/economia/impuestos-credito-propuesta-fundacion-mediterranea-recupera-idea-ahora-12_0_cSj4tYdTh7.html"
-     },
-     {
-      "medio": "Clarín",
-      "url": "https://www.clarin.com/economia/paradoja-modelo-cordillera-actividad-mayor-desocupacion_0_mZSa0yfdki.html"
-     },
-     {
-      "medio": "Ámbito",
-      "url": "https://www.ambito.com/economia/la-canasta-servicios-publicos-subio-64-diciembre-y-rozo-los-310000-acumula-un-alza-del-1016-milei-n6357769"
-     }
-    ]
    }
   ],
   "jp": [
+   {
+    "titulo": "Los hogares japoneses buscan ahorrar ante el alza de precios",
+    "explicacion": "Las familias en Japón están adoptando nuevas estrategias para proteger su poder adquisitivo frente a la reciente ola de aumentos de precios. Entre las medidas más comunes se encuentran la compra al por mayor, que permite obtener descuentos por volumen, y la preferencia por productos de segunda mano, que reducen el gasto en bienes de consumo. Estas prácticas reflejan una adaptación del consumidor a un entorno inflacionario, buscando maximizar cada yen gastado. Además, la creatividad en la gestión del presupuesto se vuelve esencial para mantener el nivel de vida sin sacrificar necesidades básicas.",
+    "porque": "Muestra cómo la inflación afecta directamente al consumo familiar y a la demanda de productos de bajo costo.",
+    "claves": [
+     "japon",
+     "hogares",
+     "inflación",
+     "compras al por mayor",
+     "segunda mano"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T08:58:25.107720+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/society/japan-household-spending-prices/"
+     }
+    ]
+   },
+   {
+    "titulo": "Los fabricantes japoneses introducirán sistemas de conducción asistida por IA",
+    "explicacion": "Las principales automotrices de Japón están preparando el lanzamiento de sistemas de conducción que incorporan inteligencia artificial, permitiendo la conducción sin manos en carreteras convencionales. Aunque el conductor seguirá siendo responsable de la operación del vehículo, la tecnología asistirá en la gestión del tráfico, la velocidad y la dirección, reduciendo la carga del conductor y mejorando la seguridad. Este avance forma parte de una tendencia global hacia vehículos más autónomos y podría acelerar la adopción de tecnologías de IA en el sector automotriz japonés.",
+    "porque": "Indica la expansión de la IA en la movilidad, lo que puede transformar el transporte y la seguridad vial.",
+    "claves": [
+     "japon",
+     "automotriz",
+     "conducción asistida",
+     "inteligencia artificial",
+     "vehículos autónomos"
+    ],
+    "temas": [
+     "economia",
+     "ia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T08:58:25.107720+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems/"
+     }
+    ]
+   },
+   {
+    "titulo": "Mizuho busca ampliar la oferta de acciones estadounidenses a inversores japoneses",
+    "explicacion": "El banco Mizuho ha anunciado su intención de aumentar la participación de los hogares japoneses en ofertas públicas iniciales de compañías estadounidenses. Tras su papel como gestor principal en los tramos locales de IPOs de Anthropic y SpaceX, la entidad pretende replicar ese éxito ofreciendo más oportunidades de inversión en el mercado de valores de EE. UU. La iniciativa busca diversificar las carteras de los inversores japoneses y acercarles a empresas de alta tecnología y crecimiento global.",
+    "porque": "Refleja la creciente interconexión de los mercados financieros y la búsqueda de diversificación por parte de los inversores japoneses.",
+    "claves": [
+     "mizuho",
+     "inversión",
+     "eeuu",
+     "ipo",
+     "anthropic",
+     "spacex"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T08:58:25.107720+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/27/companies/mizuho-securities-us-stock-deals-japan/"
+     }
+    ]
+   },
+   {
+    "titulo": "Japón incrementa gasto en 57% para albergar tropas estadounidenses",
+    "explicacion": "Tokio ha aceptado, bajo presión de la Casa Blanca, elevar su presupuesto destinado a la presencia militar de EE. UU. El nuevo gasto alcanzará los 1,66 billones de yenes y se mantendrá durante los próximos cinco años a partir del ejercicio fiscal 2027. Este aumento representa un récord histórico en la historia de los gastos de defensa del país y refleja el compromiso de Japón con la seguridad regional y la alianza con Estados Unidos. La medida también implica mayores recursos para infraestructura, logística y personal vinculados a la base militar estadounidense en territorio japonés.",
+    "porque": "Refuerza la alianza Japón‑EE. UU. y la capacidad defensiva del país.",
+    "claves": [
+     "japon",
+     "gasto militar",
+     "troops",
+     "estados unidos",
+     "defensa"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T08:58:25.107720+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/politics/us-japan-host-nation-support-troops/"
+     }
+    ]
+   },
+   {
+    "titulo": "Empresas de energía y gas de Japón reducirán tarifas en enero",
+    "explicacion": "Las compañías eléctricas y de gas urbano de Japón han anunciado que, a partir de enero, los usuarios domésticos verán una disminución en sus facturas mensuales. Los cargos de electricidad para hogares estándar bajarán entre 713 y 910 yenes, mientras que los de gas se reducirán entre 179 y 236 yenes respecto al mes anterior. Estas rebajas buscan aliviar el coste de la energía para los consumidores y reflejan una respuesta a la evolución de los precios mayoristas y la demanda estacional. La medida beneficiará a millones de hogares en todo el país.",
+    "porque": "Alivia el bolsillo de los consumidores y refleja la caída de precios mayoristas.",
+    "claves": [
+     "japon",
+     "electricidad",
+     "gas",
+     "tarifas",
+     "consumidores"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T08:58:25.107720+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-power-gas-rates-down-january/"
+     }
+    ]
+   },
    {
     "titulo": "Takaichi mantiene política fiscal proactiva antes de la carrera presidencial del LDP",
     "explicacion": "El ministro de Finanzas, Takaichi, reafirmó su compromiso con una política fiscal proactiva pese a las críticas que recibió por presentar un proyecto de presupuesto de 151,7 billones de yenes. Señaló que, a pesar del elevado gasto, se mantendrá la disciplina fiscal para asegurar la estabilidad macroeconómica del país. La medida busca tranquilizar a los mercados y a los votantes del Partido Liberal Democrático (LDP) antes de la próxima contienda interna para la presidencia del partido. Takaichi pretende equilibrar la necesidad de inversión pública con la prudencia en el manejo de la deuda pública.",
@@ -10684,62 +10973,6 @@
       "url": "https://www.japantimes.co.jp/environment/2026/12/20/sustainability/millet-climate-change-resilience/"
      }
     ]
-   },
-   {
-    "titulo": "Aumento del cupo de acero libre de aranceles de Japón a la UE",
-    "explicacion": "Según el acuerdo reciente, Japón incrementará su cuota libre de aranceles para la Unión Europea, pasando de aproximadamente 798.000 toneladas anuales a cerca de 891.000 toneladas al año. Este ajuste representa un aumento del 10 por ciento en la cantidad de acero que puede exportarse sin pagar derechos aduaneros. La medida busca facilitar el comercio entre ambas regiones y reforzar la cadena de suministro de acero, un material esencial para la industria manufacturera y la construcción. Al elevar la cuota, se espera que más empresas europeas accedan a acero japonés a precios competitivos, lo que podría influir en los precios internos y la disponibilidad del producto.",
-    "porque": "Impacta directamente en los costos de producción de sectores clave en la UE y fortalece la relación comercial Japón-UE.",
-    "relevante": false,
-    "fecha": "2026-12-20T05:16:12.677990+00:00",
-    "fuentes": [
-     {
-      "medio": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/20/japan-eu-tariff-free-quota-agreement/"
-     }
-    ]
-   },
-   {
-    "titulo": "EE.UU. incluye a tres empresas japonesas en la lista de control de exportaciones",
-    "explicacion": "El gobierno de Estados Unidos ha añadido a tres compañías japonesas a su lista de control de exportaciones, lo que implica la prohibición de enviarles bienes y tecnologías estadounidenses. Esta acción forma parte de la política de control de exportaciones de EE.UU., diseñada para limitar el acceso a productos estratégicos a entidades consideradas riesgosas. La inclusión en la lista obliga a los exportadores a obtener licencias especiales o a abstenerse de vender a esas empresas, lo que puede afectar sus operaciones internacionales y sus cadenas de suministro. La medida refleja la creciente vigilancia de Washington sobre la transferencia de tecnología sensible.",
-    "porque": "Restringe el flujo de tecnología estadounidense a empresas japonesas, lo que puede alterar relaciones comerciales y cadenas de suministro.",
-    "relevante": false,
-    "fecha": "2026-12-20T05:16:12.677990+00:00",
-    "fuentes": [
-     {
-      "medio": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/"
-     }
-    ]
-   },
-   {
-    "titulo": "Japón destinará 3.500 millones de dólares en ayuda presupuestaria a Ucrania",
-    "explicacion": "El gobierno japonés ha anunciado que proporcionará a Ucrania una ayuda presupuestaria de 3.500 millones de dólares, según informó el presidente ucraniano Zelenskyy. Esta asistencia se suma a la necesidad expresada por el primer ministro ucraniano Sergii Koretskyi, quien indicó en noviembre que el país requerirá alrededor de 17.000 millones de euros (18.100 millones de dólares) para cubrir sus necesidades financieras hasta 2027. La contribución japonesa forma parte de los esfuerzos internacionales para apoyar la estabilidad económica y la reconstrucción de Ucrania en medio del conflicto en curso.",
-    "porque": "Refuerza el apoyo internacional a Ucrania y muestra el compromiso financiero de Japón en la crisis europea.",
-    "relevante": false,
-    "fecha": "2026-12-20T05:16:12.677990+00:00",
-    "fuentes": [
-     {
-      "medio": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/japan-ukraine-budget-aid/"
-     }
-    ]
-   },
-   {
-    "titulo": "Japón presenta nuevos documentos de seguridad y genera protestas de China",
-    "explicacion": "Japón ha publicado recientemente nuevos documentos de seguridad que describen su política de defensa. El gobierno chino ha presentado protestas formales, calificándolas de graves, según un portavoz del Ministerio de Relaciones Exteriores de China. En Estados Unidos, los documentos han sido recibidos de manera positiva, aunque algunos analistas señalan que existen diferencias de opinión entre Washington y Tokio respecto al nivel de gasto militar que Japón debería alcanzar. Estas divergencias reflejan distintas percepciones sobre la postura defensiva de Japón en la región y su alineación con los aliados occidentales.",
-    "porque": "El tema es relevante porque muestra tensiones entre China y Japón y revela posibles desajustes entre Japón y EE. UU. en materia de defensa, lo que afecta la estabilidad de la seguridad en Asia Oriental.",
-    "relevante": false,
-    "fecha": "2026-12-20T05:16:12.677990+00:00",
-    "fuentes": [
-     {
-      "medio": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/china-protests-japans-new-security-documents/"
-     },
-     {
-      "medio": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/us-views-japan-security-documents-positively/"
-     }
-    ]
    }
   ],
   "sa": [
@@ -10804,6 +11037,30 @@
    }
   ],
   "mx": [
+   {
+    "titulo": "Aeroméxico, Volaris, Viva y Mexicana planifican nuevas rutas para 2027",
+    "explicacion": "Las principales aerolíneas mexicanas anunciaron que ampliarán su red de vuelos tanto a nivel nacional como internacional durante 2027. Cada compañía busca cubrir destinos que aún no atiende o reforzar la frecuencia en rutas estratégicas, con el objetivo de captar mayor demanda de viajeros y competir en el mercado regional. Estas expansiones forman parte de sus planes de crecimiento a medio plazo y podrían generar más empleos y conectividad para distintas ciudades del país.",
+    "porque": "Incrementará la conectividad aérea y la competencia en el sector, beneficiando a viajeros y economías locales.",
+    "claves": [
+     "aeroméxico",
+     "volaris",
+     "viva",
+     "mexicana",
+     "rutas",
+     "aviación"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2026-12-27T08:58:25.107720+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/empresas/2026/12/26/nuevas-rutas-para-2027-de-aeromexico-volaris-viva-y-mexicana"
+     }
+    ]
+   },
    {
     "titulo": "Menor cultivo eleva precio del jitomate en México",
     "explicacion": "El precio del jitomate ha subido en las últimas semanas porque los agricultores mexicanos plantaron menos, enfrentando dificultades para vender el producto en Estados Unidos. Además, el paso de una temporada de cosecha a otra redujo la disponibilidad del fruto en el mercado interno. Estas condiciones fueron señaladas por la Secretaría de Hacienda y Crédito Público (SHCP) y la Secretaría de Agricultura y Desarrollo Rural (Sader). La combinación de menor oferta y problemas de exportación ha generado presión al alza en los precios para los consumidores.",
@@ -12084,23 +12341,10 @@
       "url": "https://www.jornada.com.mx/2026/12/20/economia/013n1eco?partner=rss"
      }
     ]
-   },
-   {
-    "titulo": "Bancos advierten que el aumento del salario mínimo y la depreciación del peso encarecerán los costos empresariales en 2027",
-    "explicacion": "Según un comunicado conjunto de BBVA, Santander, Banorte y HSBC, los incrementos previstos en el salario mínimo para 2027 podrían elevar significativamente los costos operativos de las empresas mexicanas. Además, los bancos señalan que la depreciación esperada del peso frente al dólar también contribuirá a un aumento de los gastos, especialmente en insumos importados y financiamiento externo. Ambos factores, según los analistas, ejercerán presión sobre la rentabilidad y podrían limitar la capacidad de inversión de las compañías. Por ello, los bancos recomiendan moderar los aumentos salariales para aliviar la carga laboral y mantener la competitividad del sector empresarial.",
-    "porque": "Este pronóstico es relevante porque afecta la planificación financiera de las empresas y la política salarial del país, influyendo en la inflación y el crecimiento económico.",
-    "relevante": false,
-    "fecha": "2026-12-20T05:16:12.677990+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/economia/2026/12/19/bancos-advierten-mayores-costos-para-empresas-ante-aumento-de-salario-y-depreciacion-del-peso-en-2027"
-     }
-    ]
    }
   ]
  },
- "actualizado": "2026-12-27T01:39:55.117699+00:00",
+ "actualizado": "2026-12-27T08:58:25.107720+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -12312,7 +12556,15 @@
    "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
    "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html",
    "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
-   "https://elpais.com/economia/negocios/2026-12-26/la-batalla-por-un-ascensor-para-poder-salir-de-casa.html"
+   "https://elpais.com/economia/negocios/2026-12-26/la-batalla-por-un-ascensor-para-poder-salir-de-casa.html",
+   "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
+   "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
+   "https://cincodias.elpais.com/opinion/2026-12-27/ee-uu-castiga-a-china-y-europa-paga-los-platos-rotos.html",
+   "https://cincodias.elpais.com/opinion/2026-12-27/las-claves-naturgy-quiere-ser-protagonista-del-nuevo-mapa-energetico.html",
+   "https://elpais.com/economia/negocios/2026-12-27/el-poder-de-la-deuda.html",
+   "https://elpais.com/economia/negocios/2026-12-27/un-trilema-para-el-nuevo-gobierno.html",
+   "https://elpais.com/economia/negocios/2026-12-27/un-curso-de-altibajos-para-el-petroleo-y-el-gas.html",
+   "https://elpais.com/economia/negocios/2026-12-27/cuanto-vale-el-sufrimiento.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -12442,7 +12694,9 @@
    "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
    "https://www.nytimes.com/2026/12/26/theater/hamilton-china-miranda-seller.html",
    "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
-   "https://www.scmp.com/opinion/china-opinion/article/3379055/escaping-chinese-countryside-feel-we-have-arrived"
+   "https://www.scmp.com/opinion/china-opinion/article/3379055/escaping-chinese-countryside-feel-we-have-arrived",
+   "https://www.scmp.com/economy/china-economy/article/3379360/chinas-asset-managers-are-making-investment-themed-ai-microdramas-are-they-any-good",
+   "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -12909,7 +13163,10 @@
    "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html",
    "https://www.franceinfo.fr/replay-jt/france-2/20-heures/champagne-foie-gras-chocolat-les-commercants-renforcent-la-surveillance-face-aux-vols-durant-les-fetes_8345468.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/commerce/ils-n-auront-jamais-le-gout-qu-on-a-ici-les-fromages-americains-porteront-ils-bientot-les-appellations-francaises_8345459.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/monde/chine/125-hectares-de-batiments-en-glace-en-chine-le-festival-de-harbin-dresse-un-village-enchante-aux-airs-de-conte-de-fees_8345522.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/monde/chine/125-hectares-de-batiments-en-glace-en-chine-le-festival-de-harbin-dresse-un-village-enchante-aux-airs-de-conte-de-fees_8345522.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
+   "https://www.franceinfo.fr/economie/commerce/reportage-c-est-la-chute-totale-on-est-tous-tristes-apres-170-ans-d-existence-le-bhv-vit-ses-dernieres-heures_8345768.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/quelles-sont-les-opportunites-pour-les-cadres-du-prive-dans-le-secteur-de-la-defense_8305245.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -13316,7 +13573,9 @@
    "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
    "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
-   "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+   "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+   "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss"
   ],
   "us": [
    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -13696,7 +13955,9 @@
    "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
    "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
    "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
-   "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut"
+   "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+   "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
+   "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report"
   ],
   "ar": [
    "https://www.clarin.com/energia-y-mineria/petroleo-baja-nafta-esperar-anticipo-presidente-ypf_0_y8sbKtcNW9.html",
@@ -14161,7 +14422,16 @@
    "https://www.infobae.com/economia/2026/12/26/la-justicia-freno-al-gobierno-y-las-bodegas-locales-deberan-seguir-pagando-un-aporte-obligatorio-que-querian-eliminar/",
    "https://www.ambito.com/economia/pirotecnia-ano-nuevo-los-precios-subieron-un-25-y-el-sector-espera-igualar-las-ventas-2025-n6359900",
    "https://www.infobae.com/economia/2026/12/26/el-precio-del-bitcoin-y-el-miedo-cuantico-que-va-a-pasar-con-la-principal-cripto-luego-de-la-remontada-de-los-ultimos-dias/",
-   "https://www.infobae.com/economia/2026/12/26/a-lomo-de-vaca-muerta-neuquen-mejoro-su-rating-crediticio-para-deuda-a-corto-y-largo-plazo/"
+   "https://www.infobae.com/economia/2026/12/26/a-lomo-de-vaca-muerta-neuquen-mejoro-su-rating-crediticio-para-deuda-a-corto-y-largo-plazo/",
+   "https://www.ambito.com/economia/nicolas-cachanosky-si-fuera-cierto-que-tenemos-un-muro-dolares-el-riesgo-pais-no-estaria-donde-esta-n6359479",
+   "https://www.infobae.com/economia/2026/12/27/la-recesion-tecnica-llego-a-su-fin-en-el-cuarto-trimestre-y-el-desafio-del-gobierno-es-consolidar-el-envion/",
+   "https://www.infobae.com/economia/2026/12/27/clima-de-negocios-el-mercado-de-fusiones-y-ventas-de-empresas-tuvo-un-ano-record-con-cifras-que-no-se-veian-desde-2010/",
+   "https://www.infobae.com/economia/2026/12/27/mal-en-pesos-bien-en-dolares-con-la-mora-en-alza-que-paso-con-el-credito-bancario-durante-2026/",
+   "https://www.infobae.com/economia/2026/12/27/la-mayoria-de-las-monedas-emergentes-perdio-contra-el-dolar-en-2026-como-le-fue-al-peso-argentino/",
+   "https://www.infobae.com/economia/2026/12/27/la-presion-tributaria-nacional-cayo-en-11-puntos-del-pbi-desde-que-gobierna-milei/",
+   "https://www.infobae.com/opinion/2026/12/27/desregulacion-en-la-argentina-mas-alla-de-las-reformas-individuales/",
+   "https://www.infobae.com/opinion/2026/12/27/argentina-por-que-un-pais-capaz-de-alimentar-a-400-millones-de-personas-vivio-durante-decadas-como-un-naufrago/",
+   "https://www.infobae.com/opinion/2026/12/27/quien-quiere-trabajar-mas/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -14343,7 +14613,17 @@
    "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-discount-store-reward-fraud-arrests/",
    "https://www.japantimes.co.jp/life/2026/12/27/food-drink/tokyo-dining-wrap-up-2026/",
    "https://www.japantimes.co.jp/life/2026/12/27/food-drink/sparkling-wine-new-year-party/",
-   "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/"
+   "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/",
+   "https://www.japantimes.co.jp/community/2026/12/27/how-tos/japan-holidays-visiting-jikka/",
+   "https://www.japantimes.co.jp/news/2026/12/27/japan/society/japan-household-spending-prices/",
+   "https://www.japantimes.co.jp/commentary/2026/12/27/world/dutertes-marcos-face-reckonings/",
+   "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems/",
+   "https://www.japantimes.co.jp/business/2026/12/27/companies/mizuho-securities-us-stock-deals-japan/",
+   "https://www.japantimes.co.jp/commentary/2026/12/27/world/gifts-worlds-poorest-children/",
+   "https://www.japantimes.co.jp/commentary/2026/12/27/world/trump-turmoil-continue/",
+   "https://www.japantimes.co.jp/culture/2026/12/27/art/art-in-japan-2026-yayoi-kusama-mariko-mori/",
+   "https://www.japantimes.co.jp/news/2026/12/27/japan/politics/us-japan-host-nation-support-troops/",
+   "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-power-gas-rates-down-january/"
   ],
   "sa": [
    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
@@ -14729,19 +15009,19 @@
    "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
    "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss"
+   "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+   "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
+   "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+   "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
+   "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
   ],
   "mx": [
-   "https://www.jornada.com.mx/2026/12/17/economia/015n2eco?partner=rss",
-   "https://www.jornada.com.mx/2026/12/17/economia/017n2eco?partner=rss",
-   "https://www.jornada.com.mx/2026/12/17/economia/019n3eco?partner=rss",
-   "https://www.jornada.com.mx/2026/12/17/opinion/018o1eco?partner=rss",
-   "https://www.jornada.com.mx/2026/12/17/economia/017n1eco?partner=rss",
-   "https://www.jornada.com.mx/2026/12/17/economia/019n1eco?partner=rss",
-   "https://expansion.mx/tecnologia/2026/12/17/aguinaldo-repartidores-conductores-uber-didi-rappi-2026",
-   "https://expansion.mx/finanzas-personales/2026/12/17/dos-pensiones-issste-decimo-transitorio",
-   "https://expansion.mx/finanzas-personales/2026/12/17/credencial-inapam-no-vence-en-2027",
-   "https://expansion.mx/empresas/2026/12/17/first-majestic-compra-endeavour-mayor-productor-plata-mexico",
    "https://expansion.mx/finanzas-personales/2026/12/17/pollo-o-pavo-opciones-no-gastar-tanto-en-la-cena-de-navidad",
    "https://expansion.mx/economia/2026/12/17/mexico-concluye-favorablemente-la-evaluacion-del-gafi-dice-hacienda",
    "https://expansion.mx/empresas/2026/12/17/paccar-kenworth-y-dana-empresa-conjunta-sede-nuevo-leon",
@@ -15231,7 +15511,17 @@
    "https://www.elfinanciero.com.mx/estados/2026/12/26/andy-lopez-beltran-podra-seguir-con-recorridos-en-tabasco-tribunal-electoral-rechaza-suspender-sus-giras/",
    "https://www.elfinanciero.com.mx/espectaculos/2026/12/26/jorge-ortiz-de-pinedo-y-su-esposa-gabriela-sanchez-salen-del-hospital-tras-neumonia-esto-sabemos/",
    "https://www.elfinanciero.com.mx/estados/2026/12/26/roberto-n-exgobernador-de-nayarit-escondenado-a-7-anos-y-6-meses-de-prision-por-lavado-de-dinero/",
-   "https://www.elfinanciero.com.mx/espectaculos/2026/12/26/como-ocurrio-el-altercado-por-el-que-pablo-lyle-fue-condenado-por-homicidio-involuntario/"
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/26/como-ocurrio-el-altercado-por-el-que-pablo-lyle-fue-condenado-por-homicidio-involuntario/",
+   "https://expansion.mx/mundo/2026/12/26/que-responde-presidente-cuba-diaz-canel-a-eu-donald-trump",
+   "https://expansion.mx/mundo/2026/12/26/eu-despliega-20-aviones-en-florida-y-republica-dominicana-frena-un-cargamento-de-diesel-para-cuba",
+   "https://expansion.mx/empresas/2026/12/26/nuevas-rutas-para-2027-de-aeromexico-volaris-viva-y-mexicana",
+   "https://expansion.mx/mundo/2026/12/26/faa-modifica-vuelos-miami-tension-eu-cuba",
+   "https://www.elfinanciero.com.mx/food-and-drink/2026/12/26/stps-anuncia-inspecciones-a-la-esperanza-tras-senalamientos-por-presunta-explotacion-laboral/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/26/gusto-verte-pena-nieto-reaparece-junto-daniel-guillen-el-tigre-militante-del-pvem-en-slp/",
+   "https://www.elfinanciero.com.mx/opinion/arturo-castillo/2026/12/26/tres-pruebas-para-la-salud-de-mexico-en-2027/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/26/los-mejores-memes-de-los-primeros-capitulos-de-la-serie-de-harry-potter/",
+   "https://www.elfinanciero.com.mx/estados/2026/12/26/feminicidio-de-stephany-guadalupe-en-veracruz-detienen-a-su-expareja-y-presunto-agresor-diego-n/",
+   "https://www.elfinanciero.com.mx/espectaculos/2026/12/26/mariana-echeverria-cuenta-el-accidente-que-tuvo-su-hijo-leo-en-navidad/"
   ],
   "us:ia": [
    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -15420,7 +15710,8 @@
    "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/",
    "https://technode.com/2026/12/26/former-bytedance-ai-chief-wu-yonghui-reportedly-set-to-leave-company/",
    "https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global",
-   "https://www.scmp.com/news/china/article/3378469/xi-trump-putin-trilateral-ai-maths-top-10-scmp-expert-interviews-2026"
+   "https://www.scmp.com/news/china/article/3378469/xi-trump-putin-trilateral-ai-maths-top-10-scmp-expert-interviews-2026",
+   "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models"
   ]
  },
  "version": 2
