@@ -2,6 +2,138 @@
  "paises": {
   "es": [
    {
+    "titulo": "Prórroga del impuesto especial a la banca para financiar vivienda",
+    "explicacion": "El Gobierno en funciones ha decidido extender por un año más el impuesto especial que grava a las entidades bancarias. La medida busca recaudar 1.400 millones de euros adicionales, los cuales se destinarán a financiar políticas de vivienda en las comunidades autónomas. Con esta prórroga, se mantiene la presión fiscal sobre el sector financiero mientras se intenta cubrir la necesidad de recursos para la construcción y el alquiler de viviendas. La iniciativa forma parte de un paquete de medidas para apoyar el acceso a la vivienda y equilibrar el déficit de fondos en las administraciones regionales.",
+    "porque": "Aumenta los recursos para vivienda y afecta al sector bancario.",
+    "claves": [
+     "banca",
+     "impuesto especial",
+     "vivienda",
+     "gobierno"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/economia/2027/01/01/smi-iva-autonomos-e-impuesto-banca-novedades-fiscales-2027.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Incremento de pensiones y del Salario Mínimo Interprofesional",
+    "explicacion": "A partir del 1 de enero, las pensiones contributivas subirán un 3,5 %, mientras que las pensiones mínimas y no contributivas experimentarán un fuerte aumento de hasta el 14,2 %. Paralelamente, el Salario Mínimo Interprofesional (SMI) se incrementará un 5,3 %, alcanzando los 1.286 euros mensuales en 14 pagas, lo que equivale a 18.004 euros al año. Estas subidas buscan mejorar el poder adquisitivo de los pensionistas y de los trabajadores con salarios más bajos, reforzando la protección social y el consumo interno.",
+    "porque": "Mejora el poder adquisitivo de pensionistas y trabajadores con salarios bajos.",
+    "claves": [
+     "pensiones",
+     "salario mínimo",
+     "incremento",
+     "protección social"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/economia/2027/01/01/cuanto-suben-pensiones-salario-minimo-2027.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Aumento de la base máxima de cotización para 2027",
+    "explicacion": "En 2027, la base máxima de cotización se incrementará un 4,7 %, compuesta por el 3,5 % del IPC medio más un 1,2 % adicional. Con este ajuste, la base mensual alcanzará los 5.341 euros, lo que equivale a 64.094 euros al año. Este cambio eleva el límite sobre el que se calculan las contribuciones a la Seguridad Social, afectando tanto a empleadores como a trabajadores con salarios altos, y repercutirá en la recaudación de cotizaciones sociales.",
+    "porque": "Eleva el límite de cotización, impactando en la recaudación y en salarios altos.",
+    "claves": [
+     "cotización",
+     "base máxima",
+     "2027",
+     "seguridad social"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/economia/2027/01/01/base-maxima-cotizacion-2027-salarios-altos-pagaran-cuota-extra-elevada-2026.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuotas de autónomos entre 206 y 609 euros al mes",
+    "explicacion": "Este año los trabajadores por cuenta propia deberán pagar cuotas mensuales que varían entre 206 y 609 euros, según sus ingresos. El único factor que modifica estas cuotas es la subida del Mínimo Económico Interprofesional (MEI). En cambio, los socios de sociedades y los colaboradores familiares verán incrementos en sus pagos. La medida afecta a todos los autónomos que tributan bajo el Régimen Especial de Trabajadores Autónomos (RETA).",
+    "porque": "Impacta directamente el gasto mensual de los autónomos y su capacidad de inversión.",
+    "claves": [
+     "autónomos",
+     "cuotas",
+     "mei",
+     "seguridad social"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/economia/2027/01/01/cuota-autonomos-2027-cuanto-pagaran-ano-seguridad-social.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Requisitos para jubilarse a los 65 años a partir de 2027",
+    "explicacion": "A partir del 1 de enero de 2027, para poder jubilarse a los 65 años y percibir el 100 % de la base reguladora será necesario haber cotizado al menos 38 años y 6 meses a la Seguridad Social. Esta condición sustituye a los requisitos anteriores y establece un periodo de cotización más largo para acceder a la pensión completa. La norma se aplica a todos los trabajadores que deseen retirarse a esa edad bajo el nuevo esquema.",
+    "porque": "Define el horizonte de planificación de la jubilación para la población activa.",
+    "claves": [
+     "jubilación",
+     "seguridad social",
+     "base reguladora",
+     "años cotizados"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/economia/2027/01/01/edad-jubilacion-llega-67-anos-jubilarse-65-100-pension.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Municipio adquiere 64 viviendas y solares para nuevos proyectos",
+    "explicacion": "El gobierno municipal ha comprado 64 viviendas y terrenos solares con el objetivo de construir 35 nuevas unidades habitacionales durante el ejercicio. Este plan forma parte del balance de gestión del consistorio, que también anuncia la finalización de 2026 con nuevas operaciones inmobiliarias. La iniciativa busca ampliar la oferta de vivienda y revitalizar áreas urbanas mediante la reutilización de suelo.",
+    "porque": "Aumenta la oferta de vivienda y dinamiza el mercado inmobiliario local.",
+    "claves": [
+     "vivienda",
+     "municipio",
+     "construcción",
+     "suelo"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/catalunya/2027/01/01/barcelona-destina-19-millones-comprar-edificios-pisos-solares-vpo-2026.html"
+     }
+    ]
+   },
+   {
     "titulo": "España finaliza la reforma que eleva la edad legal de jubilación a 67 años",
     "explicacion": "Tras 50 años, el Gobierno español ha completado la reforma del sistema de pensiones que pospone la edad legal de jubilación a los 67 años. El ministro de Trabajo, Valeriano Gómez, ha señalado que este paso marca el último hito del acuerdo alcanzado en 2011. Aunque la edad legal es 67, la edad efectiva de retiro se sitúa ya en torno a los 65,4 años, lo que indica que muchos trabajadores siguen jubilándose antes de la edad oficial. La medida busca garantizar la sostenibilidad financiera del sistema de pensiones frente al envejecimiento de la población y al aumento de la esperanza de vida.",
     "porque": "Asegura la viabilidad del sistema de pensiones ante el envejecimiento demográfico.",
@@ -825,54 +957,150 @@
       "url": "https://www.expansion.com/economia/2026/12/26/vivienda-2027-bajara-ritmo-freno-credito-incertidumbre-regulatoria.html"
      }
     ]
-   },
-   {
-    "titulo": "Ikea se suma a la oleada de ciberataques que golpea a grandes empresas españolas",
-    "explicacion": "Ikea ha sido víctima reciente de un ciberataque, sumándose a una lista de organizaciones que han sufrido intrusiones informáticas en las últimas semanas. Entre las afectadas se encuentran compañías y entidades como Endesa, Renfe, Aena, la Agencia Tributaria, Red.es, Redsys, la DGT, HM Hospitales, Sanitas, Seur, Indra, LaLiga, Nestlé y Booking. Estos incidentes ponen de relieve la vulnerabilidad de los sistemas digitales de grandes corporaciones y organismos públicos ante amenazas cibernéticas cada vez más sofisticadas.",
-    "porque": "Los ciberataques pueden comprometer datos sensibles y afectar la operatividad de empresas clave, generando costes y pérdida de confianza.",
-    "claves": [
-     "ikea",
-     "ciberataques",
-     "seguridad informática",
-     "empresas españolas"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Fundador de Konecta recupera control tras eliminar deuda de 1.150 millones",
-    "explicacion": "José María Pacheco, fundador de la empresa de servicios de atención al cliente Konecta, ha vuelto a tomar la mayoría del capital de la compañía ocho años después de haberla vendido al fondo británico ICG. La operación se ha realizado tras una quita total de la deuda, que ascendía a 1.150 millones de euros, permitiendo al fundador recuperar el control mayoritario de la firma de \"call center\".",
-    "porque": "Recuperar el control de una empresa tras eliminar una deuda significativa puede cambiar su estrategia y posición en el mercado de servicios de atención al cliente.",
-    "claves": [
-     "konecta",
-     "jose maría pacheco",
-     "deuda",
-     "call center",
-     "control empresarial"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html"
-     }
-    ]
    }
   ],
   "us": [
+   {
+    "titulo": "Anthropic envió datos de chat y ubicación a un tercero sin querer",
+    "explicacion": "Anthropic admitió que, durante más de dos años, transmitió títulos de conversaciones de su modelo Claude y datos de ubicación a la plataforma de prevención de fraude Sift. La empresa reconoció que Sift no necesitaba esa información y que no debió haberla enviado. La filtración se descubrió tras una investigación interna y se informó a los usuarios. Anthropic está trabajando para corregir el error y revisar sus procesos de manejo de datos. La situación ha generado preocupación sobre la privacidad y la gestión de datos en sistemas de inteligencia artificial.",
+    "porque": "Muestra riesgos de privacidad en IA y puede afectar la confianza de usuarios e inversores.",
+    "claves": [
+     "anthropic",
+     "datos",
+     "privacidad",
+     "sift",
+     "inteligencia artificial"
+    ],
+    "temas": [
+     "ia",
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+     }
+    ]
+   },
+   {
+    "titulo": "Nuevo grupo de becas busca donaciones para créditos fiscales federales",
+    "explicacion": "Se ha creado un grupo de becas que distribuirá fondos a familias para cubrir gastos como matrícula y tutorías. La iniciativa permite a los donantes acceder a un crédito fiscal federal, incentivando la contribución privada a la educación. Sin embargo, una demanda judicial alega que el esquema favorece a colegios privados en detrimento de las escuelas públicas, lo que podría generar controversia legal y política sobre la equidad del sistema educativo. La polémica se centra en si los recursos públicos indirectos se están desviando hacia instituciones privadas sin una supervisión adecuada.",
+    "porque": "Impacta la financiación de la educación y la equidad entre colegios públicos y privados.",
+    "claves": [
+     "becas",
+     "crédito fiscal",
+     "educación",
+     "escuelas privadas",
+     "escuelas públicas"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "The New York Times",
+      "url": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Prohibición de pagos de EE.UU. a Somalia genera controversia",
+    "explicacion": "El presidente Trump ha impuesto una prohibición total a las transferencias de dinero desde Estados Unidos hacia Somalia, con solo excepciones muy limitadas. Esta medida, motivada por su postura hostil hacia el país africano, podría afectar la ayuda humanitaria y los proyectos de desarrollo que dependen de fondos internacionales. Analistas advierten que la restricción podría empeorar la situación económica y social en Somalia, además de complicar las relaciones diplomáticas entre ambos países. La decisión también plantea dudas sobre la efectividad de sanciones unilaterales en contextos de ayuda externa.",
+    "porque": "Podría agravar la crisis humanitaria en Somalia y tensar relaciones internacionales.",
+    "claves": [
+     "somalia",
+     "sanciones",
+     "transferencias",
+     "eeuu",
+     "ayuda humanitaria"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "The New York Times",
+      "url": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Demanda demócrata de ampliar salud podría presionar a la Seguridad Social",
+    "explicacion": "Los demócratas que acaban de asumir el Congreso presentan un ambicioso programa para ampliar la cobertura de salud, incluyendo propuestas que podrían requerir mayores recursos financieros. Según los analistas, financiar estas iniciativas será complicado sin recortar otros gastos, lo que podría traducirse en presiones sobre el sistema de Seguridad Social, especialmente en lo que respecta a los beneficios para los adultos mayores. La tensión entre expandir la atención médica y mantener la sostenibilidad del sistema de pensiones plantea un desafío fiscal significativo para el gobierno.",
+    "porque": "Riesgo de recortes o ajustes en la Seguridad Social para financiar la expansión sanitaria.",
+    "claves": [
+     "seguridad social",
+     "salud",
+     "demócratas",
+     "presupuesto",
+     "adultos mayores"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "The New York Times",
+      "url": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Nueva ley de Nueva York impone regulaciones a OpenAI, Anthropic, Google, Meta y otras",
+    "explicacion": "El RAISE Act, una normativa de seguridad para la inteligencia artificial aprobada en 2025, entró en vigor el 1 de enero. La ley obliga a seis laboratorios de IA, entre ellos OpenAI, Anthropic, Google y Meta, a cumplir requisitos más estrictos de reporte de incidentes de seguridad. Estas empresas deberán documentar y comunicar cualquier problema que surja en sus sistemas de IA, facilitando la supervisión gubernamental. La medida busca prevenir riesgos asociados al uso de modelos avanzados y aumentar la transparencia en el sector. Con la normativa en marcha, se espera que las compañías adapten sus procesos internos para cumplir con los nuevos estándares.",
+    "porque": "Asegura mayor control y seguridad en el desarrollo de IA, reduciendo riesgos para usuarios y reguladores.",
+    "claves": [
+     "openai",
+     "anthropic",
+     "google",
+     "meta",
+     "regulación",
+     "ia"
+    ],
+    "temas": [
+     "economia",
+     "ia"
+    ],
+    "relevante": true,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Los fondos multiestrategia de D.E. Shaw registran ganancias de hasta 35,5% en 2026",
+    "explicacion": "El gigante de fondos multiestrategia D.E. Shaw & Co. reportó uno de sus mejores rendimientos anuales el año pasado, con aumentos de hasta el 35,5 %. Este desempeño se dio mientras muchos de sus competidores enfrentaban volatilidad en los mercados de bonos y crecientes dudas sobre el auge de las acciones vinculadas a la inteligencia artificial. La capacidad de D.E. Shaw para adaptarse a la incertidumbre del mercado le permitió superar a sus pares y generar retornos sólidos para sus inversores. El resultado destaca la importancia de la diversificación y la gestión activa en entornos financieros cambiantes.",
+    "porque": "Muestra la resiliencia de estrategias diversificadas frente a la volatilidad del sector tecnológico y de IA.",
+    "claves": [
+     "d.e. shaw",
+     "fondos multiestrategia",
+     "rendimientos",
+     "bonos",
+     "acciones tecnológicas"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026"
+     }
+    ]
+   },
    {
     "titulo": "El jefe de IA de Meta se disculpa por sus comentarios sobre IA y trabajadores humanos",
     "explicacion": "Alexandr Wang, responsable de inteligencia artificial en Meta, emitió una disculpa pública a sus colegas tras unas declaraciones realizadas en una conferencia en el campus de Menlo Park. En sus palabras, reconoció que sus comentarios habían generado inquietud entre el personal y podrían haber sido percibidos como despectivos hacia el trabajo humano. La disculpa buscó reparar la relación interna y subrayar la importancia de la colaboración entre la tecnología y la fuerza laboral. Este gesto refleja la sensibilidad que rodea al debate sobre la sustitución de empleos por IA y la necesidad de una comunicación cuidadosa dentro de las grandes empresas tecnológicas.",
@@ -2761,98 +2989,103 @@
       "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
      }
     ]
-   },
-   {
-    "titulo": "QatarEnergy compra gas natural licuado de EE.UU.",
-    "explicacion": "QatarEnergy, la empresa estatal de petróleo y gas de Qatar, ha anunciado la compra de gas natural licuado (GNL) proveniente de Estados Unidos, incluyendo suministros del productor houstoniano Cheniere. A pesar de contar con una de las mayores reservas de gas del mundo, Qatar busca diversificar sus fuentes y asegurar el suministro para su mercado interno y la reventa internacional. Esta operación refleja una estrategia de cobertura ante la volatilidad del mercado energético y la creciente demanda global de GNL. La compra también subraya la interdependencia entre los productores de energía de América del Norte y los grandes consumidores del Golfo.",
-    "porque": "Muestra cómo los grandes consumidores de energía buscan diversificar sus fuentes y afecta los flujos comerciales de GNL.",
-    "claves": [
-     "qatarenergy",
-     "gas natural licuado",
-     "cheniere",
-     "energía"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html"
-     }
-    ]
-   },
-   {
-    "titulo": "La IA acelera los ciberataques, pero los hackers siguen usando tácticas conocidas",
-    "explicacion": "Los expertos en ciberseguridad advierten que la inteligencia artificial está transformando la forma en que se planifican y ejecutan los ciberataques, permitiendo a los hackers automatizar y perfeccionar sus métodos. Sin embargo, a pesar de esta sofisticación, los atacantes continúan empleando técnicas tradicionales de intrusión, como phishing y explotación de vulnerabilidades conocidas. La combinación de IA con tácticas familiares aumenta la velocidad y el alcance de los ataques, obligando a las organizaciones a reforzar sus defensas y adoptar herramientas basadas en IA para detectar y responder a las amenazas en tiempo real.",
-    "porque": "Implica un riesgo creciente para la seguridad digital y obliga a actualizar las defensas corporativas.",
-    "claves": [
-     "inteligencia artificial",
-     "ciberataques",
-     "seguridad informática"
-    ],
-    "temas": [
-     "economia",
-     "ia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Los precios del petróleo se mantienen bajos pese a la guerra en Irán, gracias a reservas estratégicas",
-    "explicacion": "Aunque se anticipó que el conflicto prolongado en Irán impulsaría los precios del crudo por encima de los 150 dólares por barril, la realidad ha sido diferente. Según el análisis de Javier Blas en el podcast \"Everybody’s Business\", las reservas estratégicas de petróleo han jugado un papel crucial al absorber la presión sobre el mercado y evitar subidas drásticas. Esta estabilidad ha sido clave para mitigar el impacto de la inflación en la economía global, manteniendo los costos de energía más manejables para consumidores y empresas.",
-    "porque": "Demuestra la importancia de las reservas estratégicas para controlar la inflación y la estabilidad económica.",
-    "claves": [
-     "precios del petróleo",
-     "reservas estratégicas",
-     "inflación",
-     "irán"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video"
-     }
-    ]
-   },
-   {
-    "titulo": "El banco central de China advierte riesgos en el mercado de bonos tras la caída de los rendimientos",
-    "explicacion": "El banco central chino ha señalado que vigilará de cerca el comportamiento irracional de los grandes inversores en el mercado de bonos, tras una fuerte subida que llevó los rendimientos a niveles históricamente bajos. La autoridad financiera advierte que esta situación podría generar inestabilidad y afectar la liquidez del sector. Se trata de una señal de creciente preocupación entre los reguladores, que buscan evitar burbujas y garantizar la salud del mercado de deuda. La medida subraya la importancia de una supervisión activa en un entorno de tipos de interés extremadamente bajos.",
-    "porque": "Indica posibles tensiones en la financiación de empresas y el riesgo de volatilidad en los mercados financieros chinos.",
-    "claves": [
-     "banco central",
-     "china",
-     "bonos",
-     "rendimientos",
-     "riesgos financieros"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide"
-     }
-    ]
    }
   ],
   "cn": [
+   {
+    "titulo": "Modelos de IA de EE.UU. lideran pero China mantiene ventaja estratégica",
+    "explicacion": "Los últimos análisis indican que los modelos de inteligencia artificial desarrollados en Estados Unidos están recuperando la delantera frente a sus homólogos chinos. Hace dos años, DeepSeek llamó la atención al lograr que su modelo R1 igualara a o1 de OpenAI en varias pruebas de razonamiento. En julio de 2026, el modelo chino más fuerte, Kimi K3 de Moonshot AI, estaba a solo tres puntos del líder Claude Fable 5 según el Artificial Analysis Intelligence Index. Tres meses después, la versión mejorada Kimi K3.1 Pro ocupó el noveno puesto. Un estudio posterior realizado en diciembre por una entidad china mostró una nueva clasificación, pero los detalles no se incluyen en el texto.",
+    "porque": "Este seguimiento de la competencia en IA es clave porque determina quién liderará la próxima ola de innovaciones tecnológicas y la captura de valor económico asociado.",
+    "claves": [
+     "eeuu",
+     "china",
+     "modelos de ia",
+     "competencia tecnológica",
+     "moonshot ai",
+     "openai"
+    ],
+    "temas": [
+     "ia",
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge"
+     }
+    ]
+   },
+   {
+    "titulo": "Marcas chinas siguen abriendo tiendas en EE.UU. pese a tensiones comerciales",
+    "explicacion": "Un estudio de Twoshoe Labs muestra que, a pesar de las fricciones entre EE.UU. y China, las marcas de consumo chinas continúan expandiéndose rápidamente en el mercado estadounidense. En los últimos dos años, decenas de cadenas abrieron su primera sucursal en EE.UU., alcanzando un total de 1.165 locales distribuidos en 47 estados, Washington y Puerto Rico. En total, 90 cadenas originarias de China operan en el país, lo que evidencia una estrategia de crecimiento agresiva a pesar del entorno político complicado.",
+    "porque": "Demuestra la resiliencia de las empresas chinas y su capacidad para penetrar mercados extranjeros aun bajo presión diplomática.",
+    "claves": [
+     "marcas chinas",
+     "expansión",
+     "ee.uu.",
+     "twoshoe labs",
+     "retail"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3380058/anta-bingxue-chinese-brands-rapidly-expand-us-despite-tensions"
+     }
+    ]
+   },
+   {
+    "titulo": "Desafíos para marcas de lujo occidentales en Beijing ante la competencia local",
+    "explicacion": "En el China World Mall de Beijing, la marca estadounidense de ropa de yoga Alo Yoga ocupa un amplio local vacío tras el cierre de boutiques de lujo como Givenchy, Maison Margiela y Jil Sander. El centro comercial, que combina oficinas y tiendas de alto nivel, sigue atrayendo a trabajadores que pasan por allí para comer o tomar café, pero el flujo de clientes hacia las tiendas de lujo es bajo. La situación refleja cambios en los hábitos de consumo y la creciente presión de marcas locales en el segmento premium.",
+    "porque": "Indica una transformación del mercado de lujo en China, donde las marcas locales ganan terreno frente a las occidentales.",
+    "claves": [
+     "lujo",
+     "china world mall",
+     "alo yoga",
+     "consumo",
+     "competencia local"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/business/article/3378792/luxury-rebound-western-brands-face-challenges-local-peers-changing-consumer-habits"
+     }
+    ]
+   },
+   {
+    "titulo": "Shanghai Disney colabora con colegio de turismo para formar talento a medida",
+    "explicacion": "Un colegio de turismo de la provincia de Zhejiang ha lanzado un programa conjunto con Shanghai Disney Resort para crear perfiles profesionales adaptados a las necesidades del parque temático en Pudong. El proyecto, denominado \"order-based\", permite a los estudiantes recibir una formación específica que mejore sus perspectivas de empleo en un mercado laboral exigente. Esta iniciativa busca alinear la oferta educativa con la demanda de habilidades del sector turístico y de ocio.",
+    "porque": "Facilita la inserción laboral de jóvenes y responde a la escasez de talento especializado en turismo y ocio.",
+    "claves": [
+     "shanghai disney",
+     "formación",
+     "turismo",
+     "zhejiang",
+     "talento"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3380056/made-order-shanghai-disney-teams-another-tourism-college-talent-training"
+     }
+    ]
+   },
    {
     "titulo": "EE.UU. prohíbe la venta de coches chinos hasta 2042",
     "explicacion": "El presidente estadounidense ha firmado una ley que impide la importación, fabricación y venta de automóviles chinos en Estados Unidos al menos hasta 2042. La medida cuenta con apoyo bipartidista en el Congreso y permite al Departamento de Comercio extenderla indefinidamente. La prohibición también abarca tecnologías relacionadas con los vehículos. Esta acción refuerza las barreras arancelarias y regulatorias que ya dificultaban la entrada de marcas chinas al mercado norteamericano, afectando a fabricantes y proveedores del sector automotriz.",
@@ -4143,174 +4376,54 @@
       "url": "https://technode.com/2026/12/26/former-bytedance-ai-chief-wu-yonghui-reportedly-set-to-leave-company/"
      }
     ]
-   },
+   }
+  ],
+  "de": [
    {
-    "titulo": "Proveedores estadounidenses de datos de IA abandonan China",
-    "explicacion": "Varios proveedores estadounidenses de datos para entrenar inteligencia artificial están dejando el mercado chino debido a la presión política creciente. La startup SourceX, entre otras, ha cesado sus relaciones comerciales con compañías chinas, señalando que el entorno regulatorio dificulta continuar. Esta salida forma parte de una rivalidad tecnológica más amplia entre EE. UU. y China, que ya afecta a los chips avanzados y ahora se extiende al conocimiento humano necesario para entrenar modelos de IA.",
-    "porque": "Muestra cómo la tensión geopolítica está alterando la cadena de suministro de datos de IA, un recurso clave para el desarrollo de modelos avanzados.",
+    "titulo": "Aumento del salario mínimo a 14,60 euros en Alemania",
+    "explicacion": "Desde la medianoche, el salario mínimo en Alemania pasó de 13,90 a 14,60 euros por hora. La medida afecta a todos los sectores, pero el comercio minorista es el que más emplea a trabajadores con este sueldo, por lo que ha generado críticas y debates sobre su impacto en los precios y la competitividad. Se espera que la subida impulse el poder adquisitivo de los empleados con menores ingresos, aunque también podría presionar a las pequeñas empresas a ajustar sus costes laborales. La medida forma parte de la política salarial del gobierno para reducir la desigualdad y responder a la inflación.",
+    "porque": "Mejora el ingreso de los trabajadores de bajos salarios y afecta a la competitividad del sector minorista.",
     "claves": [
-     "sourcex",
-     "china",
-     "ia",
-     "datos",
-     "rivalidad"
+     "alemania",
+     "salario mínimo",
+     "comercio minorista",
+     "inflación"
     ],
     "temas": [
-     "ia",
-     "economia"
-    ],
-    "relevante": true,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market"
-     }
-    ]
-   },
-   {
-    "titulo": "El exjefe de IA de ByteDance, Wu Yonghui, se traslada a EE. UU.",
-    "explicacion": "Wu Yonghui, quien dirigía la unidad de inteligencia artificial de ByteDance, ha abandonado la empresa y se encuentra ahora en Estados Unidos, según fuentes cercanas. Su salida se produce después de que se le redujera la autoridad de decisión en una reestructuración interna de la compañía. Además, la alta dirección parece cada vez más insatisfecha con el avance de los modelos fundacionales de la empresa.",
-    "porque": "Indica posibles desafíos internos en una de las mayores empresas tecnológicas chinas y su impacto en la competitividad de IA a nivel global.",
-    "claves": [
-     "byte dance",
-     "wu yonghui",
-     "ia",
-     "cambio de liderazgo",
-     "modelos fundacionales"
-    ],
-    "temas": [
-     "ia",
      "economia"
     ],
     "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
     "fuentes": [
      {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source"
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html"
      }
     ]
    },
    {
-    "titulo": "Baidu lanza asistente de IA proactivo y supera los 7.000 clientes empresariales",
-    "explicacion": "Baidu presentó Xiaoda, un asistente de inteligencia artificial capaz de gestionar y avanzar tareas laborales de forma autónoma, durante su conferencia de agentes de IA en Shanghái. La plataforma de agentes empresariales de la compañía, Baidu Dazi, ya está siendo utilizada por más de 7.000 empresas en más de 70 casos de uso sectoriales, demostrando una amplia adopción de soluciones de IA en el entorno corporativo.",
-    "porque": "Refleja la rápida expansión de aplicaciones de IA en el sector empresarial, lo que puede impulsar la productividad y crear nuevas oportunidades de mercado.",
+    "titulo": "Perspectivas bursátiles 2027: crecimiento y riesgos",
+    "explicacion": "El análisis de Claudia Wehrle señala que el 2027 estará marcado por decisiones clave que influirán en la economía y los mercados financieros. Entre los factores críticos están las elecciones en Francia, el conflicto en Irán y la financiación de proyectos de inteligencia artificial. Estos elementos pueden generar turbulencias y crear incertidumbre para los inversores, aunque también se vislumbran buenas oportunidades de crecimiento. La autora advierte que, pese al optimismo, los riesgos geopolíticos y la forma en que se financien las tecnologías emergentes seguirán siendo determinantes para el desempeño bursátil.",
+    "porque": "Los factores geopolíticos y la financiación de IA pueden mover los mercados y afectar a los inversores.",
     "claves": [
-     "baidu",
-     "xiaoda",
-     "asistente ia",
-     "empresas",
-     "plataforma agentes"
-    ],
-    "temas": [
-     "ia",
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "TechNode",
-      "url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/"
-     }
-    ]
-   },
-   {
-    "titulo": "China advierte caos en la cadena de suministro global por control de exportación de chips de IA en EE.UU.",
-    "explicacion": "El Ministerio de Comercio de China emitió una alerta indicando que la legislación estadounidense que endurece el control de exportación de chips avanzados para inteligencia artificial provocará graves interrupciones en la producción y el comercio internacional. Según el comunicado, la medida generará desorden y caos en las cadenas de suministro globales, y responsabiliza a EE.UU. de esas consecuencias. La advertencia se produce tras la declaración del presidente Donald Trump de que firmará la normativa, lo que podría limitar el acceso a tecnologías críticas para la industria tecnológica mundial.",
-    "porque": "Afecta la disponibilidad de componentes esenciales para la IA y puede alterar los flujos comerciales internacionales.",
-    "claves": [
-     "china",
-     "eeuu",
-     "chips",
-     "inteligencia artificial",
-     "exportaciones"
+     "francia",
+     "iran",
+     "financiación ia",
+     "mercados financieros"
     ],
     "temas": [
      "economia",
      "ia"
     ],
     "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
     "fuentes": [
      {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/china-economy/article/3379365/china-warns-global-supply-chain-chaos-if-trump-implements-chip-export-control-bill"
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html"
      }
     ]
    },
-   {
-    "titulo": "Turistas chinos prefieren viajes de larga distancia en temporada festiva",
-    "explicacion": "Durante la temporada de vacaciones, los viajeros chinos están reservando cada vez más destinos lejanos como Europa, Sudamérica y Oceanía, en busca de experiencias más extensas y enriquecedoras. Esta tendencia se observa a pesar de que los destinos asiáticos cercanos siguen siendo los más populares. El cambio refleja la disposición de los consumidores a gastar en viajes internacionales, mientras las aerolíneas chinas enfrentan una demanda débil, competencia del tren de alta velocidad y costos de combustible elevados por tensiones geopolíticas.",
-    "porque": "Muestra la evolución del gasto de los consumidores chinos y su impacto en la industria aérea.",
-    "claves": [
-     "turismo",
-     "china",
-     "viajes internacionales",
-     "aerolíneas",
-     "consumo"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/global-economy/article/3379274/going-distance-chinese-tourists-embrace-long-haul-trips-during-festive-season"
-     }
-    ]
-   },
-   {
-    "titulo": "China rechaza la narrativa del \"invierno económico\" y defiende su crecimiento anual",
-    "explicacion": "El diario oficial del Partido Comunista, People’s Daily, respondió a los informes que describen a la economía china como en \"invierno económico\", calificándolos de una campaña de desinformación comparable a un virus creado para minar la confianza pública. El artículo argumenta que los medios occidentales y algunos comentaristas en redes sociales exageran los problemas y generan ansiedad innecesaria, mientras que el país cierra un año con desafíos pero manteniendo su desempeño de crecimiento total.",
-    "porque": "Intenta preservar la confianza interna y la percepción externa de la estabilidad económica china.",
-    "claves": [
-     "china",
-     "economía",
-     "crecimiento",
-     "narrativa",
-     "confianza"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/china-economy/article/3379350/china-rebuts-economic-winter-narrative-defends-full-year-growth-performance"
-     }
-    ]
-   },
-   {
-    "titulo": "Economista advierte que la dependencia excesiva de China en el sector tecnológico no solucionará los problemas post‑pandemia",
-    "explicacion": "El economista sueco Erik Berglof señaló que la estrategia de Beijing de apostar fuertemente por el sector tecnológico no es suficiente para reparar los daños que la pandemia de Covid‑19 ha causado en la economía china. Según Berglof, el país pasó de ser uno de los menos afectados a uno de los más impactados, y esa transformación ha dejado secuelas que aún requieren tiempo para resolverse. Propone que los hogares chinos dispongan de más opciones de inversión, más allá de la tecnología, para diversificar riesgos y estimular la recuperación. El mensaje subraya la necesidad de políticas que fomenten una economía más equilibrada y resiliente.",
-    "porque": "Muestra que la recuperación económica de China necesita más que impulsar un solo sector, lo que afecta decisiones de inversión y políticas macroeconómicas.",
-    "claves": [
-     "china",
-     "tecnología",
-     "pandemia",
-     "economía",
-     "inversión"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/economy/policy/article/3378257/chinas-tech-reliance-will-not-fix-pandemic-wounds-households-seek-options-economist"
-     }
-    ]
-   }
-  ],
-  "de": [
    {
     "titulo": "Fin del descuento al combustible eleva precios de gasolina y diésel",
     "explicacion": "A partir del inicio del año, los precios de la gasolina y el diésel han subido porque expiró el llamado \"Tankrabatt\" y la regla de la 12 horas. Estas medidas, que reducían el coste del combustible, dejaron de aplicarse con el cambio de calendario, provocando un aumento inmediato en las estaciones de servicio. Los conductores notan el impacto en sus gastos diarios y se generan primeras reacciones en las colas de las bombas. La medida afecta tanto a particulares como a empresas de transporte que dependen del combustible para sus operaciones cotidianas.",
@@ -4684,6 +4797,125 @@
    }
   ],
   "fr": [
+   {
+    "titulo": "Prelevamiento a la fuente de cotizaciones sociales para trabajadores de plataformas se retrasa",
+    "explicacion": "A partir del 1 de enero se iba a aplicar el prelevamiento a la fuente de las cotizaciones Urssaf para los micro‑emprendedores que operan en plataformas digitales, con el objetivo de reducir el fraude y garantizar derechos sociales. Sin embargo, empresas como Uber, Malt, Etsy y Airbnb han comunicado que no implementarán la medida hasta julio, lo que pospone su efecto. La medida busca una mayor recaudación y protección de los trabajadores, pero su aplazamiento genera incertidumbre sobre la cobertura social de estos profesionales.",
+    "porque": "Importa porque afecta la seguridad social de millones de trabajadores digitales y la recaudación del Estado.",
+    "claves": [
+     "urssaf",
+     "plataformas",
+     "microemprendedores",
+     "cotizaciones",
+     "seguridad social"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/01/travailleurs-des-plateformes-faux-depart-pour-le-prelevement-a-la-source-des-cotisations-sociales-qui-devait-entrer-en-vigueur-au-1-janvier_6827309_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "La UE prohíbe la importación de GNL ruso a partir del 1 de enero",
+    "explicacion": "Desde el 1 de enero la Unión Europea ha dejado de comprar gas natural licuado proveniente de Rusia, imponiendo un embargo que obligará a redirigir los cargamentos rusos hacia Asia. Esta decisión complica la logística del mercado energético y puede generar tensiones adicionales, ya que el suministro europeo ya está bajo presión por la guerra en Oriente Medio. El embargo busca reducir la dependencia energética de Rusia y reforzar la política de sanciones de la UE.",
+    "porque": "Es relevante por su impacto en la seguridad energética europea y las relaciones geopolíticas con Rusia.",
+    "claves": [
+     "ue",
+     "gnl",
+     "rusia",
+     "embargo",
+     "energia"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html"
+     }
+    ]
+   },
+   {
+    "titulo": "El mercado francés de automóviles se electrifica: 35% de ventas en 2026",
+    "explicacion": "En 2026, las ventas de vehículos eléctricos alcanzaron el 35 % del total del mercado automotriz en Francia, impulsadas por la fuerte subida del precio de la gasolina tras la guerra en Oriente Medio. Tesla y varias marcas chinas se beneficiaron de esta tendencia, mientras que los fabricantes chinos planean abrir nuevas fábricas en Europa en 2027 para sortear los límites de importación de sus modelos híbridos. El crecimiento de la electromovilidad está transformando la oferta y la competencia en el sector automotriz francés.",
+    "porque": "Muestra la rápida adopción de la movilidad eléctrica y la expansión de la industria china en Europa.",
+    "claves": [
+     "francia",
+     "vehículos eléctricos",
+     "tesla",
+     "marcas chinas",
+     "fabricación"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html"
+     },
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/economie/le-marche-automobile-francais-a-rebondi-en-2026-porte-par-l-envolee-des-ventes-de-voitures-electrique_8352542.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "Reembolso reducido de medicamentos de eficacia moderada o baja en 2027",
+    "explicacion": "Para ahorrar, la Seguridad Social reducirá el nivel de reembolso de varios fármacos y tratamientos cuya eficacia se considera \"moderada\" o \"baja\" a partir de 2027. Se espera que la mayoría de los seguros complementarios compensen a los pacientes, aunque esto podría suponer un coste superior a mil millones de euros para las mutuas. La medida busca contener el gasto sanitario sin eliminar la cobertura total.",
+    "porque": "Impacta el bolsillo de los pacientes y el gasto de las aseguradoras.",
+    "claves": [
+     "seguridad social",
+     "medicamentos",
+     "reembolso",
+     "mutuas",
+     "gasto sanitario"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/sante/medicament/vogalene-tiorfan-spasfon-les-medicaments-dont-l-efficacite-est-jugee-moderee-ou-faibles-seront-moins-bien-rembourses-en-2027_8351591.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "Los precios del petróleo suben ante el riesgo de nuevos ataques estadounidenses a Irán",
+    "explicacion": "Los precios del crudo aumentan al inicio de 2027 en los mercados internacionales, impulsados por el temor a que Estados Unidos realice nuevas ofensivas militares contra Irán. Este contexto geopolítico eleva la incertidumbre sobre la oferta de petróleo, lo que se refleja en una tendencia alcista de los precios. La subida afecta a los costos de energía a nivel global y a la inflación de productos dependientes del petróleo.",
+    "porque": "Afecta los precios de la energía y la inflación mundial.",
+    "claves": [
+     "petróleo",
+     "precios",
+     "eeuu",
+     "irán",
+     "geopolítica"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/les-cours-du-petrole-repartent-a-la-hausse-face-aux-craintes-de-nouvelles-frappes-americaines-sur-l-iran_8324919.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
    {
     "titulo": "Cambios en el presupuesto familiar a partir del 1 de enero",
     "explicacion": "El inicio de año trae una serie de ajustes que impactan directamente en la economía de los hogares. Se revisan el salario mínimo, las pensiones, el coste de los sellos postales, los gastos sanitarios, los impuestos, la prima por nacimiento y las ayudas a la vivienda. Cada uno de estos elementos modifica la cantidad de dinero disponible para los consumidores y puede alterar sus decisiones de gasto e inversión. Los cambios son habituales en la transición anual y requieren que las familias actualicen sus planes financieros para adaptarse a los nuevos niveles de ingresos y gastos.",
@@ -5826,78 +6058,106 @@
       "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html"
      }
     ]
-   },
-   {
-    "titulo": "TF1 compra M6 y obliga a la TV lineal a reinventarse",
-    "explicacion": "A principios de diciembre se confirmó la adquisición de M6 por parte de TF1, lo que subraya la presión que la video bajo demanda y las redes sociales ejercen sobre la televisión tradicional. Este movimiento obliga a los canales lineales a revisar sus modelos de negocio y a buscar nuevas fuentes de ingresos para seguir siendo relevantes. La operación también plantea retos regulatorios, ya que las autoridades deberán adaptar las normas del sector a una estructura más concentrada y digitalizada. En este contexto, la industria televisiva francesa se enfrenta a una transformación profunda para evitar la pérdida de audiencia y de ingresos.",
-    "porque": "Muestra cómo la convergencia digital está redefiniendo los medios tradicionales y plantea desafíos regulatorios.",
-    "claves": [
-     "tf1",
-     "m6",
-     "televisión lineal",
-     "video bajo demanda",
-     "regulación"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Federación de productores de leche pide aranceles contra EE.UU.",
-    "explicacion": "Yohann Barbe, presidente de la Federación francesa de productores de leche y vicepresidente de la FNSEA, ha solicitado a la Comisión Europea que imponga un recargo a los productos lácteos estadounidenses. Según Barbe, Estados Unidos pretende desplazar la gastronomía francesa, lo que justifica una medida de represalia comercial. La petición busca proteger a los agricultores franceses de una supuesta competencia desleal y preservar la identidad culinaria del país. La solicitud, aunque todavía no tiene respuesta, refleja la tensión entre productores locales y la política comercial internacional.",
-    "porque": "Ilustra la presión sobre la política agrícola europea y la defensa de la producción local frente a importaciones.",
-    "claves": [
-     "leche",
-     "federación francesa",
-     "eeuu",
-     "aranceles",
-     "agricultura"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
-   },
-   {
-    "titulo": "Lyon impone una nueva tasa del 60 % a viviendas vacías",
-    "explicacion": "A partir del 1 de enero, la ciudad de Lyon aplicará una tasa única de hasta el 60 % sobre los inmuebles desocupados, con el objetivo de incentivar su puesta en alquiler o venta. La medida, que entrará en vigor en pocos días, busca reducir la escasez de viviendas y combatir la especulación inmobiliaria. Los propietarios deberán pagar la tasa si sus propiedades permanecen vacías durante un período determinado, lo que podría generar un flujo de oferta habitacional adicional en el mercado local. Esta política se enmarca en una tendencia más amplia de ciudades francesas que buscan activar el parque inmobiliario.",
-    "porque": "Busca aliviar la escasez de vivienda y frenar la especulación inmobiliaria en la región.",
-    "claves": [
-     "lyon",
-     "viviendas vacías",
-     "impuesto",
-     "alquiler",
-     "vivienda"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/lyon-instaure-une-taxe-jusqu-a-60-pour-remettre-les-logements-vacants-sur-le-marche_8343986.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
    }
   ],
   "it": [
+   {
+    "titulo": "Confirman deducciones para reformas y bonificaciones en 2027",
+    "explicacion": "El Gobierno ha ratificado las deducciones fiscales para obras de reforma y los incentivos para la compra de muebles en el marco de la normativa de 2027. Estas medidas permiten a los propietarios reducir su carga impositiva al realizar mejoras en sus viviendas y adquirir mobiliario nuevo. La confirmación de estos beneficios busca estimular el sector de la construcción y el comercio de muebles, generando actividad económica adicional. Además, se espera que la mayor inversión en el parque inmobiliario contribuya a la modernización del parque de viviendas. La medida se enmarca dentro de un paquete más amplio de estímulos al consumo interno.",
+    "porque": "Impulsa la construcción y el comercio de muebles, reforzando la demanda interna.",
+    "claves": [
+     "reformas",
+     "deducciones",
+     "vivienda",
+     "bonificaciones"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/condono-cedolare-e-bonus-tutte-le-novita-per-la-casa-del-2027_21848348-d0e3-45f3-bf79-c743976a0ae3.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Ventas de rebajas 2027 movilizan 16 millones de familias y 6.000 millones de euros",
+    "explicacion": "Las rebajas de enero, iniciadas el 5 de enero en toda Italia, han despertado el interés de 16 millones de hogares que destinan un presupuesto medio de 137 euros por familia. Según Confcomercio, el giro de negocio asociado a estas ofertas supera los 6.000 millones de euros. Los consumidores están atentos tanto al precio como a la calidad de los productos, y los comerciantes advierten una estabilidad en el gasto pese a la presión inflacionaria. La campaña se extiende desde la Valle d'Aosta hasta el resto del país, generando un impulso puntual al sector retail.",
+    "porque": "Refleja la capacidad de consumo de los hogares italianos y el dinamismo del sector minorista.",
+    "claves": [
+     "rebajas",
+     "consumo",
+     "familias",
+     "gasto"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/italiani-a-caccia-di-saldi-giro-daffari-da-6-miliardi_bb21a234-afe9-4a6c-a348-1debf521fd0c.html"
+     },
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/confcom-16-milioni-di-famiglie-a-caccia-di-saldi-budget-137-euro_916d0f90-0c35-469d-b3d1-41387090d6d7.html"
+     },
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/confcommercio-16-milioni-di-famiglie-a-caccia-di-saldi-budget-137-euro_61af7343-5b37-4ef3-8c19-860867683748.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Aeropuerto de Venecia alcanza récord de 13 millones de pasajeros",
+    "explicacion": "En 2026, el aeropuerto de Venecia registró 13 millones de pasajeros, superando sus cifras anteriores y consolidándose como un hub clave para el turismo en la región. Este crecimiento se ha producido tras la concreción de importantes proyectos de infraestructura iniciados en años recientes, que han mejorado la capacidad y los servicios del aeropuerto. El aumento del tráfico aéreo beneficia tanto al sector turístico como a la economía local, generando empleo y mayor actividad comercial en los alrededores del aeropuerto.",
+    "porque": "El incremento de pasajeros impulsa el turismo y la economía local de Venecia.",
+    "claves": [
+     "venecia",
+     "aeropuerto",
+     "pasajeros",
+     "turismo"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/laeroporto-di-venezia-raggiunge-il-record-di-13-milioni-di-passeggeri_812356c1-ff4f-4ab2-9100-441da2b2c8fd.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Rincari delle sigarette nel 2027: doppio aumento delle accise",
+    "explicacion": "Il governo ha annunciato due incrementi delle accise sul tabacco nel 2027. Il primo rialzo avverrà a gennaio, mentre il secondo è previsto per l'inizio di luglio. Queste misure raddoppieranno il prezzo delle sigarette, con l'obiettivo di ridurre il consumo e aumentare le entrate fiscali. L'industria del tabacco dovrà adeguare i prezzi di vendita e potrebbe subire una diminuzione della domanda. I consumatori dovranno affrontare costi più elevati per l'acquisto di prodotti del tabacco.",
+    "porque": "Influisce sui consumatori e sulle entrate fiscali del paese.",
+    "claves": [
+     "sigarette",
+     "accise",
+     "tassa tabacco",
+     "prezzi",
+     "consumo"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/rincari-in-vista-per-le-sigarette-nel-2027-doppio-rialzo-delle-accise_b3ec901d-01f0-4c5c-b05e-a2d078f10718.html"
+     }
+    ]
+   },
    {
     "titulo": "Japón busca tecnologías italianas en aeroespacial y biomedicina",
     "explicacion": "El gobierno y empresas japonesas están interesándose cada vez más por la innovación italiana, más allá de los sectores tradicionales de moda y alimentación. Se están evaluando colaboraciones en áreas como la aeroespacial y la biomedicina, donde Italia cuenta con centros de investigación y startups que desarrollan soluciones avanzadas. Este acercamiento busca diversificar la cadena de suministro y aprovechar la experiencia italiana en diseño y fabricación de alta precisión. La iniciativa podría abrir oportunidades de inversión y proyectos conjuntos, reforzando la imagen de Italia como un socio tecnológico fiable en el panorama internacional.",
@@ -6796,32 +7056,36 @@
       "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/cia-sos-agrumi-dal-campo-alla-tavola-i-prezzi-salgono-di-cinque_ed8a1dff-0906-4d58-aa0d-81e27e4441e0.html"
      }
     ]
-   },
+   }
+  ],
+  "gb": [
    {
-    "titulo": "Nexi detecta acceso no autorizado a su sistema",
-    "explicacion": "La empresa italiana de servicios de pago Nexi ha confirmado que ha sufrido un acceso no autorizado a uno de sus sistemas internos. Según la información disponible, el incidente provocó la sustracción de algunos datos vinculados a transacciones de pago. La compañía está investigando el alcance del robo y ha activado sus protocolos de seguridad para mitigar posibles consecuencias. Hasta el momento no se ha especificado el número de usuarios afectados ni el tipo exacto de información comprometida. Nexi ha comunicado que trabajará con autoridades y expertos en ciberseguridad para esclarecer los hechos y reforzar sus defensas.",
-    "porque": "El robo de datos de pagos puede comprometer la confianza de los usuarios y generar riesgos de fraude financiero.",
+    "titulo": "Las facturas de energía suben para millones tras un aumento del 26% del techo de precios",
+    "explicacion": "Los costos de gas y electricidad están aumentando a medida que el clima se vuelve más frío, lo que eleva la carga económica de los hogares. El límite máximo que pueden pagar los consumidores se ha incrementado un 26%, lo que se traduce en facturas más altas para millones de personas. Para mitigar el impacto, el gobierno ha anunciado un pago único de 100 libras para 20 millones de hogares. Esta medida busca aliviar la presión financiera mientras se mantiene el suministro energético durante la temporada de frío.",
+    "porque": "Afecta directamente al poder adquisitivo de los hogares y puede impulsar la inflación de los precios al consumo.",
     "claves": [
-     "nexi",
-     "pagos",
-     "ciberseguridad",
-     "datos",
-     "fraude"
+     "facturas",
+     "energía",
+     "precio techo",
+     "hogares",
+     "pago"
     ],
     "temas": [
      "economia"
     ],
     "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
     "fuentes": [
      {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_1a816e3d-e3df-40e4-a952-1f9d54288784.html"
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
      }
     ]
-   }
-  ],
-  "gb": [
+   },
    {
     "titulo": "Hasta 20 millones de hogares en Inglaterra recibirán un pago de £100 para la energía",
     "explicacion": "El gobierno británico ha anunciado que hasta 20 millones de hogares en Inglaterra recibirán un pago único de £100 para ayudar a cubrir sus facturas de energía durante este mes. La medida llega en un contexto en el que, a partir de enero, la factura media de energía se incrementará un 26%, lo que generará una presión financiera importante sobre los consumidores. Aunque el pago aliviará temporalmente la carga, muchos hogares seguirán sintiendo una disminución de su poder adquisitivo debido al aumento sostenido de los precios energéticos. La iniciativa busca mitigar el impacto inmediato mientras se discuten medidas a largo plazo para la seguridad energética.",
@@ -7111,6 +7375,77 @@
    }
   ],
   "ar": [
+   {
+    "titulo": "Baja gradual de retenciones a la exportación agrícola inicia en 2024",
+    "explicacion": "A partir del 1 de enero se activó el nuevo esquema de reducción de derechos de exportación para soja, maíz, sorgo y girasol. La medida contempla recortes escalonados que se extenderán hasta 2028. El costo fiscal estimado es de 415 millones de dólares en el primer año y se proyecta que alcance 1.224 millones para 2028. El cronograma oficial detalla cómo se aplicarán las alícuotas reducidas en 2027 y 2028, buscando aliviar la carga tributaria del sector agroexportador.",
+    "porque": "Reduce la presión fiscal sobre los productores y puede impulsar las exportaciones agrícolas.",
+    "claves": [
+     "retenciones",
+     "campo",
+     "soja",
+     "maíz",
+     "exportaciones"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/arranca-la-baja-retenciones-gradual-el-campo-el-costo-fiscal-superara-los-us16-millones-dos-anos-n6361662"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2027/01/01/retenciones-al-campo-entro-en-vigencia-el-nuevo-esquema-de-reduccion-y-asi-quedaran-las-alicuotas/"
+     }
+    ]
+   },
+   {
+    "titulo": "Nueva banda cambiaria amplía el rango del dólar mayorista en enero",
+    "explicacion": "El dólar mayorista comenzó el año dentro de un corredor de fluctuación más amplio que el establecido inicialmente. La nueva banda cambiaria define límites superiores e inferiores para el tipo de cambio, y se plantea qué medidas tomaría el gobierno si el dólar supera el techo fijado. Esta ampliación busca mayor flexibilidad al mercado cambiario y reducir la necesidad de intervenciones directas.",
+    "porque": "Afecta la estabilidad del tipo de cambio y la política monetaria del país.",
+    "claves": [
+     "dólar",
+     "banda cambiaria",
+     "intervención",
+     "tipo de cambio"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2027/01/01/a-cuanto-puede-llegar-el-dolar-en-enero-sin-que-intervenga-el-gobierno-segun-la-nueva-banda-cambiaria/"
+     }
+    ]
+   },
+   {
+    "titulo": "Peajes eliminan el cobro manual y pasan a la electrónica, salvo en la Costa en verano",
+    "explicacion": "Desde el inicio del nuevo año se prohibió el pago manual de peajes en autopistas y rutas nacionales, obligando a usar sistemas electrónicos o automatizados. Sin embargo, las rutas que conducen a destinos turísticos de la costa bonaerense mantendrán cabinas manuales durante la temporada de verano, permitiendo el pago en efectivo para los viajeros. La medida busca modernizar la recaudación y agilizar el tránsito vehicular.",
+    "porque": "Facilita el flujo vehicular y moderniza la infraestructura de cobro.",
+    "claves": [
+     "peajes",
+     "cobro electrónico",
+     "costa",
+     "turismo"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2027/01/01/cambios-en-los-peajes-desde-hoy-en-cuales-ya-no-se-puede-pagar-en-efectivo-y-las-excepciones-para-viajar-a-la-costa/"
+     }
+    ]
+   },
    {
     "titulo": "Gobierno entra al año electoral con apoyo de EE.UU. y reservas financieras",
     "explicacion": "El Ejecutivo busca aprovechar la caída de la inflación, el orden fiscal y la acumulación de divisas para reforzar su posición política de cara a las elecciones. Sin embargo, enfrenta desafíos como el vencimiento de deuda externa, presiones cambiarias y un deterioro en el empleo, el consumo y la actividad productiva. La combinación de respaldo financiero externo y tensiones internas define la agenda económica del gobierno en este periodo crítico.",
@@ -9235,52 +9570,6 @@
       "url": "https://www.infobae.com/economia/2026/12/25/las-acciones-y-los-bonos-consolidaron-el-rebote-de-diciembre-y-anotaron-sus-precios-mas-altos-en-dos-meses/"
      }
     ]
-   },
-   {
-    "titulo": "BCRA intensifica venta de dólares futuros y cobertura cambiaria alcanza récord de tres años",
-    "explicacion": "El Banco Central de la República Argentina incrementó sus ventas en el mercado de dólares futuros durante el mes pasado, en respuesta al aumento del riesgo país y a un repunte del tipo de cambio del 5 %. Esta medida buscó contener la volatilidad cambiada y ofrecer mayor liquidez a los participantes. En conjunto, los contratos de dólar futuro y los bonos vinculados al tipo de cambio suman más de 17.000 millones de dólares en manos del mercado, marcando el nivel más alto en casi tres años. La intervención del BCRA refleja la presión inflacionaria y la incertidumbre macroeconómica que atraviesa el país.",
-    "porque": "Importa porque muestra la magnitud de la intervención oficial para estabilizar la moneda y la exposición del mercado a riesgos cambiarios.",
-    "claves": [
-     "bcra",
-     "dólar futuro",
-     "cobertura cambiaria",
-     "riesgo país",
-     "inflación"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "Clarín",
-      "url": "https://www.clarin.com/economia/fin-ano-bcra-reforzo-intervencion-dolar-futuro-cobertura-cambiaria-alcanzo-record-anos_0_H0XSIV6pdC.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Gobierno destina casi 20.000 millones de pesos a cinco provincias para atender inundaciones",
-    "explicacion": "El Tesoro Nacional aprobó la transferencia de cerca de 20.000 millones de pesos a las provincias de Córdoba, Formosa, Misiones, Chaco y Corrientes, con el objetivo de financiar acciones de emergencia frente a las crecientes inundaciones que afectan al Litoral argentino. Los recursos se emplearán en obras de mitigación, asistencia a poblaciones afectadas y reparación de infraestructuras dañadas por las crecidas y anegaciones. Esta ayuda busca reducir el impacto social y económico de la catástrofe natural, reforzando la capacidad de respuesta de las autoridades locales.",
-    "porque": "Es relevante porque muestra la respuesta fiscal del Estado ante una emergencia climática que pone en riesgo a miles de habitantes y a la actividad productiva regional.",
-    "claves": [
-     "gobierno",
-     "inundaciones",
-     "provincias",
-     "litoral",
-     "ayuda fiscal"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/25/el-gobierno-giro-casi-20000-millones-a-cinco-provincias-para-enfrentar-las-inundaciones/"
-     }
-    ]
    }
   ],
   "jp": [
@@ -9852,54 +10141,79 @@
       "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/"
      }
     ]
-   },
-   {
-    "titulo": "Posible filtración de datos de 300.000 cuentas de My Number tras ciberataque",
-    "explicacion": "El gobierno ha suspendido los servicios de Mynaportal después de detectar una posible filtración de datos de 300.000 cuentas del sistema My Number. La medida busca contener el incidente y evitar mayores riesgos para los usuarios. Se ha anunciado que la restauración de los servicios digitales se realizará en el nuevo año, una vez se haya garantizado la seguridad de la plataforma. La filtración, aunque no confirmada en detalle, ha generado preocupación sobre la protección de la información personal y la capacidad de respuesta de las autoridades ante ciberamenazas. Las autoridades están investigando el alcance del daño y las causas del ataque.",
-    "porque": "Afecta la confianza en los servicios digitales del gobierno y la seguridad de datos personales.",
-    "claves": [
-     "my number",
-     "ciberataque",
-     "gobierno",
-     "seguridad de datos"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/"
-     }
-    ]
-   },
-   {
-    "titulo": "GMO abandona el servicio en la nube Onamae.com tras ciberataque",
-    "explicacion": "GMO ha decidido cerrar definitivamente el servicio de escritorio en la nube Onamae.com, que estaba orientado a usuarios que realizaban operaciones de cambio de divisas. El servicio había sido suspendado desde octubre después de un ciberataque de gran magnitud que comprometió su funcionamiento. La empresa comunicó que, tras evaluar la situación, no era viable restablecer la plataforma, por lo que optó por abandonarla. Esta decisión afecta a los clientes que dependían de la herramienta para sus transacciones financieras y subraya los riesgos que los ciberataques representan para los servicios financieros en línea.",
-    "porque": "Muestra la vulnerabilidad de los servicios financieros digitales ante ataques cibernéticos.",
-    "claves": [
-     "gmo",
-     "onamae.com",
-     "ciberataque",
-     "servicio financiero"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/gmo-cloud-service-shutdown/"
-     }
-    ]
    }
   ],
   "sa": [],
   "mx": [
+   {
+    "titulo": "Actualizaciones de IEPS y estabilidad de ISR e IVA para 2027",
+    "explicacion": "Para 2027 se ajustarán algunas cuotas del Impuesto Especial sobre Producción y Servicios (IEPS) de acuerdo con la inflación, mientras que otros gravámenes como el Impuesto Sobre la Renta (ISR) que se descuenta de la nómina y el Impuesto al Valor Agregado (IVA) permanecerán sin cambios respecto a 2026. Estos ajustes buscan mantener el poder adquisitivo y la recaudación fiscal sin generar mayores cargas a los contribuyentes. La medida afecta a productos como refrescos y combustibles, donde el IEPS es más relevante.",
+    "porque": "Impacta directamente el gasto de los hogares y la recaudación del Estado.",
+    "claves": [
+     "ieps",
+     "isr",
+     "iva",
+     "inflación",
+     "impuestos"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/finanzas-personales/2027/01/01/impuestos-2027-cambios-ieps-isr-iva-resico"
+     }
+    ]
+   },
+   {
+    "titulo": "El peso mexicano registra su mayor caída frente al dólar en dos años",
+    "explicacion": "En el último cuatrimestre de 2026, el peso mexicano perdió un 15.73 % de su valor frente al dólar, la mayor depreciación desde 2024. La caída se atribuye al cierre de la brecha entre las tasas de interés de México y Estados Unidos, así como a riesgos geopolíticos y tecnológicos que afectaron la confianza de los inversores. Esta tendencia refleja la vulnerabilidad de la moneda ante factores externos y la necesidad de políticas cambiarias prudentes.",
+    "porque": "Afecta el poder de compra, la inflación importada y la confianza de inversionistas.",
+    "claves": [
+     "peso",
+     "dólar",
+     "depreciación",
+     "tasas de interés",
+     "geopolítica"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/mercados/2026/12/31/peso-mexicano-cerro-2026-mayor-derpeciacion-desde-2024"
+     }
+    ]
+   },
+   {
+    "titulo": "Producción mundial de camiones aumenta 17 % impulsada por Asia y EE. UU.",
+    "explicacion": "Al cierre de 2026, la producción global de camiones creció un 17 % respecto al año anterior, con fabricantes asiáticos y estadounidenses liderando el repunte. El sector ha experimentado una transformación significativa desde el inicio del año, tras una caída de más de la mitad de la producción en los primeros meses, reflejando una recuperación de la demanda y ajustes en la cadena de suministro.",
+    "porque": "Indica la recuperación del sector transporte y su influencia en la actividad económica.",
+    "claves": [
+     "camiones",
+     "producción",
+     "asia",
+     "estados unidos",
+     "industria automotriz"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T16:47:36.451592+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/empresas/2026/12/31/produccion-camiones-crece-mexico-asiaticas-y-estadounidenses"
+     }
+    ]
+   },
    {
     "titulo": "Trump propone subir a 35% los aranceles a autos y autopartes de Canadá",
     "explicacion": "El presidente de EE. UU., Donald Trump, anunció su intención de elevar los aranceles sobre los vehículos y componentes automotrices fabricados en Canadá al 35 por ciento. Esta medida forma parte de su política comercial más dura y busca presionar a Canadá en negociaciones bilaterales. Un arancel tan alto encarecería los productos canadienses en el mercado estadounidense, lo que podría afectar a fabricantes y consumidores de ambos países. La propuesta aún debe pasar por el Congreso para su aprobación y podría generar tensiones en el tratado comercial entre ambas naciones.",
@@ -11453,37 +11767,10 @@
       "url": "https://expansion.mx/finanzas-personales/2026/12/25/pension-imss-2027-enero-cuanto-recibiran-aumento-ley-73"
      }
     ]
-   },
-   {
-    "titulo": "Altos niveles de morosidad en bancos mexicanos por tarjetas de crédito y préstamos de autos",
-    "explicacion": "En México, cuatro de cada diez bancos presentan índices de morosidad que superan el promedio del sistema financiero. Este deterioro se atribuye al aumento de créditos en tarjetas de consumo y a los préstamos para la compra de vehículos. Entre las entidades con los peores resultados se encuentran Ualá, Openbank y Nu, que destacan por sus mayores tasas de impago. La situación refleja una presión creciente sobre la cartera crediticia y plantea riesgos para la estabilidad del sector bancario, que podría requerir ajustes en sus políticas de riesgo y provisiones.",
-    "porque": "Indica vulnerabilidad del sistema bancario y posibles repercusiones en la disponibilidad de crédito.",
-    "claves": [
-     "bancos",
-     "méxico",
-     "morosidad",
-     "tarjetas de crédito",
-     "préstamos auto"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T15:49:02.751454+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/economia/2026/12/25/tarjetas-de-credito-y-prestamos-para-autos-presionan-la-morosidad-de-los-bancos"
-     },
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/empresas/2026/12/25/registro-telefonico-redujo-portabilidad-telcel-bait"
-     }
-    ]
    }
   ]
  },
- "actualizado": "2027-01-01T07:12:07.943985+00:00",
+ "actualizado": "2027-01-01T16:47:36.451592+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -11782,7 +12069,15 @@
    "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html",
    "https://cincodias.elpais.com/opinion/2027-01-01/un-estatuto-del-contribuyente-fuera-de-la-ley-general-tributaria.html",
    "https://cincodias.elpais.com/opinion/2027-01-01/la-industria-espera-enchufe-el-cuello-de-botella-de-la-economia-espanola-es-la-red.html",
-   "https://elpais.com/economia/negocios/2027-01-01/las-tres-casas-de-la-semana-antiguo-cortijo-de-un-principe-arabe-por-13-millones-de-euros.html"
+   "https://elpais.com/economia/negocios/2027-01-01/las-tres-casas-de-la-semana-antiguo-cortijo-de-un-principe-arabe-por-13-millones-de-euros.html",
+   "https://www.expansion.com/economia/2027/01/01/smi-iva-autonomos-e-impuesto-banca-novedades-fiscales-2027.html",
+   "https://www.expansion.com/economia/2027/01/01/cuanto-suben-pensiones-salario-minimo-2027.html",
+   "https://www.expansion.com/economia/2027/01/01/calendario-laboral-2027-dias-festivos-fines-semana-tres-dias-puentes-largos.html",
+   "https://www.expansion.com/economia/2027/01/01/base-maxima-cotizacion-2027-salarios-altos-pagaran-cuota-extra-elevada-2026.html",
+   "https://www.expansion.com/economia/2027/01/01/cuota-autonomos-2027-cuanto-pagaran-ano-seguridad-social.html",
+   "https://www.expansion.com/economia/2027/01/01/edad-jubilacion-llega-67-anos-jubilarse-65-100-pension.html",
+   "https://www.expansion.com/economia/2027/01/01/pension-viudedad-seguir-cobrando-vuelvas-trabajar-tengas-buen-sueldo.html",
+   "https://www.expansion.com/catalunya/2027/01/01/barcelona-destina-19-millones-comprar-edificios-pisos-solares-vpo-2026.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -11958,7 +12253,12 @@
    "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
    "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
    "https://www.scmp.com/economy/china-economy/article/3380010/what-will-us-ban-chinese-cars-mean-auto-industrys-future",
-   "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html"
+   "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
+   "https://www.scmp.com/economy/china-economy/article/3380058/anta-bingxue-chinese-brands-rapidly-expand-us-despite-tensions",
+   "https://www.scmp.com/business/article/3378792/luxury-rebound-western-brands-face-challenges-local-peers-changing-consumer-habits",
+   "https://www.scmp.com/economy/china-economy/article/3380056/made-order-shanghai-disney-teams-another-tourism-college-talent-training",
+   "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+   "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -12077,20 +12377,12 @@
    "https://www.tagesschau.de/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.html",
    "https://www.tagesschau.de/wirtschaft/benzin-preise-tankrabatt-ende-100.html",
    "https://www.tagesschau.de/wirtschaft/finanzen/25-jahre-euro-bargeld-100.html",
-   "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html"
+   "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
+   "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
+   "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+   "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
   ],
   "fr": [
-   "https://www.lemonde.fr/sport/article/2026/12/17/les-dirigeants-de-la-lfp-auditionnes-par-le-senat-sur-les-conditions-de-l-appel-d-offres-remporte-par-bein-sports_6822503_3242.html",
-   "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html",
-   "https://www.lemonde.fr/international/article/2026/12/17/howard-lutnick-secretaire-au-commerce-de-l-administration-americaine-dans-le-cyclone-de-l-affaire-nvidia_6822495_3210.html",
-   "https://www.lemonde.fr/societe/article/2026/12/17/la-lourde-charge-du-parquet-national-financier-contre-vincent-bollore-juge-pour-corruption-au-togo_6822358_3224.html",
-   "https://www.lemonde.fr/actualite-medias/article/2026/12/16/france-televisions-malgre-un-budget-boucle-in-extremis-les-personnels-sont-appeles-a-se-mettre-en-greve-jeudi-17-decembre_6822274_3236.html",
-   "https://www.franceinfo.fr/politique/grippe-pour-les-plus-de-65-ans-on-est-a-moins-de-1-sur-2-vaccines-alerte-la-ministre-de-la-sante_8333097.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-cible-l-audiovisuel-public-en-saxe-anhalt_8333088.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-arreter-ou-soutenir-l-ukraine-qu-est-ce-qui-coute-le-plus-cher_8311965.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-quand-les-senateurs-jouent-aux-revoltes-du-bounty-sur-le-budget_8311983.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/economie/inflation/reportage-on-distribue-et-c-est-le-bonheur-le-secours-populaire-offre-des-cadeaux-dans-les-quartiers-defavorises-de-marseille_8332620.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/replay-radio/le-brief-eco/quel-avenir-pour-les-bureaux-de-poste-en-france_8311938.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/la-mairie-de-paris-heberge-en-urgence-plus-de-200-sans-abri-a-la-halle-des-blancs-manteaux_8332926.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/zizanie-avec-la-turquie-autour-du-made-en-europe_8311980.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-les-gendarmes-ont-decouvert-869-kg-de-coquilles-saint-jacques-en-surplus-dans-les-coulisses-du-marche-noir-de-l-or-blanc_8311950.html#xtor=RSS-3-%5Beconomie%5D",
@@ -12579,7 +12871,18 @@
    "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/grace-a-un-nouveau-calcul-du-dpe-environ-300-000-logements-ne-sont-plus-consideres-comme-des-passoires-energetiques-a-partir-du-1er-janvier_8351684.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/au-japon-les-machines-a-pince-des-salles-d-arcade-permettent-desormais-de-gagner-de-la-nourriture_8324916.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/enquetes-franceinfo/enquete-aviation-et-climat-dans-les-coulisses-d-une-industrie-qui-ne-veut-pas-renoncer-a-sa-croissance_8335398.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/enquetes-franceinfo/chez-airbus-il-ne-fait-pas-bon-parler-de-rechauffement-climatique_8351597.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/enquetes-franceinfo/chez-airbus-il-ne-fait-pas-bon-parler-de-rechauffement-climatique_8351597.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/afrique/article/2027/01/01/au-zimbabwe-le-pari-risque-de-la-transformation-locale-de-lithium_6827319_3212.html",
+   "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html",
+   "https://www.lemonde.fr/economie/article/2027/01/01/travailleurs-des-plateformes-faux-depart-pour-le-prelevement-a-la-source-des-cotisations-sociales-qui-devait-entrer-en-vigueur-au-1-janvier_6827309_3234.html",
+   "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+   "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
+   "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html",
+   "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
+   "https://www.franceinfo.fr/economie/le-marche-automobile-francais-a-rebondi-en-2026-porte-par-l-envolee-des-ventes-de-voitures-electrique_8352542.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-circulation-des-trains-perturbee-dans-quasiment-toutes-les-regions-en-raison-de-la-tempete-eric_8311656.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/sante/medicament/vogalene-tiorfan-spasfon-les-medicaments-dont-l-efficacite-est-jugee-moderee-ou-faibles-seront-moins-bien-rembourses-en-2027_8351591.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-radio/le-brief-eco/les-cours-du-petrole-repartent-a-la-hausse-face-aux-craintes-de-nouvelles-frappes-americaines-sur-l-iran_8324919.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -12967,7 +13270,16 @@
    "https://www.ansa.it/sito/notizie/economia/2026/12/31/il-petrolio-corre-del-5-a-80-dollari-al-barile-con-le-nuove-tensioni-sulliran_f043c44a-cab3-4d80-bb46-93be91e4d47f.html",
    "https://www.ilsole24ore.com/art/cinema-italia-incassi-massimo-dieci-anni-AJpIk60C",
    "https://www.ilsole24ore.com/art/autostrade-mit-primo-gennaio-aumento-pedaggi-21percento-AJeFos1C",
-   "https://www.ilsole24ore.com/art/dall-aerospazio-biomedicale-giappone-cerca-tecnologie-made-italy-AJAVdOQC"
+   "https://www.ilsole24ore.com/art/dall-aerospazio-biomedicale-giappone-cerca-tecnologie-made-italy-AJAVdOQC",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/01/condono-cedolare-e-bonus-tutte-le-novita-per-la-casa-del-2027_21848348-d0e3-45f3-bf79-c743976a0ae3.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/01/italiani-a-caccia-di-saldi-giro-daffari-da-6-miliardi_bb21a234-afe9-4a6c-a348-1debf521fd0c.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/01/venticinque-anni-con-leuro-cemento-dellintegrazione-europea-e-faro-per-lue_cf70fcdb-82f0-4344-b48a-2f93f31904ec.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/01/laeroporto-di-venezia-raggiunge-il-record-di-13-milioni-di-passeggeri_812356c1-ff4f-4ab2-9100-441da2b2c8fd.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/01/scatta-laumento-dei-pedaggi-autostradali-da-oggi-21_9cbe91ec-c8dc-499f-98b5-f5a1a53e3003.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/01/rincari-in-vista-per-le-sigarette-nel-2027-doppio-rialzo-delle-accise_b3ec901d-01f0-4c5c-b05e-a2d078f10718.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/01/confcom-16-milioni-di-famiglie-a-caccia-di-saldi-budget-137-euro_916d0f90-0c35-469d-b3d1-41387090d6d7.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/01/confcommercio-16-milioni-di-famiglie-a-caccia-di-saldi-budget-137-euro_61af7343-5b37-4ef3-8c19-860867683748.html",
+   "https://www.ilsole24ore.com/art/rincari-2027-pedaggi-sigarette-AJmEtK2C"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -13143,24 +13455,13 @@
    "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
-   "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy"
+   "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+   "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss"
   ],
   "us": [
-   "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-   "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-   "https://www.bloomberg.com/news/videos/2026-12-21/netflix-conquered-everything-but-what-s-next-video",
-   "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-   "https://www.bloomberg.com/news/videos/2026-12-21/best-of-bloomberg-women-money-power-2026-video",
-   "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion",
-   "https://www.bloomberg.com/news/articles/2026-12-21/venezuela-moves-to-repeal-law-targeting-government-critics",
-   "https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-btc-weakens-as-ai-stock-rebound-bypasses-digital-assets",
-   "https://www.bloomberg.com/news/articles/2026-12-21/after-46-loss-in-2026-brazil-hedge-fund-vista-turns-to-xp-pact",
-   "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-   "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-   "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html",
-   "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-   "https://www.bloomberg.com/news/articles/2026-12-22/investors-bet-on-european-diversified-mining-stocks-after-slump",
    "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty",
    "https://www.bloomberg.com/news/articles/2026-12-22/best-and-worst-uk-stocks-of-2026-ai-winners-battered-builders",
    "https://www.bloomberg.com/news/articles/2026-12-22/poland-defense-producer-pgz-adam-leszkiewicz-takeovers-nato-eastern-flank",
@@ -13645,30 +13946,24 @@
    "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
    "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
    "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
-   "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt"
+   "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+   "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
+   "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
+   "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+   "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
+   "https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html",
+   "https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html",
+   "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+   "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+   "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive",
+   "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+   "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+   "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
+   "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
+   "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode"
   ],
   "ar": [
-   "https://www.clarin.com/energia-y-mineria/amba-i-plan-renovar-transporte-electricidad-espero-gobiernos_0_HcyAm8B9eX.html",
-   "https://www.clarin.com/economia/euro-hoy-en-venezuela-precio-y-cotizacion-de-la-divisa-este-lunes-21-de-diciembre-de-2026_0_4FL6vuBzT0.html",
-   "https://www.clarin.com/economia/euro-hoy-en-uruguay-precio-y-cotizacion-de-la-divisa-este-lunes-21-de-diciembre-de-2026_0_nr4MW7si6F.html",
-   "https://www.clarin.com/economia/euro-hoy-en-peru-precio-y-cotizacion-de-la-divisa-este-lunes-21-de-diciembre-de-2026_0_BBDAZyZU8w.html",
-   "https://www.clarin.com/economia/euro-hoy-en-paraguay-precio-y-cotizacion-de-la-divisa-este-lunes-21-de-diciembre-de-2026_0_3rNUzayngI.html",
-   "https://www.clarin.com/economia/euro-hoy-en-panama-precio-y-cotizacion-de-la-divisa-este-lunes-21-de-diciembre-de-2026_0_eu549AgpfS.html",
-   "https://www.ambito.com/economia/el-fenomeno-el-nino-ya-esta-perturbando-los-mercados-globales-n6358158",
-   "https://www.ambito.com/economia/el-banco-nacion-lanza-nuevas-medidas-auxilio-financiero-el-sector-vitivinicola-n6358121",
-   "https://www.ambito.com/economia/belgrano-cargas-el-gobierno-recibio-cinco-ofertas-y-avanza-la-privatizacion-n6358130",
-   "https://www.ambito.com/economia/crece-la-tension-la-cadena-pagos-los-cheques-rechazados-saltaron-casi-87-noviembre-n6358080",
-   "https://www.ambito.com/economia/consumo-dos-velocidades-las-ventas-electrodomesticos-caen-17-el-amba-pero-resisten-el-interior-n6358040",
-   "https://www.ambito.com/economia/luis-caputo-recibe-la-uia-pedido-medidas-fiscales-preocupacion-el-mercosur-y-el-rigi-como-trasfondo-n6358030",
-   "https://www.ambito.com/economia/el-ministerio-salud-usara-una-cartera-426000-millones-cubrir-el-deficit-del-fondo-solidario-redistribucion-n6358002",
-   "https://www.ambito.com/economia/el-senado-eeuu-aprueba-una-ley-control-exportaciones-chips-los-temores-el-caso-nvidia-n6358022",
-   "https://www.ambito.com/economia/el-puerto-bahia-blanca-aumentara-553-sus-tarifas-dolares-enero-n6358009",
-   "https://www.infobae.com/america/mundo/2026/12/21/las-bolsas-abren-la-semana-de-navidad-en-alza-por-el-rebote-de-las-tecnologicas-y-la-ia/",
-   "https://www.infobae.com/economia/2026/12/21/el-gobierno-aprobo-dos-nuevos-proyectos-bajo-el-rigi-que-sumaran-mas-de-usd-6000-millones-en-inversiones/",
-   "https://www.infobae.com/economia/2026/12/21/ciberataques-a-dos-importantes-cadenas-de-supermercados-dias-antes-de-navidad-webs-caidas-computadoras-afectadas-y-suspension-de-ventas/",
-   "https://www.infobae.com/economia/2026/12/21/vuelven-a-subir-los-bonos-de-la-deuda-argentina-y-el-riesgo-pais-cae-debajo-de-los-800-puntos-basicos/",
-   "https://www.infobae.com/economia/2026/12/21/privatizacion-del-belgrano-cargas-cuatro-consorcios-se-presentaron-para-operar-la-red-de-carga-mas-extensa-del-pais/",
-   "https://www.infobae.com/economia/2026/12/21/el-gobierno-usara-usd-1788-millones-del-swap-con-china-para-pagarles-a-los-bonistas-en-enero/",
    "https://www.infobae.com/economia/2026/12/21/el-trabajo-por-cuenta-propia-ya-no-alcanza-para-compensar-la-destruccion-de-empleos-asalariados/",
    "https://www.infobae.com/opinion/2026/12/21/del-efectivo-a-los-pagos-inteligentes-como-esta-evolucionando-la-forma-de-pagar-en-argentina/",
    "https://www.infobae.com/economia/2026/12/21/plazo-fijo-cuanto-pagan-los-principales-bancos-por-depositos-de-1-millon/",
@@ -14147,7 +14442,28 @@
    "https://www.infobae.com/economia/2027/01/01/se-acumulan-los-autos-0-km-de-2025-sin-vender-las-causas-y-por-que-podria-ser-una-oportunidad-para-los-usuarios/",
    "https://www.infobae.com/economia/2027/01/01/colectivos-tarifas-prepagas-y-alquileres-que-servicios-aumentaran-por-encima-de-la-inflacion-en-enero/",
    "https://www.infobae.com/economia/2027/01/01/cuanto-cobran-los-empleados-de-comercio-en-enero-de-2027/",
-   "https://www.infobae.com/economia/2027/01/01/petroleo-dolar-y-tasas-el-coctel-que-mantiene-en-tension-al-mercado-y-que-amenaza-con-golpear-a-la-argentina/"
+   "https://www.infobae.com/economia/2027/01/01/petroleo-dolar-y-tasas-el-coctel-que-mantiene-en-tension-al-mercado-y-que-amenaza-con-golpear-a-la-argentina/",
+   "https://www.clarin.com/economia/euro-hoy-en-panama-precio-y-cotizacion-de-la-divisa-este-viernes-1-de-enero-de-2027_0_EydGmHrzVK.html",
+   "https://www.clarin.com/economia/euro-hoy-en-mexico-precio-y-cotizacion-de-la-divisa-este-viernes-1-de-enero-de-2027_0_SNaFVx5kKU.html",
+   "https://www.clarin.com/economia/euro-hoy-en-honduras-precio-y-cotizacion-de-la-divisa-este-viernes-1-de-enero-de-2027_0_ajUBXD3zdF.html",
+   "https://www.clarin.com/economia/euro-hoy-en-guatemala-precio-y-cotizacion-de-la-divisa-este-viernes-1-de-enero-de-2027_0_U8kdo45pna.html",
+   "https://www.clarin.com/economia/euro-hoy-en-costa-rica-precio-y-cotizacion-de-la-divisa-este-viernes-1-de-enero-de-2027_0_j1j9ixB4vc.html",
+   "https://www.clarin.com/economia/euro-hoy-en-republica-dominicana-precio-y-cotizacion-de-la-divisa-este-viernes-1-de-enero-de-2027_0_CohtuMQCC2.html",
+   "https://www.clarin.com/economia/euro-hoy-en-colombia-precio-y-cotizacion-de-la-divisa-este-viernes-1-de-enero-de-2027_0_vQsjjvZTda.html",
+   "https://www.clarin.com/economia/euro-hoy-en-chile-precio-y-cotizacion-de-la-divisa-este-viernes-1-de-enero-de-2027_0_kHT8v3mLqe.html",
+   "https://www.clarin.com/economia/euro-hoy-en-brasil-precio-y-cotizacion-de-la-divisa-este-viernes-1-de-enero-de-2027_0_jixUmIVGgH.html",
+   "https://www.clarin.com/economia/euro-hoy-en-nicaragua-precio-y-cotizacion-de-la-divisa-este-viernes-1-de-enero-de-2027_0_EMWGi0wCec.html",
+   "https://www.ambito.com/economia/arranca-la-baja-retenciones-gradual-el-campo-el-costo-fiscal-superara-los-us16-millones-dos-anos-n6361662",
+   "https://www.ambito.com/economia/los-motores-apagados-la-real-el-rescate-scott-bessent-y-la-hora-del-wait-and-see-las-claves-2027-n6361326",
+   "https://www.infobae.com/economia/2027/01/01/supermercados-alertaron-por-el-avance-de-la-informalidad-comercial-y-advirtieron-sobre-el-cierre-de-locales-en-el-interior/",
+   "https://www.infobae.com/economia/2027/01/01/cambios-en-los-peajes-desde-hoy-en-cuales-ya-no-se-puede-pagar-en-efectivo-y-las-excepciones-para-viajar-a-la-costa/",
+   "https://www.infobae.com/economia/2027/01/01/aerolineas-argentinas-amplio-su-oferta-para-el-verano-con-nuevas-rutas-al-caribe-y-mas-vuelos-dentro-del-pais/",
+   "https://www.infobae.com/economia/2027/01/01/retenciones-al-campo-entro-en-vigencia-el-nuevo-esquema-de-reduccion-y-asi-quedaran-las-alicuotas/",
+   "https://www.infobae.com/economia/2027/01/01/cerro-una-historica-fabrica-textil-de-san-juan-tras-casi-40-anos-de-actividad/",
+   "https://www.infobae.com/economia/2027/01/01/a-cuanto-puede-llegar-el-dolar-en-enero-sin-que-intervenga-el-gobierno-segun-la-nueva-banda-cambiaria/",
+   "https://www.infobae.com/economia/2027/01/01/cuales-fueron-los-destinos-mas-elegidos-para-pasar-ano-nuevo/",
+   "https://www.infobae.com/economia/2027/01/01/hackeo-a-la-empresa-que-controla-las-principales-tarjetas-de-credito-del-pais-que-hacer-si-aparece-un-consumo-desconocido/",
+   "https://www.infobae.com/economia/2027/01/01/las-8-cosas-que-conviene-revisarle-al-auto-antes-de-emprender-un-viaje-largo-en-la-ruta/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -14435,20 +14751,10 @@
    "https://www.japantimes.co.jp/business/2027/01/01/economy/japan-biz-leaders-new-year/",
    "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
    "https://www.japantimes.co.jp/business/2027/01/01/economy/world-richest-got-richer-2026/",
-   "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/"
+   "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/",
+   "https://www.japantimes.co.jp/news/2027/01/01/japan/politics/spring-local-elections/"
   ],
   "sa": [
-   "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
-   "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
-   "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
-   "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
    "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
    "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
@@ -14937,25 +15243,20 @@
    "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
-   "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss"
+   "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+   "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+   "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+   "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+   "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
+   "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
+   "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
   ],
   "mx": [
-   "https://expansion.mx/tecnologia/2026/12/21/ia-openai-escribio-poemas-y-organizo-una-boda-virtual",
-   "https://expansion.mx/tecnologia/2026/12/21/apps-citas-concentran-mayor-fraude-identidad-2026",
-   "https://expansion.mx/economia/2026/12/21/rechaza-coparmex-fallo-del-tepfj-sobre-criterios-que-permiten-la-sobrerrepresentacion",
-   "https://expansion.mx/finanzas-personales/2026/12/21/las-finanzas-personales-tambien-se-planean",
-   "https://expansion.mx/tecnologia/2026/12/21/ia-hoteles-desperdicio-alimentos-navidad",
-   "https://expansion.mx/economia/2026/12/21/el-banco-central-europeo-aconseja-a-la-poblacion-guardar-efectivo-ante-posibles-ciberataques-a-instituciones-financieras",
-   "https://www.elfinanciero.com.mx/economia/2026/12/21/pemex-fortalece-su-cadena-de-suministro-para-garantizar-el-abasto-oportuno/",
-   "https://www.elfinanciero.com.mx/cdmx/2026/12/21/horarios-del-metro-metrobus-tren-aifa-suburbano-y-el-insurgente-para-nochebuena-y-navidad-24-y-25-de-diciembre/",
-   "https://www.elfinanciero.com.mx/deportes/2026/12/21/santiago-banos-se-va-de-las-aguilas-del-america-con-15-titulos-entre-ellos-un-tricampeonato/",
-   "https://www.elfinanciero.com.mx/espectaculos/2026/12/21/muere-richard-portnow-actor-de-los-soprano-y-cambio-de-habito-se-habria-quitado-la-vida-a-los-79-anos/",
-   "https://www.elfinanciero.com.mx/estados/2026/12/21/ejercito-desarticula-celula-del-cjng-tras-emboscada-en-michoacan-hay-un-militar-y-tres-criminales-muertos/",
-   "https://www.elfinanciero.com.mx/mundo/2026/12/21/otro-venezuela-asi-fue-el-plan-de-groenlandia-para-evitar-que-eu-capturara-a-su-presidente/",
-   "https://www.elfinanciero.com.mx/empresas/2026/12/21/destaca-corporativo-kosmos-beneficios-de-snacks-funcionales/",
-   "https://www.elfinanciero.com.mx/espectaculos/2026/12/21/alondra-de-la-parra-respalda-a-presuntas-victimas-que-senalaron-a-su-papa-por-abuso-sexual/",
-   "https://www.elfinanciero.com.mx/edomex/2026/12/21/delfina-gomez-encabeza-mesa-de-paz-en-el-oro-revisan-avances-en-seguridad-del-edomex/",
-   "https://www.jornada.com.mx/2026/12/22/opinion/016o1eco?partner=rss",
    "https://www.jornada.com.mx/2026/12/22/economia/015n3eco?partner=rss",
    "https://www.jornada.com.mx/2026/12/22/economia/016n1eco?partner=rss",
    "https://www.jornada.com.mx/2026/12/22/economia/015n2eco?partner=rss",
@@ -15439,7 +15740,23 @@
    "https://www.elfinanciero.com.mx/food-and-drink/2026/12/31/los-hermanos-que-fundaron-la-esperanza-en-iztapalapa/",
    "https://www.elfinanciero.com.mx/edomex/2026/12/31/con-gobierno-de-delfina-gomez-la-mexicocuautla-estrena-16-kilometros-de-pavimento-tras-decadas-de-deterioro/",
    "https://www.elfinanciero.com.mx/mundo/2026/12/31/la-carrera-de-la-ia-llega-al-espacio-nvidia-y-starcloud-avanzan-con-proyecto-de-88-mil-satelites/",
-   "https://www.elfinanciero.com.mx/estados/2026/12/31/violencia-empana-el-ano-nuevo-en-sinaloa-refuerzos-militares-y-homicidios-marcan-a-mazatlan/"
+   "https://www.elfinanciero.com.mx/estados/2026/12/31/violencia-empana-el-ano-nuevo-en-sinaloa-refuerzos-militares-y-homicidios-marcan-a-mazatlan/",
+   "https://expansion.mx/mundo/2027/01/01/raul-castro-rompe-silencio-ataque-estados-unidos-cuba",
+   "https://expansion.mx/finanzas-personales/2027/01/01/impuestos-2027-cambios-ieps-isr-iva-resico",
+   "https://expansion.mx/mercados/2026/12/31/peso-mexicano-cerro-2026-mayor-derpeciacion-desde-2024",
+   "https://expansion.mx/economia/2026/12/31/trump-menores-aranceles-automotrices-tmec",
+   "https://expansion.mx/empresas/2026/12/31/produccion-camiones-crece-mexico-asiaticas-y-estadounidenses",
+   "https://expansion.mx/finanzas-personales/2026/12/31/sat-aplaza-multas-buzon-tributario-hasta-2028",
+   "https://expansion.mx/tecnologia/2026/12/31/venta-libros-comercio-electronico-inteligencia-artificial",
+   "https://expansion.mx/empresas/2026/12/31/cualquier-auto-puede-incendiarse-pero-apagar-uno-electrico-toma-mas-tiempo-un-ingeniero-explica-por-que",
+   "https://expansion.mx/empresas/2026/12/31/trump-firma-ley-prohibe-autos-chinos-en-eu-hasta-2042",
+   "https://expansion.mx/tecnologia/2026/12/31/actualizar-iphone-ios-vulnerabilidades-hackers",
+   "https://www.elfinanciero.com.mx/cdmx/2027/01/01/tendremos-la-primera-contingencia-de-2027-en-cdmx-y-edomex-asi-va-la-calidad-del-aire/",
+   "https://www.elfinanciero.com.mx/estados/2027/01/01/ine-perdona-a-clara-luz-flores-niega-que-su-spot-use-imagen-similar-a-la-de-sheinbaum/",
+   "https://www.elfinanciero.com.mx/cdmx/2027/01/01/doble-hoy-no-circula-para-el-sabado-activan-contingencia-ambiental-regional-en-cdmx-y-edomex/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2027/01/01/cuales-son-las-series-mas-esperadas-de-2027/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2027/01/01/los-animes-mas-esperados-2027-fechas-de-estreno/",
+   "https://www.elfinanciero.com.mx/entretenimiento/2027/01/01/cuales-son-los-videojuegos-mas-esperados-de-2027/"
   ],
   "us:ia": [
    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -15633,7 +15950,13 @@
    "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
    "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
    "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-   "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+   "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html",
+   "https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html",
+   "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html"
   ],
   "cn:ia": [
    "https://www.scmp.com/tech/tech-trends/article/3379019/jdcom-throws-lifeline-dreame-protect-suppliers-jobs-and-robot-vacuum-tech",
@@ -15792,7 +16115,10 @@
    "https://www.scmp.com/tech/tech-trends/article/3379974/rice-electronics-faces-mixed-fortunes-2027-ai-server-demand-grows",
    "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
    "https://technode.com/2026/12/31/timekettle-previews-ai-translation-feature-that-remembers-names-and-terminology-across-conversations/",
-   "https://www.scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027"
+   "https://www.scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027",
+   "https://www.scmp.com/tech/tech-trends/article/3379942/beyond-wukong-how-phantom-blade-zero-caps-record-year-chinese-game-exports",
+   "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge",
+   "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models"
   ]
  },
  "version": 2
