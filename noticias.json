@@ -2,6 +2,50 @@
  "paises": {
   "es": [
    {
+    "titulo": "Amplia incertidumbre en el precio del Brent",
+    "explicacion": "Los analistas advierten que, aunque la tendencia general apunta a una moderación de los precios del petróleo, la gama de previsiones es la más amplia registrada, oscilando entre 60 y 130 dólares por barril de Brent. Esta variabilidad refleja la falta de consenso sobre los factores que impulsarán el mercado en los próximos meses. La situación geopolítica en Oriente Próximo se considera determinante para inclinar la balanza y definir si los precios se mantendrán en la parte baja o subirán hacia el extremo superior del rango. Los participantes del mercado siguen vigilando de cerca los desarrollos políticos y de suministro en la región.",
+    "porque": "El precio del crudo influye en la inflación, los costos de producción y la balanza comercial de muchos países.",
+    "claves": [
+     "brent",
+     "precio del petróleo",
+     "oriente próximo",
+     "previsiones"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T23:50:00.473261+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://www.expansion.com/economia/2027/01/01/tres-claves-marcaran-evolucion-precio-petroleo-incierto-2027.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Nueva norma eleva la velocidad mínima de internet a 100 Mbps",
+    "explicacion": "A partir del 1 de enero entra en vigor una normativa que multiplica por diez la velocidad mínima garantizada de banda ancha, pasando de 10 a 100 Mbps. La medida redistribuye la obligación de cobertura entre los operadores que ya disponen de infraestructura, manteniendo sin cambios el abono social para usuarios vulnerables. Con este cambio se busca acabar con el monopolio de Telefónica en la oferta de alta velocidad y mejorar la competitividad del sector. La norma también pretende impulsar la digitalización de hogares y empresas, ofreciendo una conexión más adecuada para servicios como videoconferencias, educación en línea y teletrabajo.",
+    "porque": "Una mayor velocidad de internet favorece la productividad, la educación y la inclusión digital.",
+    "claves": [
+     "internet",
+     "velocidad garantizada",
+     "telecomunicaciones",
+     "normativa"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T23:50:00.473261+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://cincodias.elpais.com/companias/2027-01-01/el-servicio-universal-multiplica-por-diez-la-velocidad-garantizada-de-internet-y-pone-fin-al-monopolio-de-telefonica.html"
+     }
+    ]
+   },
+   {
     "titulo": "Prórroga del impuesto especial a la banca para financiar vivienda",
     "explicacion": "El Gobierno en funciones ha decidido extender por un año más el impuesto especial que grava a las entidades bancarias. La medida busca recaudar 1.400 millones de euros adicionales, los cuales se destinarán a financiar políticas de vivienda en las comunidades autónomas. Con esta prórroga, se mantiene la presión fiscal sobre el sector financiero mientras se intenta cubrir la necesidad de recursos para la construcción y el alquiler de viviendas. La iniciativa forma parte de un paquete de medidas para apoyar el acceso a la vivienda y equilibrar el déficit de fondos en las administraciones regionales.",
     "porque": "Aumenta los recursos para vivienda y afecta al sector bancario.",
@@ -960,6 +1004,36 @@
    }
   ],
   "us": [
+   {
+    "titulo": "Acciones rebajadas por venta por pérdidas fiscales",
+    "explicacion": "En enero, algunos inversores pueden encontrar oportunidades de compra en acciones de calidad que han sido vendidas para generar pérdidas fiscales. Estas ventas reducen temporalmente el precio de las acciones, creando descuentos atractivos para quienes buscan entrar al mercado a precios más bajos. La estrategia consiste en aprovechar la caída de precios sin que haya cambios fundamentales en la empresa. Es una práctica común en periodos de cierre fiscal, cuando los inversores buscan optimizar su carga tributaria mediante la venta de activos con pérdidas.",
+    "porque": "Puede ofrecer oportunidades de compra a precios reducidos sin afectar la salud financiera de la empresa.",
+    "claves": [
+     "acciones",
+     "venta por pérdidas",
+     "descuentos",
+     "enero"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T23:50:00.473261+00:00",
+    "fuentes": [
+     {
+      "medio": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories"
+     },
+     {
+      "medio": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios"
+     },
+     {
+      "medio": "NPR",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6082812/homebuilder-sentiment-about-the-housing-market-has-reached-a-15-year-low"
+     }
+    ]
+   },
    {
     "titulo": "Anthropic envió datos de chat y ubicación a un tercero sin querer",
     "explicacion": "Anthropic admitió que, durante más de dos años, transmitió títulos de conversaciones de su modelo Claude y datos de ubicación a la plataforma de prevención de fraude Sift. La empresa reconoció que Sift no necesitaba esa información y que no debió haberla enviado. La filtración se descubrió tras una investigación interna y se informó a los usuarios. Anthropic está trabajando para corregir el error y revisar sus procesos de manejo de datos. La situación ha generado preocupación sobre la privacidad y la gestión de datos en sistemas de inteligencia artificial.",
@@ -4281,101 +4355,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
      }
     ]
-   },
-   {
-    "titulo": "Tencent integra el laboratorio Youtu a sus unidades de negocio",
-    "explicacion": "Tencent anunció que reestructura Youtu Lab, uno de sus primeros centros de investigación en inteligencia artificial, y que sus equipos pasarán a formar parte de las divisiones existentes, como la de Cloud. La medida busca acercar la investigación a los productos y servicios comerciales, eliminando la estructura independiente del laboratorio. Con esta integración, los avances en IA podrán incorporarse más rápidamente a la oferta de la compañía, potenciando su plataforma en la nube y otras áreas de negocio. La decisión también responde a informes internos que indicaban la disolución del laboratorio como unidad autónoma.",
-    "porque": "Acelera la aplicación comercial de la IA y refuerza la estrategia de nube de Tencent.",
-    "claves": [
-     "tencent",
-     "youtu lab",
-     "ia",
-     "cloud",
-     "reestructuración"
-    ],
-    "temas": [
-     "ia",
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T21:22:21.626701+00:00",
-    "fuentes": [
-     {
-      "medio": "TechNode",
-      "url": "https://technode.com/2026/12/26/tencent-restructures-pioneering-ai-research-lab-youtu-to-bring-research-closer-to-products/"
-     }
-    ]
-   },
-   {
-    "titulo": "Alibaba lanza HappyShrimp 2.0, modelo de IA para crear música de hasta 10 minutos",
-    "explicacion": "Alibaba presentó HappyShrimp 2.0, una versión mejorada de su modelo de generación musical con IA. El nuevo sistema puede producir canciones de hasta diez minutos y reproducir estilos vocales, acentos regionales y pronunciaciones específicas. Además, permite crear duetos con dos voces distintas, asignando a cada una partes de la canción mediante instrucciones en lenguaje natural. Esta capacidad abre posibilidades para creadores de contenido, publicidad y entretenimiento, ofreciendo una herramienta flexible para producir música personalizada sin necesidad de cantantes humanos.",
-    "porque": "Amplía las oportunidades de negocio en contenidos digitales y reduce costos de producción musical.",
-    "claves": [
-     "alibaba",
-     "happyshrimp",
-     "ia",
-     "música",
-     "generación"
-    ],
-    "temas": [
-     "ia",
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T21:22:21.626701+00:00",
-    "fuentes": [
-     {
-      "medio": "TechNode",
-      "url": "https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks/"
-     }
-    ]
-   },
-   {
-    "titulo": "DeepSeek ofrece API de búsqueda de imágenes al mismo precio que la de texto",
-    "explicacion": "DeepSeek ha incorporado la búsqueda de imágenes a su Search API, permitiendo a los desarrolladores recuperar imágenes mediante descripciones de texto, imágenes de referencia o áreas seleccionadas dentro de una imagen. El motor propietario de DeepSeek combina la imagen con instrucciones textuales adicionales para refinar los resultados, y cada consulta puede devolver varios resultados. La novedad se ofrece al mismo costo que la búsqueda de texto, facilitando la creación de aplicaciones que integren visión e IA sin incrementar los gastos.",
-    "porque": "Facilita la integración de capacidades visuales en aplicaciones, impulsando la adopción de servicios de IA.",
-    "claves": [
-     "deepseek",
-     "api",
-     "búsqueda de imágenes",
-     "ia",
-     "desarrolladores"
-    ],
-    "temas": [
-     "ia",
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T21:22:21.626701+00:00",
-    "fuentes": [
-     {
-      "medio": "TechNode",
-      "url": "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/"
-     }
-    ]
-   },
-   {
-    "titulo": "Wu Yonghui, exjefe de IA de ByteDance, se prepara para abandonar la empresa",
-    "explicacion": "Wu Yonghui, quien dirigió la división de inteligencia artificial de ByteDance y anteriormente trabajó en Google DeepMind, está a punto de dejar la compañía matriz de TikTok. La salida se produce apenas dos semanas después de haber renunciado a su cargo de liderazgo. Según fuentes cercanas, Wu regresará a Silicon Valley por motivos personales y familiares. Su partida marca el fin de una etapa en la que lideró proyectos de IA dentro de la empresa china, y abre la posibilidad de que busque nuevas oportunidades en el sector tecnológico de EE. UU. La noticia se basa en información de personas familiarizadas con la situación.",
-    "porque": "Su salida puede influir en la dirección de los proyectos de IA de ByteDance y refleja la movilidad de talento entre China y EE. UU.",
-    "claves": [
-     "wu yonghui",
-     "bytedance",
-     "inteligencia artificial",
-     "silicon valley",
-     "tiktok"
-    ],
-    "temas": [
-     "ia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T21:22:21.626701+00:00",
-    "fuentes": [
-     {
-      "medio": "TechNode",
-      "url": "https://technode.com/2026/12/26/former-bytedance-ai-chief-wu-yonghui-reportedly-set-to-leave-company/"
-     }
-    ]
    }
   ],
   "de": [
@@ -4797,6 +4776,50 @@
    }
   ],
   "fr": [
+   {
+    "titulo": "Reapertura del RER B en el sur de París tras incendio",
+    "explicacion": "Después de catorce días sin servicio entre Antony y Le Guichet, la línea B del RER vuelve a operar el sábado por la mañana. Yann Gérard, director del RER B, anunció a los medios que el tren reanudará su funcionamiento con un servicio normal. La interrupción se debió a un incendio que obligó a suspender el tráfico durante dos semanas. La reanudación permitirá a los usuarios retomar sus desplazamientos habituales en la zona sur de París, aliviando la congestión y la incomodidad generada por la falta de trenes.",
+    "porque": "Restablecer el servicio es crucial para la movilidad diaria de miles de pasajeros y para la economía local.",
+    "claves": [
+     "rér b",
+     "parís",
+     "incendio",
+     "transporte público"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T23:50:00.473261+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Creciente número de franceses sin mutua ante el aumento de precios",
+    "explicacion": "En Francia, 1,500 millones de euros en gastos de salud están pasando de la Seguridad Social a los seguros complementarios, lo que ha llevado a un aumento medio del 7 % en sus tarifas. Ante la escalada de precios, cada vez más ciudadanos reducen su cobertura o renuncian por completo a la mutua. Esta tendencia refleja la presión financiera que enfrentan los hogares y la búsqueda de alternativas más económicas para la atención sanitaria.",
+    "porque": "El descenso en la cobertura de salud afecta la protección social y el gasto médico de la población.",
+    "claves": [
+     "francia",
+     "mutua",
+     "seguridad social",
+     "seguros de salud"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T23:50:00.473261+00:00",
+    "fuentes": [
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/sante/je-m-auto-assure-c-est-a-ma-charge-de-plus-en-plus-de-francais-sans-mutuelle_8352872.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
    {
     "titulo": "Prelevamiento a la fuente de cotizaciones sociales para trabajadores de plataformas se retrasa",
     "explicacion": "A partir del 1 de enero se iba a aplicar el prelevamiento a la fuente de las cotizaciones Urssaf para los micro‑emprendedores que operan en plataformas digitales, con el objetivo de reducir el fraude y garantizar derechos sociales. Sin embargo, empresas como Uber, Malt, Etsy y Airbnb han comunicado que no implementarán la medida hasta julio, lo que pospone su efecto. La medida busca una mayor recaudación y protección de los trabajadores, pero su aplazamiento genera incertidumbre sobre la cobertura social de estos profesionales.",
@@ -6033,29 +6056,6 @@
      {
       "medio": "France Info",
       "url": "https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
-   },
-   {
-    "titulo": "Bercy encarga a cuatro economistas propuestas para reducir el déficit antes de la presidencial 2027",
-    "explicacion": "El Ministerio de Finanzas y el de Economía de Francia han pedido a cuatro expertos que elaboren medidas concretas para disminuir el déficit público. La iniciativa busca colocar la cuestión de las finanzas públicas en el centro del debate electoral, ya que según el gobierno, la mayoría de los candidatos la ha dejado de lado. Los economistas presentarán sus ideas en los próximos meses, intentando influir en el programa de los aspirantes a la presidencia de 2027.",
-    "porque": "El déficit afecta la estabilidad fiscal y la credibilidad internacional de Francia, y puede influir en la agenda de los candidatos presidenciales.",
-    "claves": [
-     "bercy",
-     "déficit",
-     "finanzas públicas",
-     "elecciones presidenciales",
-     "economía"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T21:22:21.626701+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html"
      }
     ]
    }
@@ -7375,6 +7375,79 @@
    }
   ],
   "ar": [
+   {
+    "titulo": "Las importaciones argentinas desde China se duplican y los autos crecen 1.600%",
+    "explicacion": "En el periodo enero-noviembre de 2026, las compras de bienes de consumo a China aumentaron un 63% respecto al mismo lapso de 2023, mientras que las importaciones de automóviles se multiplicaron por 17, lo que equivale a un crecimiento superior al 1.600%. Estas adquisiciones ya representan el 26,7% del total de importaciones provenientes de China, situando al país asiático como el segundo socio comercial de Argentina, a solo mil millones de dólares de distancia de Brasil. El auge refleja una mayor dependencia de productos chinos en la balanza comercial argentina.",
+    "porque": "Muestra la creciente dependencia de China en sectores clave y afecta la balanza comercial.",
+    "claves": [
+     "china",
+     "importaciones",
+     "autos",
+     "consumo",
+     "argentina"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T23:50:00.473261+00:00",
+    "fuentes": [
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/las-importaciones-china-ganan-terreno-las-compras-autos-crecieron-mas-1600-2023-n6361735"
+     },
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2027/01/01/las-importaciones-de-bienes-de-consumo-y-autos-desde-china-se-duplicaron-respecto-de-2023/"
+     }
+    ]
+   },
+   {
+    "titulo": "El oro registra su peor desempeño desde 2013, preocupa a la minería argentina",
+    "explicacion": "Durante 2026, el precio del oro cayó un 17% y retrocedió un 36% respecto a su máximo histórico alcanzado en enero del mismo año. Esta caída convierte a 2026 en el peor año para el metal desde 2013. Dado que el oro constituye casi el 60% de las exportaciones mineras de Argentina, la depreciación del precio internacional afecta directamente los ingresos del sector minero nacional y la balanza comercial del país.",
+    "porque": "El descenso del precio del oro reduce los ingresos de la minería y la exportación argentina.",
+    "claves": [
+     "oro",
+     "minería",
+     "exportaciones",
+     "precio",
+     "argentina"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T23:50:00.473261+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/energia-y-mineria/oro-cerro-peor-ano-2013-paso-preocupa-mineria-argentina_0_qwSWhm36n4.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Depósitos CER y UVA: el instrumento en pesos más rentable contra la inflación en 2026",
+    "explicacion": "Los depósitos ajustados por CER o UVA, que actualizan el capital según la evolución de los precios, se consolidaron como el instrumento financiero en pesos con mayor rendimiento frente a la inflación en 2026. Exigen una permanencia mínima de 90 días y, al cierre del año, acumulaban un stock de 2,23 billones de pesos. Su popularidad se debe a la protección que ofrecen contra la pérdida del poder adquisitivo, convirtiéndose en una opción atractiva para los ahorradores.",
+    "porque": "Protegen el ahorro frente a la inflación y reflejan la búsqueda de instrumentos seguros en un entorno inflacionario.",
+    "claves": [
+     "depósitos",
+     "cer",
+     "uva",
+     "inflación",
+     "ahorro"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-01T23:50:00.473261+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2027/01/01/es-uno-de-los-instrumentos-en-pesos-mas-rendidores-contra-la-inflacion-y-su-uso-se-multiplico-en-2026-como-funciona/"
+     }
+    ]
+   },
    {
     "titulo": "Baja gradual de retenciones a la exportación agrícola inicia en 2024",
     "explicacion": "A partir del 1 de enero se activó el nuevo esquema de reducción de derechos de exportación para soja, maíz, sorgo y girasol. La medida contempla recortes escalonados que se extenderán hasta 2028. El costo fiscal estimado es de 415 millones de dólares en el primer año y se proyecta que alcance 1.224 millones para 2028. El cronograma oficial detalla cómo se aplicarán las alícuotas reducidas en 2027 y 2028, buscando aliviar la carga tributaria del sector agroexportador.",
@@ -9542,32 +9615,6 @@
      {
       "medio": "Clarín",
       "url": "https://www.clarin.com/energia-y-mineria/apagones-masivos-norte-afectaron-10-provincias-crece-reclamo-gobernadores-gobierno_0_ERSgQQt74Z.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Fábrica de maquinaria agrícola vende tractores para pagar sueldos atrasados",
-    "explicacion": "Los 417 operarios de la planta de Las Varillas llevan más de tres meses sin recibir su salario completo. Para cubrir parte de la deuda, la empresa decidió vender dos tractores que habían sido fabricados por sus propios trabajadores. Además, los empleados recibieron créditos provinciales en la misma semana, lo que indica una combinación de medidas de liquidez para aliviar la presión financiera interna.",
-    "porque": "Muestra cómo una empresa recurre a la venta de activos productivos para cumplir obligaciones salariales, reflejando tensiones laborales y financieras.",
-    "claves": [
-     "las varillas",
-     "maquinaria agrícola",
-     "sueldos atrasados",
-     "créditos provinciales"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-25T21:22:21.626701+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/25/una-fabrica-de-maquinaria-agricola-vendio-2-tractores-que-fabricaron-sus-trabajadores-para-pagarles-parte-de-los-sueldos-atrasados/"
-     },
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/25/las-acciones-y-los-bonos-consolidaron-el-rebote-de-diciembre-y-anotaron-sus-precios-mas-altos-en-dos-meses/"
      }
     ]
    }
@@ -11770,7 +11817,7 @@
    }
   ]
  },
- "actualizado": "2027-01-01T16:47:36.451592+00:00",
+ "actualizado": "2027-01-01T23:50:00.473261+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -12077,7 +12124,9 @@
    "https://www.expansion.com/economia/2027/01/01/cuota-autonomos-2027-cuanto-pagaran-ano-seguridad-social.html",
    "https://www.expansion.com/economia/2027/01/01/edad-jubilacion-llega-67-anos-jubilarse-65-100-pension.html",
    "https://www.expansion.com/economia/2027/01/01/pension-viudedad-seguir-cobrando-vuelvas-trabajar-tengas-buen-sueldo.html",
-   "https://www.expansion.com/catalunya/2027/01/01/barcelona-destina-19-millones-comprar-edificios-pisos-solares-vpo-2026.html"
+   "https://www.expansion.com/catalunya/2027/01/01/barcelona-destina-19-millones-comprar-edificios-pisos-solares-vpo-2026.html",
+   "https://www.expansion.com/economia/2027/01/01/tres-claves-marcaran-evolucion-precio-petroleo-incierto-2027.html",
+   "https://cincodias.elpais.com/companias/2027-01-01/el-servicio-universal-multiplica-por-diez-la-velocidad-garantizada-de-internet-y-pone-fin-al-monopolio-de-telefonica.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -12383,9 +12432,6 @@
    "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
   ],
   "fr": [
-   "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/la-mairie-de-paris-heberge-en-urgence-plus-de-200-sans-abri-a-la-halle-des-blancs-manteaux_8332926.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/zizanie-avec-la-turquie-autour-du-made-en-europe_8311980.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-les-gendarmes-ont-decouvert-869-kg-de-coquilles-saint-jacques-en-surplus-dans-les-coulisses-du-marche-noir-de-l-or-blanc_8311950.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.lemonde.fr/economie/article/2026/12/17/en-europe-en-rehaussant-les-taux-la-bce-prend-le-risque-d-etouffer-peu-a-peu-l-economie-on-dirait-don-quichotte-qui-se-bat-contre-les-moulins-a-vent_6822585_3234.html",
    "https://www.lemonde.fr/economie/article/2026/12/17/la-societe-generale-prevoit-de-supprimer-700-postes-en-informatique-dont-229-en-france-alertent-les-syndicats-du-groupe_6822579_3234.html",
    "https://www.lemonde.fr/m-perso/article/2026/12/17/et-si-l-absurdite-des-bullshit-jobs-avait-quand-meme-une-forme-d-utilite_6822574_4497916.html",
@@ -12882,7 +12928,10 @@
    "https://www.franceinfo.fr/economie/le-marche-automobile-francais-a-rebondi-en-2026-porte-par-l-envolee-des-ventes-de-voitures-electrique_8352542.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-circulation-des-trains-perturbee-dans-quasiment-toutes-les-regions-en-raison-de-la-tempete-eric_8311656.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/sante/medicament/vogalene-tiorfan-spasfon-les-medicaments-dont-l-efficacite-est-jugee-moderee-ou-faibles-seront-moins-bien-rembourses-en-2027_8351591.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/replay-radio/le-brief-eco/les-cours-du-petrole-repartent-a-la-hausse-face-aux-craintes-de-nouvelles-frappes-americaines-sur-l-iran_8324919.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/replay-radio/le-brief-eco/les-cours-du-petrole-repartent-a-la-hausse-face-aux-craintes-de-nouvelles-frappes-americaines-sur-l-iran_8324919.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html",
+   "https://www.franceinfo.fr/sante/je-m-auto-assure-c-est-a-ma-charge-de-plus-en-plus-de-francais-sans-mutuelle_8352872.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/economie/pourquoi-un-vin-sans-alcool-peut-quand-meme-contenir-de-l-alcool_8351252.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -13462,14 +13511,6 @@
    "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss"
   ],
   "us": [
-   "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty",
-   "https://www.bloomberg.com/news/articles/2026-12-22/best-and-worst-uk-stocks-of-2026-ai-winners-battered-builders",
-   "https://www.bloomberg.com/news/articles/2026-12-22/poland-defense-producer-pgz-adam-leszkiewicz-takeovers-nato-eastern-flank",
-   "https://www.bloomberg.com/news/videos/2026-12-22/the-china-show-12-22-2026-video",
-   "https://www.bloomberg.com/news/videos/2026-12-22/the-asia-trade-12-22-2026-video",
-   "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
-   "https://www.bloomberg.com/news/articles/2026-12-22/hungary-peter-magyar-2027-valuations-corporate-profits-bux-index",
-   "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
    "https://www.nytimes.com/2026/12/22/dining/stewarts-shops-ice-cream-flavor-index.html",
    "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
    "https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html",
@@ -13961,16 +14002,17 @@
    "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
    "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
    "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
-   "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode"
+   "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode",
+   "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+   "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown",
+   "https://www.npr.org/2027/01/01/nx-s1-6082812/homebuilder-sentiment-about-the-housing-market-has-reached-a-15-year-low"
   ],
   "ar": [
-   "https://www.infobae.com/economia/2026/12/21/el-trabajo-por-cuenta-propia-ya-no-alcanza-para-compensar-la-destruccion-de-empleos-asalariados/",
-   "https://www.infobae.com/opinion/2026/12/21/del-efectivo-a-los-pagos-inteligentes-como-esta-evolucionando-la-forma-de-pagar-en-argentina/",
-   "https://www.infobae.com/economia/2026/12/21/plazo-fijo-cuanto-pagan-los-principales-bancos-por-depositos-de-1-millon/",
-   "https://www.infobae.com/economia/2026/12/21/que-lugar-ocupa-la-argentina-en-el-ranking-petrolero-global-tras-alcanzar-el-millon-de-barriles-diarios-de-produccion/",
-   "https://www.clarin.com/rural/nino-comienza-jugar-mercado-granos-precio-internacional-soja-salto-us-9-cuestiones-climaticas-brasil_0_PeNWcgOGll.html",
-   "https://www.clarin.com/economia/entrar-recesion-economia-octubre-mantuvo-estable-indec_0_EJfzucmVed.html",
-   "https://www.clarin.com/economia/reunion-aburrida-calendario-tenes-ir_0_GMUXFLuLGq.html",
    "https://www.clarin.com/rural/equipara-campo-ciudad-agro-celebro-promulgacion-ley-vandalismo-rural_0_nLQvQKkhLb.html",
    "https://www.clarin.com/economia/cumbre-uia-caputo-reconocio-ano-duro-dijo-economia-empezo-recuperarse_0_vlnJZBI0oG.html",
    "https://www.clarin.com/economia/despues-senales-gobierno-bonos-arrancan-semana-alza-riesgo-pais-perfora-800-puntos_0_lbDpdGnJ4C.html",
@@ -14463,7 +14505,14 @@
    "https://www.infobae.com/economia/2027/01/01/a-cuanto-puede-llegar-el-dolar-en-enero-sin-que-intervenga-el-gobierno-segun-la-nueva-banda-cambiaria/",
    "https://www.infobae.com/economia/2027/01/01/cuales-fueron-los-destinos-mas-elegidos-para-pasar-ano-nuevo/",
    "https://www.infobae.com/economia/2027/01/01/hackeo-a-la-empresa-que-controla-las-principales-tarjetas-de-credito-del-pais-que-hacer-si-aparece-un-consumo-desconocido/",
-   "https://www.infobae.com/economia/2027/01/01/las-8-cosas-que-conviene-revisarle-al-auto-antes-de-emprender-un-viaje-largo-en-la-ruta/"
+   "https://www.infobae.com/economia/2027/01/01/las-8-cosas-que-conviene-revisarle-al-auto-antes-de-emprender-un-viaje-largo-en-la-ruta/",
+   "https://www.clarin.com/economia/hackeo-empresa-procesa-pagos-visa-mastercard-american-express-paso-paso-hacer-bloquearon-tarjeta_0_VgSbreI7Cm.html",
+   "https://www.clarin.com/energia-y-mineria/oro-cerro-peor-ano-2013-paso-preocupa-mineria-argentina_0_qwSWhm36n4.html",
+   "https://www.ambito.com/economia/las-importaciones-china-ganan-terreno-las-compras-autos-crecieron-mas-1600-2023-n6361735",
+   "https://www.ambito.com/economia/donald-trump-elevo-al-35-los-aranceles-la-industria-automotriz-canadienses-y-reaviva-la-guerra-comercial-n6361685",
+   "https://www.infobae.com/economia/2027/01/01/sin-un-plan-platita-el-gobierno-apuesta-al-repunte-de-uno-de-los-principales-motores-economicos-para-impulsar-la-actividad/",
+   "https://www.infobae.com/economia/2027/01/01/es-uno-de-los-instrumentos-en-pesos-mas-rendidores-contra-la-inflacion-y-su-uso-se-multiplico-en-2026-como-funciona/",
+   "https://www.infobae.com/economia/2027/01/01/las-importaciones-de-bienes-de-consumo-y-autos-desde-china-se-duplicaron-respecto-de-2023/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -14752,20 +14801,11 @@
    "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
    "https://www.japantimes.co.jp/business/2027/01/01/economy/world-richest-got-richer-2026/",
    "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/",
-   "https://www.japantimes.co.jp/news/2027/01/01/japan/politics/spring-local-elections/"
+   "https://www.japantimes.co.jp/news/2027/01/01/japan/politics/spring-local-elections/",
+   "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
+   "https://www.japantimes.co.jp/environment/2027/01/02/wildlife/british-researcher-mie-dolphins/"
   ],
   "sa": [
-   "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-   "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-   "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-   "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-   "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
-   "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
    "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
    "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
@@ -15254,18 +15294,20 @@
    "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
    "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
-   "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+   "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+   "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+   "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+   "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+   "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+   "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
   ],
   "mx": [
-   "https://www.jornada.com.mx/2026/12/22/economia/015n3eco?partner=rss",
-   "https://www.jornada.com.mx/2026/12/22/economia/016n1eco?partner=rss",
-   "https://www.jornada.com.mx/2026/12/22/economia/015n2eco?partner=rss",
-   "https://www.jornada.com.mx/2026/12/22/economia/014n1eco?partner=rss",
-   "https://www.jornada.com.mx/2026/12/22/economia/013n2eco?partner=rss",
-   "https://www.jornada.com.mx/2026/12/22/opinion/008o1eco?partner=rss",
-   "https://www.jornada.com.mx/2026/12/22/economia/013n3eco?partner=rss",
-   "https://www.jornada.com.mx/2026/12/22/opinion/014o1eco?partner=rss",
-   "https://www.jornada.com.mx/2026/12/22/economia/014n2eco?partner=rss",
    "https://www.elfinanciero.com.mx/opinion/gabriel-casillas/2026/12/22/rentas-justas-consecuencias-injustas/",
    "https://www.elfinanciero.com.mx/opinion/juan-carlos-machorro/2026/12/22/2026-la-abogacia-ante-su-punto-de-inflexion-balance-de-un-ano-decisivo/",
    "https://www.elfinanciero.com.mx/opinion/luis-castro-obregon/2026/12/22/los-nervios-del-poder/",
@@ -15756,7 +15798,16 @@
    "https://www.elfinanciero.com.mx/cdmx/2027/01/01/doble-hoy-no-circula-para-el-sabado-activan-contingencia-ambiental-regional-en-cdmx-y-edomex/",
    "https://www.elfinanciero.com.mx/entretenimiento/2027/01/01/cuales-son-las-series-mas-esperadas-de-2027/",
    "https://www.elfinanciero.com.mx/entretenimiento/2027/01/01/los-animes-mas-esperados-2027-fechas-de-estreno/",
-   "https://www.elfinanciero.com.mx/entretenimiento/2027/01/01/cuales-son-los-videojuegos-mas-esperados-de-2027/"
+   "https://www.elfinanciero.com.mx/entretenimiento/2027/01/01/cuales-son-los-videojuegos-mas-esperados-de-2027/",
+   "https://expansion.mx/mundo/2027/01/01/estados-unidos-israel-ataques-iran-enero-2027",
+   "https://expansion.mx/mundo/2027/01/01/cuba-drones-bombardeo-eu-informe-inteligencia",
+   "https://www.elfinanciero.com.mx/mundo/2027/01/01/eu-e-israel-atacan-iran-reportan-explosiones-en-teheran-y-otras-ciudades/",
+   "https://www.elfinanciero.com.mx/mundo/2027/01/01/cuba-reconoce-fabricacion-de-drones-en-instalaciones-bombardeadas-por-eu-solo-son-defensivos/",
+   "https://www.elfinanciero.com.mx/mundo/2027/01/01/trump-mueve-mas-tropas-eu-prepara-segundo-ataque-a-cuba-y-nueva-ofensiva-contra-iran/",
+   "https://www.elfinanciero.com.mx/deportes/2027/01/01/santos-cumplira-el-contrato-de-diogenes-vinicius-tras-tragedia-en-lancha-sera-mantenido/",
+   "https://www.elfinanciero.com.mx/mundo/2027/01/01/eu-acusa-a-cuba-de-adquirir-drones-tras-la-captura-de-maduro-tiene-la-capacidad-de-amenazar/",
+   "https://www.elfinanciero.com.mx/deportes/2027/01/01/muere-arthur-sales-delantero-brasileno-tras-choque-de-cabeza-en-entrenamiento/",
+   "https://www.elfinanciero.com.mx/cdmx/2027/01/01/saca-las-cobijas-cdmx-activa-doble-alerta-por-frio-para-el-sabado-2-de-enero/"
   ],
   "us:ia": [
    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -15956,7 +16007,9 @@
    "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
    "https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html",
    "https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html",
-   "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html"
+   "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+   "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
   ],
   "cn:ia": [
    "https://www.scmp.com/tech/tech-trends/article/3379019/jdcom-throws-lifeline-dreame-protect-suppliers-jobs-and-robot-vacuum-tech",
