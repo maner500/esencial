@@ -982,6 +982,37 @@
   ],
   "us": [
    {
+    "titulo": "Los precios del petróleo podrían subir al reanudar el comercio tras los últimos ataques iraníes",
+    "explicacion": "Tras los recientes ataques en Irán, se anticipa que los precios del crudo experimenten un repunte cuando se reanude la negociación en los mercados. La incertidumbre geopolítica y la posible interrupción del suministro en la región impulsan expectativas de alzas. Los analistas señalan que la reactivación del comercio será clave para determinar la magnitud del movimiento de precios. Mientras tanto, la situación en el terreno sigue siendo volátil, lo que mantiene a los inversores cautelosos ante posibles fluctuaciones adicionales.",
+    "porque": "Los cambios en el precio del petróleo afectan la inflación global y los costos de energía para consumidores y empresas.",
+    "claves": [
+     "petróleo",
+     "precios",
+     "irán",
+     "geopolítica",
+     "mercados"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "The New York Times",
+      "url": "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html"
+     },
+     {
+      "medio": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories"
+     },
+     {
+      "medio": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/02/ai-decision-making-human-oversight.html"
+     }
+    ]
+   },
+   {
     "titulo": "Irán prohíbe carga de petroleros en el Golfo y amenaza puertos tras nuevos ataques",
     "explicacion": "Irán ha anunciado la prohibición de que los buques petroleros carguen en el Golfo Pérsico y sus alrededores, advirtiendo que atacará cualquier puerto que incumpla la directiva. La medida se produce después de los recientes ataques aéreos de EE. UU. e Israel contra objetivos iraníes, que han intensificado la tensión en la región. Las autoridades iraníes también han amenazado con dirigirse contra instalaciones portuarias que intenten cargar petróleo, lo que eleva el riesgo para el transporte marítimo y la seguridad de los suministros energéticos. Estas decisiones podrían afectar los flujos de crudo y los precios internacionales, al generar incertidumbre sobre la disponibilidad de rutas de envío en una zona clave para el comercio mundial del petróleo.",
     "porque": "Afecta la seguridad del transporte de petróleo y puede presionar los precios globales al crear incertidumbre en una zona estratégica.",
@@ -3075,6 +3106,29 @@
   ],
   "cn": [
    {
+    "titulo": "China’s car industry braces for perilous 2027 with no demand spark in sight",
+    "explicacion": "El mercado automotriz chino atraviesa una fase crítica, con la disminución del apoyo gubernamental y el desinterés de los consumidores. Los analistas y funcionarios del sector anticipan que tanto los vehículos eléctricos como los de gasolina mantendrán sus entregas estancadas en 2027, tras una caída de más del 20% el año anterior. La falta de demanda fresca y la competencia de precios hacen que la industria se encuentre en un círculo vicioso de ventas bajas y descuentos agresivos. Esta situación sugiere que la recuperación será lenta y que los fabricantes deberán replantear sus estrategias de precios y productos para intentar reactivar el mercado.",
+    "porque": "Una caída sostenida de la demanda afecta a la producción, empleo y la transición hacia vehículos eléctricos en la mayor economía del mundo.",
+    "claves": [
+     "china",
+     "industria automotriz",
+     "vehículos eléctricos",
+     "demanda",
+     "precios"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/business/china-evs/article/3380064/chinas-car-industry-braces-perilous-2027-no-demand-spark-sight"
+     }
+    ]
+   },
+   {
     "titulo": "La industria robótica de China espera su 'momento ChatGPT' en 2027 con avances de IA",
     "explicacion": "Durante años, el sector robótico chino ha buscado el punto de inflexión en el que la tecnología subyacente alcance una madurez suficiente para ser adoptada masivamente y generar valor económico, similar al impacto que tuvo el chatbot ChatGPT de OpenAI a finales de 2022. Según figuras destacadas del ámbito tecnológico, ese momento podría llegar este año, impulsado por avances recientes en inteligencia artificial. Wang Xingxing, fundador de una de las empresas líderes en robots humanoides, ha señalado que la combinación de IA avanzada y robótica podría transformar tanto la producción industrial como los servicios domésticos, acelerando la integración de robots en la vida cotidiana. Este desarrollo sugiere una nueva fase de crecimiento para la industria, con potenciales inversiones y colaboraciones internacionales.",
     "porque": "Marca un posible salto de adopción masiva que puede impulsar la productividad y crear nuevos mercados para la robótica china.",
@@ -4294,103 +4348,60 @@
       "url": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html"
      }
     ]
-   },
-   {
-    "titulo": "Huawei y Seres impulsan IA en la fabricación de coches en China",
-    "explicacion": "En Chongqing, la fábrica conjunta de Seres Group y Huawei Technologies está incorporando inteligencia artificial y robótica para modernizar la producción y el uso de los vehículos. La inversión supera los 12,5 mil millones de yuanes, lo que refleja el compromiso de ambas compañías con la transformación digital del sector automotriz. La iniciativa busca mejorar la eficiencia de la línea de montaje y ofrecer funciones avanzadas en los coches, como asistencia al conductor y personalización basada en datos. Este proyecto forma parte de la estrategia china de aprovechar \"nuevas fuerzas productivas\" para actualizar su base industrial y posicionarse en el mercado global de vehículos inteligentes.",
-    "porque": "Demuestra cómo la IA está cambiando la industria automotriz y muestra la capacidad de inversión de China en tecnología avanzada.",
-    "claves": [
-     "huawei",
-     "seres",
-     "inteligencia artificial",
-     "automotriz",
-     "china",
-     "inversión"
-    ],
-    "temas": [
-     "ia",
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global"
-     }
-    ]
-   },
-   {
-    "titulo": "China eleva el perfil del sector inmobiliario en su plan económico",
-    "explicacion": "En la reciente conferencia de trabajo económico central, China reubicó el sector inmobiliario dentro de la sección de transformación económica, señalando una mayor prioridad. Se propone un nuevo modelo de desarrollo inmobiliario, con medidas para gestionar la oferta, reducir inventarios y estabilizar el mercado. Este cambio de ubicación en el documento de política indica una intención de impulsar el sector sin depender de estímulos masivos, buscando una recuperación más estructural y sostenible.",
-    "porque": "Muestra una reorientación de la política que puede influir en la actividad del mercado de viviendas y la estabilidad macroeconómica.",
-    "claves": [
-     "china",
-     "inmobiliario",
-     "política",
-     "transformación económica",
-     "mercado"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/opinion/china-opinion/article/3379073/china-raising-property-sectors-profile-dont-expect-more-stimulus"
-     }
-    ]
-   },
-   {
-    "titulo": "Fabricantes extranjeros luchan por recuperar terreno en el mercado de vehículos eléctricos de China",
-    "explicacion": "Toyota, BMW y otras marcas internacionales están invirtiendo miles de millones en nuevas tecnologías para volver a competir en el exigente mercado de vehículos eléctricos chino. Aunque algunos modelos eléctricos empiezan a mejorar sus ventas, los fabricantes extranjeros enfrentan riesgos crecientes de que sus costosas inversiones no generen los retornos esperados, según funcionarios de la industria. La competencia con los rivales locales, que dominan la cadena de suministro y la innovación, intensifica el desafío.",
-    "porque": "Determina la capacidad de las marcas globales para mantenerse relevantes en el mayor mercado de EV del mundo.",
-    "claves": [
-     "china",
-     "ev",
-     "fabricantes extranjeros",
-     "inversión",
-     "competencia"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "South China Morning Post",
-      "url": "https://www.scmp.com/business/china-evs/article/3378434/foreign-marques-are-gaining-ground-chinas-ev-war-can-costly-comeback-last"
-     }
-    ]
-   },
-   {
-    "titulo": "China advierte de caos económico global por la ley de chips de EE.UU.",
-    "explicacion": "El gobierno chino ha alertado que la reciente legislación estadounidense sobre chips podría desencadenar una gran guerra comercial y agravar la inestabilidad económica mundial. Según declaraciones, la medida podría provocar tensiones comerciales a gran escala, afectando a múltiples sectores y cadenas de suministro internacionales.",
-    "porque": "Una guerra comercial de este tipo podría impactar la producción y los precios de tecnologías clave a nivel global.",
-    "claves": [
-     "china",
-     "chips",
-     "ley eeuu",
-     "guerra comercial",
-     "economía"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": true,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-     }
-    ]
    }
   ],
   "de": [
+   {
+    "titulo": "Alerta por posibles precios altos de energía y nuevo techo al precio del combustible",
+    "explicacion": "Tras los recientes ataques al Irán, autoridades alemanas advierten de un posible nuevo choque en los precios de la energía y de un aumento continuo del combustible. La ministra Reiche busca una rápida coordinación con los socios de la UE para mitigar el impacto. Paralelamente, el gobierno ha descartado el \"tankrabatt\" y ha anunciado que el 6 de enero entrará en vigor un techo al precio de la gasolina, aunque advierte que las expectativas de los conductores deben mantenerse moderadas.",
+    "porque": "Los precios de la energía afectan al consumo y a la inflación, y la medida del techo busca proteger a los usuarios de combustibles.",
+    "claves": [
+     "energia",
+     "precios",
+     "reiche",
+     "ue",
+     "precio del combustible"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/iran-usa-israel-energiepreise-sorge-100.html"
+     },
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Debate sobre una posible impuesto a robots mientras Alemania persigue liderazgo en IA",
+    "explicacion": "La ministra de Economía, Reiche, ha anunciado la intención de convertir a Alemania en el principal centro de inteligencia artificial para 2030. En este contexto, expertos discuten la conveniencia de introducir un impuesto a la automatización y a los robots, una medida que podría financiar la innovación pero también generar dudas sobre su efecto en la competitividad del sector. El debate se centra en equilibrar el impulso al crecimiento de la IA con la carga fiscal a la automatización.",
+    "porque": "Un impuesto a los robots podría influir en la inversión en IA y en la velocidad de adopción tecnológica en la industria.",
+    "claves": [
+     "reiche",
+     "ia",
+     "robot",
+     "impuesto",
+     "automatizacion"
+    ],
+    "temas": [
+     "economia",
+     "ia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html"
+     }
+    ]
+   },
    {
     "titulo": "Aumento del salario mínimo a 14,60 euros en Alemania",
     "explicacion": "Desde la medianoche, el salario mínimo en Alemania pasó de 13,90 a 14,60 euros por hora. La medida afecta a todos los sectores, pero el comercio minorista es el que más emplea a trabajadores con este sueldo, por lo que ha generado críticas y debates sobre su impacto en los precios y la competitividad. Se espera que la subida impulse el poder adquisitivo de los empleados con menores ingresos, aunque también podría presionar a las pequeñas empresas a ajustar sus costes laborales. La medida forma parte de la política salarial del gobierno para reducir la desigualdad y responder a la inflación.",
@@ -4809,6 +4820,81 @@
    }
   ],
   "fr": [
+   {
+    "titulo": "Cancelaciones masivas de vuelos en Oriente Medio tras los ataques EE‑UU‑Israel",
+    "explicacion": "El sábado 2 de enero se registraron miles de cancelaciones y retrasos de vuelos en la zona del Golfo, afectando gravemente a los principales hubs de Dubai, Doha y Abu Dabi. Los aviones fueron desviados o suspendidos después de los recientes bombardeos estadounidenses e israelíes en Irán, que ya habían provocado cierres parciales del espacio aéreo. Las aerolíneas europeas, como Air France, también suspendieron rutas hacia y desde varios países de la región, incrementando la incertidumbre para viajeros y operadores. La situación agrava la presión sobre los aeropuertos que intentan recuperarse de interrupciones anteriores.",
+    "porque": "Impacta la conectividad global y la rentabilidad de las aerolíneas del Oriente Medio.",
+    "claves": [
+     "dubai",
+     "doha",
+     "abu dhabi",
+     "air france",
+     "tráfico aéreo"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/02/les-frappes-americano-isaeliennes-causent-de-nouvelles-perturbations-majeures-du-trafic-aerien-au-moyen-orient_6827487_3234.html"
+     },
+     {
+      "medio": "France Info",
+      "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html#xtor=RSS-3-%5Beconomie%5D"
+     }
+    ]
+   },
+   {
+    "titulo": "Construcción de superordenador de IA en Bessé-sur-Braye enfrenta protestas medioambientales",
+    "explicacion": "En el municipio de Bessé-sur-Braye, al sur del Mans, continúa la obra del centro de cálculo de alta densidad de la empresa francesa Eclairion, iniciada en julio. Un colectivo ambiental ha interpuesto una demanda, alegando que el proyecto consume grandes volúmenes de agua y genera riesgos ecológicos. Los activistas señalan que la infraestructura está destinada a soportar cargas de trabajo de inteligencia artificial, lo que incrementa la demanda energética y de recursos hídricos. La controversia pone de relieve el conflicto entre el desarrollo tecnológico avanzado y la sostenibilidad local.",
+    "porque": "Muestra la tensión entre la expansión de la IA y la protección ambiental.",
+    "claves": [
+     "eclairion",
+     "superordenador",
+     "ia",
+     "agua",
+     "protestas"
+    ],
+    "temas": [
+     "economia",
+     "ia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/02/dans-la-sarthe-le-chantier-d-un-supercalculateur-d-ia-conteste-par-des-militants-environnementaux_6827483_3234.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Fabricantes chinos de smartphones pierden cuota en Europa por el encarecimiento de chips",
+    "explicacion": "Empresas como Xiaomi y Oppo están viendo reducida su participación en el mercado europeo, una tendencia atribuida al fuerte aumento de los precios de los chips de memoria. La escasez y el encarecimiento de estos componentes se intensifican con la creciente demanda de centros de datos que alimentan aplicaciones de inteligencia artificial. Como consecuencia, los fabricantes chinos enfrentan mayores costes de producción y dificultades para competir con marcas locales, lo que se traduce en una caída de sus ventas en el Viejo Continente.",
+    "porque": "Refleja cómo la demanda de IA afecta a la cadena de suministro de dispositivos móviles.",
+    "claves": [
+     "xiaomi",
+     "oppo",
+     "chips",
+     "memoria",
+     "inteligencia artificial"
+    ],
+    "temas": [
+     "economia",
+     "ia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/02/les-fabricants-chinois-de-smartphones-voient-leurs-positions-s-eroder-en-europe_6827469_3234.html"
+     }
+    ]
+   },
    {
     "titulo": "Reapertura del RER B en el sur de París tras incendio",
     "explicacion": "Después de catorce días sin servicio entre Antony y Le Guichet, la línea B del RER vuelve a operar el sábado por la mañana. Yann Gérard, director del RER B, anunció a los medios que el tren reanudará su funcionamiento con un servicio normal. La interrupción se debió a un incendio que obligó a suspender el tráfico durante dos semanas. La reanudación permitirá a los usuarios retomar sus desplazamientos habituales en la zona sur de París, aliviando la congestión y la incomodidad generada por la falta de trenes.",
@@ -6046,54 +6132,170 @@
       "url": "https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-quel-bilan-pour-l-annee-2026-et-quelles-perspectives_8340188.html#xtor=RSS-3-%5Beconomie%5D"
      }
     ]
-   },
-   {
-    "titulo": "El alto precio de la gasolina obliga a cambiar o rechazar el trabajo",
-    "explicacion": "Los precios de la gasolina se han disparado desde la guerra en Irán, lo que encarece los desplazamientos diarios al trabajo. Para muchos trabajadores, el coste del combustible reduce significativamente sus ingresos netos, ya que gran parte del salario se destina al combustible. Esta situación también dificulta la búsqueda de empleo, pues los puestos más lejanos se vuelven económicamente inviables. Como consecuencia, algunas personas optan por cambiar de empleo a uno más cercano o incluso rechazan ofertas laborales que impliquen largos desplazamientos. El aumento del precio del combustible está, por tanto, afectando tanto la movilidad laboral como la capacidad de acceso al empleo.",
-    "porque": "Impacta directamente en los ingresos de los trabajadores y limita su acceso a oportunidades laborales.",
-    "claves": [
-     "precio gasolina",
-     "coste combustible",
-     "empleo",
-     "movilidad laboral"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Alpine retira del mercado los modelos eléctricos A390 por riesgo de incendio",
-    "explicacion": "Alpine ha iniciado una campaña de recall de sus vehículos eléctricos A390, que llevan un año en el mercado. La medida se debe a la detección de un riesgo de incendio en el modelo, lo que ha obligado a detener su venta y a retirar los coches afectados. Los propietarios deberán llevar sus vehículos a los centros autorizados para la inspección y reparación. Esta retirada afecta a la gama de lujo de la marca y pone de relieve los desafíos de seguridad que pueden presentar los automóviles eléctricos, especialmente en sus primeras fases de comercialización.",
-    "porque": "El recall afecta la confianza del consumidor en los coches eléctricos y genera costes para la empresa.",
-    "claves": [
-     "alpine",
-     "a390",
-     "coche eléctrico",
-     "recall",
-     "riesgo incendio"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
    }
   ],
   "it": [
+   {
+    "titulo": "Bankitalia: la herencia favorece a los jóvenes pero supera al gasto en educación",
+    "explicacion": "El Banco Central de Italia señala que el patrimonio transferido entre generaciones puede mantener ventajas familiares incluso cuando los niveles de estudio son iguales. Sin embargo, el peso de esas transferencias supera al gasto público destinado a la educación. La medida sugiere que la riqueza heredada sigue siendo un factor determinante en la movilidad social, mientras que la inversión en educación no crece al mismo ritmo. Este desequilibrio plantea preguntas sobre la equidad y la efectividad de las políticas de apoyo a los jóvenes.",
+    "porque": "Importa porque muestra cómo la riqueza heredada puede influir más que la educación en la igualdad de oportunidades.",
+    "claves": [
+     "bankitalia",
+     "herencia",
+     "jóvenes",
+     "educación",
+     "patrimonio"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/02/bankitalia-leredita-aiuta-i-piu-giovani-ma-pesa-piu-dellistruzione_b7a54a74-144b-4274-a231-ed040e6a9be9.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Nuevas normas para los bonificos instantáneos: alerta por fraudes 14 veces más frecuentes",
+    "explicacion": "A partir del 9 de enero entran en vigor reglas más estrictas para los pagos instantáneos. Según la asociación Adusbef, la incidencia de fraudes en estos sistemas es catorce veces mayor que en los métodos tradicionales. Las autoridades advierten a los usuarios que revisen cuidadosamente los destinatarios y utilicen medidas de seguridad adicionales. El objetivo es reducir el riesgo de estafas y proteger a los consumidores en un entorno de pagos cada vez más digitalizado.",
+    "porque": "Es relevante porque los usuarios deben estar alerta ante un riesgo de fraude mucho mayor en los pagos instantáneos.",
+    "claves": [
+     "bonificos instantáneos",
+     "fraude",
+     "normas",
+     "adusbef",
+     "seguridad"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/02/dal-9-gennaio-le-nuove-regole-sui-bonifici-istantanei-occhio-alle-truffe_a6a4e417-d873-4cc8-897c-e95399759c58.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Cgia prevé que en 2026 Enna, Ragusa y Lecce liderarán el crecimiento y en 2027 será Trieste, Reggio Emilia y Milán",
+    "explicacion": "El informe de la Cámara de Gestión e Innovación Agraria (Cgia) indica que en 2026 las provincias de Enna, Ragusa y Lecce fueron las principales impulsoras del crecimiento económico del país. Para 2027, la proyección señala a Trieste, Reggio Emilia y Milán como los nuevos motores de expansión. Estos cambios reflejan la dinámica regional y la capacidad de ciertas áreas para atraer inversión y generar empleo, lo que afecta la distribución del desarrollo nacional.",
+    "porque": "Muestra cómo el crecimiento económico se desplaza entre regiones, influyendo en políticas de inversión y empleo.",
+    "claves": [
+     "cgia",
+     "crecimiento",
+     "regiones",
+     "2026",
+     "2027"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/02/cgia-nel-2026-enna-ragusa-e-lecce-hanno-trainato-la-crescita-del_56e8d6d3-31cb-41cb-a81e-df8b9ee9b96d.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Assolombarda impulsa la competitividad con Ferraris DG",
+    "explicacion": "La asociación empresarial Assolombarda ha destacado la labor de Ferraris DG, subrayando su enfoque en la innovación y la apertura internacional. Según Biffi, el objetivo principal es mejorar la competitividad de la región y aumentar la atracción de inversiones y talento. Se busca posicionar al territorio como un polo de desarrollo tecnológico y empresarial, fomentando la colaboración entre empresas locales y extranjeras. La iniciativa pretende crear un entorno favorable para el crecimiento de nuevas actividades y la modernización de los sectores tradicionales. Todo ello con la intención de reforzar la imagen del norte de Italia como referente de innovación.",
+    "porque": "Mejora la competitividad regional y atrae inversiones.",
+    "claves": [
+     "assolombarda",
+     "ferraris dg",
+     "innovación",
+     "competitividad",
+     "atracción internacional"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/02/assolombarda-ferraris-dg-nel-segno-di-innovazione-e-apertura-internazionale_2c235e7a-73f0-4356-981a-bb507d776987.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Ita Airways suspende vuelos a Israel y mantiene cierres a Riad y Dubái",
+    "explicacion": "Ita Airways ha anunciado la suspensión de sus vuelos a Israel hasta el 4 de enero, extendiendo la medida también a los vuelos programados desde Tel Aviv para el 5 de enero. Además, la aerolínea mantiene sin operar los trayectos hacia Riad y Dubái, sin especificar una fecha de reanudación. La decisión afecta tanto a pasajeros como a la operatividad de la compañía, que deberá reorganizar su agenda de vuelos y gestionar las reservas afectadas. La medida se produce en un contexto de tensiones internacionales que inciden en la conectividad aérea.",
+    "porque": "Impacta la conectividad aérea y la planificación de viajes.",
+    "claves": [
+     "ita airways",
+     "vuelos",
+     "israel",
+     "riad",
+     "dubái"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/02/ita-airways-sospende-voli-per-israele-fino-al-4-gennaio_3faab8f3-fcfb-45ab-ab12-b6bc49178801.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Inician los saldos de invierno, prueba clave para el consumo 2027",
+    "explicacion": "El martes 5 de enero arranca la temporada de saldos de invierno, marcando el primer gran indicador del comportamiento de gasto de las familias italianas para el año 2027. La campaña de rebajas, que se anticipa en tres días en la zona de la Valle, permitirá observar la respuesta del mercado ante los precios reducidos y la disposición de los consumidores a comprar. Este periodo es crucial para los minoristas, que esperan alcanzar hasta 6 mil millones de euros en ventas, y sirve como termómetro de la confianza económica de los hogares.",
+    "porque": "Indica la salud del consumo familiar y la confianza económica.",
+    "claves": [
+     "saldos",
+     "invierno",
+     "consumo",
+     "familias italianas",
+     "ventas"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "Il Sole 24 Ore",
+      "url": "https://www.ilsole24ore.com/art/saldi-via-affari-fino-6-miliardi-cenone-piu-caro-10-cento-AJ1FJK2C"
+     }
+    ]
+   },
+   {
+    "titulo": "Costa Edutainment destina 50 millones para comprar parques de atracciones",
+    "explicacion": "El empresario Beppe Costa anunció que su grupo, Costa Edutainment, invertirá 50 millones de euros para adquirir entre cuatro y cinco parques de atracciones antes de 2028. Además, junto a la compañía Opera, destinará 30 millones a la creación de un polo cultural en San Gimignano. Estas inversiones buscan ampliar la oferta de ocio y cultura del grupo, diversificando su cartera y reforzando su presencia en el sector del entretenimiento en Italia. La estrategia incluye tanto la expansión de parques temáticos como el desarrollo de proyectos culturales, lo que podría generar empleo y atraer turismo a la región.",
+    "porque": "Amplía la presencia de Costa Edutainment en el sector del ocio y cultura, potencialmente generando empleo y turismo.",
+    "claves": [
+     "costa edutainment",
+     "parques de atracciones",
+     "inversión",
+     "san gimignano",
+     "cultura"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "Il Sole 24 Ore",
+      "url": "https://www.ilsole24ore.com/art/costa-edutainment-tavolo-50-milioni-acquisire-parchi-divertimenti-AJg9o5tC"
+     }
+    ]
+   },
    {
     "titulo": "Confirman deducciones para reformas y bonificaciones en 2027",
     "explicacion": "El Gobierno ha ratificado las deducciones fiscales para obras de reforma y los incentivos para la compra de muebles en el marco de la normativa de 2027. Estas medidas permiten a los propietarios reducir su carga impositiva al realizar mejoras en sus viviendas y adquirir mobiliario nuevo. La confirmación de estos beneficios busca estimular el sector de la construcción y el comercio de muebles, generando actividad económica adicional. Además, se espera que la mayor inversión en el parque inmobiliario contribuya a la modernización del parque de viviendas. La medida se enmarca dentro de un paquete más amplio de estímulos al consumo interno.",
@@ -7020,78 +7222,59 @@
       "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/dal-1-gennaio-obbligo-telelettura-per-riscaldamento-centralizzato-condomini_ed943286-de6f-4818-a8c3-234b316e9bed.html"
      }
     ]
-   },
-   {
-    "titulo": "Nuevas normas para bancos extra UE en Italia obligan a abrir sucursal",
-    "explicacion": "A partir de enero, los bancos de fuera de la Unión Europea que operen en Italia deberán establecer una sucursal local. La medida responde a la normativa europea y a los requisitos de liquidez impuestos por el Banco de Italia, con el objetivo de reforzar la supervisión y la estabilidad del sistema financiero italiano. Los bancos tendrán que cumplir con normas más estrictas de capital y reservas, lo que podría afectar su presencia y estrategia en el país.",
-    "porque": "Busca mayor control y solidez del sector bancario italiano.",
-    "claves": [
-     "bancos",
-     "italia",
-     "normas europeas",
-     "liquidez",
-     "bankitalia"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": true,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/da-gennaio-nuove-norme-per-banche-extra-ue-in-italia-dovranno-aprire-una_d51dbbf9-e349-412a-8afe-5645bf148609.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Cgia: disminuye número de empresas en dificultad, pero la usura persiste",
-    "explicacion": "En junio se registraron más de 115.000 empresas en situación de insolvencia, lo que representa un aumento del 5,3 % respecto al año anterior. A pesar de la caída de la morosidad, los préstamos bancarios siguen en alza, lo que indica que el problema del sobreendeudamiento y la usura no se ha resuelto. La Cámara de Garantía de Inversiones Agrarias (Cgia) advierte que, aunque menos compañías están en crisis, el riesgo de prácticas usureras sigue presente.",
-    "porque": "La usura afecta la salud financiera de las empresas y la confianza en el crédito bancario.",
-    "claves": [
-     "cgia",
-     "empresas",
-     "usura",
-     "préstamos bancarios",
-     "insolvencia"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/cgia-meno-imprese-in-sofferenza-ma-il-problema-usura-non-e-superato_86cbe7d4-6ba9-44f8-a4be-e4b242869689.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Cia: precios de los cítricos se quintuplican de la cosecha a la mesa",
-    "explicacion": "Los precios de los cítricos, como naranjas y clementinas, han aumentado cinco veces desde el campo hasta el consumidor final. Mientras los agricultores enfrentan precios de venta cada vez más bajos, los consumidores ven un fuerte encarecimiento en los supermercados. Esta disparidad refleja problemas en la cadena de suministro y la presión sobre los productores para absorber costos crecientes.",
-    "porque": "Impacta tanto a agricultores como a consumidores, señalando tensiones en la cadena agroalimentaria.",
-    "claves": [
-     "cía",
-     "cítricos",
-     "precios",
-     "agricultores",
-     "cadena de suministro"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/cia-sos-agrumi-dal-campo-alla-tavola-i-prezzi-salgono-di-cinque_ed8a1dff-0906-4d58-aa0d-81e27e4441e0.html"
-     }
-    ]
    }
   ],
   "gb": [
+   {
+    "titulo": "El conflicto en Oriente Medio podría acercar al mundo a una recesión, advierte Mohamed El‑Erian",
+    "explicacion": "El economista Mohamed El‑Erian ha alertado de que la escalada reciente entre EE. UU., Israel e Irán podría encarecer la energía y elevar los tipos hipotecarios. Según sus palabras, el aumento de los precios del petróleo y del gas sería \"casi inevitable\" si la tensión persiste, lo que a su vez presionaría a los bancos a subir las tasas de interés de los créditos hipotecarios. Estas dinámicas podrían reducir el consumo de los hogares y frenar la inversión empresarial, incrementando el riesgo de una desaceleración global. El mensaje subraya la interconexión entre la geopolítica y la estabilidad macroeconómica.",
+    "porque": "Un encarecimiento de la energía y de los créditos hipotecarios afecta a consumidores y empresas, aumentando la probabilidad de una recesión global.",
+    "claves": [
+     "oriente medio",
+     "energía",
+     "hipotecas",
+     "recesión",
+     "mohamed el‑erian"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "medio": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "El Banco de Inglaterra enfrenta su mayor prueba de credibilidad entre los G7, advierten ex‑funcionarios",
+    "explicacion": "Cuatro ex‑responsables del Banco de Inglaterra han advertido que la institución está bajo la mayor presión de credibilidad entre los bancos centrales del G7. Señalan que la lucha contra la inflación es delicada, con previsiones que sitúan la tasa de inflación alrededor del 5 % para el próximo año. Además, el conflicto en Oriente Medio está generando incertidumbre en la economía global, lo que complica aún más la tarea del banco. Los analistas de la City y Wall Street están divididos entre un crecimiento estable y un posible aterrizaje brusco, lo que pone en relieve la importancia de la política monetaria británica.",
+    "porque": "La inflación alta y la incertidumbre externa ponen en riesgo la confianza en la política monetaria del Reino Unido, lo que puede afectar la estabilidad económica del país.",
+    "claves": [
+     "banco de inglaterra",
+     "inflación",
+     "credibilidad",
+     "g7",
+     "oriente medio"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "The Guardian",
+      "url": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation"
+     }
+    ]
+   },
    {
     "titulo": "Las facturas de energía suben para millones tras un aumento del 26% del techo de precios",
     "explicacion": "Los costos de gas y electricidad están aumentando a medida que el clima se vuelve más frío, lo que eleva la carga económica de los hogares. El límite máximo que pueden pagar los consumidores se ha incrementado un 26%, lo que se traduce en facturas más altas para millones de personas. Para mitigar el impacto, el gobierno ha anunciado un pago único de 100 libras para 20 millones de hogares. Esta medida busca aliviar la presión financiera mientras se mantiene el suministro energético durante la temporada de frío.",
@@ -7408,6 +7591,30 @@
    }
   ],
   "ar": [
+   {
+    "titulo": "India inicia perforación de litio en Catamarca y busca socios en yacimientos argentinos",
+    "explicacion": "Documentos del Parlamento indio muestran que India ha comenzado a perforar en el proyecto de litio de Catamarca, y está realizando gestiones para participar en proyectos similares en Salta y Jujuy. El gobierno asiático ha destinado 25,7 millones de dólares a la exploración de estos recursos con el objetivo de asegurar el suministro de litio necesario para su creciente industria de baterías y vehículos eléctricos. La iniciativa también pretende incentivar a las compañías petroleras indias a invertir en más yacimientos mineros argentinos, diversificando su cartera de energía. Esta acción refuerza la presencia de India en la cadena de valor del litio, un recurso clave para la transición energética global.",
+    "porque": "Garantiza el acceso a litio, esencial para baterías y vehículos eléctricos, y fortalece la posición de India en la cadena de suministro de energía limpia.",
+    "claves": [
+     "india",
+     "litio",
+     "catamarca",
+     "baterías",
+     "vehículos eléctricos",
+     "minería"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/energia-y-mineria/india-avanza-litio-argentino-empezo-perforar-catamarca-impulsa-petroleras-entrar-yacimientos_0_16maHNfGG6.html"
+     }
+    ]
+   },
    {
     "titulo": "Empresarios pronostican crecimiento y dificultades sectoriales para 2027",
     "explicacion": "Los líderes de la industria, el comercio, la agricultura, la construcción y la banca han evaluado el año 2026, destacando una mayor estabilidad macroeconómica pero una actividad desigual entre sectores. Mientras algunos anticipan expansión, otros señalan retos persistentes que podrían afectar sus resultados. Los empresarios subrayan la necesidad de políticas que favorezcan la inversión y la competitividad para impulsar el crecimiento esperado en 2027. Asimismo, resaltan la importancia de atender los reclamos pendientes que surgieron durante el último año para evitar mayores tensiones en la economía.",
@@ -9580,170 +9787,78 @@
       "url": "https://www.infobae.com/economia/2026/12/26/ingresos-formales-quienes-ganaron-y-quienes-perdieron-en-tres-anos-de-gobierno-de-milei/"
      }
     ]
-   },
-   {
-    "titulo": "Mercado descarta nueva emisión externa de deuda argentina para 2027",
-    "explicacion": "El riesgo país de Argentina ronda los 800 puntos y el Estado enfrenta vencimientos cercanos a 30.000 millones de dólares. Ante esta presión, el gobierno buscará financiarse mediante swaps, recursos de organismos internacionales y otras alternativas, especialmente durante un año electoral con alta volatilidad cambiaria. La falta de confianza del mercado en una nueva emisión externa sugiere que los inversores prefieren instrumentos menos riesgosos y que el país necesita reforzar su posición financiera sin recurrir a nuevos bonos en el exterior. Esta estrategia refleja la dificultad de acceder a financiamiento externo bajo condiciones de alta incertidumbre.",
-    "porque": "Indica la dificultad de Argentina para obtener financiamiento externo y la presión sobre su balanza de pagos.",
-    "claves": [
-     "argentina",
-     "riesgo país",
-     "deuda externa",
-     "swaps",
-     "financiamiento"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": true,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/26/la-ventana-que-se-cerro-por-que-el-mercado-descarta-que-la-argentina-vuelva-a-emitir-deuda-en-el-exterior-en-2027/"
-     }
-    ]
-   },
-   {
-    "titulo": "Gobierno evalúa recompra de deuda para reducir riesgo país",
-    "explicacion": "El ministro de Economía, Luis Caputo, anunció que se está estudiando una posible recompra de deuda, aunque no dio detalles sobre el tamaño de la operación. Analistas opinan que la medida podría contribuir a bajar el riesgo país, al retirar bonos del mercado y mejorar la percepción de solvencia. Sin embargo, también se plantea que la recompra podría servir para generar expectativas positivas y sostener el precio de los bonos existentes, sin que se conozcan los costos ni los recursos disponibles. La iniciativa muestra la búsqueda de herramientas para estabilizar la deuda en un contexto de alta incertidumbre financiera.",
-    "porque": "Podría mejorar la percepción de riesgo y estabilizar los precios de los bonos argentinos.",
-    "claves": [
-     "recompra de deuda",
-     "riesgo país",
-     "luis caputo",
-     "bonos",
-     "finanzas"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/26/que-hay-detras-de-la-recompra-de-deuda-que-evalua-el-gobierno-las-cifras-en-juego-y-la-incognita-sobre-el-financiamiento/"
-     }
-    ]
-   },
-   {
-    "titulo": "Total Factor Productivity, el nuevo indicador de la gestión de Milei",
-    "explicacion": "El presidente Javier Milei presentó el índice de Productividad Total de los Factores (TFP) ante líderes internacionales y empresarios, destacándolo como una medida clave para evaluar la economía. El TFP permite diferenciar entre producir más cantidad y producir de manera más eficiente, ofreciendo una visión más profunda del desempeño productivo del país. Milei lo utilizó para defender los resultados de su gestión, argumentando que el indicador muestra mejoras estructurales más allá del crecimiento del PIB. Este enfoque busca reforzar la narrativa de reformas económicas y eficiencia productiva.",
-    "porque": "Resalta un indicador que puede cambiar la forma en que se evalúa la economía argentina.",
-    "claves": [
-     "productividad total de los factores",
-     "tfp",
-     "javier milei",
-     "indicador económico",
-     "eficiencia"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/26/total-factor-productivity-que-es-y-que-mide-el-nuevo-indice-preferido-de-javier-milei-para-seguir-la-evolucion-de-la-economia/"
-     }
-    ]
-   },
-   {
-    "titulo": "Recuperación de fin de año de los activos argentinos",
-    "explicacion": "El índice bursátil Merval subió un 2,4% y los bonos en dólares continuaron sus ganancias, mientras el riesgo país descendió a 791 puntos. Además, las reservas del Banco Central alcanzaron su nivel más alto desde 2019, lo que indica una mayor solidez financiera. Estos indicadores reflejan una tendencia positiva en los mercados locales después de la caída de noviembre, impulsada por la reducción de la brecha cambiaria y la confianza de los inversores. La combinación de mayor liquidez y menor percepción de riesgo favorece la recuperación de los activos financieros en Argentina.",
-    "porque": "Muestra una mejora en la estabilidad macroeconómica y atrae inversión extranjera.",
-    "claves": [
-     "merval",
-     "bonos en dólares",
-     "riesgo país",
-     "reservas bancarias",
-     "recuperación"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/26/semana-financiera-los-activos-argentinos-consolidaron-una-recuperacion-de-fin-de-ano/"
-     }
-    ]
-   },
-   {
-    "titulo": "Necesidad de reglas para los ingresos del petróleo, gas, litio y cobre",
-    "explicacion": "El potencial exportador de Argentina en sectores como el petróleo, el gas natural licuado, el litio y el cobre requiere la implementación de normas que eviten que los ingresos extraordinarios generen inflación, gasto político desmedido y distorsiones económicas. Sin un marco regulatorio adecuado, los recursos provenientes de estos commodities podrían traducirse en presiones inflacionarias y en una mala asignación del capital público. La propuesta subraya la importancia de gestionar de forma prudente los recursos naturales para mantener la estabilidad macroeconómica y fomentar un desarrollo sostenible.",
-    "porque": "Previene que los recursos naturales provoquen inflación y malgaste fiscal.",
-    "claves": [
-     "petróleo",
-     "gas natural licuado",
-     "litio",
-     "cobre",
-     "regulación ingresos"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/opinion/2026/12/26/the-alaska-dividend-que-deberia-hacer-la-argentina-con-los-dolares-del-petroleo-y-la-mineria/"
-     }
-    ]
-   },
-   {
-    "titulo": "Factores que impulsaron el rebote navideño de los activos argentinos",
-    "explicacion": "Durante las dos últimas semanas, los activos argentinos recuperaron terreno tras la caída de noviembre. La brecha cambiaria se redujo del 14% al 8%, lo que mejoró la percepción de riesgo y atrajo a inversores internacionales hacia los bonos locales. Esta demanda externa, junto con la mejora en la cotización del peso y la estabilidad de los precios internacionales de commodities, contribuyó al repunte de los mercados financieros. El rebote se consolidó en un contexto de mayor confianza y expectativas de estabilidad macroeconómica para el cierre del año.",
-    "porque": "Indica una mayor confianza de los inversores y una posible estabilización del tipo de cambio.",
-    "claves": [
-     "brecha cambiaria",
-     "bonos argentinos",
-     "demanda internacional",
-     "rebote navideño",
-     "activos"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/opinion/2026/12/26/los-cinco-disparadores-del-rebote-navideno-de-los-activos-argentinos/"
-     }
-    ]
-   },
-   {
-    "titulo": "Previsibilidad regulatoria impulsa valor de proyectos de inversión",
-    "explicacion": "Según la fuente, una mayor previsibilidad en la normativa entre gobiernos reduciría la tasa de descuento que aplican las empresas a sus proyectos. Al bajar esa tasa, el valor presente neto de las inversiones aumentaría, haciendo más atractivas las oportunidades de negocio. En contraste, la incertidumbre actual mantiene una actitud de \"wait and see\" que frena la puesta en marcha de nuevos proyectos. Este efecto se traduce en una mayor disposición de capital privado a invertir cuando el entorno regulatorio es estable y predecible.",
-    "porque": "Porque la estabilidad normativa mejora la rentabilidad esperada de las inversiones y favorece la actividad económica.",
-    "claves": [
-     "inversión",
-     "regulación",
-     "tasa de descuento",
-     "valor presente neto",
-     "empresas"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/opinion/2026/12/26/proyectos-de-inversion-tenemos-todo-para-que-vengan-menos-lo-unico-que-el-capital-no-perdona/"
-     }
-    ]
    }
   ],
   "jp": [
+   {
+    "titulo": "Hormuz shipping halts again as attacks on Iran reignite risk",
+    "explicacion": "Estados Unidos ha dejado de ofrecer apoyo de seguridad a los buques que intentan cruzar el estrecho de Hormuz, una vía clave para el transporte de petróleo. La medida se produce tras una serie de ataques que han vuelto a encender la tensión en la zona. Sin la protección militar, los operadores navales enfrentan mayores riesgos de incidentes y retrasos, lo que podría afectar la continuidad del flujo de crudo hacia los mercados internacionales. La decisión refleja la creciente incertidumbre en la región y la dificultad de mantener rutas seguras en medio de conflictos.",
+    "porque": "El estrecho de Hormuz es una de las rutas más importantes para el petróleo mundial; cualquier interrupción repercute en los precios y la disponibilidad del combustible.",
+    "claves": [
+     "hormuz",
+     "transporte marítimo",
+     "petróleo",
+     "eeuu",
+     "seguridad"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2027/01/02/economy/hormuz-shipping-halts-iran-us-attacks/"
+     }
+    ]
+   },
+   {
+    "titulo": "Takaichi urges diplomacy as U.S.-Israeli strikes on Iran threaten energy supplies",
+    "explicacion": "El primer ministro japonés, Takaichi, ha llamado a la diplomacia tras los recientes ataques conjuntos de EE.UU. e Israel contra Irán, que podrían comprometer el suministro energético. Destacó que la paz y la estabilidad en Oriente Medio son esenciales para la seguridad energética de Japón, país altamente dependiente de importaciones de petróleo y gas. La advertencia subraya la preocupación de Tokio por posibles interrupciones en los flujos de energía y la necesidad de buscar soluciones políticas en lugar de militares.",
+    "porque": "Japón depende en gran medida de la energía importada; cualquier conflicto que afecte al suministro puede impactar su economía.",
+    "claves": [
+     "takaichi",
+     "diplomacia",
+     "energía",
+     "japón",
+     "oriente medio"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2027/01/02/japan/politics/japan-takaichi-us-israel-iran-attacks/"
+     }
+    ]
+   },
+   {
+    "titulo": "Roughly 9.87 million people in Japan born in year of sheep",
+    "explicacion": "En Japón, aproximadamente 9,87 millones de personas nacieron bajo el signo de la oveja, lo que representa el 8,1 % de la población total estimada en 122,2 millones. Esta proporción es la cuarta más pequeña entre los doce signos del zodíaco chino. Los datos reflejan la distribución demográfica por cohortes generacionales y pueden influir en análisis de consumo, mercado laboral y planificación de políticas públicas.",
+    "porque": "Entender la composición demográfica ayuda a anticipar tendencias de consumo y necesidades sociales en el país.",
+    "claves": [
+     "japón",
+     "población",
+     "año de la oveja",
+     "zodíaco",
+     "demografía"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
+    "fuentes": [
+     {
+      "medio": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2027/01/02/japan/society/japan-year-of-sheep-population/"
+     }
+    ]
+   },
    {
     "titulo": "Programa NISA para niños impulsa ahorro temprano",
     "explicacion": "El programa NISA, un sistema de exención fiscal para inversiones de bajo importe, se ha diseñado para facilitar la acumulación de fondos destinados a la educación y planificación futura de los menores. Al permitir que los padres o tutores inviertan sin pagar impuestos sobre los rendimientos, se busca incentivar el hábito del ahorro desde edades tempranas. Esta medida pretende crear una base financiera que ayude a cubrir gastos educativos y otros objetivos a largo plazo, reduciendo la carga económica futura. El enfoque está en simplificar el acceso a instrumentos de inversión para familias con recursos limitados, fomentando la cultura del ahorro y la inversión responsable entre los jóvenes.",
@@ -10266,33 +10381,37 @@
       "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-airports-ports-defense-use/"
      }
     ]
-   },
+   }
+  ],
+  "sa": [],
+  "mx": [
    {
-    "titulo": "Bono de invierno promedio en grandes empresas japonesas alcanza récord de 1,04 millones de yenes",
-    "explicacion": "Según una encuesta, el bono de invierno promedio en las principales compañías de Japón subió por quinta vez consecutiva, situándose en 1,04 millones de yenes, el nivel más alto registrado desde que se dispone de datos comparables en 1981. Este incremento refleja una tendencia de mejora en la remuneración variable de los empleados, impulsada por resultados financieros sólidos y una mayor competitividad en el mercado laboral. La cifra histórica indica que las empresas están compartiendo más beneficios con sus trabajadores, lo que puede influir en la motivación y retención del talento. Sin embargo, el aumento también plantea preguntas sobre la sostenibilidad de estos pagos en un entorno económico global incierto.",
-    "porque": "Muestra la fortaleza de la economía japonesa y la capacidad de las empresas para repartir beneficios, lo que afecta al consumo interno y la confianza laboral.",
+    "titulo": "EE.UU. impone arancel del 15% al cobre refinado",
+    "explicacion": "El presidente de Estados Unidos, Donald Trump, estableció un arancel del 15 por ciento a las importaciones de cobre refinado. La medida entró en vigor de inmediato y provocó un aumento rápido de los precios internacionales del metal. Como consecuencia, las acciones de Grupo México, empresa productora de cobre, subieron en la bolsa. La medida afecta a los importadores y a la cadena de suministro del sector metalúrgico a nivel global.",
+    "porque": "Eleva los costos de producción y beneficia a productores locales como Grupo México.",
     "claves": [
-     "bonos",
-     "japon",
-     "empresas",
-     "salarios",
-     "mercado laboral"
+     "cobre",
+     "arancel",
+     "grupo méxico",
+     "precios",
+     "ee.uu."
     ],
     "temas": [
      "economia"
     ],
     "relevante": false,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
+    "fecha": "2027-01-02T15:28:09.808132+00:00",
     "fuentes": [
      {
-      "medio": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/26/companies/winter-bonus-major-japanese-firms-record/"
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2027/01/02/economia/012n3eco?partner=rss"
+     },
+     {
+      "medio": "La Jornada",
+      "url": "https://www.jornada.com.mx/2027/01/02/economia/012n2eco?partner=rss"
      }
     ]
-   }
-  ],
-  "sa": [],
-  "mx": [
+   },
    {
     "titulo": "Nuevas disposiciones fiscales y límite a aumentos de renta entran en vigor en la CDMX",
     "explicacion": "A partir del 1 de enero se implementaron cambios en la normativa fiscal de la Ciudad de México. Entre las medidas destacan la reducción del salario mínimo, la disminución de la jornada laboral y la imposición de un tope máximo a los incrementos de renta. Estas disposiciones buscan equilibrar el poder adquisitivo de los trabajadores y contener el encarecimiento de la vivienda. Además, se establecen nuevos criterios para la tributación de ingresos, con el objetivo de mejorar la recaudación y la equidad fiscal. Las reformas forman parte de un paquete más amplio de políticas sociales anunciadas por la autoridad local.",
@@ -11892,56 +12011,10 @@
       "url": "https://expansion.mx/economia/2026/12/26/el-negocio-de-los-fideicomisos-crece-bajo-la-lupa-de-banxico-y-el-gafi"
      }
     ]
-   },
-   {
-    "titulo": "OMV advierten sobre posibles ventajas competitivas de Bait y CFE en la red Altán",
-    "explicacion": "Los Operadores del Mercado de Valores (OMV) expresaron su preocupación porque la participación de la empresa Bait en la infraestructura de la red Altán y la presencia accionaria y comercial de la Comisión Federal de Electricidad (CFE) podrían crear condiciones de acceso desigual. Temen que estas situaciones favorezcan a Bait y CFE en la asignación de capacidad y en la fijación de tarifas mayoristas, lo que podría distorsionar la competencia en el mercado eléctrico. Los OMV consideran que la igualdad de condiciones es esencial para un mercado justo y solicitan mayor transparencia y regulación para evitar privilegios. La alerta se centra en la posible concentración de poder y sus efectos sobre los precios y la disponibilidad de la energía.",
-    "porque": "Porque una competencia desigual puede elevar tarifas y limitar el acceso de otros participantes al mercado eléctrico.",
-    "claves": [
-     "omv",
-     "bait",
-     "cfe",
-     "red altán",
-     "tarifas mayoristas"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/empresas/2026/12/25/bait-construira-antenas-cfe-telefonia-amenaza-neutralidad-altan"
-     }
-    ]
-   },
-   {
-    "titulo": "Primer depósito de pensión IMSS 2027 se realizará el 4 de enero",
-    "explicacion": "El Instituto Mexicano del Seguro Social (IMSS) anunció que el primer pago de pensión correspondiente al año 2027 se efectuará el 4 de enero, justo después del feriado de Año Nuevo. Los beneficiarios recibirán su mensualidad en esa fecha, aunque el monto exacto dependerá de cada caso. Además, el nuevo salario mínimo entrará en vigor y modificará el cálculo de algunas pensiones, lo que podría generar aumentos en los pagos para ciertos jubilados bajo la Ley 73. La información busca que los pensionados se preparen para el primer desembolso del año y comprendan cómo el ajuste del salario mínimo influirá en sus ingresos.",
-    "porque": "Porque el calendario de pagos y el ajuste por salario mínimo impactan directamente en los ingresos de los jubilados.",
-    "claves": [
-     "imss",
-     "pensión",
-     "salario mínimo",
-     "ley 73",
-     "jubilados"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T11:04:36.348894+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/finanzas-personales/2026/12/25/pension-imss-2027-enero-cuanto-recibiran-aumento-ley-73"
-     }
-    ]
    }
   ]
  },
- "actualizado": "2027-01-02T06:43:24.989017+00:00",
+ "actualizado": "2027-01-02T15:28:09.808132+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -12256,7 +12329,12 @@
    "https://elpais.com/opinion/2027-01-02/julio-segura-el-economista-total.html",
    "https://elpais.com/economia/2027-01-02/que-nos-pasaria-sin-el-euro.html",
    "https://cincodias.elpais.com/opinion/2027-01-02/las-claves-quiza-podamos-ser-noruega.html",
-   "https://cincodias.elpais.com/opinion/2027-01-02/maria-jesus-lamas-de-las-paginas-de-la-espasa-a-lo-mas-alto-de-la-sanidad-europea.html"
+   "https://cincodias.elpais.com/opinion/2027-01-02/maria-jesus-lamas-de-las-paginas-de-la-espasa-a-lo-mas-alto-de-la-sanidad-europea.html",
+   "https://www.expansion.com/economia/politica/2027/01/02/miedo-nueva-escalada-precio-petroleo-llegar-ataques-eeuu-e-israel-iran.html",
+   "https://www.expansion.com/economia/politica/2027/01/02/feijoo-pide-contencion-evitar-nueva-escalada-violencia-oriente-medio.html",
+   "https://www.expansion.com/economia/politica/2027/01/02/58-muertos-nueve-menores-ataques-eeuu-e-israel-iran.html",
+   "https://www.expansion.com/economia/politica/2027/01/02/13-muertos-24-heridos-irak-ataque-eeuu-e-israel-iran.html",
+   "https://elpais.com/economia/2027-01-02/los-ataques-sobre-iran-amenazan-con-una-nueva-escalada-del-precio-del-petroleo.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -12438,7 +12516,11 @@
    "https://www.scmp.com/economy/china-economy/article/3380056/made-order-shanghai-disney-teams-another-tourism-college-talent-training",
    "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
    "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
-   "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran"
+   "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
+   "https://www.scmp.com/economy/china-economy/article/3380061/hard-iron-plate-chinese-travellers-bemoan-airlines-thin-seats-cost-cutting",
+   "https://www.scmp.com/business/china-evs/article/3380064/chinas-car-industry-braces-perilous-2027-no-demand-spark-sight",
+   "https://www.nytimes.com/2027/01/02/world/asia/india-darjeeling-tea-climate.html",
+   "https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html"
   ],
   "de": [
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -12560,16 +12642,13 @@
    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
    "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
    "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
-   "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
+   "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+   "https://www.tagesschau.de/wirtschaft/verbraucher/iran-usa-israel-energiepreise-sorge-100.html",
+   "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html",
+   "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html",
+   "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html"
   ],
   "fr": [
-   "https://www.lemonde.fr/idees/article/2026/12/17/autoroutes-le-peage-est-il-devenu-un-impot-que-personne-n-a-vote_6822551_3232.html",
-   "https://www.lemonde.fr/economie/article/2026/12/17/au-bresil-lula-degaine-sa-taxe-contre-les-plateformes-numeriques_6822545_3234.html",
-   "https://www.lemonde.fr/economie/article/2026/12/17/la-gigafactory-de-verkor-a-dunkerque-livre-enfin-ses-premieres-batteries-a-renault_6822541_3234.html",
-   "https://www.lemonde.fr/economie/article/2026/12/17/cela-aurait-ete-bete-de-lacher-comment-se-porte-l-entreprise-metalformage-un-an-et-demi-apres-avoir-ete-reprise-par-ses-anciens-salaries_6822538_3234.html",
-   "https://www.lemonde.fr/disparitions/article/2026/12/17/guy-le-neouannic-figure-du-syndicalisme-est-mort_6822537_3382.html",
-   "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/budget-malgre-les-promesses-plus-d-impots-en-2027-les-informes-du-mercredi-16-decembre-2026_8310291.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/replay-magazine/france-2/13h15/13h15-le-samedi-la-ferme-de-charlotte_8310252.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/societe/manifestations/les-commercants-du-11e-arrondissement-de-paris-confient-leur-soulagement-apres-l-interdiction-de-la-manifestation-entre-republique-et-nation_8333778.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/il-y-a-quand-meme-des-gens-avec-un-grand-c-ur-en-mayenne-des-agriculteurs-parviennent-a-nourrir-leur-cheptel-grace-a-une-cagnotte-en-ligne_8333670.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/economie/budget/edito-budget-2027-avez-vous-deja-vu-un-senateur-centriste-en-colere_8333709.html#xtor=RSS-3-%5Beconomie%5D",
@@ -13062,7 +13141,14 @@
    "https://www.lemonde.fr/idees/article/2027/01/02/nouriel-roubini-economiste-que-penserait-marx-de-l-ia-deux-de-ses-celebres-idees-nous-offrent-des-indices_6827454_3232.html",
    "https://www.lemonde.fr/la-chronique-de-thomas-piketty/article/2027/01/02/thomas-piketty-une-egalisation-des-revenus-entre-les-femmes-et-les-hommes-reviendrait-simplement-a-mettre-la-realite-pratique-en-accord-avec-le-droit_6827453_6649149.html",
    "https://www.lemonde.fr/argent/article/2027/01/02/le-transfert-sans-frais-un-atout-cle-du-per-a-exploiter_6827450_1657007.html",
-   "https://www.franceinfo.fr/economie/transports/sncf/visualisez-les-nouveaux-tarifs-des-tgv-qui-entrent-en-vigueur-en-2027_8349848.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/economie/transports/sncf/visualisez-les-nouveaux-tarifs-des-tgv-qui-entrent-en-vigueur-en-2027_8349848.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2027/01/02/les-frappes-americano-isaeliennes-causent-de-nouvelles-perturbations-majeures-du-trafic-aerien-au-moyen-orient_6827487_3234.html",
+   "https://www.lemonde.fr/economie/article/2027/01/02/dans-la-sarthe-le-chantier-d-un-supercalculateur-d-ia-conteste-par-des-militants-environnementaux_6827483_3234.html",
+   "https://www.lemonde.fr/economie/article/2027/01/02/les-fabricants-chinois-de-smartphones-voient-leurs-positions-s-eroder-en-europe_6827469_3234.html",
+   "https://www.lemonde.fr/idees/article/2027/01/02/joseph-stiglitz-prix-nobel-d-economie-2001-les-turbulences-trumpiennes-vont-se-poursuivre_6827463_3232.html",
+   "https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-de-luxe-la-france-fait-toujours-rever_8340248.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.franceinfo.fr/replay-magazine/france-2/affaires-sensibles/video-catastrophe-de-lievin-cinquante-ans-plus-tard-affaires-sensibles-a-retrouve-l-homme-a-l-origine-de-l-attaque-contre-le-patron-des-charbonnages-de-france_8335710.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -13460,7 +13546,19 @@
    "https://www.ansa.it/sito/notizie/economia/2027/01/01/confcom-16-milioni-di-famiglie-a-caccia-di-saldi-budget-137-euro_916d0f90-0c35-469d-b3d1-41387090d6d7.html",
    "https://www.ansa.it/sito/notizie/economia/2027/01/01/confcommercio-16-milioni-di-famiglie-a-caccia-di-saldi-budget-137-euro_61af7343-5b37-4ef3-8c19-860867683748.html",
    "https://www.ilsole24ore.com/art/rincari-2027-pedaggi-sigarette-AJmEtK2C",
-   "https://www.ilsole24ore.com/art/caro-vita-e-incertezza-frenano-l-arredo-ma-tiene-mercato-grandi-progetti-AJHBpC0C"
+   "https://www.ilsole24ore.com/art/caro-vita-e-incertezza-frenano-l-arredo-ma-tiene-mercato-grandi-progetti-AJHBpC0C",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/02/il-petrolio-sale-ancora-brent-sfonda-100-dollari-su-piattaforma-hyperliquid_0c7b2409-b6c0-4a06-b134-d9d16fa483b6.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/02/bankitalia-leredita-aiuta-i-piu-giovani-ma-pesa-piu-dellistruzione_b7a54a74-144b-4274-a231-ed040e6a9be9.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/02/cancellati-17-voli-da-fiumicino-verso-il-medio-oriente_63c83282-02a7-4b20-b041-47e15b5bd47b.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/02/dal-9-gennaio-le-nuove-regole-sui-bonifici-istantanei-occhio-alle-truffe_a6a4e417-d873-4cc8-897c-e95399759c58.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/02/cgia-nel-2026-enna-ragusa-e-lecce-hanno-trainato-la-crescita-del_56e8d6d3-31cb-41cb-a81e-df8b9ee9b96d.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/02/assolombarda-ferraris-dg-nel-segno-di-innovazione-e-apertura-internazionale_2c235e7a-73f0-4356-981a-bb507d776987.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/02/ita-airways-sospende-voli-per-israele-fino-al-4-gennaio_3faab8f3-fcfb-45ab-ab12-b6bc49178801.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/02/impennata-dei-futures-del-petrolio-sulla-piattaforma-crypto-hyperliquid_a30d491a-03bb-41b4-a7da-e42bc8a1f17c.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/02/quatarenergy-sospende-operazioni-nei-propri-porti-e-allontana-le-petroliere_1357d4a4-78e7-4304-a09a-34a4f5a63570.html",
+   "https://www.ilsole24ore.com/art/saldi-via-affari-fino-6-miliardi-cenone-piu-caro-10-cento-AJ1FJK2C",
+   "https://www.ilsole24ore.com/art/assolombarda-ferraris-nuovo-direttore-generale-AJkn8H2C",
+   "https://www.ilsole24ore.com/art/costa-edutainment-tavolo-50-milioni-acquisire-parchi-divertimenti-AJg9o5tC"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -13640,27 +13738,15 @@
    "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-   "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+   "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+   "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy"
   ],
   "us": [
-   "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-   "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-   "https://www.bloomberg.com/news/newsletters/2026-12-22/ai-s-debt-binge-goes-into-overdrive-with-1-trillion-more-expected",
-   "https://www.bloomberg.com/news/articles/2026-12-22/indonesia-has-now-seized-7-million-hectares-in-forestry-grab",
-   "https://www.bloomberg.com/news/articles/2026-12-22/diageo-east-african-sale-to-asahi-now-seen-in-first-half-of-2027",
-   "https://www.bloomberg.com/news/articles/2026-12-22/options-traders-unwind-bearish-em-stock-bets-as-optimism-grows",
-   "https://www.bloomberg.com/news/videos/2026-12-22/nuveen-s-cooper-sees-possible-disinflationary-trend-video",
-   "https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china",
-   "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
-   "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
-   "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html",
-   "https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html",
-   "https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html",
-   "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
-   "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
-   "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
    "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
    "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
    "https://www.bloomberg.com/news/articles/2026-12-22/us-consumer-confidence-drops-reversing-post-election-gains",
@@ -14142,21 +14228,27 @@
    "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
    "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks",
    "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
-   "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video"
+   "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
+   "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html",
+   "https://www.nytimes.com/2027/01/02/world/europe/turkey-investment-funds-tera-erdogan.html",
+   "https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html",
+   "https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html",
+   "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html",
+   "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
+   "https://www.cnbc.com/2027/01/02/ai-decision-making-human-oversight.html",
+   "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+   "https://www.bloomberg.com/news/videos/2027-01-02/rubio-now-is-the-time-to-finish-the-job-in-iran-video",
+   "https://www.bloomberg.com/news/articles/2027-01-02/saudi-arabia-s-ras-tanura-refinery-targeted-in-iran-attack",
+   "https://www.bloomberg.com/news/videos/2027-01-02/iran-s-nuclear-ambitions-persist-despite-strikes-video",
+   "https://www.bloomberg.com/news/videos/2027-01-02/barak-iran-strikes-unlikely-to-end-nuclear-program-video",
+   "https://www.bloomberg.com/news/videos/2027-01-02/cancian-sees-no-clear-path-to-ending-iran-war-video",
+   "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+   "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
+   "https://www.bloomberg.com/news/videos/2027-01-02/iran-war-escalation-tests-incoming-democratic-congress-video",
+   "https://www.bloomberg.com/news/videos/2027-01-02/israel-and-us-face-questions-over-iran-war-objectives-video",
+   "https://www.bloomberg.com/news/articles/2027-01-02/middle-east-hubs-saudi-arabia-uae-face-fresh-shock-as-iran-war-resumes"
   ],
   "ar": [
-   "https://www.ambito.com/economia/el-gobierno-frances-aprobo-el-presupuesto-2027-un-fuerte-ajuste-fiscal-58000-millones-euros-n6358285",
-   "https://www.ambito.com/economia/la-acumulo-su-cuarta-caida-anual-consecutiva-octubre-y-el-crecimiento-2026-ya-es-menor-1-n6358280",
-   "https://www.infobae.com/economia/2026/12/21/que-quieren-los-industriales-el-detalle-del-pacto-que-la-uia-le-propuso-al-ministro-luis-caputo/",
-   "https://www.infobae.com/economia/2026/12/21/ramiro-marra-quiere-ser-presidente-de-la-bolsa-de-comercio-de-buenos-aires/",
-   "https://www.infobae.com/economia/2026/12/21/el-riesgo-pais-perforo-el-piso-de-los-800-puntos-y-las-acciones-argentinas-volvieron-a-subir/",
-   "https://www.infobae.com/economia/2026/12/21/las-acciones-argentinas-negocian-con-subas-moderadas-en-una-rueda-positiva-para-wall-street/",
-   "https://www.infobae.com/economia/2026/12/21/el-banco-central-volvio-a-comprar-dolares-y-las-reservas-superaron-los-usd-52000-millones-por-primera-vez-desde-2019/",
-   "https://www.infobae.com/economia/2026/12/21/subio-el-dolar-con-un-escaso-monto-de-operaciones-en-el-mercado-de-cambios/",
-   "https://www.infobae.com/economia/2026/12/21/actividad-estancada-cuales-son-los-sectores-que-mas-cayeron-en-el-ultimo-ano/",
-   "https://www.infobae.com/economia/2026/12/21/estancamiento-tras-confirmarse-la-recesion-tecnica-el-indice-de-actividad-economica-marco-0-en-octubre/",
-   "https://www.infobae.com/economia/2026/12/21/boom-de-las-bicicletas-electricas-como-funcionan-cuanto-cuestan-y-cuanto-consumen/",
-   "https://www.clarin.com/economia/llego-hora-flexibilizar-mercosur-desarmarlo_0_3SuPbnUwMs.html",
    "https://www.clarin.com/economia/crucero-quedo-varado-amazonas-advierten-riesgos-nino-exportaciones-brasilenas_0_r3KY53tdbL.html",
    "https://www.ambito.com/economia/la-informalidad-laboral-llego-al-441-y-afecta-mas-los-jovenes-n6358379",
    "https://www.infobae.com/economia/2026/12/22/el-gobierno-activo-su-plan-b-para-garantizar-el-pago-de-la-deuda-en-2027-y-bajar-el-riesgo-pais/",
@@ -14644,7 +14736,19 @@
    "https://www.infobae.com/economia/2027/01/02/de-la-estanciera-al-tesla-model-3-los-autos-que-cada-diez-anos-hicieron-historia-de-1957-a-hoy/",
    "https://www.infobae.com/opinion/2027/01/02/es-inexorable-el-default-de-la-deuda-externa/",
    "https://www.infobae.com/opinion/2027/01/02/que-descuentan-los-bonos-para-el-dolar-la-inflacion-y-las-tasas-de-interes-en-2027/",
-   "https://www.infobae.com/opinion/2027/01/02/cuales-fueron-los-5-dolores-mas-importantes-de-las-pyme-argentinas-en-2026/"
+   "https://www.infobae.com/opinion/2027/01/02/cuales-fueron-los-5-dolores-mas-importantes-de-las-pyme-argentinas-en-2026/",
+   "https://www.clarin.com/energia-y-mineria/india-avanza-litio-argentino-empezo-perforar-catamarca-impulsa-petroleras-entrar-yacimientos_0_16maHNfGG6.html",
+   "https://www.clarin.com/economia/euro-hoy-en-venezuela-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_d6QN2mzSlC.html",
+   "https://www.clarin.com/economia/euro-hoy-en-uruguay-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_bgNyUICood.html",
+   "https://www.clarin.com/economia/euro-hoy-en-paraguay-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_76zfXM5Ay9.html",
+   "https://www.clarin.com/economia/euro-hoy-en-panama-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_59T1NkuESE.html",
+   "https://www.clarin.com/economia/euro-hoy-en-peru-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_BdE2okFbAS.html",
+   "https://www.clarin.com/economia/euro-hoy-en-mexico-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_2vgqjhZUBo.html",
+   "https://www.clarin.com/economia/euro-hoy-en-nicaragua-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_EyRP2NRiGV.html",
+   "https://www.clarin.com/economia/euro-hoy-en-honduras-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_hSrGatZpB3.html",
+   "https://www.clarin.com/economia/euro-hoy-en-guatemala-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_Wp6SiUvFIr.html",
+   "https://www.infobae.com/economia/2027/01/02/petroleo-oro-y-bitcoin-el-impacto-inicial-del-nuevo-episodio-belico-en-el-golfo-persico/",
+   "https://www.infobae.com/economia/2027/01/02/las-ventas-de-autos-hibridos-se-dispararon-200-en-2026-cuales-fueron-los-10-modelos-mas-elegidos/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -14941,21 +15045,15 @@
    "https://www.japantimes.co.jp/business/2027/01/02/markets/nisa-children-early-asset-building/",
    "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/south-korean-voting-systems-probe/",
    "https://www.japantimes.co.jp/news/2027/01/02/world/politics/trump-cuba-fascination-golf-resort/",
-   "https://www.japantimes.co.jp/business/2027/01/02/economy/canada-carney-us-trade/"
+   "https://www.japantimes.co.jp/business/2027/01/02/economy/canada-carney-us-trade/",
+   "https://www.japantimes.co.jp/business/2027/01/02/economy/hormuz-shipping-halts-iran-us-attacks/",
+   "https://www.japantimes.co.jp/news/2027/01/02/japan/politics/japan-takaichi-us-israel-iran-attacks/",
+   "https://www.japantimes.co.jp/news/2027/01/02/japan/society/emperor-2027-new-year-greeting/",
+   "https://www.japantimes.co.jp/news/2027/01/02/world/politics/trump-us-iran-legacy-analysis/",
+   "https://www.japantimes.co.jp/news/2027/01/02/japan/society/japan-year-of-sheep-population/",
+   "https://www.japantimes.co.jp/news/2027/01/02/japan/noto-quake-victims-mourned/"
   ],
   "sa": [
-   "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
-   "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
@@ -15443,22 +15541,21 @@
    "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
    "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
    "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-   "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+   "https://www.aljazeera.com/sports/2027/1/2/brighton-beat-manchester-united-4-2-to-move-second-in-premier-league?traffic_source=rss",
+   "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss",
+   "https://www.aljazeera.com/features/longform/2027/1/2/the-curious-case-of-indias-lost-property-detective?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-eisenkot-us-israel-joint-campaign-iran-planned?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
+   "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+   "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
   ],
   "mx": [
-   "https://www.elfinanciero.com.mx/economia/2026/12/22/baja-la-tension-por-el-t-mec-anticipan-mas-dinamismo-en-fusiones-y-adquisiciones-en-mexico-en-2027/",
-   "https://www.elfinanciero.com.mx/empresas/2026/12/22/cambios-a-la-ley-minera-detienen-43-mil-millonres-de-dolares-de-inversion/",
-   "https://expansion.mx/mundo/2026/12/21/china-coronavirus-mers-cov-tres-contagios-y-una-muerte",
-   "https://www.elfinanciero.com.mx/deportes/2026/12/22/fmf-sanciona-a-10-futbolistas-involucrados-en-apuestas-y-amano-de-partidos/",
-   "https://www.elfinanciero.com.mx/nacional/2026/12/22/conferencia-claudia-sheinbaum-ultimas-noticias-en-vivo-hoy-22-de-diciembre/",
-   "https://www.elfinanciero.com.mx/mundo/2026/12/22/iran-promete-una-dolosora-navidad-a-trump-por-ataque-mortal-en-irak/",
-   "https://www.elfinanciero.com.mx/mundo/2026/12/22/zelenski-anuncia-el-primer-uso-exitoso-de-su-misil-balistico-ucraniano-fp-7/",
-   "https://www.elfinanciero.com.mx/entretenimiento/2026/12/22/la-realidad-supera-a-la-ficcion-detienen-a-escritor-de-novela-que-habria-inspirado-un-feminicidio/",
-   "https://www.elfinanciero.com.mx/mundo/2026/12/22/mas-de-300-ninas-y-ninos-palestinos-fueron-asesinados-por-israel-en-gaza-desde-presunto-alto-el-fuego/",
-   "https://www.elfinanciero.com.mx/estados/2026/12/22/feminicidio-de-cristina-ramos-fiscalia-de-veracruz-pide-la-emision-de-ficha-roja-de-presuntos-feminicidas/",
-   "https://www.elfinanciero.com.mx/empresas/2026/12/22/mexico-aprueba-fusion-de-viva-aerobus-y-volaris-con-condiciones/",
-   "https://www.elfinanciero.com.mx/mundo-empresa/2026/12/22/nissan-kait-tecnologia-diseno-y-conectividad-para-una-nueva-generacion-de-conductores/",
-   "https://www.elfinanciero.com.mx/deportes/2026/12/22/rayadas-vs-america-quienes-son-las-campeonas-del-apertura-2026-liga-mx-femenil/",
    "https://expansion.mx/empresas/2026/12/22/flo-networks-retira-oferta-compra-axtel",
    "https://expansion.mx/tendencias/2026/12/22/la-esencia-de-velas-resorts-llega-a-la-mesa",
    "https://expansion.mx/empresas/2026/12/22/qima-y-nyce-blindan-las-importaciones-hacia-mexico",
@@ -15945,7 +16042,20 @@
    "https://www.elfinanciero.com.mx/cdmx/2027/01/01/descansar-en-las-manos-de-dios-los-12-propositos-de-sandra-cuevas-para-este-2027/",
    "https://www.elfinanciero.com.mx/economia/2027/01/01/salario-minimo-reduccion-a-jornada-laboral-y-tope-a-rentas-que-cambios-entran-en-vigor-hoy-1-de-enero/",
    "https://www.elfinanciero.com.mx/nacional/2027/01/01/viajaban-de-eu-a-mexico-decomisan-170-cartuchos-para-armas-de-fuego-detienen-a-conductor/",
-   "https://www.elfinanciero.com.mx/estados/2027/01/01/monterrey-comienza-2027-con-contingencia-ambiental-pirotecnia-de-ano-nuevo-dispara-contaminacion/"
+   "https://www.elfinanciero.com.mx/estados/2027/01/01/monterrey-comienza-2027-con-contingencia-ambiental-pirotecnia-de-ano-nuevo-dispara-contaminacion/",
+   "https://www.jornada.com.mx/2027/01/02/economia/013a1eco?partner=rss",
+   "https://www.jornada.com.mx/2027/01/02/economia/012n3eco?partner=rss",
+   "https://www.jornada.com.mx/2027/01/02/economia/013n2eco?partner=rss",
+   "https://www.jornada.com.mx/2027/01/02/economia/012n1eco?partner=rss",
+   "https://www.jornada.com.mx/2027/01/02/economia/012n2eco?partner=rss",
+   "https://www.jornada.com.mx/2027/01/02/economia/013n1eco?partner=rss",
+   "https://expansion.mx/mundo/2027/01/01/estados-unidos-prepara-segundo-ataque-cuba-wsj",
+   "https://www.elfinanciero.com.mx/mundo/2027/01/02/nos-mintieron-trump-acusa-a-iran-de-continuar-con-su-programa-nuclear-tras-nuevos-bombardeos/",
+   "https://www.elfinanciero.com.mx/cdmx/2027/01/02/calidad-del-aire-en-cdmx-y-edomex-en-vivo-checa-que-tal-esta-la-contaminacion-hoy/",
+   "https://www.elfinanciero.com.mx/nacional/2027/01/02/elecciones-2027-en-mexico-cuando-son-que-cargos-en-estan-en-juego-y-todo-lo-que-debes-saber/",
+   "https://www.elfinanciero.com.mx/estilo/2027/01/02/deficit-calorico-que-saber-para-bajar-de-peso-segun-la-nutriologa-de-xochitl-galvez/",
+   "https://www.elfinanciero.com.mx/nacional/2027/01/02/descansar-mas-y-ganar-lo-mismo-asi-sera-la-reduccion-de-la-jornada-laboral-a-partir-de-2027/",
+   "https://www.elfinanciero.com.mx/espectaculos/2027/01/02/la-historia-del-hijo-de-luis-de-alba-que-estuvo-en-el-reclusorio-norte/"
   ],
   "us:ia": [
    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -16148,7 +16258,8 @@
    "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
    "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
    "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-   "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html"
+   "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+   "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html"
   ],
   "cn:ia": [
    "https://www.scmp.com/tech/tech-trends/article/3379019/jdcom-throws-lifeline-dreame-protect-suppliers-jobs-and-robot-vacuum-tech",
