@@ -2,6 +2,29 @@
  "paises": {
   "es": [
    {
+    "titulo": "El boom de los trasteros: pagar hasta 100 euros mensuales por cuatro metros cuadrados",
+    "explicacion": "El creciente requerimiento de espacio tanto de particulares como de empresas está impulsando el desarrollo de un sector aún incipiente en España: los trasteros. Cada vez más personas están dispuestas a pagar alrededor de 100 euros al mes por apenas cuatro metros cuadrados, lo que refleja la escasez de espacio habitable y de almacenamiento en áreas urbanas. Este fenómeno está generando nuevas oportunidades de negocio para promotores inmobiliarios y operadores de logística, que buscan adaptar edificios y locales para ofrecer soluciones de almacenamiento compacto. La tendencia también plantea retos regulatorios y de planificación urbana, ya que la demanda supera la oferta existente.",
+    "porque": "Muestra cómo la falta de espacio está creando un nuevo mercado inmobiliario y afecta a consumidores y empresas.",
+    "claves": [
+     "trasteros",
+     "espacio urbano",
+     "inmobiliaria",
+     "almacenamiento",
+     "demanda"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T20:51:28.050247+00:00",
+    "fuentes": [
+     {
+      "medio": "El País",
+      "url": "https://elpais.com/economia/negocios/2027-01-02/el-bum-de-los-trasteros-o-la-cara-b-de-la-crisis-de-la-vivienda-pagar-hasta-100-euros-mensuales-por-cuatro-metros-cuadrados.html"
+     }
+    ]
+   },
+   {
     "titulo": "Amplia incertidumbre en el precio del Brent",
     "explicacion": "Los analistas advierten que, aunque la tendencia general apunta a una moderación de los precios del petróleo, la gama de previsiones es la más amplia registrada, oscilando entre 60 y 130 dólares por barril de Brent. Esta variabilidad refleja la falta de consenso sobre los factores que impulsarán el mercado en los próximos meses. La situación geopolítica en Oriente Próximo se considera determinante para inclinar la balanza y definir si los precios se mantendrán en la parte baja o subirán hacia el extremo superior del rango. Los participantes del mercado siguen vigilando de cerca los desarrollos políticos y de suministro en la región.",
     "porque": "El precio del crudo influye en la inflación, los costos de producción y la balanza comercial de muchos países.",
@@ -908,79 +931,61 @@
       "url": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html"
      }
     ]
-   },
-   {
-    "titulo": "Inflación moderada y vivienda más cara en 2027",
-    "explicacion": "Para el próximo año se prevé que la inflación se mantenga bajo control, pero los precios de la vivienda seguirán subiendo. Al mismo tiempo, se esperan aumentos en pensiones, salario mínimo y sueldos del sector público. Otros costes que subirán son los peajes, la energía, las cuotas sociales y las tarifas de telefonía. Estos cambios repercutirán en el bolsillo de los hogares, especialmente en los sectores más vulnerables, y podrían afectar al consumo interno. La combinación de precios de vivienda en alza y mayor presión fiscal marcará la agenda económica del año.",
-    "porque": "Impacta directamente en el poder adquisitivo de la población y en la demanda de bienes y servicios.",
-    "claves": [
-     "inflación",
-     "vivienda",
-     "pensiones",
-     "salario mínimo",
-     "energía",
-     "peajes"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T17:44:09.334695+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html"
-     }
-    ]
-   },
-   {
-    "titulo": "2027: la IA como motor de la economía mundial",
-    "explicacion": "Los analistas anticipan que 2027 será un año de crecimiento económico global, aunque advierten sobre posibles desequilibrios financieros. En este contexto, la inteligencia artificial se perfila como un motor clave, no solo por la inversión que atrae, sino también por su capacidad para elevar la productividad en múltiples sectores. Se espera que la IA impulse la innovación, mejore la eficiencia operativa y genere nuevas oportunidades de negocio, reforzando su papel central en la dinámica económica mundial. Sin embargo, los expertos subrayan la necesidad de gestionar los riesgos asociados a su rápida expansión.",
-    "porque": "La IA puede transformar la productividad y la inversión, definiendo la trayectoria del crecimiento global.",
-    "claves": [
-     "inteligencia artificial",
-     "crecimiento global",
-     "productividad",
-     "desequilibrios financieros"
-    ],
-    "temas": [
-     "economia",
-     "ia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T17:44:09.334695+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Megasa compra la acería alemana Stahlwerk Thüringen por 550 millones",
-    "explicacion": "Megasa, empresa vinculada a la familia Freire, ha adquirido la acería alemana Stahlwerk Thüringen por 550 millones de dólares, tomando el control de la planta que anteriormente pertenecía a la brasileña CSN. Esta operación refuerza la presencia de Megasa en el sector del acero y amplía su capacidad productiva en Europa. La compra representa una importante inversión internacional y podría influir en la competitividad del mercado europeo del acero, al tiempo que consolida la estrategia de expansión de la familia Freire en la industria metalúrgica.",
-    "porque": "Aumenta la capacidad productiva de Megasa y modifica la estructura del mercado del acero en Europa.",
-    "claves": [
-     "megasa",
-     "acero",
-     "alemania",
-     "adquisición",
-     "csn"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T17:44:09.334695+00:00",
-    "fuentes": [
-     {
-      "medio": "El País",
-      "url": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html"
-     }
-    ]
    }
   ],
   "us": [
+   {
+    "titulo": "A bad week for Anthropic and privacy",
+    "explicacion": "La noticia indica que Anthropic ha tenido una semana complicada relacionada con la privacidad, aunque no se proporcionan detalles específicos sobre los eventos ocurridos. La falta de información impide describir con precisión los problemas enfrentados ni sus posibles consecuencias. Se menciona únicamente la frase \"Oops.\", lo que sugiere un error o contratiempo sin mayor contexto. Sin datos adicionales, no es posible profundizar en el impacto o las respuestas de la empresa.",
+    "porque": "Muestra que la empresa enfrenta dificultades en gestión de datos, lo que puede afectar su reputación.",
+    "claves": [
+     "anthropic",
+     "privacidad",
+     "tecnología"
+    ],
+    "temas": [
+     "ia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T20:51:28.050247+00:00",
+    "fuentes": [
+     {
+      "medio": "TechCrunch",
+      "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/"
+     }
+    ]
+   },
+   {
+    "titulo": "Reanudación de ataques aéreos de EE.UU. contra Irán podría encarecer el petróleo",
+    "explicacion": "El presidente Trump ha decidido reiniciar los bombardeos aéreos contra Irán, una medida que, según analistas, podría elevar los precios del crudo. Un aumento del petróleo suele trasladarse a los costos de energía y transporte, lo que a su vez presiona al alza los precios al consumidor. En un contexto donde los responsables de la política monetaria ya luchan contra una inflación persistente, este nuevo conflicto geopolítico complica aún más sus decisiones. Los mercados podrían reaccionar con mayor volatilidad, y los consumidores podrían enfrentar facturas más altas en gasolina y productos energéticos.",
+    "porque": "Afecta los precios del petróleo y, por ende, la inflación global.",
+    "claves": [
+     "trump",
+     "iran",
+     "petróleo",
+     "inflación",
+     "política monetaria"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T20:51:28.050247+00:00",
+    "fuentes": [
+     {
+      "medio": "The New York Times",
+      "url": "https://www.nytimes.com/2027/01/02/us/politics/iran-war-trump-inflation.html"
+     },
+     {
+      "medio": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/tesla-sets-new-records-for-vehicle-deliveries-while-overcoming-a-big-constraint-3382802e?mod=mw_rss_topstories"
+     },
+     {
+      "medio": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/america-already-had-an-inflation-problem-the-new-strikes-on-iran-make-it-harder-for-the-fed-to-solve-ec7c0b78?mod=mw_rss_topstories"
+     }
+    ]
+   },
    {
     "titulo": "Los precios del petróleo podrían subir al reanudar el comercio tras los últimos ataques iraníes",
     "explicacion": "Tras los recientes ataques en Irán, se anticipa que los precios del crudo experimenten un repunte cuando se reanude la negociación en los mercados. La incertidumbre geopolítica y la posible interrupción del suministro en la región impulsan expectativas de alzas. Los analistas señalan que la reactivación del comercio será clave para determinar la magnitud del movimiento de precios. Mientras tanto, la situación en el terreno sigue siendo volátil, lo que mantiene a los inversores cautelosos ante posibles fluctuaciones adicionales.",
@@ -3078,33 +3083,34 @@
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
      }
     ]
-   },
-   {
-    "titulo": "Nvidia y Micron impulsan el crecimiento de ganancias del S&P 500",
-    "explicacion": "Según el análisis, los resultados de Nvidia y Micron serán los principales motores que mantendrán el crecimiento de los beneficios del índice S&P 500 durante al menos un año más. Estas dos compañías, líderes en semiconductores, están beneficiándose de la alta demanda de chips para centros de datos y aplicaciones de inteligencia artificial, lo que se traduce en mayores márgenes y utilidades. Sin embargo, el informe advierte que, una vez que el impulso de estos dos gigantes disminuya, el índice enfrentará preguntas más difíciles sobre la sostenibilidad del crecimiento. La dependencia del S&P 500 en pocos actores tecnológicos subraya la vulnerabilidad del mercado ante cambios en la demanda de hardware avanzado.",
-    "porque": "Muestra cuán dependiente es el principal índice bursátil de unas cuantas empresas de alta tecnología y alerta sobre posibles riesgos futuros.",
-    "claves": [
-     "nvidia",
-     "micron",
-     "s&p 500",
-     "ganancias",
-     "semiconductores"
-    ],
-    "temas": [
-     "economia",
-     "ia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T17:44:09.334695+00:00",
-    "fuentes": [
-     {
-      "medio": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
-     }
-    ]
    }
   ],
   "cn": [
+   {
+    "titulo": "EE.UU. aprueba ley que limita el acceso de China a chips de IA tras escándalo de Nvidia",
+    "explicacion": "El Congreso de Estados Unidos aprobó una legislación que endurece las restricciones a la exportación de tecnología de chips avanzados hacia China. La medida entró en vigor sin la firma del presidente, quien la dejó pasar al no firmar ni vetar antes de la fecha límite. La iniciativa se impulsó después del escándalo de la empresa Nvidia, líder en chips de inteligencia artificial, y busca impedir que China adquiera componentes críticos para sus sistemas de IA. Pekín ha advertido que tomará medidas de represalia, lo que podría aumentar las tensiones comerciales entre ambas potencias. La normativa afecta a empresas de semiconductores y a cualquier entidad que dependa de estos componentes para desarrollar tecnologías de IA.",
+    "porque": "Limita la capacidad de China para desarrollar IA avanzada y puede generar tensiones comerciales que impacten a los mercados globales.",
+    "claves": [
+     "eeuu",
+     "china",
+     "chips",
+     "ia",
+     "nvidia",
+     "comercio"
+    ],
+    "temas": [
+     "ia",
+     "economia"
+    ],
+    "relevante": true,
+    "fecha": "2027-01-02T20:51:28.050247+00:00",
+    "fuentes": [
+     {
+      "medio": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3380138/us-restricts-chinas-access-ai-chips-following-nvidia-scandal"
+     }
+    ]
+   },
    {
     "titulo": "China’s car industry braces for perilous 2027 with no demand spark in sight",
     "explicacion": "El mercado automotriz chino atraviesa una fase crítica, con la disminución del apoyo gubernamental y el desinterés de los consumidores. Los analistas y funcionarios del sector anticipan que tanto los vehículos eléctricos como los de gasolina mantendrán sus entregas estancadas en 2027, tras una caída de más del 20% el año anterior. La falta de demanda fresca y la competencia de precios hacen que la industria se encuentre en un círculo vicioso de ventas bajas y descuentos agresivos. Esta situación sugiere que la recuperación será lenta y que los fabricantes deberán replantear sus estrategias de precios y productos para intentar reactivar el mercado.",
@@ -4821,6 +4827,29 @@
   ],
   "fr": [
    {
+    "titulo": "No se renueva la ayuda al combustible para grandes consumidores en 2027",
+    "explicacion": "El gobierno confirmó que la indemnización destinada a los grandes consumidores de combustible, implementada la primavera pasada, no será prorrogada para el año 2027. Esta medida se había adoptado cuando los precios del combustible se dispararon debido a la guerra en Oriente Medio y al bloqueo del estrecho de Ormuz, que afectó la oferta mundial de petróleo. La decisión implica que los grandes usuarios volverán a afrontar los precios de mercado sin subsidios. La medida refleja la expectativa de que la situación geopolítica y los precios del crudo se estabilicen, aunque no se detallan alternativas de apoyo.",
+    "porque": "Impacta los costos de transporte y logística, afectando a sectores como el transporte de mercancías y la movilidad de empresas.",
+    "claves": [
+     "combustible",
+     "precios del petróleo",
+     "guerra oriente medio",
+     "subsidios",
+     "transporte"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T20:51:28.050247+00:00",
+    "fuentes": [
+     {
+      "medio": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/02/prix-du-carburant-l-aide-aux-grands-rouleurs-n-est-pas-reconduite-en-2027-confirme-le-gouvernement_6827505_3234.html"
+     }
+    ]
+   },
+   {
     "titulo": "Cancelaciones masivas de vuelos en Oriente Medio tras los ataques EE‑UU‑Israel",
     "explicacion": "El sábado 2 de enero se registraron miles de cancelaciones y retrasos de vuelos en la zona del Golfo, afectando gravemente a los principales hubs de Dubai, Doha y Abu Dabi. Los aviones fueron desviados o suspendidos después de los recientes bombardeos estadounidenses e israelíes en Irán, que ya habían provocado cierres parciales del espacio aéreo. Las aerolíneas europeas, como Air France, también suspendieron rutas hacia y desde varios países de la región, incrementando la incertidumbre para viajeros y operadores. La situación agrava la presión sobre los aeropuertos que intentan recuperarse de interrupciones anteriores.",
     "porque": "Impacta la conectividad global y la rentabilidad de las aerolíneas del Oriente Medio.",
@@ -6086,55 +6115,101 @@
       "url": "https://www.franceinfo.fr/economie/commerce/ils-n-auront-jamais-le-gout-qu-on-a-ici-les-fromages-americains-porteront-ils-bientot-les-appellations-francaises_8345459.html#xtor=RSS-3-%5Beconomie%5D"
      }
     ]
-   },
-   {
-    "titulo": "Renault detiene más de 1.100 vehículos Alpine A390 por riesgo de incendio",
-    "explicacion": "Renault ha ordenado la inmovilización de más de milcientos veintiocho coches eléctricos Alpine A390, equipados con tracción a las cuatro ruedas, tras detectar un defecto que podría provocar un incendio en el motor. Los propietarios fueron avisados entre el jueves y el viernes, y la compañía ha reconocido el inconveniente, especialmente en la época festiva, y está trabajando para ofrecer soluciones a los afectados. La medida preventiva busca evitar incidentes y garantizar la seguridad de los usuarios mientras se investiga la causa del problema.",
-    "porque": "El retiro masivo de vehículos eléctricos afecta la confianza del consumidor y puede repercutir en las ventas del segmento de coches eléctricos.",
-    "claves": [
-     "renault",
-     "alpine",
-     "coche eléctrico",
-     "incendio",
-     "defecto"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T17:44:09.334695+00:00",
-    "fuentes": [
-     {
-      "medio": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Perspectivas del mercado inmobiliario para 2026 y 2027",
-    "explicacion": "El sector inmobiliario ha sido analizado en un informe que revisa el balance del año 2026, centrándose en la evolución de las transacciones, la variación de los precios y las condiciones de crédito. El estudio también proyecta tendencias para 2027, ofreciendo una visión de la actividad inmobiliaria y los factores que podrían influir en su desarrollo, como la oferta de viviendas, la demanda y la disponibilidad de financiación. Estas proyecciones son útiles para inversores, promotores y compradores que buscan anticiparse a los cambios del mercado.",
-    "porque": "Entender la dinámica del mercado inmobiliario ayuda a planificar inversiones y a anticipar posibles ajustes en la política crediticia.",
-    "claves": [
-     "inmobiliario",
-     "transacciones",
-     "precios",
-     "crédito",
-     "perspectivas"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T17:44:09.334695+00:00",
-    "fuentes": [
-     {
-      "medio": "France Info",
-      "url": "https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-quel-bilan-pour-l-annee-2026-et-quelles-perspectives_8340188.html#xtor=RSS-3-%5Beconomie%5D"
-     }
-    ]
    }
   ],
   "it": [
+   {
+    "titulo": "Posible alza de precios de combustibles por cierre del estrecho de Hormuz",
+    "explicacion": "El ministro advirtió que el cierre del estrecho de Hormuz podría provocar un repunte de los precios de los carburantes, lo que a su vez encarecería las facturas de energía para los consumidores. La medida se percibe como un riesgo para la estabilidad de los costos energéticos, especialmente en un contexto de inflación ya elevada. Se teme que la escasez de suministro aumente la presión sobre los mercados internacionales y que los gobiernos tengan que intervenir para evitar un aumento desmedido de las tarifas. La incertidumbre sobre la duración del cierre mantiene a los agentes económicos en alerta.",
+    "porque": "Los precios de la energía influyen directamente en la inflación y en el poder adquisitivo de los hogares.",
+    "claves": [
+     "hormuz",
+     "precios combustible",
+     "bollette",
+     "energía",
+     "inflación"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T20:51:28.050247+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/02/pichetto-nuova-impennata-energia-rischia-di-vanificare-lavoro-sulle-bollette_1165d374-4bfe-4c04-b2ff-ce58b6915449.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Crecimiento económico se desacelera y aumenta el riesgo de un shock inflacionario",
+    "explicacion": "Un nuevo repunte de los precios y de las tasas de interés ha generado preocupación por un posible shock inflacionario. Aunque la economía sigue creciendo, la velocidad de ese crecimiento se ha reducido, lo que sugiere que la expansión no es sostenible a largo plazo. El aumento de los costos afecta la competitividad de la región en los mercados internacionales, reduciendo la demanda de exportaciones. Los analistas advierten que, si bien no se prevé una recesión inmediata, la combinación de inflación alta y tasas más caras podría deteriorar la confianza de los inversores y frenar la inversión.",
+    "porque": "Un shock inflacionario puede erosionar el consumo y la inversión, debilitando la recuperación económica.",
+    "claves": [
+     "inflación",
+     "crecimiento",
+     "exportaciones",
+     "tasas de interés",
+     "riesgo"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T20:51:28.050247+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/02/rischio-per-uno-shock-dellinflazione-la-crescita-rallenta-ma-non-sara-recessione_ee94fddf-19d8-4bcd-b46d-b11187505373.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Tesla registra récord de ventas y producción en el cuarto trimestre de 2026",
+    "explicacion": "Tesla anunció que en el último trimestre del 2026 alcanzó niveles máximos de producción, entregas y de instalaciones de sistemas de almacenamiento de energía. El crecimiento se refleja en un aumento significativo de las ventas de vehículos eléctricos y en la expansión de su negocio de baterías, consolidando su posición de liderazgo en el sector. Estos resultados superan las expectativas del mercado y refuerzan la confianza de los inversores en la capacidad de la compañía para mantener su ritmo de expansión a pesar de los desafíos globales. La empresa también destacó la mejora en la eficiencia de sus fábricas y la ampliación de su red de carga.",
+    "porque": "El desempeño de Tesla es un indicador clave de la salud del mercado de vehículos eléctricos y de la transición energética.",
+    "claves": [
+     "tesla",
+     "ventas 2026",
+     "producción",
+     "entregas",
+     "almacenamiento de energía"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T20:51:28.050247+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/02/tesla-torna-a-crescere-nel-2026-nel-quarto-trimestre-record-di-vendite_9add9e5f-c46e-48cd-8783-c1930a6a6de8.html"
+     }
+    ]
+   },
+   {
+    "titulo": "De Felice advierte sobre el costo económico de la incertidumbre y la necesidad de ampliar fuentes de energía en Italia",
+    "explicacion": "El economista De Felice señala que la incertidumbre derivada de problemas geopolíticos, energéticos y de la política interna de EE. UU. está generando un creciente costo económico. Según sus palabras, Italia tiene margen para mejorar su situación ampliando y diversificando sus fuentes de energía, lo que reduciría la vulnerabilidad ante estos factores externos. La propuesta implica impulsar inversiones en energías renovables y otras alternativas para garantizar una mayor seguridad energética y estabilidad macroeconómica.",
+    "porque": "La incertidumbre afecta la inversión y el crecimiento; diversificar la energía fortalece la resiliencia económica.",
+    "claves": [
+     "incertidumbre",
+     "energía",
+     "italia",
+     "geopolítica",
+     "política interna"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T20:51:28.050247+00:00",
+    "fuentes": [
+     {
+      "medio": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/02/de-felice-problema-geopolitico-energetico-di-politica-interna-usa_cf771888-abc1-4438-a26a-cc4a5d57aa37.html"
+     }
+    ]
+   },
    {
     "titulo": "Bankitalia: la herencia favorece a los jóvenes pero supera al gasto en educación",
     "explicacion": "El Banco Central de Italia señala que el patrimonio transferido entre generaciones puede mantener ventajas familiares incluso cuando los niveles de estudio son iguales. Sin embargo, el peso de esas transferencias supera al gasto público destinado a la educación. La medida sugiere que la riqueza heredada sigue siendo un factor determinante en la movilidad social, mientras que la inversión en educación no crece al mismo ritmo. Este desequilibrio plantea preguntas sobre la equidad y la efectividad de las políticas de apoyo a los jóvenes.",
@@ -7196,32 +7271,6 @@
       "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html"
      }
     ]
-   },
-   {
-    "titulo": "Ansaldo Energia confirma negociación para adquirir Franco Tosi",
-    "explicacion": "Ansaldo Energia ha anunciado que mantiene abierta la negociación para la compra de Franco Tosi, una empresa especializada en equipos para la industria mecánica. La operación se enmarca dentro de una estrategia para reforzar el sector de la maquinaria italiana y ampliar la capacidad productiva del grupo. Se espera que la posible fusión permita una mayor integración de tecnologías y una oferta más competitiva en el mercado europeo. Los detalles financieros de la operación no se han revelado aún, pero la intención es consolidar la posición de ambas compañías en el sector energético y de generación de energía.",
-    "porque": "Fortalece la industria mecánica italiana y mejora la competitividad del sector energético.",
-    "claves": [
-     "ansaldo energia",
-     "franco tosi",
-     "industria mecánica",
-     "adquisición"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T17:44:09.334695+00:00",
-    "fuentes": [
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/ansaldo-energia-conferma-negoziato-per-acquisizione-franco-tosi_c2e9357b-73c8-460c-9653-b24ca2658a62.html"
-     },
-     {
-      "medio": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/dal-1-gennaio-obbligo-telelettura-per-riscaldamento-centralizzato-condomini_ed943286-de6f-4818-a8c3-234b316e9bed.html"
-     }
-    ]
    }
   ],
   "gb": [
@@ -7591,6 +7640,75 @@
    }
   ],
   "ar": [
+   {
+    "titulo": "Inflación 2027 podría bajar al 24% según proyecciones",
+    "explicacion": "Según los analistas, la inflación en 2027 podría reducirse al 24%, impulsada por una menor presión de los precios de la carne y del petróleo. El año electoral podría generar un aumento del tipo de cambio, lo que contrarrestaría la tendencia a la baja. En 2026 la inflación cerró en 30%, por lo que la caída esperada representaría una mejora significativa en el poder adquisitivo de los hogares. Sin embargo, la incertidumbre cambiaria vinculada a la campaña electoral mantiene un riesgo para la estabilidad de precios. La evolución de la inflación será clave para la política monetaria y fiscal del país.",
+    "porque": "Una inflación más baja favorece el consumo y la confianza de los inversores.",
+    "claves": [
+     "inflación",
+     "carne",
+     "petróleo",
+     "tipo de cambio",
+     "elecciones"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T20:51:28.050247+00:00",
+    "fuentes": [
+     {
+      "medio": "Clarín",
+      "url": "https://www.clarin.com/economia/inflacion-2027-anticipan-bajaria-24-presion-carne-petroleo-incognita-dolar_0_FhbQUuea9F.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Martín Menem pronostica inflación mensual bajo 1% en 2027",
+    "explicacion": "El diputado Martín Menem declaró que la inflación mensual podría situarse por debajo del 1% durante 2027, señalando que el fenómeno inflacionario está cerca de su fin. Menem defendió el programa económico del Gobierno y vinculó su pronóstico a la continuidad de las políticas actuales. Además, mencionó el armado electoral de la Liga de la Libertad y la Democracia (LLA), indicando que el contexto político también influye en las expectativas económicas. Este anuncio busca reforzar la credibilidad del plan económico y tranquilizar a los agentes del mercado ante la perspectiva de precios estables.",
+    "porque": "Una inflación mensual tan baja reforzaría la estabilidad macroeconómica y la confianza en la gestión gubernamental.",
+    "claves": [
+     "martín menem",
+     "inflación",
+     "programa económico",
+     "elecciones",
+     "lla"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T20:51:28.050247+00:00",
+    "fuentes": [
+     {
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/martin-menem-aseguro-que-la-inflacion-le-queda-poco-tiempo-vida-y-anticipo-meses-debajo-del-1-n6361807"
+     }
+    ]
+   },
+   {
+    "titulo": "Desafío fiscal 2027: mantener el superávit primario pactado con el FMI",
+    "explicacion": "El Ministerio de Economía anunció que pretende repetir el superávit primario del 1,4% del PIB, objetivo alcanzado en 2026, para 2027. Sin embargo, el cumplimiento se complica por la reducción del Fondo de Asistencia Laboral, la eliminación de retenciones al sector agropecuario y un margen de ajuste fiscal cada vez más estrecho. Estas condiciones generan dudas sobre la capacidad del gobierno para sostener el superávit sin sobresaltos. El desafío fiscal será crucial para mantener la confianza del Fondo Monetario Internacional y asegurar la continuidad de la política económica.",
+    "porque": "Mantener el superávit es esencial para cumplir los compromisos con el FMI y evitar tensiones financieras.",
+    "claves": [
+     "fiscal",
+     "superávit",
+     "fmi",
+     "economía",
+     "agro"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T20:51:28.050247+00:00",
+    "fuentes": [
+     {
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/economia/2027/01/02/el-gobierno-enfrenta-en-2027-un-desafio-fiscal-mas-exigente-para-sostener-el-superavit-pactado-con-el-fmi/"
+     }
+    ]
+   },
    {
     "titulo": "India inicia perforación de litio en Catamarca y busca socios en yacimientos argentinos",
     "explicacion": "Documentos del Parlamento indio muestran que India ha comenzado a perforar en el proyecto de litio de Catamarca, y está realizando gestiones para participar en proyectos similares en Salta y Jujuy. El gobierno asiático ha destinado 25,7 millones de dólares a la exploración de estos recursos con el objetivo de asegurar el suministro de litio necesario para su creciente industria de baterías y vehículos eléctricos. La iniciativa también pretende incentivar a las compañías petroleras indias a invertir en más yacimientos mineros argentinos, diversificando su cartera de energía. Esta acción refuerza la presencia de India en la cadena de valor del litio, un recurso clave para la transición energética global.",
@@ -9756,37 +9874,6 @@
       "url": "https://www.infobae.com/economia/2026/12/26/ganadores-y-perdedores-de-la-apertura-comercial-que-industrias-estan-mutando-de-fabricantes-a-importadores/"
      }
     ]
-   },
-   {
-    "titulo": "Fiat no suspende producción en 2026 pese a alta demanda de pick‑ups en Brasil",
-    "explicacion": "Stellantis había pactado con Smata Córdoba una pausa de siete semanas en la fabricación de los modelos RAM Dakota y Fiat Titano, pero decidió no aplicar esa medida. En su lugar, adelantó las vacaciones y mantuvo las suspensiones en la planta de Peugeot ubicada en El Palomar. La decisión se tomó en un contexto de creciente demanda de pick‑ups provenientes de Brasil, lo que llevó a la empresa a priorizar la continuidad de la producción para aprovechar el mercado. La medida muestra la flexibilidad operativa de la compañía ante cambios de demanda y la importancia de la región suramericana para sus ventas.",
-    "porque": "Mantener la producción permite a Fiat capitalizar la fuerte demanda de pick‑ups en Brasil y evitar pérdidas de ingresos.",
-    "claves": [
-     "fiat",
-     "stellantis",
-     "pick‑ups",
-     "brasil",
-     "producción"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T17:44:09.334695+00:00",
-    "fuentes": [
-     {
-      "medio": "Clarín",
-      "url": "https://www.clarin.com/economia/fabrica-fiat-termina-2026-suspensiones-mayor-demanda-pick-ups-brasil_0_ReQ5L1vKcH.html"
-     },
-     {
-      "medio": "Clarín",
-      "url": "https://www.clarin.com/rural/oportunidades-generan-nuevas-leyes-cabotaje-mercados-carbono_0_KItlQEWgb0.html"
-     },
-     {
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/26/ingresos-formales-quienes-ganaron-y-quienes-perdieron-en-tres-anos-de-gobierno-de-milei/"
-     }
-    ]
    }
   ],
   "jp": [
@@ -10385,6 +10472,29 @@
   ],
   "sa": [],
   "mx": [
+   {
+    "titulo": "México necesita un plan fiscal a largo plazo para no perder su grado de inversión",
+    "explicacion": "Las agencias de calificación advierten que México enfrenta retos fiscales que podrían comprometer su calificación crediticia. Los analistas sugieren que el país debe replantear la forma en que elabora su presupuesto, incorporando proyecciones de ingresos y gastos a más largo plazo. Un plan fiscal estructurado permitiría anticipar déficits, mejorar la disciplina del gasto y generar mayor confianza entre inversionistas internacionales. Además, una estrategia clara ayudaría a evitar ajustes bruscos en la política tributaria y a mantener la estabilidad macroeconómica. La discusión se centra en cómo equilibrar la necesidad de inversión pública con la sostenibilidad de la deuda pública.",
+    "porque": "Mantener el grado de inversión es clave para que México siga atrayendo capital externo y mantenga costos de financiamiento bajos.",
+    "claves": [
+     "méxico",
+     "plan fiscal",
+     "grado de inversión",
+     "presupuesto",
+     "calificadoras"
+    ],
+    "temas": [
+     "economia"
+    ],
+    "relevante": false,
+    "fecha": "2027-01-02T20:51:28.050247+00:00",
+    "fuentes": [
+     {
+      "medio": "Expansión",
+      "url": "https://expansion.mx/economia/2027/01/02/mexico-planeacion-fiscal-grado-inversion"
+     }
+    ]
+   },
    {
     "titulo": "EE.UU. impone arancel del 15% al cobre refinado",
     "explicacion": "El presidente de Estados Unidos, Donald Trump, estableció un arancel del 15 por ciento a las importaciones de cobre refinado. La medida entró en vigor de inmediato y provocó un aumento rápido de los precios internacionales del metal. Como consecuencia, las acciones de Grupo México, empresa productora de cobre, subieron en la bolsa. La medida afecta a los importadores y a la cadena de suministro del sector metalúrgico a nivel global.",
@@ -11896,125 +12006,10 @@
       "url": "https://expansion.mx/empresas/2026/12/26/nuevas-rutas-para-2027-de-aeromexico-volaris-viva-y-mexicana"
      }
     ]
-   },
-   {
-    "titulo": "Menor cultivo eleva precio del jitomate en México",
-    "explicacion": "El precio del jitomate ha subido en las últimas semanas porque los agricultores mexicanos plantaron menos, enfrentando dificultades para vender el producto en Estados Unidos. Además, el paso de una temporada de cosecha a otra redujo la disponibilidad del fruto en el mercado interno. Estas condiciones fueron señaladas por la Secretaría de Hacienda y Crédito Público (SHCP) y la Secretaría de Agricultura y Desarrollo Rural (Sader). La combinación de menor oferta y problemas de exportación ha generado presión al alza en los precios para los consumidores.",
-    "porque": "Impacta el gasto de los hogares y la cadena de suministro alimentaria.",
-    "claves": [
-     "jitomate",
-     "precios",
-     "agricultura",
-     "exportaciones",
-     "shcp",
-     "sader"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T17:44:09.334695+00:00",
-    "fuentes": [
-     {
-      "medio": "La Jornada",
-      "url": "https://www.jornada.com.mx/2026/12/26/economia/014n1eco?partner=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "Gobierno asigna 12 proyectos mixtos de energía renovable",
-    "explicacion": "En el marco del segundo proceso de selección, el gobierno mexicano adjudicó doce proyectos de generación de energía renovable bajo el esquema de desarrollo mixto. Estos nuevos proyectos se suman a los previamente aprobados, alcanzando una inversión total de 13,800 millones de dólares. La iniciativa busca diversificar la matriz energética del país, impulsar la transición hacia fuentes limpias y atraer capital privado para la construcción y operación de parques eólicos, solares y otras tecnologías sostenibles.",
-    "porque": "Fomenta la descarbonización y la inversión en infraestructura verde.",
-    "claves": [
-     "energías renovables",
-     "proyectos mixtos",
-     "inversión",
-     "transición energética",
-     "méxico"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T17:44:09.334695+00:00",
-    "fuentes": [
-     {
-      "medio": "La Jornada",
-      "url": "https://www.jornada.com.mx/2026/12/26/economia/013n2eco?partner=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "Récord histórico de ocupación laboral en México en noviembre",
-    "explicacion": "Según datos del Instituto Nacional de Estadística y Geografía (Inegi), la población ocupada en México alcanzó poco más de 61 millones de personas en noviembre, el nivel más alto registrado desde que existen los datos. Este crecimiento refleja la continuidad de la recuperación del mercado laboral, impulsada por la generación de empleos en diversos sectores y la incorporación de nuevos trabajadores al mercado formal. El dato señala una tendencia positiva en la creación de empleo y la participación laboral del país.",
-    "porque": "Indica fortaleza del mercado laboral y potencial de consumo.",
-    "claves": [
-     "ocupación laboral",
-     "inegi",
-     "empleo",
-     "méxico",
-     "noviembre"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T17:44:09.334695+00:00",
-    "fuentes": [
-     {
-      "medio": "La Jornada",
-      "url": "https://www.jornada.com.mx/2026/12/26/economia/013n1eco?partner=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "Incremento de la Pensión Bienestar para adultos mayores en 2027",
-    "explicacion": "El presidente de la República, Claudia Sheinbaum, anunció que la pensión Bienestar para los adultos mayores se incrementará el próximo año, superando la tasa de inflación. Este aumento busca mejorar el poder adquisitivo de los beneficiarios y cubrir el aumento del costo de vida. La medida forma parte de la política social del gobierno para garantizar una vejez digna. Se espera que el nuevo monto sea comunicado oficialmente en los próximos meses, y que los recursos provengan del presupuesto federal destinado a programas de bienestar social.",
-    "porque": "Aumenta el ingreso real de los jubilados, reduciendo la pobreza en la vejez.",
-    "claves": [
-     "pensión bienestar",
-     "adultos mayores",
-     "inflación",
-     "política social"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T17:44:09.334695+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/finanzas-personales/2026/12/26/adultos-mayores-mas-dinero-2027-aumento-pension-bienestar"
-     }
-    ]
-   },
-   {
-    "titulo": "Crecimiento del negocio fiduciario bajo mayor supervisión de Banxico y GAFI",
-    "explicacion": "El sector de fideicomisos en México está experimentando un crecimiento notable, lo que ha llamado la atención de la autoridad monetaria y el Grupo de Acción Financiera Internacional. Tras la salida de CIBanco, Actinver ha tomado la primera posición en la administración fiduciaria. Los bancos están adaptando sus procesos para cumplir con exigencias más estrictas en la identificación del origen de los recursos y de los beneficiarios, con el objetivo de prevenir el lavado de dinero y el financiamiento del terrorismo. Estas medidas implican una mayor transparencia y control en el sector financiero.",
-    "porque": "Refuerza la integridad del sistema financiero y protege contra actividades ilícitas.",
-    "claves": [
-     "fideicomisos",
-     "banxico",
-     "gafi",
-     "actinver",
-     "identificación de beneficiarios"
-    ],
-    "temas": [
-     "economia"
-    ],
-    "relevante": false,
-    "fecha": "2026-12-26T17:44:09.334695+00:00",
-    "fuentes": [
-     {
-      "medio": "Expansión",
-      "url": "https://expansion.mx/economia/2026/12/26/el-negocio-de-los-fideicomisos-crece-bajo-la-lupa-de-banxico-y-el-gafi"
-     }
-    ]
    }
   ]
  },
- "actualizado": "2027-01-02T15:28:09.808132+00:00",
+ "actualizado": "2027-01-02T20:51:28.050247+00:00",
  "vistas": {
   "es": [
    "https://www.expansion.com/economia/2026/12/16/ue-culmina-india-madre-todos-acuerdos-comerciales.html",
@@ -12334,7 +12329,12 @@
    "https://www.expansion.com/economia/politica/2027/01/02/feijoo-pide-contencion-evitar-nueva-escalada-violencia-oriente-medio.html",
    "https://www.expansion.com/economia/politica/2027/01/02/58-muertos-nueve-menores-ataques-eeuu-e-israel-iran.html",
    "https://www.expansion.com/economia/politica/2027/01/02/13-muertos-24-heridos-irak-ataque-eeuu-e-israel-iran.html",
-   "https://elpais.com/economia/2027-01-02/los-ataques-sobre-iran-amenazan-con-una-nueva-escalada-del-precio-del-petroleo.html"
+   "https://elpais.com/economia/2027-01-02/los-ataques-sobre-iran-amenazan-con-una-nueva-escalada-del-precio-del-petroleo.html",
+   "https://www.expansion.com/economia/politica/2027/01/02/casa-blanca-considera-indignante-intento-democrata-tratar-destituir-trump.html",
+   "https://www.expansion.com/economia/politica/2027/01/02/lider-supremo-irani-ordena-cese-fuego-eeuu-e-israel.html",
+   "https://www.expansion.com/economia/politica/2027/01/02/trump-acusa-iran-mentir-desarrollar-armas-nucleares-quimicas-son-personas-malvadas-malas-intenciones.html",
+   "https://elpais.com/economia/negocios/2027-01-02/inversores-abrochense-los-cinturones-esta-es-la-montana-rusa-que-le-espera-al-mercado-en-2027.html",
+   "https://elpais.com/economia/negocios/2027-01-02/el-bum-de-los-trasteros-o-la-cara-b-de-la-crisis-de-la-vivienda-pagar-hasta-100-euros-mensuales-por-cuatro-metros-cuadrados.html"
   ],
   "cn": [
    "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
@@ -12646,12 +12646,10 @@
    "https://www.tagesschau.de/wirtschaft/verbraucher/iran-usa-israel-energiepreise-sorge-100.html",
    "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html",
    "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html",
-   "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html"
+   "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html",
+   "https://www.dw.com/en/venezuela-s-oil-industry-one-year-after-nicolas-maduro-s-capture/a-80306867?maca=en-rss-en-bus-2091-rdf"
   ],
   "fr": [
-   "https://www.franceinfo.fr/societe/manifestations/les-commercants-du-11e-arrondissement-de-paris-confient-leur-soulagement-apres-l-interdiction-de-la-manifestation-entre-republique-et-nation_8333778.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/il-y-a-quand-meme-des-gens-avec-un-grand-c-ur-en-mayenne-des-agriculteurs-parviennent-a-nourrir-leur-cheptel-grace-a-une-cagnotte-en-ligne_8333670.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/economie/budget/edito-budget-2027-avez-vous-deja-vu-un-senateur-centriste-en-colere_8333709.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/chaque-annee-a-hollywood-des-scenarios-ressortent-des-tiroirs_8311977.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/en-coree-du-sud-le-quotidien-des-habitants-devient-une-attraction-touristique_8311956.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/replay-magazine/france-2/cash-investigation/video-pimkie-les-secrets-d-une-vente-ou-comment-la-famille-mulliez-s-est-separee-de-la-marque_8324034.html#xtor=RSS-3-%5Beconomie%5D",
@@ -13148,7 +13146,10 @@
    "https://www.lemonde.fr/idees/article/2027/01/02/joseph-stiglitz-prix-nobel-d-economie-2001-les-turbulences-trumpiennes-vont-se-poursuivre_6827463_3232.html",
    "https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-de-luxe-la-france-fait-toujours-rever_8340248.html#xtor=RSS-3-%5Beconomie%5D",
    "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html#xtor=RSS-3-%5Beconomie%5D",
-   "https://www.franceinfo.fr/replay-magazine/france-2/affaires-sensibles/video-catastrophe-de-lievin-cinquante-ans-plus-tard-affaires-sensibles-a-retrouve-l-homme-a-l-origine-de-l-attaque-contre-le-patron-des-charbonnages-de-france_8335710.html#xtor=RSS-3-%5Beconomie%5D"
+   "https://www.franceinfo.fr/replay-magazine/france-2/affaires-sensibles/video-catastrophe-de-lievin-cinquante-ans-plus-tard-affaires-sensibles-a-retrouve-l-homme-a-l-origine-de-l-attaque-contre-le-patron-des-charbonnages-de-france_8335710.html#xtor=RSS-3-%5Beconomie%5D",
+   "https://www.lemonde.fr/economie/article/2027/01/02/prix-du-carburant-l-aide-aux-grands-rouleurs-n-est-pas-reconduite-en-2027-confirme-le-gouvernement_6827505_3234.html",
+   "https://www.lemonde.fr/economie/article/2027/01/02/en-hongrie-les-producteurs-de-paprika-a-la-peine_6827495_3234.html",
+   "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/reprise-du-conflit-au-moyen-orient-une-nouvelle-flambee-des-prix-du-petrole_8353847.html#xtor=RSS-3-%5Beconomie%5D"
   ],
   "it": [
    "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
@@ -13558,7 +13559,12 @@
    "https://www.ansa.it/sito/notizie/economia/2027/01/02/quatarenergy-sospende-operazioni-nei-propri-porti-e-allontana-le-petroliere_1357d4a4-78e7-4304-a09a-34a4f5a63570.html",
    "https://www.ilsole24ore.com/art/saldi-via-affari-fino-6-miliardi-cenone-piu-caro-10-cento-AJ1FJK2C",
    "https://www.ilsole24ore.com/art/assolombarda-ferraris-nuovo-direttore-generale-AJkn8H2C",
-   "https://www.ilsole24ore.com/art/costa-edutainment-tavolo-50-milioni-acquisire-parchi-divertimenti-AJg9o5tC"
+   "https://www.ilsole24ore.com/art/costa-edutainment-tavolo-50-milioni-acquisire-parchi-divertimenti-AJg9o5tC",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/02/pichetto-nuova-impennata-energia-rischia-di-vanificare-lavoro-sulle-bollette_1165d374-4bfe-4c04-b2ff-ce58b6915449.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/02/rischio-per-uno-shock-dellinflazione-la-crescita-rallenta-ma-non-sara-recessione_ee94fddf-19d8-4bcd-b46d-b11187505373.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/02/tesla-torna-a-crescere-nel-2026-nel-quarto-trimestre-record-di-vendite_9add9e5f-c46e-48cd-8783-c1930a6a6de8.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/02/bankitalia-leredita-aiuta-i-piu-giovani-ma-vale-piu-dellistruzione_4a98849a-f4cb-47f0-b239-cb4535f2e29b.html",
+   "https://www.ansa.it/sito/notizie/economia/2027/01/02/de-felice-problema-geopolitico-energetico-di-politica-interna-usa_cf771888-abc1-4438-a26a-cc4a5d57aa37.html"
   ],
   "gb": [
    "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -13747,17 +13753,6 @@
    "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy"
   ],
   "us": [
-   "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-   "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-   "https://www.bloomberg.com/news/articles/2026-12-22/us-consumer-confidence-drops-reversing-post-election-gains",
-   "https://www.bloomberg.com/news/articles/2026-12-22/canadian-stocks-on-cusp-of-longest-yearly-win-streak-since-2007",
-   "https://www.bloomberg.com/news/articles/2026-12-22/lloyds-named-irrevocable-partner-for-giant-png-copper-mine",
-   "https://www.bloomberg.com/news/articles/2026-12-22/adnoc-seeks-to-purchase-two-older-lng-ships-for-hormuz-runs",
-   "https://www.bloomberg.com/news/videos/2026-12-22/ai-shopping-goes-mainstream-with-a-catch-video",
-   "https://www.bloomberg.com/news/articles/2026-12-22/uk-grid-operator-faces-500-million-funding-gap-as-costs-soar",
-   "https://www.bloomberg.com/news/videos/2026-12-22/uk-data-strengthens-benign-end-to-year-video",
-   "https://www.bloomberg.com/news/articles/2026-12-22/caterpillar-heads-for-weakest-year-since-2018-on-ai-bust-fears",
-   "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
    "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
    "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
    "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
@@ -14246,18 +14241,20 @@
    "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
    "https://www.bloomberg.com/news/videos/2027-01-02/iran-war-escalation-tests-incoming-democratic-congress-video",
    "https://www.bloomberg.com/news/videos/2027-01-02/israel-and-us-face-questions-over-iran-war-objectives-video",
-   "https://www.bloomberg.com/news/articles/2027-01-02/middle-east-hubs-saudi-arabia-uae-face-fresh-shock-as-iran-war-resumes"
+   "https://www.bloomberg.com/news/articles/2027-01-02/middle-east-hubs-saudi-arabia-uae-face-fresh-shock-as-iran-war-resumes",
+   "https://www.nytimes.com/2027/01/02/us/politics/iran-war-trump-inflation.html",
+   "https://www.nytimes.com/2027/01/02/business/tesla-sales-elon-musk.html",
+   "https://www.marketwatch.com/story/tesla-sets-new-records-for-vehicle-deliveries-while-overcoming-a-big-constraint-3382802e?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/america-already-had-an-inflation-problem-the-new-strikes-on-iran-make-it-harder-for-the-fed-to-solve-ec7c0b78?mod=mw_rss_topstories",
+   "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+   "https://www.cnbc.com/investingclub/2027/01/02/santa-claus-rally-fizzles-but-were-buying-two-ai-stocks-for-the-long-haul.html",
+   "https://www.bloomberg.com/news/articles/2027-01-02/here-s-a-list-of-energy-disruptions-as-iran-responds-to-attacks",
+   "https://www.bloomberg.com/news/articles/2027-01-02/hungary-has-months-of-gas-reserves-oil-is-flowing-magyar-says",
+   "https://www.bloomberg.com/news/articles/2027-01-02/oil-perpetual-futures-soar-on-crypto-platform-after-iran-strikes",
+   "https://www.bloomberg.com/news/videos/2027-01-02/bloomberg-this-weekend-1-2-2026-video",
+   "https://www.bloomberg.com/news/videos/2027-01-02/trump-vows-to-continue-iran-war-until-goals-are-met-video"
   ],
   "ar": [
-   "https://www.clarin.com/economia/crucero-quedo-varado-amazonas-advierten-riesgos-nino-exportaciones-brasilenas_0_r3KY53tdbL.html",
-   "https://www.ambito.com/economia/la-informalidad-laboral-llego-al-441-y-afecta-mas-los-jovenes-n6358379",
-   "https://www.infobae.com/economia/2026/12/22/el-gobierno-activo-su-plan-b-para-garantizar-el-pago-de-la-deuda-en-2027-y-bajar-el-riesgo-pais/",
-   "https://www.infobae.com/economia/2026/12/22/actividad-economica-el-indicador-favorito-del-gobierno-registro-siete-meses-consecutivos-de-caidas/",
-   "https://www.infobae.com/economia/2026/12/22/el-uso-del-swap-con-china-ayudo-a-bajar-el-riesgo-pais-que-hace-falta-para-que-siga-cayendo/",
-   "https://www.infobae.com/economia/2026/12/22/inocencia-fiscal-le-plantearon-a-caputo-trabas-para-comprar-autos-con-los-dolares-del-colchon/",
-   "https://www.infobae.com/economia/2026/12/22/que-va-a-pasar-con-los-precios-de-los-autos-0-km-el-ano-que-viene/",
-   "https://www.infobae.com/economia/2026/12/22/la-nueva-ley-de-biocombustibles-abre-una-oportunidad-para-el-campo-cuanto-creceria-la-demanda-de-biodiesel-y-bioetanol/",
-   "https://www.infobae.com/economia/2026/12/22/el-swap-con-china-libera-margen-de-maniobra-para-el-banco-central-antes-de-un-vencimiento-de-deuda-clave/",
    "https://www.infobae.com/opinion/2026/12/22/para-crecer-no-alcanza-con-tener-superavit-fiscal/",
    "https://www.clarin.com/energia-y-mineria/duena-fiat-peugeot-retira-megaproyecto-cobre-san-juan-recauda-us-228-millones_0_15BqmTC7mP.html",
    "https://www.clarin.com/rural/mano-granos-carne-agroindustria-exporto-134-ano-pasado-alcanzo-us-52750-millones_0_PGXviGUFu3.html",
@@ -14748,7 +14745,16 @@
    "https://www.clarin.com/economia/euro-hoy-en-honduras-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_hSrGatZpB3.html",
    "https://www.clarin.com/economia/euro-hoy-en-guatemala-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_Wp6SiUvFIr.html",
    "https://www.infobae.com/economia/2027/01/02/petroleo-oro-y-bitcoin-el-impacto-inicial-del-nuevo-episodio-belico-en-el-golfo-persico/",
-   "https://www.infobae.com/economia/2027/01/02/las-ventas-de-autos-hibridos-se-dispararon-200-en-2026-cuales-fueron-los-10-modelos-mas-elegidos/"
+   "https://www.infobae.com/economia/2027/01/02/las-ventas-de-autos-hibridos-se-dispararon-200-en-2026-cuales-fueron-los-10-modelos-mas-elegidos/",
+   "https://www.clarin.com/economia/venta-autos-usados-cayo-0-kilometro-vendidos-2026_0_2rLcDVIZ7k.html",
+   "https://www.clarin.com/economia/inflacion-2027-anticipan-bajaria-24-presion-carne-petroleo-incognita-dolar_0_FhbQUuea9F.html",
+   "https://www.clarin.com/economia/nineras-paga-hora-mes-enero-2027_0_H5t5PD4LII.html",
+   "https://www.ambito.com/economia/la-venta-autos-usados-cayo-un-3-2026-cuales-fueron-los-modelos-mas-vendidos-n6361846",
+   "https://www.ambito.com/economia/martin-menem-aseguro-que-la-inflacion-le-queda-poco-tiempo-vida-y-anticipo-meses-debajo-del-1-n6361807",
+   "https://www.infobae.com/economia/2027/01/02/los-numeros-de-la-motosierra-cuanto-y-como-el-gobierno-achico-el-estado-en-tres-anos-y-que-le-queda-por-delante/",
+   "https://www.infobae.com/economia/2027/01/02/el-gobierno-enfrenta-en-2027-un-desafio-fiscal-mas-exigente-para-sostener-el-superavit-pactado-con-el-fmi/",
+   "https://www.infobae.com/economia/2027/01/02/por-que-las-tarjetas-fisicas-siguen-funcionando-y-que-pueden-y-no-pueden-hacer-quienes-salen-de-vacaciones/",
+   "https://www.infobae.com/economia/2027/01/02/hackeo-de-tarjetas-de-credito-ya-se-inicio-la-reimpresion-de-mas-de-un-millon-de-plasticos/"
   ],
   "jp": [
    "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
@@ -15054,16 +15060,6 @@
    "https://www.japantimes.co.jp/news/2027/01/02/japan/noto-quake-victims-mourned/"
   ],
   "sa": [
-   "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
-   "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-   "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-   "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
    "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
@@ -15553,26 +15549,19 @@
    "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
    "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
    "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
-   "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
+   "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+   "https://www.aljazeera.com/news/2027/1/2/iran-hit-with-new-strikes-as-israel-pm-says-wants-better-regime-in-tehran?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-iranians-rally-tehran-trump-mojtaba-khamenei-death?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/2/qatar-condemns-iranian-drone-attack-on-doha-school?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/2/eisenkot-does-not-seek-war-israeli-fm-says-after-renewed-strikes-on-iran?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/2/no-cessation-of-fire-irans-supreme-leader-orders-troops?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-why-iran-is-targeting-gulf-countries?traffic_source=rss",
+   "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss",
+   "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2027/1/2/what-the-new-congress-means-for-donald-trump?traffic_source=rss",
+   "https://www.aljazeera.com/opinions/2027/1/2/trumps-strategy-for-the-third-phase-of-the-iran-war?traffic_source=rss"
   ],
   "mx": [
-   "https://expansion.mx/empresas/2026/12/22/flo-networks-retira-oferta-compra-axtel",
-   "https://expansion.mx/tendencias/2026/12/22/la-esencia-de-velas-resorts-llega-a-la-mesa",
-   "https://expansion.mx/empresas/2026/12/22/qima-y-nyce-blindan-las-importaciones-hacia-mexico",
-   "https://expansion.mx/tecnologia/2026/12/22/un-ano-ciberataque-sat-claude-sin-evidencia-mejor-proteccion",
-   "https://expansion.mx/economia/2026/12/22/mexico-registra-menos-credito-bancario-por-habitante-que-guatemala-y-colombia",
-   "https://expansion.mx/empresas/2026/12/22/subiran-vuelos-viva-volaris-fusion-condiciones",
-   "https://expansion.mx/economia/2026/12/22/fitch-baja-calificaciones-de-bankaool-advierte-deterioro-en-indicadores-de-capitalizacion",
-   "https://expansion.mx/economia/2026/12/22/acciones-america-disparan-bmv-hoy",
-   "https://expansion.mx/tecnologia/2026/12/22/xbox-restablece-xbox-live-falla-general-22-diciembre-2026",
-   "https://expansion.mx/tecnologia/2026/12/22/muse-network-meta-red-agentes-ia-activar-privacidad",
-   "https://www.elfinanciero.com.mx/empresas/2026/12/22/no-vaya-a-ser-la-de-malas-jensen-huang-afirma-que-nvidia-creo-plan-de-sucesion-para-casos-de-emergencia/",
-   "https://www.elfinanciero.com.mx/espectaculos/2026/12/22/mane-de-la-parra-habla-sobre-las-acusaciones-de-abuso-sexual-contra-su-padre/",
-   "https://www.elfinanciero.com.mx/empresas/2026/12/22/femsa-va-por-tiendas-3b-y-neto-cual-es-su-plan-para-tiendas-bara-y-donde-abrira-sucursales/",
-   "https://www.elfinanciero.com.mx/espectaculos/2026/12/22/fofo-marquez-recibe-un-amparo-para-reducir-su-condena-cuando-saldra-de-prision/",
-   "https://www.elfinanciero.com.mx/deportes/2026/12/22/juicio-por-la-muerte-de-diego-maradona-condenan-a-prision-a-los-6-integrantes-del-equipo-medico-del-10/",
-   "https://www.elfinanciero.com.mx/mercados/2026/12/22/peso-dolar-precio-hoy-22-de-diciembre-de-2026/",
-   "https://www.elfinanciero.com.mx/estados/2026/12/22/que-sabemos-del-asesinato-de-julieth-rios-grajeda-caso-por-el-que-detuvieron-a-un-escritor-en-jalisco/",
    "https://www.elfinanciero.com.mx/economia/2026/12/22/pemex-cierra-la-llave-del-petroleo-a-cuba-reduce-974-sus-envios-respecto-al-ultimo-ano-de-amlo/",
    "https://www.elfinanciero.com.mx/empresas/2026/12/22/que-condiciones-puso-mexico-a-viva-aerobus-y-volaris-para-su-fusion/",
    "https://www.elfinanciero.com.mx/espectaculos/2026/12/22/clint-eastwood-actor-de-el-bueno-el-malo-y-el-feo-muere-a-los-96-anos/",
@@ -16055,7 +16044,24 @@
    "https://www.elfinanciero.com.mx/nacional/2027/01/02/elecciones-2027-en-mexico-cuando-son-que-cargos-en-estan-en-juego-y-todo-lo-que-debes-saber/",
    "https://www.elfinanciero.com.mx/estilo/2027/01/02/deficit-calorico-que-saber-para-bajar-de-peso-segun-la-nutriologa-de-xochitl-galvez/",
    "https://www.elfinanciero.com.mx/nacional/2027/01/02/descansar-mas-y-ganar-lo-mismo-asi-sera-la-reduccion-de-la-jornada-laboral-a-partir-de-2027/",
-   "https://www.elfinanciero.com.mx/espectaculos/2027/01/02/la-historia-del-hijo-de-luis-de-alba-que-estuvo-en-el-reclusorio-norte/"
+   "https://www.elfinanciero.com.mx/espectaculos/2027/01/02/la-historia-del-hijo-de-luis-de-alba-que-estuvo-en-el-reclusorio-norte/",
+   "https://expansion.mx/economia/2027/01/02/trump-guerra-iran-economia-mundial-2027",
+   "https://expansion.mx/mundo/2027/01/02/eu-israel-afirman-muerte-mojtaba-jamenei",
+   "https://expansion.mx/tecnologia/2027/01/02/eu-nuevas-restricciones-exportacion-chips-china",
+   "https://expansion.mx/mundo/2027/01/02/que-es-la-bomba-moab-que-estados-unidos-lanzo-en-iran",
+   "https://expansion.mx/tecnologia/2027/01/02/riesgos-ciberseguridad-empresas-cadena-suministro-2027",
+   "https://expansion.mx/mundo/2027/01/02/trump-amenaza-con-destruir-la-maquinaria-belica-de-iran",
+   "https://expansion.mx/mundo/2027/01/02/israel-iran-ataque-mojtaba-jamenei",
+   "https://expansion.mx/empresas/2027/01/02/lufthansa-airfrance-aerolineas-cancelan-vuelos-oriente-medio",
+   "https://expansion.mx/economia/2027/01/02/mexico-planeacion-fiscal-grado-inversion",
+   "https://expansion.mx/carrera/2027/01/02/negocio-en-extranjero-como-hacerlo-historia-fondita-mestiza",
+   "https://www.elfinanciero.com.mx/mundo/2027/01/02/tension-en-medio-oriente-ataques-de-eu-e-israel-contra-iran-dejan-216-muertos-y-mas-de-mil-heridos/",
+   "https://www.elfinanciero.com.mx/nacional/2027/01/02/por-que-aparece-mexico-en-el-informe-de-trump-sobre-presuntas-operaciones-terroristas-de-iran/",
+   "https://www.elfinanciero.com.mx/espectaculos/2027/01/02/hotspanish-creador-de-la-mansion-vip-recibe-alerta-de-misil-en-dubai/",
+   "https://www.elfinanciero.com.mx/deportes/2027/01/02/que-es-el-cancer-de-colon-enfermedad-que-ocasiono-la-muerte-de-ana-gabriela-esposa-de-julian-quinones/",
+   "https://www.elfinanciero.com.mx/estados/2027/01/02/violencia-en-tabasco-deja-6-muertos-en-3-municipios-entre-las-victimas-hay-dos-menores-y-una-familia/",
+   "https://www.elfinanciero.com.mx/cdmx/2027/01/02/rentas-en-la-cdmx-estos-son-los-tres-puntos-importantes-que-debes-saber-si-alquilas-en-la-capital/",
+   "https://www.elfinanciero.com.mx/mundo/2027/01/02/trump-afirma-que-lider-irani-mojtaba-khamenei-murio-junto-con-varios-generales-iranies-tras-ataques/"
   ],
   "us:ia": [
    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -16259,7 +16265,10 @@
    "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
    "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
    "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
-   "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html"
+   "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+   "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/",
+   "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+   "https://www.cnbc.com/investingclub/2027/01/02/santa-claus-rally-fizzles-but-were-buying-two-ai-stocks-for-the-long-haul.html"
   ],
   "cn:ia": [
    "https://www.scmp.com/tech/tech-trends/article/3379019/jdcom-throws-lifeline-dreame-protect-suppliers-jobs-and-robot-vacuum-tech",
@@ -16422,7 +16431,8 @@
    "https://www.scmp.com/tech/tech-trends/article/3379942/beyond-wukong-how-phantom-blade-zero-caps-record-year-chinese-game-exports",
    "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge",
    "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
-   "https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate"
+   "https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate",
+   "https://www.scmp.com/news/world/united-states-canada/article/3380138/us-restricts-chinas-access-ai-chips-following-nvidia-scandal"
   ]
  },
  "version": 2
